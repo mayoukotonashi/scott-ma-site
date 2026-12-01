@@ -24,3 +24,8 @@
     height: 2.75rem;
   }
 }
+
+.footer-identity { display: flex; align-items: center; gap: .25rem; }
+.footer-identity > a:first-child { margin-right: .45rem; }
+.footer-identity .social-icon { display: inline-flex; align-items: center; justify-content: center; min-width: 2rem; min-height: 2rem; }
+.footer-identity .social-icon:hover { opacity: .75; }
