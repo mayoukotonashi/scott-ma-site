@@ -674,6 +674,7 @@ def build():
     for name in sorted(site_assets):
         shutil.copyfile(asset_path(name), OUTPUT / "assets" / name)
     shutil.copyfile(asset_path("favicon.ico"), OUTPUT / "favicon.ico")
+    shutil.copytree(SOURCE / "reference", OUTPUT / "reference")
     publication_listing = write_publications()
     write_profile_pages(sys.modules[__name__], publication_listing)
     for old, new in site_aliases().items():
