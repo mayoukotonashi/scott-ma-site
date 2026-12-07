@@ -4,90 +4,174 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Actual Living Conditions of the Hokkaido Ainu | Archived About page</title>
+  <title>Actual Living Conditions of the Hokkaido Ainu | Archival reconstruction</title>
   <style>
-    html { color-scheme: light dark; }
-    body { margin: 0; font: 1rem/1.5 Georgia, serif; }
-    header, details { max-width: 54rem; margin: auto; padding: 1rem; }
-    h1 { margin: 0 0 .35rem; font-size: 1.5rem; line-height: 1.2; }
-    header p { margin: .35rem 0; }
-    iframe { display: block; width: 100%; height: max(32rem, 82dvh); border: 0; background: white; }
-    details { padding-block-end: 3rem; }
-    summary { cursor: pointer; }
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #171717; background: #fff; font: 14px/1.4 Arial, Helvetica, sans-serif; }
+    .page { max-width: 750px; }
+    .provenance { padding: 8px 12px; color: #223335; background: #f4f8f8; border-bottom: 1px solid #adbbbd; font-size: 12px; }
+    .provenance p { margin: 0; }
+    .provenance p + p { margin-top: 3px; }
     code { overflow-wrap: anywhere; }
-    .table-scroll { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-    caption { text-align: left; margin-block-end: .4rem; }
-    th, td { text-align: right; padding: .35rem .55rem; border-bottom: 1px solid GrayText; }
-    th:first-child, td:first-child { text-align: left; }
+    .masthead {
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      min-height: 86px; padding: 12px 12px 14px;
+      color: #1d5367; border-bottom: 5px ridge #aab0b0;
+      background: repeating-linear-gradient(0deg, #fff0 0 3px, #ffffff30 3px 5px), linear-gradient(#f4fafa, #bdd7d7);
+    }
+    .masthead p { margin: 0; }
+    .masthead .brochure { color: #3b5b5e; font-size: 13px; }
+    .association { font: bold clamp(24px, 4.1vw, 35px)/1.1 Georgia, serif; letter-spacing: -.04em; }
+    .columns { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: start; }
+    nav { background: repeating-linear-gradient(0deg, #b6baba 0 2px, #b1b5b5 2px 4px); padding: 5px 0 10px; border-right: 2px ridge #c8cccb; }
+    nav h2 { margin: 0 5px 6px; padding: 4px 3px; border: 1px solid #636867; color: #fff; background: #505958; text-align: center; font: bold 14px/1.2 Arial, sans-serif; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav a { display: block; min-height: 38px; padding: 7px 9px; color: #112424; text-decoration: none; border-block-end: 1px solid #a0a9a8; }
+    nav a:hover, nav a:focus-visible { color: #fff; background: #3c5858; text-decoration: underline; }
+    article { min-width: 0; padding: 22px 18px 44px; }
+    article h1 { margin: 2px 0 15px; text-align: center; font-size: 15px; font-weight: 500; }
+    article h2 { margin: 0; font-size: 14px; font-weight: 600; }
+    article h3 { margin: 16px 0 3px; font-size: 13px; font-weight: 500; }
+    article p { margin: 0 0 9px; }
+    .intro { font-size: 15px; line-height: 1.25; }
+    .notes { margin-top: 13px; font-size: 12px; }
+    .notes p { margin-bottom: 4px; }
+    section + section { margin-top: 23px; }
+    .notes + section { margin-top: 31px; }
+    .missing { display: grid; place-items: center; width: min(100%, 320px); min-height: 90px; margin: 10px auto 12px; background: #fff; border: 1px solid #c6c6c6; }
+    .missing figcaption { padding: 8px; color: #484848; text-align: center; font-size: 12px; }
+    .map { width: min(100%, 395px); min-height: 260px; }
+    .survey-chart { min-height: 124px; }
+    .survey-detail { width: min(100%, 340px); min-height: 190px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: max-content; min-width: 86%; margin: 0 auto 3px; border-collapse: separate; border-spacing: 2px; font-size: 13px; font-variant-numeric: tabular-nums; }
+    caption { padding-right: 3px; text-align: right; font-size: 12px; }
+    th, td { padding: 3px 8px; text-align: center; }
+    thead th { font-weight: 400; background: #ccc; }
+    tbody th[scope="row"] { text-align: left; font-weight: 500; color: #fff; background: #4c7275; }
+    tbody td { background: #d6e3e4; }
+    tbody th[scope="rowgroup"] { text-align: left; background: #9fc5c6; }
+    .table-note { text-align: center; font-size: 12px; }
+    footer { margin-top: 28px; padding-top: 9px; border-top: 1px solid #bcc7c9; font-size: 12px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 560px) {
+      .masthead { display: block; min-height: 0; }
+      .masthead .brochure { margin-bottom: 4px; }
+      .columns { grid-template-columns: 1fr; }
+      nav { border-right: 0; }
+      nav ul { display: grid; grid-template-columns: 1fr 1fr; }
+      article { padding: 18px 12px 34px; }
+      .map { min-height: 190px; }
+    }
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Actual Living Conditions of the Hokkaido Ainu</h1>
-    <p>Ainu Association of Hokkaido. Archived English About page captured on <time datetime="2014-12-20T12:13:09Z">20 December 2014 at 12:13:09 UTC</time>.</p>
+<main class="page">
+  <aside class="provenance" aria-label="About this reproduction" id="source">
+    <p><strong>Archival reconstruction</strong> of the Ainu Association of Hokkaido’s English About page, captured by the Internet Archive on <time datetime="2014-12-20T12:13:09Z">20 December 2014 at 12:13:09 UTC</time>.</p>
     <p>Original address <code>http://www.ainu-assn.or.jp/english/eabout03.html</code></p>
-    <p><a href="https://web.archive.org/web/20141220121309/http://www.ainu-assn.or.jp:80/english/eabout03.html">Open the capture on the Wayback Machine</a></p>
+  </aside>
+  <header class="masthead">
+    <p class="brochure">Ainu people · English brochure</p>
+    <p class="association">The Ainu Association of Hokkaido</p>
   </header>
 
-  <iframe
-    title="Ainu Association of Hokkaido About page, captured 20 December 2014"
-    src="https://web.archive.org/web/20141220121309if_/http://www.ainu-assn.or.jp:80/english/eabout03.html"
-    sandbox="allow-same-origin allow-scripts"
-    referrerpolicy="no-referrer"></iframe>
+  <div class="columns">
+    <nav aria-label="Sections of the archived page">
+      <h2>About the Ainu people</h2>
+      <ul>
+        <li><a href="#population">Population and living conditions</a></li>
+        <li><a href="#survey-notes">Who the survey counted</a></li>
+        <li><a href="#employment">Employment by industry</a></li>
+        <li><a href="#assistance">Welfare assistance</a></li>
+        <li><a href="#education">High school and university</a></li>
+        <li><a href="#discrimination">Experiences of discrimination</a></li>
+        <li><a href="#source">Original page and capture date</a></li>
+      </ul>
+    </nav>
 
-  <details>
-    <summary>Read the survey figures as text</summary>
-    <h2>Population covered by the survey</h2>
-    <p>The association reports that the Hokkaidō Government’s 2006 survey counted <q>23,782 in 72 municipalities</q>. It says 59.5% lived in Hidaka and Iburi. The survey included people of Ainu descent and people living with Ainu descendants through ties such as marriage or adoption, counting only those who identified as Ainu. The association expected the true population to be higher because of the survey’s limited coverage. It separately cites a 1988 Tokyo metropolitan survey estimate of 2,700.</p>
+    <article>
+      <section id="population">
+        <h1>Actual Living Conditions of the Hokkaido Ainu</h1>
+        <p class="intro">The Hokkaido Government’s 2006 survey of Ainu living conditions reported <q>23,782 in 72 municipalities</q>. About 59.5% of those counted lived in the Hidaka and Iburi subprefectures. The association expected the true number to be substantially higher because of the survey’s coverage and eligibility criteria. It also cautioned that a Hokkaido-only survey with limited questions could give only a partial account of Ainu living conditions.</p>
+        <figure class="missing map"><figcaption>Population map · image unavailable in the capture</figcaption></figure>
+      </section>
 
-    <h2>Employment by sector</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>Share of employed Ainu, percent</caption>
-        <thead><tr><th scope="col">Sector</th><th scope="col">1972</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Primary</th><td>63.2</td><td>29.5</td><td>28.6</td></tr>
-          <tr><th scope="row">Secondary</th><td>20.0</td><td>27.8</td><td>27.7</td></tr>
-          <tr><th scope="row">Tertiary</th><td>15.4</td><td>35.4</td><td>41.1</td></tr>
-        </tbody>
-      </table>
-    </div>
+      <aside class="notes" id="survey-notes" aria-label="Survey notes">
+        <p><strong>Note 1.</strong> The prefectural definition covered people of Ainu descent and people living with Ainu descendants through marriage, adoption, or similar ties in local communities. The count included only people who identified as Ainu.</p>
+        <p><strong>Note 2.</strong> The association reported that the UN Committee on the Elimination of Racial Discrimination had requested a nationwide survey, which had yet to take place. It cited a 1988 survey of the Tokyo metropolitan area estimating an Ainu population of 2,700 there.</p>
+      </aside>
 
-    <h2>Public assistance</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>People receiving livelihood assistance, per 1,000</caption>
-        <thead><tr><th scope="col">Group</th><th scope="col">1972</th><th scope="col">1979</th><th scope="col">1986</th><th scope="col">1993</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Ainu</th><td>115.7</td><td>68.6</td><td>60.9</td><td>38.8</td><td>37.2</td><td>38.3</td></tr>
-          <tr><th scope="row">Municipal average</th><td>17.5</td><td>21.5</td><td>21.9</td><td>16.4</td><td>18.4</td><td>24.6</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>The comparison group covers the municipalities where the Ainu surveyed lived. The page reports that 81.1% of respondents described their living circumstances as very or somewhat difficult, compared with 80.6% in the previous survey.</p>
+      <section id="employment">
+        <h2>Employment by industry</h2>
+        <p>In 2006, primary industries such as agriculture and fishing employed 28.6% of the Ainu workers surveyed. The association described management positions as rare, including in manufacturing, construction, and small or midsize service businesses.</p>
+        <figure class="missing"><figcaption>Employment graphic · image unavailable in the capture</figcaption></figure>
+        <p>From 1972 to 2006, the primary sector’s share fell by more than half. The tertiary sector’s share grew to more than two and a half times its 1972 level.</p>
+        <div class="table-wrap" role="region" aria-label="Employment data" tabindex="0">
+          <table>
+            <caption><span class="sr-only">Employment by industry </span>(%)</caption>
+            <thead><tr><th scope="col">Industry</th><th scope="col">1972</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Primary</th><td>63.2</td><td>29.5</td><td>28.6</td></tr>
+              <tr><th scope="row">Secondary</th><td>20.0</td><td>27.8</td><td>27.7</td></tr>
+              <tr><th scope="row">Tertiary</th><td>15.4</td><td>35.4</td><td>41.1</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <h2>Education</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>Share continuing to high school or university, percent</caption>
-        <thead><tr><th scope="col">Group and level</th><th scope="col">1972</th><th scope="col">1979</th><th scope="col">1986</th><th scope="col">1993</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Ainu, high school</th><td>41.6</td><td>69.3</td><td>78.4</td><td>87.4</td><td>95.2</td><td>93.5</td></tr>
-          <tr><th scope="row">Municipal average, high school</th><td>78.2</td><td>90.6</td><td>94.0</td><td>96.3</td><td>97.0</td><td>98.3</td></tr>
-          <tr><th scope="row">Ainu, university</th><td>—</td><td>8.8</td><td>8.1</td><td>11.8</td><td>16.1</td><td>17.4</td></tr>
-          <tr><th scope="row">Municipal average, university</th><td>—</td><td>31.1</td><td>27.4</td><td>27.5</td><td>34.5</td><td>38.5</td></tr>
-        </tbody>
-      </table>
-    </div>
+      <section id="assistance">
+        <h2>Public assistance</h2>
+        <p>The table records people receiving livelihood protection per 1,000. The association noted that the Hokkaido rate exceeded the national average.</p>
+        <p>In 2006, 81.1% of respondents described their living circumstances as very or somewhat difficult, compared with 80.6% in the previous survey. The association reported that the number of Ainu recipients of livelihood protection rose to about 1.6 times its previous level.</p>
+        <div class="table-wrap" role="region" aria-label="Public assistance data" tabindex="0">
+          <table>
+            <caption><span class="sr-only">Recipients of livelihood protection </span>(‰)</caption>
+            <thead><tr><th scope="col">Group</th><th scope="col">1972</th><th scope="col">1979</th><th scope="col">1986</th><th scope="col">1993</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Ainu</th><td>115.7</td><td>68.6</td><td>60.9</td><td>38.8</td><td>37.2</td><td>38.3</td></tr>
+              <tr><th scope="row">All</th><td>17.5</td><td>19.5</td><td>21.9</td><td>16.4</td><td>18.4</td><td>24.6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">“All” refers to the population average in municipalities where Ainu residents lived.</p>
+      </section>
 
-    <h2>Discrimination</h2>
-    <p>Of those surveyed, 16.8% recalled experiencing discrimination. A further 13.8% reported no personal experience of discrimination but knew someone who had experienced it.</p>
+      <section id="education">
+        <h2>Progression to high school and university</h2>
+        <p>In 2006 the high school progression rate for Ainu was 93.5%, against 98.3% for the comparison population. At university level the respective rates were 17.4% and 38.5%. The association identified closing those gaps as a priority.</p>
+        <div class="table-wrap" role="region" aria-label="Education data" tabindex="0">
+          <table>
+            <caption><span class="sr-only">High school and university progression </span>(%)</caption>
+            <thead><tr><th scope="col">Group</th><th scope="col">1972</th><th scope="col">1979</th><th scope="col">1986</th><th scope="col">1993</th><th scope="col">1999</th><th scope="col">2006</th></tr></thead>
+            <tbody>
+              <tr><th scope="rowgroup" colspan="7">High schools</th></tr>
+              <tr><th scope="row">Ainu</th><td>41.6</td><td>69.3</td><td>78.4</td><td>87.4</td><td>95.2</td><td>93.5</td></tr>
+              <tr><th scope="row">All</th><td>78.2</td><td>90.6</td><td>94.0</td><td>96.3</td><td>97.0</td><td>98.3</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" colspan="7">Universities</th></tr>
+              <tr><th scope="row">Ainu</th><td>—</td><td>8.8</td><td>8.1</td><td>11.8</td><td>16.1</td><td>17.4</td></tr>
+              <tr><th scope="row">All</th><td>—</td><td>31.1</td><td>27.4</td><td>27.5</td><td>34.5</td><td>38.5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <h2>Bibliographic reference</h2>
-    <p>Katsuya Hirano cites the original address in “Thanatopolitics in the Making of Japan’s Hokkaido,” <cite>Critical Historical Studies</cite> 2, no. 2 (2015), p. 204 n. 34. <a href="https://doi.org/10.1086/683094">Article DOI</a>.</p>
-  </details>
+      <section id="discrimination">
+        <h2>Reported discrimination</h2>
+        <p>Of those surveyed, 16.8% recalled experiencing discrimination. A further 13.8% reported no personal experience of discrimination but knew someone who had experienced it.</p>
+        <h3>Personal experiences of discrimination</h3>
+        <figure class="missing survey-chart"><figcaption>Responses graphic · image unavailable in the capture</figcaption></figure>
+        <h3>Circumstances of discrimination</h3>
+        <p>This section of the original covered respondents and others over the preceding six to seven years.</p>
+        <figure class="missing survey-detail"><figcaption>Situations reported · image unavailable in the capture</figcaption></figure>
+      </section>
+
+      <footer>The layout and numerical tables were rebuilt from the capture. The explanatory text is paraphrased. Hirano cites the original address in “Thanatopolitics in the Making of Japan’s Hokkaido,” <cite>Critical Historical Studies</cite> 2, no. 2 (2015), p. 204 n. 34.</footer>
+    </article>
+  </div>
 </main>
 </body>
 </html>
