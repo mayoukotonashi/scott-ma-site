@@ -202,9 +202,26 @@ article a{display:inline-block;font-size:14px;color:var(--teal);margin:6px 22px 
 .matchGroup:has(.switcher) .rowhead strong{flex-shrink:1}
 .matchGroup:has(.switcher) .rowhead .year{flex-shrink:0}
 .interpretation{display:flex;align-items:baseline;gap:3px 9px;flex-wrap:wrap;color:var(--teal);font-size:14px;line-height:1.4;margin:6px 0 11px;overflow-wrap:anywhere}
-.interpretation strong{font:20px/1.35 var(--serif)}
-.hintLabel{font-size:12px;color:var(--dim)}
-#passage .interpretation{margin:6px 0 0}
+.interpretation strong{font:600 21px/1.35 var(--serif);letter-spacing:.04em}
+.hintLabel{font-size:12px;color:var(--dim);flex-basis:100%}
+.interpretation .gloss{flex-basis:100%;color:var(--ink)}
+#passage:has(.interpretation){max-height:none}
+#passage .interpretation{margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid var(--line)}
+#passage .interpretation strong{font-size:25px}
+#passage .gloss{font-size:16px}
+.reason,.parallels{flex-basis:100%;color:var(--dim)}
+.parallels{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.parallels a{font-weight:600;color:var(--teal);padding:3px 0}
+.parallels a:hover{color:var(--red)}
+.witnesses{flex-basis:100%;font-size:13px;margin-top:3px}
+.witnesses summary{cursor:pointer;font-weight:600}
+.witnesses a,.witnesses span{display:block;margin-top:5px}
+.witnesses span{color:var(--dim)}
+.viewer:has(.witnesses[open]){top:auto}
+.viewer:has(.parallels) #port{height:clamp(260px,calc(100dvh - 446px),750px)}
+@media(max-width:820px){
+ .viewer:has(.parallels) #port{height:clamp(255px,40dvh,480px)}
+}
 #kanaHelp{margin:5px 0 10px;border-top:1px solid var(--line);font-size:14px}
 #kanaHelp summary{cursor:pointer;color:var(--teal);font-weight:600;padding:10px 0}
 #aidCount{font-weight:400;color:var(--dim)}
@@ -218,6 +235,7 @@ article a{display:inline-block;font-size:14px;color:var(--teal);margin:6px 22px 
 #onPage button:hover{border-color:var(--teal)}
 #kanaResults:not(:empty){margin-top:8px;max-height:170px;overflow:auto}
 .sense{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding:4px 0}
+.sense.suggested{color:var(--teal);background:#edf1e8}
 .sense b{font:19px/1.45 var(--serif);min-width:3em}
 .keyReading{display:block;color:var(--teal);font-size:14px;padding:2px 0 5px}
 .viewer:has(#kanaHelp[open]) #port{height:clamp(250px,39dvh,480px)}

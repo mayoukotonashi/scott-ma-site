@@ -2,11 +2,12 @@
 const $=id=>document.getElementById(id);
 const entries=Object.values(library);
 const editions=['e67','e72','e88'];
-const worker=new Worker('search.js?v=3');
+const worker=new Worker('search.js?v=4');
 let seq=0, state={}, results=[], failed=[], completed=0, expected=0;
 let selection=null, hits=[], hit=0, zoom=100, loaded=false, timer, pendingLink;
 const mobile=()=>window.matchMedia('(max-width: 820px)').matches;
 const alternates=[
+ '聖賢 せいけん セイケン seiken Cheiken',
  '学 學 がく gaku gacou gakou','学問 學問 がくもん gakumon gacoumon gakou-mon',
  '専業 專業 sengyō sen-giyō','究理 きゅうり kyūri kiuri','音楽 音樂 ongaku','樂 楽 gaku','術 じゅつ jutsu jutsz','専門 專門 せんもん senmon semmon','専 專 もっぱら moppara',
  '芸術 藝術 geijutsu gei-jutsu','物理 ぶつり butsuri butsu-ri','物理学 物理學 butsurigaku butsu-ri-gaku',
@@ -101,6 +102,7 @@ function tagName(row){return ({checked:'Checked',supplement:'Japanese OCR',ocr:'
 function excerpt(row){
  const t=make('span',null,'excerpt');
  const {line,a,b}=row;
+ if(row.alias){t.textContent=line;return t}
  t.append(line.slice(0,a),make('mark',line.slice(a,b)),line.slice(b));
  return t;
 }
@@ -111,7 +113,7 @@ function currentReading(row){
  return match?{...row,...match}:row;
 }
 function saveResults(rows){
- const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan','Reading','Matched line','Suggested modern form (inferred)','Reader link','Local PDF','Archive link']];
+ const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan','Reading','Matched line','Suggested modern form (inferred)','Reader link','Local PDF','Archive link','Match basis','Reading basis']];
  for(const r of rows.map(currentReading)){
    const b=library[r.id], u=urlFor();
    u.searchParams.set('book',r.id);
@@ -119,7 +121,8 @@ function saveResults(rows){
    u.searchParams.set('line',r.i+1);
    u.searchParams.delete('occ');
    if(r.occ>1)u.searchParams.set('occ',r.occ);
-   cells.push([state.q,yearOf(b,r.n),b.name,b.title,b.lang,ref(b,r.n),r.n,tagName(r),r.line,meaning(b.id,r.n,r.i)?.slice(0,3).join(' ')||'',u.href,new URL(pageURL(b,r.n),location.href).href,archive(b,r.n)]);
+   const aid=r.aid||meaning(b.id,r.n,r.i);
+   cells.push([state.q,yearOf(b,r.n),b.name,b.title,b.lang,ref(b,r.n),r.n,tagName(r),r.line,aid?.slice(0,3).join(' ')||'',u.href,new URL(pageURL(b,r.n),location.href).href,archive(b,r.n),r.alias?'Suggested form':'Text',aid?basis(aid):'']);
  }
  const quote=v=>{
     let s=String(v);
@@ -175,10 +178,10 @@ function updateCard(g){
  head.append(make('span',yearOf(b,row.n),'year'),make('strong',b.name),make('span',b.lang,'lang'));
  const meta=make('span',null,'meta');
  meta.append(make('span',ref(b,row.n)),make('span',tagName(row),'quality '+row.type));
- item.replaceChildren(head,excerpt(row));
- const aid=meaning(b.id,row.n,row.i);
- if(aid)item.append(readingNote(aid));
- item.append(meta);
+ item.replaceChildren(head);
+ const aid=row.aid||meaning(b.id,row.n,row.i);
+ if(aid)item.append(readingNote(aid,false,row.alias));
+ item.append(excerpt(row),meta);
  item.onclick=()=>openPage(b.id,row.n,true,true,row.i+1,row.occ);
  if(g.total>1)card.querySelector('.position').textContent=((row.start+(row.index||0)+1).toLocaleString())+' / '+g.total.toLocaleString();
 }
@@ -283,6 +286,10 @@ worker.onmessage=({data})=>{
  if(version!==seq)return;
  if(only){
    if(selection?.id!==id||selection.n!==only)return;
+   if(data.notes){
+     (readingNotes[id]??={})[only]=data.notes;
+     updateKanaHelp(id,only);
+   }
    hits=data.hits||[];
    const requested=hits.findIndex(h=>h.i+1===pendingLink?.line && h.occ===(pendingLink?.occ||1));
    hit=hits[pendingLink?.index]?pendingLink.index:Math.max(0,requested);
@@ -392,7 +399,7 @@ function openPage(id,n,push=false,scroll=false,line=0,occ=1,index=null){
  showImage(b,n);
  updateKanaHelp(id,n);
  for(const item of document.querySelectorAll('.item[data-key]'))item.setAttribute('aria-pressed',item.dataset.key===id+'-'+n);
- if(state.q)worker.postMessage({seq,ids:[id],query:state.q,whole:state.whole,only:n});
+ if(state.q||!$('kanaHelp').hidden)worker.postMessage({seq,ids:[id],query:state.q,whole:state.whole,only:n});
  write(push);
  if(scroll&&mobile())scrollToPage();
 }
@@ -414,13 +421,11 @@ function drawHit(){
   $('up').disabled=$('down').disabled=total===1;
   const [x,y,x2,y2]=r.rect;
   Object.assign($('box').style,{left:(x/10-.6)+'%',top:(y/10-.2)+'%',width:((x2-x)/10+1.2)+'%',height:((y2-y)/10+.4)+'%'});
+  const aid=r.aid||meaning(id,n,r.i);
+  if(aid)$('passage').append(readingNote(aid,true,r.alias));
   $('passage').append(make('span',tagName(r),'quality '+r.type),excerpt(r));
-  const aid=meaning(id,n,r.i);
-  if(aid)$('passage').append(readingNote(aid));
-  if($('kanaHelp').open&&autoReading){
-    $('reading').value=aid?kanaLabel(aid[1]):'';
-    lookupKana();
-  }
+  if(autoReading)$('reading').value=aid?kanaLabel(aid[1]):'';
+  if($('kanaHelp').open)lookupKana();
   $('passage').scrollTop=0;
   if(g)updateCard(g);
  }else if(state.q)$('passage').append(make('span','No matching OCR on this scan.','context'));
@@ -550,15 +555,65 @@ $('catalog').append(moreBooks);
 $('sources').onclick=()=>openInfo(false);
 $('helpBtn').onclick=()=>openInfo(true);
 $('dismiss').onclick=()=>$('info').close();
-// Reading aids are kept separate from the historical search index.
+// The worker returns the readings for the selected scan alongside its hits.
+const readingNotes={};
 function pageReadings(id,n){
- return typeof readingNotes==='undefined'?{}:readingNotes[id]?.[n]||{};
+ return readingNotes[id]?.[n]||{};
 }
 function meaning(id,n,i){return pageReadings(id,n)[i]}
-function readingNote([kanji,kana,roman,gloss]){
+function basis([kanji,,,,meta]){
+ if(!kanji)return 'Reading only';
+ if(meta?.gen)return 'Possible kanji · Genkai';
+ if(meta?.how==='part')return 'Possible kanji · word parts';
+ if(meta?.how==='alternatives')return 'Possible kanji · homophones';
+ if(meta?.how==='sound')return 'Possible kanji · sound only';
+ if(meta?.how==='gloss')return 'Possible kanji · gloss match';
+ return 'Possible kanji';
+}
+function readingNote(aid,inViewer=false,alias=''){
+ const [kanji,kana,roman,gloss,evidence]=aid;
  const note=make('span',null,'interpretation');
- note.append(make('span','Possible kanji','hintLabel'),make('strong',kanji),make('span',kana),make('span',roman));
- if(gloss)note.append(make('span','· '+gloss));
+ const term=make('strong'),reading=make(kanji?'span':'strong',kana);
+ term.lang=reading.lang='ja';
+ note.append(make('span',basis(aid),'hintLabel'));
+ if(kanji){
+   const start=alias?kanji.indexOf(alias):-1;
+   if(start>=0)term.append(kanji.slice(0,start),make('mark',alias),kanji.slice(start+alias.length));
+   else if(alias&&kana.includes(alias)){term.append(kanji);reading.replaceChildren(make('mark',kana))}
+   else term.append(alias?make('mark',kanji):kanji);
+   note.append(term);
+ }else if(alias)reading.replaceChildren(make('mark',kana));
+ note.append(reading,make('span',roman));
+ if(gloss)note.append(make('span',gloss,'gloss'));
+ // Result cards are buttons. Put links only in the scan viewer.
+ if(inViewer&&evidence){
+   if(evidence.note)note.append(make('span',evidence.note,'reason'));
+   if(evidence.refs?.length){
+     const refs=make('span','Compare Hepburn','parallels');
+     for(const [book,page,line] of evidence.refs){
+       const link=make('a',library[book].year);
+       link.href='?'+new URLSearchParams({q:kanji,book,page,line});
+       link.title=sourceName(library[book],page)+' · '+ref(library[book],page);
+       refs.append(link);
+     }
+     note.append(refs);
+   }
+   if(evidence.nip||evidence.gen||evidence.wiki){
+     const sources=make('details',null,'witnesses');
+     sources.append(make('summary','Sources for this reading'));
+     function source(label,url){
+       const el=make(url?'a':'span',label);
+       if(url){el.href=url;el.target='_blank';el.rel='noopener'}
+       sources.append(el);
+     }
+     const {nip,loc,leaf,gen,gk}=evidence;
+     if(nip)source('Nippō Jisho · '+nip+' · '+loc,leaf&&'https://gallica.bnf.fr/ark:/12148/bpt6k852354j/f'+leaf+'.item');
+     if(evidence.wiki)source('Wiktionary · '+kanji,'https://en.wiktionary.org/wiki/'+encodeURIComponent(kanji)+'#Japanese');
+     if(gen)source('Genkai · '+gk+' · 1889–91','https://dl.ndl.go.jp/pid/992954/1/'+gen);
+     if(nip)sources.append(make('span',gen?'The two headword indexes share a dictionary identifier. The match to this French passage is inferred.':'The reading is inferred from the French entry and the earlier Japanese–Portuguese headword.'));
+     note.append(sources);
+   }
+ }
  return note;
 }
 let lexicon=null, autoReading=true;
@@ -584,7 +639,7 @@ function updateKanaHelp(id,n){
  if(details.hidden){details.open=false;return}
  const examples=$('onPage');
  const options=new Map();
- for(const [kanji,kana] of Object.values(pageReadings(id,n)))options.set(kanji,kana);
+ for(const [kanji,kana] of Object.values(pageReadings(id,n)))options.set(kanji||kana,kana);
  examples.replaceChildren();
  $('aidCount').textContent=options.size?' · '+options.size+' on this scan':'';
  if(options.size){
@@ -614,12 +669,15 @@ async function lookupKana(){
      if(Object.hasOwn(words,s))variants.add(s);
      for(const kana of spellings.get(s)||[])variants.add(kana);
    }
+   const current=hits[hit]&&meaning(selection.id,selection.n,hits[hit].i);
    // Historical kana in the checked passages can differ from modern spelling.
    const equivalents={'がくかう':'がっこう','がくしや':'がくしゃ','がくだう':'がくどう',
      'がくき':'がっき','がくぎやう':'がくぎょう','べつりう':'べつりゅう','がくりよ':'がくりょ',
      'gaccô':'がっこう','gacoucha':'がくしゃ','gacouki':'がっき','gacoudô':'がくどう','gacoughei':'がくげい'};
    if(Object.hasOwn(equivalents,key))add(equivalents[key]);
    add(key);
+   if(key.startsWith('chei'))add('sei'+key.slice(4));
+   if(current?.[0]&&(key===current[1]||key===current[2]||key===spell(current[0])))variants.add(current[1]);
    if(!variants.size){
      // Common spellings on the French pages, e.g. Gacoumon or Gakoŭ.
      const old=key.normalize('NFD').replace(/[\u0300-\u036f]/g,'')
@@ -634,9 +692,17 @@ async function lookupKana(){
      out.textContent='No reading found. Try modern kana, including small ッ, ュ or ョ where appropriate.';return;
    }
    for(const kana of variants){
-     const [rom,options]=words[kana];
+     const suggested=current?.[0]&&current[1]===kana&&(!current[0].includes('／')||!words[kana]);
+     const [rom,options]=words[kana]||[current[2],[]];
      out.append(make('strong',kanaLabel(kana)+' · '+kana+' · '+rom,'keyReading'));
+     if(suggested){
+       const first=make('div',null,'sense suggested');
+       const spelling=make('b',current[0]);spelling.lang='ja';
+       first.append(spelling,make('span',basis(current)+(current[3]?' · '+current[3]:'')));
+       out.append(first);
+     }
      for(const [kanji,gloss,lang] of options){
+       if(suggested&&kanji===current[0])continue;
        const row=make('div',null,'sense');
        const term=make('b',kanji);
        term.lang='ja';

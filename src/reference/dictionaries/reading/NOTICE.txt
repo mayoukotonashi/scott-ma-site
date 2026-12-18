@@ -19,3 +19,30 @@ the printed evidence. JMdict and EDRDG have not reviewed or endorsed them.
 
 The licence here covers the adapted reading data. The transcription,
 historical page scans and software have separate provenance.
+
+The inferred readings and spellings in index/fr.gz, index/ros.gz and
+index/fr73.gz are also offered under CC BY-SA 4.0. They combine the
+editorial readings with adaptations of JMdict and the following sources.
+
+National Institute for Japanese Language and Linguistics (NINJAL)
+Entry word data, version 202510. Licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Nippojisho (日葡辞書), 大島英之 with assistance from 相田太一
+https://www2.ninjal.ac.jp/textdb_dataset/en/nipp/index.html
+Genkai (言海), 小野春菜, 相田太一, 森茂友悟 and 高田智和
+with assistance from 田代千夏 and 橋本茉奈
+https://www2.ninjal.ac.jp/textdb_dataset/en/genk/index.html
+
+We aligned the headwords with the French scans using OCR, sequence
+and pronunciation. We linked corresponding headwords by lexical ID,
+normalized readings and characters, added romanization and grouped
+passages. The alignment, proposed forms and glosses are interpretations.
+The original datasets do not identify the French passages.
+
+Some pronunciation matches also use Japanese headwords and readings
+from English Wiktionary contributors (CC BY-SA 4.0), extracted by
+Tatu Ylönen with Wiktextract and distributed through Kaikki.org.
+https://en.wiktionary.org/  https://kaikki.org/dictionary/Japanese/
+The reader links to the corresponding page for each such suggestion.
+See each entry's history for authorship.
