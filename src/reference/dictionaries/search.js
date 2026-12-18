@@ -29,7 +29,7 @@ async function loadBook(id){
   if(loaded.has(id))return loaded.get(id);
   if(pending.has(id))return pending.get(id);
   const job=(async()=>{
-    const r=await fetch('index/'+id+'.gz?v=2');
+    const r=await fetch('index/'+id+'.gz?v=3');
     if(!r.ok)throw Error(id);
     const bytes=new Uint8Array(await r.arrayBuffer());
     const stream=new Blob([bytes]).stream();
@@ -46,10 +46,13 @@ function find([checked,extra,text,boxes,corrections,norm],q,whole,detail){
   const rows=text.split('\n'), lines=norm.split('\n'), hits=[];
   for(let i=0;i<lines.length;i++){
     const s=lines[i];
-    for(let pos=s.indexOf(q); pos>=0; pos=s.indexOf(q,pos+1)){
+    const positions=[];
+    for(let pos=s.indexOf(q); pos>=0; pos=s.indexOf(q,pos+q.length)){
       const left=s[pos-1]||'', right=s[pos+q.length]||'';
       const exact=!(latin.test(q[0])&&latin.test(left) || latin.test(q.at(-1))&&latin.test(right));
       if(whole && !exact)continue;
+      positions.push(pos);
+      if(positions.length>1)continue;
       const head=pos<5&&!word.test(s.slice(0,pos));
       const type=i<checked||corrections?.includes(i)?'checked':i>=extra?'supplement':'ocr';
       const standalone=jpChar.test(q)&&!jpChar.test(left)&&!jpChar.test(right);
@@ -57,22 +60,28 @@ function find([checked,extra,text,boxes,corrections,norm],q,whole,detail){
       const score=(standalone?14:0)+(entry?8:0)+(exact?40:0)+(head?24:0)+(type==='checked'?48:0)+(s.length>q.length+3?2:0)
         +(pos===0?1:0)+(jpChar.test(q)&&type==='supplement'?7:0);
       const rect=boxes.slice(4*i,4*i+4);
-      hits.push({i,pos,score,type,rect});
-      break;
+      hits.push({i,positions,score,type,rect});
     }
   }
   hits.sort((a,b)=>b.score-a.score||a.i-b.i);
-  const list=[];
-  for(const hit of hits){
-    const {i,pos,rect,type}=hit;
-    // Several OCR layers can describe the very same line on the leaf.
-    if(list.some(h=>Math.abs(h.rect[0]-rect[0])<90 && h.rect[1]<=rect[3]-3 && rect[1]<=h.rect[3]-3))continue;
-    const line=rows[i], [a,b]=offsets(line,q,pos);
-    // The index contains only reviewed sections. An entry never borrows
-    // text from the adjacent headword or an overlapping OCR layer.
-    list.push({...hit,line,a,b});
-    if(!detail)break;
+  // Rank the best passage first. Keep only one layer per line of print,
+  // but count each occurrence within that line, even on the same scan.
+  const seen=[], list=[];
+  let count=0;
+  for(const {i,positions,score,type,rect} of hits){
+    if(seen.some(r=>Math.abs(r[0]-rect[0])<90 && r[1]<=rect[3]-3 && rect[1]<=r[3]-3))continue;
+    seen.push(rect);
+    count+=positions.length;
+    if(!detail&&list.length)continue;
+    const line=rows[i];
+    for(let occ=0;occ<positions.length;occ++){
+      const [a,b]=offsets(line,q,positions[occ]);
+      list.push({i,occ:occ+1,score,type,rect,line,a,b});
+      if(!detail)break;
+    }
   }
+  // Only send the other passages when the reader opens this page.
+  if(!detail&&count)list[0].count=count;
   return list;
 }
 let version=0;

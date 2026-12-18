@@ -2,8 +2,8 @@
 const $=id=>document.getElementById(id);
 const entries=Object.values(library);
 const editions=['e67','e72','e88'];
-const worker=new Worker('search.js?v=2');
-let seq=0, state={}, results=[], failed=[], completed=0, expected=0, limit=20;
+const worker=new Worker('search.js?v=3');
+let seq=0, state={}, results=[], failed=[], completed=0, expected=0;
 let selection=null, hits=[], hit=0, zoom=100, loaded=false, timer, pendingLink;
 const mobile=()=>window.matchMedia('(max-width: 820px)').matches;
 const alternates=[
@@ -50,7 +50,8 @@ function setScope(language,value){
 }
 function urlFor(){
  const u=new URL(location.pathname,location.origin);
- const opts={q:state.q,lang:state.lang,source:state.scope,whole:state.whole?'1':'',sort:state.sort==='rank'?'':state.sort,
+ const occ=hits[hit]?.occ||pendingLink?.occ;
+ const opts={occ:occ>1?occ:null,q:state.q,lang:state.lang,source:state.scope,whole:state.whole?'1':'',sort:state.sort==='rank'?'':state.sort,
   book:selection?.id,page:selection?.n,line:hits[hit]?.i!=null?hits[hit].i+1:pendingLink?.line};
  Object.entries(opts).forEach(([k,v])=>{if(v||k==='q')u.searchParams.set(k,v)});
  return u;
@@ -65,10 +66,10 @@ function restore(){
  $('whole').checked=p.get('whole')==='1';
  $('order').value=['date','latest','compare'].includes(p.get('sort'))?p.get('sort'):'rank';
  const id=p.get('book'),n=Number(p.get('page'));
- run(Object.hasOwn(library,id)&&Number.isInteger(n)&&library[id].pages.includes(n)?{id,n,line:+p.get('line')}:null,true);
+ run(Object.hasOwn(library,id)&&Number.isInteger(n)&&library[id].pages.includes(n)?{id,n,line:+p.get('line'),occ:+p.get('occ')||1}:null,true);
 }
 function run(target=null,restore=false){
- pendingScroll=false;seq++;limit=20;completed=0;failed=[];results=[];selection=null;hits=[];pendingLink=target;
+ pendingScroll=false;seq++;cursors.clear();groups.clear();completed=0;failed=[];results=[];selection=null;hits=[];pendingLink=target;
  const lang=$('language').value, scope=$('scope').value, q=$('q').value.trim();
  state={lang,scope,q,whole:$('whole').checked,sort:$('order').value};
  const ids=scope==='hepburn'?[...editions]:scope?[scope]:filtered(lang).map(b=>b.id);
@@ -84,7 +85,7 @@ function run(target=null,restore=false){
  $('results').classList.toggle('browsing',!q);
  render();
  if(q)worker.postMessage({seq,ids,query:q,whole:state.whole});
- if(target)openPage(target.id,target.n,false,false,target.line);
+ if(target)openPage(target.id,target.n,false,false,target.line,target.occ);
  else if(!q){openPage(ids[0],library[ids[0]].start,false)}
  if(!restore)window.scrollTo({top:0});
 }
@@ -105,17 +106,20 @@ function excerpt(row){
 }
 function selected(row){return row.id===selection?.id&&row.n===selection?.n}
 function currentReading(row){
- const match=selected(row)&&hits[hit];
+ const last=cursors.get(row.id);
+ const match=last?.n===row.n&&last.i!=null?last:null;
  return match?{...row,...match}:row;
 }
 function saveResults(rows){
- const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan','Reading','Matched line','Reader link','Local PDF','Archive link']];
+ const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan','Reading','Matched line','Suggested modern form (inferred)','Reader link','Local PDF','Archive link']];
  for(const r of rows.map(currentReading)){
    const b=library[r.id], u=urlFor();
    u.searchParams.set('book',r.id);
    u.searchParams.set('page',r.n);
    u.searchParams.set('line',r.i+1);
-   cells.push([state.q,yearOf(b,r.n),b.name,b.title,b.lang,ref(b,r.n),r.n,tagName(r),r.line,u.href,new URL(pageURL(b,r.n),location.href).href,archive(b,r.n)]);
+   u.searchParams.delete('occ');
+   if(r.occ>1)u.searchParams.set('occ',r.occ);
+   cells.push([state.q,yearOf(b,r.n),b.name,b.title,b.lang,ref(b,r.n),r.n,tagName(r),r.line,meaning(b.id,r.n,r.i)?.slice(0,3).join(' ')||'',u.href,new URL(pageURL(b,r.n),location.href).href,archive(b,r.n)]);
  }
  const quote=v=>{
     let s=String(v);
@@ -128,26 +132,131 @@ function saveResults(rows){
  a.download='japanese-dictionaries-'+state.q.replace(/[^\p{L}\p{N}]+/gu,'-').slice(0,48)+'.csv';
  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
+// One cursor per edition. Each page summary has an occurrence count;
+// the worker only expands the page being read.
+const groups=new Map(), cursors=new Map();
+function groupMatches(){
+ groups.clear();
+ for(const page of results){
+   if(!groups.has(page.id))groups.set(page.id,{id:page.id,pages:[],total:0});
+   const g=groups.get(page.id);
+   page.start=g.total;
+   g.pages.push(page);
+   g.total+=page.count;
+ }
+}
+function current(g){
+ const cursor=cursors.get(g.id);
+ const page=cursor && g.pages.find(p=>p.n===cursor.n);
+ return page?{...page,...cursor}:g.pages[0];
+}
+function selectMatch(id,step){
+ const g=groups.get(id);
+ if(!g || g.total<2)return;
+ const row=current(g);
+ const next=(row.start+(row.index||0)+step+g.total)%g.total;
+ const target=g.pages.find(p=>next<p.start+p.count);
+ const index=next-target.start;
+ if(selected(target)&&hits[index]){
+   hit=index;drawHit();write(true);
+ }else{
+   cursors.set(id,{n:target.n,index});
+   updateCard(g);
+   openPage(id,target.n,true,false,0,1,index);
+ }
+}
+function updateCard(g){
+ const card=$('matches').querySelector('[data-id="'+g.id+'"]');
+ if(!card)return;
+ const b=library[g.id], item=card.querySelector('.item'), row=current(g);
+ item.dataset.key=b.id+'-'+row.n;
+ item.setAttribute('aria-pressed',selected(row));
+ const head=make('span',null,'rowhead');
+ head.append(make('span',yearOf(b,row.n),'year'),make('strong',b.name),make('span',b.lang,'lang'));
+ const meta=make('span',null,'meta');
+ meta.append(make('span',ref(b,row.n)),make('span',tagName(row),'quality '+row.type));
+ item.replaceChildren(head,excerpt(row));
+ const aid=meaning(b.id,row.n,row.i);
+ if(aid)item.append(readingNote(aid));
+ item.append(meta);
+ item.onclick=()=>openPage(b.id,row.n,true,true,row.i+1,row.occ);
+ if(g.total>1)card.querySelector('.position').textContent=((row.start+(row.index||0)+1).toLocaleString())+' / '+g.total.toLocaleString();
+}
+function makeCard(g){
+ const card=make('div',null,'matchGroup');
+ card.dataset.id=g.id;
+ const item=make('button',null,'item');
+ card.append(item);
+ if(g.total>1){
+   const nav=make('div',null,'switcher');
+   const label=sourceName(library[g.id]);
+   for(const step of [-1,1]){
+     const btn=make('button');
+     btn.type='button';
+     btn.setAttribute('aria-label',(step===1?'Next':'Previous')+' match in '+label);
+     btn.title=btn.getAttribute('aria-label');
+     btn.innerHTML=step===1?'<svg aria-hidden="true"><use href="#arrow"/></svg>':'<svg aria-hidden="true" class="back"><use href="#arrow"/></svg>';
+     btn.onclick=()=>selectMatch(g.id,step);
+     nav.append(btn);
+     if(step===-1){
+       const count=make('span',null,'position');
+       count.setAttribute('aria-live','polite');
+       nav.append(count);
+     }
+   }
+   card.append(nav);
+   gestures(card,()=>g.id);
+ }
+ $('matches').append(card);updateCard(g);
+}
+function gestures(el,getId){
+ let start=null, drift=0, last=0, switched=false, ignoreClickUntil=0;
+ const active=()=>groups.get(getId())?.total>1;
+ el.addEventListener('touchstart',e=>{
+   start=e.touches.length===1&&active()?e.touches[0]:null;
+ },{passive:true});
+ el.addEventListener('touchcancel',()=>{start=null});
+ el.addEventListener('touchend',e=>{
+   if(!start||!e.changedTouches.length)return;
+   const dx=e.changedTouches[0].clientX-start.clientX, dy=e.changedTouches[0].clientY-start.clientY;
+   start=null;
+   if(Math.abs(dx)>43 && Math.abs(dx)>1.6*Math.abs(dy)){
+     ignoreClickUntil=performance.now()+350;
+     selectMatch(getId(),dx<0?1:-1);
+   }
+ },{passive:true});
+ el.addEventListener('click',e=>{
+   if(e.detail&&performance.now()<ignoreClickUntil){e.preventDefault();e.stopPropagation()}
+ },true);
+ el.addEventListener('wheel',e=>{
+   if(!active()||e.ctrlKey||e.metaKey)return;
+   const dx=e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX;
+   if(!dx||(!e.shiftKey&&Math.abs(dx)<1.5*Math.abs(e.deltaY)))return;
+   e.preventDefault();
+   const now=performance.now();
+   if(now-last>170||Math.sign(dx)!==Math.sign(drift)){drift=0;switched=false}
+   last=now;drift+=dx*(e.deltaMode===0?1:38);
+   if(!switched&&Math.abs(drift)>33){
+     switched=true;selectMatch(getId(),drift>0?1:-1);
+   }
+ },{passive:false});
+}
 function render(){
- sortResults();
- const done=completed===expected, total=results.length;
- const hasQuery=!!state.q;
- const compare=state.sort==='compare';
- const firsts=new Set(), sourceCount=new Set(results.map(r=>r.id)).size;
- const visible=compare?results.filter(r=>{if(firsts.has(r.id))return false;firsts.add(r.id);return true}):results;
+ sortResults();groupMatches();
+ const done=completed===expected, total=results.length, hasQuery=!!state.q;
+ const compare=state.sort==='compare', sourceCount=groups.size;
  $('order').hidden=!hasQuery;
- $('csv').hidden=!done||!visible.length;
- $('csv').onclick=()=>saveResults(visible);
- $('summary').textContent=hasQuery?(!completed?'Searching…':total.toLocaleString()+(total===1?' page':' pages')+' · '+sourceCount+(sourceCount===1?' source':' sources')):'Browse sources';
- if(compare&&done)$('summary').textContent=visible.length+' source'+(visible.length===1?'':'s')+' by date';
- if(expected===1&&completed&&!compare)$('summary').textContent=total.toLocaleString()+(total===1?' page':' pages');
+ $('csv').hidden=!done||!total;
+ $('csv').onclick=()=>saveResults(compare?[...groups.values()].map(current):results);
+ const pages=total.toLocaleString()+(total===1?' page':' pages');
+ $('summary').textContent=hasQuery?(!completed?'Searching…':pages+(expected===1?'':' · '+sourceCount+(sourceCount===1?' source':' sources'))):'Browse sources';
+ if(compare&&done)$('summary').textContent=sourceCount+' source'+(sourceCount===1?'':'s')+' by date';
  $('status').textContent=hasQuery&&!done?'Searching '+(expected-completed)+' more '+(expected-completed===1?'source':'sources')+'…':'';
  if(failed.length){
    $('status').textContent='Couldn’t load '+failed.map(id=>sourceName(library[id])).join(', ')+'. ';
    const retry=make('button','Retry');retry.onclick=()=>run(selection,true);$('status').append(retry);
  }
  $('matches').replaceChildren();
- $('more').hidden=!hasQuery||visible.length<=limit;
  if(!hasQuery){
    $('status').textContent='Enter a term to search, or open a volume to turn its pages.';
    for(const b of filtered(state.lang)){
@@ -165,26 +274,18 @@ function render(){
      $('matches').append(all);
    }
  }
- for(const row of visible.slice(0,limit).map(currentReading)){
-    const b=library[row.id], item=make('button',null,'item');
-    item.dataset.key=b.id+'-'+row.n;
-    item.setAttribute('aria-pressed',selected(row));
-    const head=make('span',null,'rowhead');
-    head.append(make('span',yearOf(b,row.n),'year'),make('strong',b.name),make('span',b.lang,'lang'));
-    const meta=make('span',null,'meta');
-    meta.append(make('span',ref(b,row.n)),make('span',tagName(row),'quality '+row.type));
-    item.append(head,excerpt(row),meta);
-    item.onclick=()=>openPage(b.id,row.n,true,true,row.i+1);
-    $('matches').append(item);
- }
+ for(const group of groups.values())makeCard(group);
+ if(hits[hit])drawHit();
 }
+
 worker.onmessage=({data})=>{
  const {seq:version,id,results:found,only,error}=data;
  if(version!==seq)return;
  if(only){
    if(selection?.id!==id||selection.n!==only)return;
    hits=data.hits||[];
-   hit=Math.max(0,hits.findIndex(h=>h.i+1===pendingLink?.line));
+   const requested=hits.findIndex(h=>h.i+1===pendingLink?.line && h.occ===(pendingLink?.occ||1));
+   hit=hits[pendingLink?.index]?pendingLink.index:Math.max(0,requested);
    pendingLink=null;
    drawHit();write();return;
  }
@@ -271,13 +372,13 @@ function showImage(b,n){
  }else decode();
 }
 
-function openPage(id,n,push=false,scroll=false,line=0){
+function openPage(id,n,push=false,scroll=false,line=0,occ=1,index=null){
  const b=library[id];
  if(!b||!Number.isInteger(n)||!b.pages.includes(n))return;
  const keepZoom=selection?.id===id;
- selection={id,n};pendingLink={id,n,line};
+ selection={id,n};pendingLink={id,n,line,occ,index};
  hits=[];hit=0;loaded=false;
- if(!keepZoom)zoom=mobile()&&line?175:100;
+ if(!keepZoom)zoom=mobile()&&(line||index!=null)?175:100;
  $('viewer').hidden=false;
  $('title').textContent=sourceName(b,n);
  $('section').textContent=ref(b,n);
@@ -289,6 +390,7 @@ function openPage(id,n,push=false,scroll=false,line=0){
  $('paper').style.visibility='hidden';
  $('box').hidden=true;$('passage').replaceChildren();$('lineNav').hidden=true;
  showImage(b,n);
+ updateKanaHelp(id,n);
  for(const item of document.querySelectorAll('.item[data-key]'))item.setAttribute('aria-pressed',item.dataset.key===id+'-'+n);
  if(state.q)worker.postMessage({seq,ids:[id],query:state.q,whole:state.whole,only:n});
  write(push);
@@ -304,11 +406,23 @@ function drawHit(){
  $('lineNav').hidden=!r;$('box').hidden=!r;
  $('passage').replaceChildren();
  if(r){
-  $('locate').textContent='Match '+(hit+1)+' of '+hits.length;
-  $('up').disabled=$('down').disabled=hits.length===1;
+  const {id,n}=selection, g=groups.get(id);
+  cursors.set(id,{...r,n,index:hit});
+  const page=g?.pages.find(p=>p.n===n);
+  const total=g?.total||hits.length, ordinal=(page?.start||0)+hit+1;
+  $('locate').textContent='Match '+ordinal.toLocaleString()+' of '+total.toLocaleString();
+  $('up').disabled=$('down').disabled=total===1;
   const [x,y,x2,y2]=r.rect;
   Object.assign($('box').style,{left:(x/10-.6)+'%',top:(y/10-.2)+'%',width:((x2-x)/10+1.2)+'%',height:((y2-y)/10+.4)+'%'});
   $('passage').append(make('span',tagName(r),'quality '+r.type),excerpt(r));
+  const aid=meaning(id,n,r.i);
+  if(aid)$('passage').append(readingNote(aid));
+  if($('kanaHelp').open&&autoReading){
+    $('reading').value=aid?kanaLabel(aid[1]):'';
+    lookupKana();
+  }
+  $('passage').scrollTop=0;
+  if(g)updateCard(g);
  }else if(state.q)$('passage').append(make('span','No matching OCR on this scan.','context'));
  if(loaded)center();
 }
@@ -341,7 +455,11 @@ function center(){
  port.scrollLeft=($('paper').offsetWidth*(x+x2)/2000)+12-port.clientWidth/2;
  port.scrollTop=($('paper').offsetHeight*(y+y2)/2000)+12-port.clientHeight/2;
 }
-function changeHit(step){hit=(hit+step+hits.length)%hits.length;drawHit();write()}
+function changeHit(step){if(selection)selectMatch(selection.id,step)}
+gestures($('lineNav'),()=>selection?.id);
+gestures($('passage'),()=>selection?.id);
+// Preserve panning on a magnified scan.
+gestures($('port'),()=>$('port').scrollWidth<=$('port').clientWidth+1?selection?.id:null);
 function move(step){
  if(!selection)return;
  const pages=library[selection.id].pages;
@@ -373,8 +491,17 @@ window.addEventListener('resize',sizePage);
 document.addEventListener('keydown',e=>{
  if(e.target.matches('input,select,textarea')||$('info').open||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key==='/'){e.preventDefault();$('q').select()}
- if(!$('viewer').hidden&&e.key==='ArrowRight')move(1);
- if(!$('viewer').hidden&&e.key==='ArrowLeft')move(-1);
+ if(!$('viewer').hidden&&['ArrowRight','ArrowLeft'].includes(e.key)){
+   const step=e.key==='ArrowRight'?1:-1;
+   const card=e.target.closest('.matchGroup');
+   const id=card?.dataset.id||selection?.id;
+   if(!e.shiftKey && groups.get(id)?.total>1 && (card||hits.length||pendingLink)){
+     e.preventDefault();selectMatch(id,step);
+   }else{
+     if(e.target===$('port')&&!e.shiftKey&&$('port').scrollWidth>$('port').clientWidth)return;
+     e.preventDefault();move(step);
+   }
+ }
 });
 $('share').onclick=async()=>{
  const url=urlFor().href;
@@ -390,11 +517,11 @@ $('language').onchange=()=>{setScope($('language').value,'');run()};
 $('scope').onchange=()=>run();
 $('whole').onchange=()=>run();
 $('order').onchange=()=>{
- state.sort=$('order').value;limit=20;render();
+ state.sort=$('order').value;cursors.clear();hits=[];render();
  if(results.length)openPage(results[0].id,results[0].n,true,false,results[0].i+1);
  else write();
 };
-$('more').onclick=()=>{limit+=30;render()};
+
 for(const q of ['science','学問','art','専門','物理','Wissenschaft','libro'])$('examples').append(term(q));
 function openInfo(guide){
  $('dialogTitle').textContent=guide?'Search guide':'Sources';
@@ -423,5 +550,115 @@ $('catalog').append(moreBooks);
 $('sources').onclick=()=>openInfo(false);
 $('helpBtn').onclick=()=>openInfo(true);
 $('dismiss').onclick=()=>$('info').close();
+// Reading aids are kept separate from the historical search index.
+function pageReadings(id,n){
+ return typeof readingNotes==='undefined'?{}:readingNotes[id]?.[n]||{};
+}
+function meaning(id,n,i){return pageReadings(id,n)[i]}
+function readingNote([kanji,kana,roman,gloss]){
+ const note=make('span',null,'interpretation');
+ note.append(make('span','Possible kanji','hintLabel'),make('strong',kanji),make('span',kana),make('span',roman));
+ if(gloss)note.append(make('span','· '+gloss));
+ return note;
+}
+let lexicon=null, autoReading=true;
+async function loadKana(){
+ const res=await fetch('reading/kana.gz');
+ if(!res.ok)throw Error('Reading file unavailable');
+ const buf=new Uint8Array(await res.arrayBuffer());
+ const stream=new Blob([buf]).stream();
+ const words=await new Response(buf[0]===31?stream.pipeThrough(new DecompressionStream('gzip')):stream).json();
+ const spellings=new Map();
+ for(const kana in words){
+   const key=words[kana][0];
+   if(!spellings.has(key))spellings.set(key,[]);
+   spellings.get(key).push(kana);
+ }
+ return {words,spellings};
+}
+function kanaLabel(kana){return kana.replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96))}
+function updateKanaHelp(id,n){
+ const details=$('kanaHelp');
+ autoReading=true;
+ details.hidden=!['fr','fr73','ros'].includes(id);
+ if(details.hidden){details.open=false;return}
+ const examples=$('onPage');
+ const options=new Map();
+ for(const [kanji,kana] of Object.values(pageReadings(id,n)))options.set(kanji,kana);
+ examples.replaceChildren();
+ $('aidCount').textContent=options.size?' · '+options.size+' on this scan':'';
+ if(options.size){
+   examples.append(make('span','Suggested here'));
+   for(const [kanji,kana] of options){
+     const btn=make('button',kanji);
+     btn.title=kana;
+     btn.onclick=()=>{autoReading=false;$('reading').value=kanaLabel(kana);lookupKana()};
+     examples.append(btn);
+   }
+ }
+ $('reading').value='';
+ if(details.open)lookupKana();
+}
+async function lookupKana(){
+ const input=$('reading'), out=$('kanaResults'), query=input.value;
+ const key=spell(query.trim()).replace(/[ 　・'’]/g,'').replace(/ō/g,'ou').replace(/ū/g,'uu');
+ out.replaceChildren();
+ if(!key)return;
+ out.textContent='Looking up reading…';
+ try{
+   lexicon??=loadKana();
+   const {words,spellings}=await lexicon;
+   if(query!==input.value)return;
+   const variants=new Set();
+   function add(s){
+     if(Object.hasOwn(words,s))variants.add(s);
+     for(const kana of spellings.get(s)||[])variants.add(kana);
+   }
+   // Historical kana in the checked passages can differ from modern spelling.
+   const equivalents={'がくかう':'がっこう','がくしや':'がくしゃ','がくだう':'がくどう',
+     'がくき':'がっき','がくぎやう':'がくぎょう','べつりう':'べつりゅう','がくりよ':'がくりょ',
+     'gaccô':'がっこう','gacoucha':'がくしゃ','gacouki':'がっき','gacoudô':'がくどう','gacoughei':'がくげい'};
+   if(Object.hasOwn(equivalents,key))add(equivalents[key]);
+   add(key);
+   if(!variants.size){
+     // Common spellings on the French pages, e.g. Gacoumon or Gakoŭ.
+     const old=key.normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+        .replace(/tch/g,'ch').replace(/dgi/g,'ji').replace(/gh/g,'g')
+        .replace(/c(?!h)/g,'k').replace(/ou/g,'u').replace(/sy/g,'sh');
+     add(old);
+     add(old.replace(/^f/,'h').replace(/shi[y]?([auo])/g,'sh$1'));
+     add(key.replace(/([きぎしじちにひびぴみり])([やゆよ])/g,(_,a,b)=>a+String.fromCharCode(b.charCodeAt(0)-1)));
+   }
+   out.replaceChildren();
+   if(!variants.size){
+     out.textContent='No reading found. Try modern kana, including small ッ, ュ or ョ where appropriate.';return;
+   }
+   for(const kana of variants){
+     const [rom,options]=words[kana];
+     out.append(make('strong',kanaLabel(kana)+' · '+kana+' · '+rom,'keyReading'));
+     for(const [kanji,gloss,lang] of options){
+       const row=make('div',null,'sense');
+       const term=make('b',kanji);
+       term.lang='ja';
+       const definition=make('span',gloss);definition.lang=lang;
+       row.append(term,definition);
+       out.append(row);
+     }
+   }
+   out.scrollTop=0;
+ }catch{
+   lexicon=null;
+   if(query===input.value)out.textContent='Couldn’t load the local reading dictionary. Type again to retry.';
+ }
+}
+$('reading').oninput=()=>{autoReading=false;lookupKana()};
+$('kanaHelp').ontoggle=()=>{
+ if(!$('kanaHelp').open)return;
+ const r=hits[hit];
+ const hint=r&&meaning(selection.id,selection.n,r.i);
+ if(hint&&!$('reading').value)$('reading').value=kanaLabel(hint[1]);
+ lookupKana();
+};
+
 window.addEventListener('popstate',restore);
 restore();

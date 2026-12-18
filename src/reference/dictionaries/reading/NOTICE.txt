@@ -1,0 +1,21 @@
+Kana help and suggested modern forms
+
+The data in kana.gz and notes.js are available under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+These files include adaptations of JMdict, copyright the Electronic
+Dictionary Research and Development Group (EDRDG).
+https://www.edrdg.org/edrdg/licence.html
+https://www.edrdg.org/jmdict/j_jmdict.html
+https://www.edrdg.org/dokuwiki/doku.php?id=wiki_index.php_jmdict-edict_dictionary_project
+
+The lookup selects kanji headwords with hiragana readings and short French
+or English glosses. Readings are grouped and romanized for lookup. Some
+senses, variants and uncommon readings have been omitted. The contextual
+notes combine headword and French gloss matching with editorial suggestions
+selected for the historical pages. These interpretations are separate from
+the printed evidence. JMdict and EDRDG have not reviewed or endorsed them.
+
+The licence here covers the adapted reading data. The transcription,
+historical page scans and software have separate provenance.

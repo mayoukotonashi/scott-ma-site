@@ -6,9 +6,10 @@
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <title>Japanese Dictionaries · 1857–1892</title>
 <link rel="icon" href="seal.svg">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="library.js?v=2" defer></script>
-<script src="reader.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="library.js?v=3" defer></script>
+<script src="reading/notes.js?v=3" defer></script>
+<script src="reader.js?v=3" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
@@ -56,7 +57,7 @@
     <div id="status" role="status"></div>
     <div id="alternates"></div>
     <div id="matches"></div>
-    <button type="button" id="more" hidden>More results</button>
+
   </section>
   <section class="viewer" id="viewer" aria-label="Original pages">
    <div class="folio">
@@ -83,12 +84,23 @@
      <div id="loading">Opening scan…</div>
    </div>
    <div class="foot">
-    <div id="lineNav"><button id="up" aria-label="Previous matching line"><svg class="back"><use href="#arrow"/></svg></button>
-     <button id="locate" title="Center the matching line">Show match</button>
-     <button id="down" aria-label="Next matching line"><svg><use href="#arrow"/></svg></button></div>
+    <div id="lineNav"><button id="up" aria-label="Previous match in this dictionary"><svg class="back"><use href="#arrow"/></svg></button>
+     <button id="locate" title="Center the match in this dictionary">Show match</button>
+     <button id="down" aria-label="Next match in this dictionary"><svg><use href="#arrow"/></svg></button></div>
     <a id="original" target="_blank" rel="noopener noreferrer">Local PDF <svg><use href="#external"/></svg></a>
    </div>
-   <div id="passage"></div>
+   <div id="passage" aria-live="polite"></div>
+   <details id="kanaHelp" hidden>
+    <summary>Kana help <span id="aidCount"></span></summary>
+    <div class="aidTools">
+     <div id="onPage"></div>
+     <label for="reading">Look up a reading in modern Japanese</label>
+     <input type="search" id="reading" lang="ja" autocomplete="off" spellcheck="false" placeholder="ガク · がく · gaku" maxlength="45">
+     <div id="kanaResults" aria-live="polite"></div>
+     <p>These are possible modern spellings. Compare the French definition before choosing one. Older kana and word meanings can differ.</p>
+     <p class="credit">Adapted from <a href="https://www.edrdg.org/jmdict/j_jmdict.html" target="_blank" rel="noopener">JMdict</a> © <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">EDRDG</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    </div>
+   </details>
    <a class="return" href="#results">See all results ↓</a>
   </section>
  </div>
@@ -98,15 +110,19 @@
   <section id="guide">
     <p>Search dictionary entries, examples and bilingual dialogues. The reader skips introductory prose, grammar chapters, errata and unrelated tables. Enter one term or phrase at a time. The language filter selects the language paired with Japanese.</p>
     <h3>Following a word over time</h3>
-    <p>Choose “Hepburn editions” to compare 1867, 1872 and 1888. Choose “Compare sources” to see the strongest match per volume in date order. “Earliest first” includes every matching page. Publication dates alone cannot tell you when a word came into use.</p>
+    <p>Choose “Hepburn editions” to compare 1867, 1872 and 1888. Each dictionary or edition has its own row. Swipe sideways on the row or use its arrows to move through every match, including other matches on the same scan. The arrows below the image and the left and right keys do the same. Use Shift with the arrow keys or the scan controls above the page to turn physical pages. Zoomed scans can still be panned. “Compare sources” shows the editions in date order and limits CSV export to the selected match in each. Publication dates alone cannot tell you when a word came into use.</p>
     <h3>Spellings and characters</h3>
     <p>Search ignores case, Latin accents and hyphens. Common old and modern forms such as 學 and 学 are matched together, as are hiragana and katakana. “Whole words” limits Latin letters and numbers. Single Japanese characters also find compounds.</p>
     <p>Try multiple spellings. For 術, search <em>jutsz</em> or <em>jutsu</em>. For 学問, try <em>gakumon</em>, <em>gacoumon</em> or <em>gakou-mon</em>. Suggested spellings are search aids and may yield unrelated homophones.</p>
     <h3>Reading the evidence</h3>
-    <p>Each result represents one scan. Use the arrows below it to move between matching lines. The red outline is approximate. “Checked” excerpts have been read against the page, with spacing, capitalization and some character forms normalized. They can be shorter than the entry.</p>
+    <p>Each result represents one scan. Use the arrows below it to move between match in this dictionarys. The red outline is approximate. “Checked” excerpts have been read against the page, with spacing, capitalization and some character forms normalized. They can be shorter than the entry.</p>
     <p>“OCR” excerpts come from the Internet Archive and a separate pass over the Satsuma headwords with Tesseract. “Japanese OCR” combines new readings from the National Diet Library’s NDLOCR-Lite model with earlier OCR for the three Hepburn editions. We compare kana with the romanized headword and omit uncertain readings. Outside Hepburn, try rōmaji or the Western language first. A failed search does not establish that a word is absent. Check the image before citing.</p>
+    <h3>Reading katakana in the French volumes</h3>
+    <p>Where the old spelling and French gloss suggest a modern word, “Possible kanji” gives an interpretation. These suggestions are separate from the historical text and do not create search hits. The “Checked” label applies only to the transcription. For example, Pagès uses ガク for both music (楽) and an inscription on a plaque (額).</p>
+    <p>Open Kana help below the scan and enter kana or modern rōmaji. Try ガク, がく or gaku for Gacou. The lookup lists possible equivalents, including homophones, with short French or English glosses. On selected pages it also recognizes historical spellings such as ガクカウ for 学校. A modern word may have had a different meaning in the nineteenth century.</p>
+    <p>The reading aids adapt <a href="https://www.edrdg.org/jmdict/j_jmdict.html" rel="noopener" target="_blank">JMdict</a>, © <a href="https://www.edrdg.org/edrdg/licence.html" rel="noopener" target="_blank">Electronic Dictionary Research and Development Group</a>. The adapted data are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>.</p>
     <h3>Sharing and export</h3>
-    <p>CSV downloads one result per matching page, including a link to the scan and the excerpt’s OCR status. In “Compare sources” it saves one match per source instead.</p>
+    <p>CSV downloads one result per matching page, including a link to the scan and the excerpt’s OCR status. In “Compare sources” it saves the selected match in each source.</p>
     <p>“Copy link” keeps the search, source, scan and selected line together. Scan numbers follow the originals, counting from the cover. Printed page numbers appear separately where the sequence is known. The PDF link opens this scan in the locally hosted translation section. The monochrome pages preserve the original printed strokes. The full Internet Archive copies are linked under Sources.</p>
   </section>
   <section id="catalog"></section>
