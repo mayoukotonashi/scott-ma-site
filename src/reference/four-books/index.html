@@ -13,6 +13,7 @@
   <script defer src="glossary.js"></script>
   <script defer src="commentary.js"></script>
   <script defer src="reader.js"></script>
+  <script defer src="results-pdf.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#book">Skip to text</a>
@@ -79,7 +80,11 @@
     <div class="cap"><h2 id="find-title">Search the text</h2></div>
     <div class="pad">
       <input type="search" id="query" aria-label="Search texts and references" placeholder="English, Chinese, glossary reading or reference" autocomplete="off" autofocus>
-      <label class="include"><input type="checkbox" id="include-notes"> Include commentaries</label>
+      <div class="search-options">
+        <label class="include"><input type="checkbox" id="include-notes"> Include commentaries</label>
+        <button id="download-pdf" data-icon="download" title="Download all search results as a PDF" aria-label="Download PDF of all search results" disabled><span><span class="download-label">Download </span>PDF</span></button>
+      </div>
+      <p id="pdf-status" aria-live="polite"></p>
       <div id="scope" aria-label="Filter results by book"></div>
       <p id="hits" role="status"></p>
       <div class="results" id="found"></div>
@@ -135,6 +140,7 @@
       <p><a href="https://archive.org/details/chineseclassics01legg">Vol. I (1893), pp. 137–434</a><br><a href="https://archive.org/details/chineseclassics02legg">Vol. II (1895), pp. 125–502</a></p>
       <p>The 1895 <i>Mencius</i> revises the 1875 English, including the spellings of names. The Chinese also has variant readings. Alignments and page links are editorial aids, partly matched by software. A passage may cross a page. Check the scan before quoting a particular edition.</p>
       <h3>Glossary and search</h3>
+      <p>Choose <b>Download PDF</b> in Search to save every result for the selected book or all four books, including results beyond the first screen. The PDF uses your selected translation and commentary setting. Follow a passage reference in the PDF to return to the reader online.</p>
       <p>Parenthetical headings and green links are editorial. Each entry gives modern Mandarin and a Japanese reading for comparison. The readings do not reconstruct ancient pronunciation. Links suggest a reading in context, and the concordance finds written forms across senses. Search folds common character variants, spaces and accents.</p>
       <h3>Frontispiece</h3>
       <p>Chen Ruyan, <a href="https://clevelandart.org/art/1997.95"><i>Mountains of the Immortals</i></a> <span lang="zh">仙山圖</span>, 1300–1370, detail. Cleveland Museum of Art, open access, CC0.</p>

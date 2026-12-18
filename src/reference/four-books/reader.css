@@ -355,8 +355,17 @@ a.copy:focus-visible{opacity:1}
 .glued .term{max-width:95%;white-space:normal}
 
 .comment-hint{margin-top:10px;font-size:14px;color:var(--teal)}
-.include{display:flex;gap:8px;align-items:center;margin-top:12px;align-self:flex-start;font-size:15px;cursor:pointer}
+.search-options{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:10px}
+.include{display:flex;gap:8px;align-items:center;font-size:15px;cursor:pointer}
 .include input{margin:0;width:17px;height:17px;accent-color:var(--teal)}
+#download-pdf{gap:5px;color:var(--teal);font:600 14px var(--sans);border:1px solid var(--teal);border-radius:4px;padding:7px 10px}
+#download-pdf:enabled:hover{color:white;background:var(--teal)}
+#download-pdf svg{width:16px;height:16px}
+#pdf-status:not(:empty){font-size:14px;color:var(--teal);margin-top:8px}
+@media(max-width:370px){
+  #download-pdf .download-label{display:none}
+  .include{font-size:14px}
+}
 #found a[data-note] small,.speaker{color:var(--teal)}
 #notes{width:min(710px,94vw);max-height:88dvh}
 #notes .cap{justify-content:flex-start}

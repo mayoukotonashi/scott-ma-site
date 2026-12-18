@@ -7,6 +7,7 @@ const paths = {
   link:'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7 M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7',
   panel:'M3 4h18v16H3z M9 4v16',
   search:'M18.5 10.5a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16.5 16.5l5 5',
+  download:'M12 3v12 M7 10l5 5 5-5 M4 15v5h16v-5',
   book:'M12 6c-2-2-6-2-10-2v15c4 0 8 0 10 2 2-2 6-2 10-2V4c-4 0-8 0-10 2v15',
   info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M11 11h1v6 M12 7v.5',
   down:'M6 9l6 6 6-6', up:'M12 20V4 M5 11l7-7 7 7', left:'M15 5l-7 7 7 7',
@@ -279,11 +280,15 @@ function matchingNotes(q,ref){
     return true;
   });
 }
+// Share the selection between the on-screen preview and the full PDF entry.
+function resultText(p,q){
+  if(!p.file)return [p.zh,p.en];
+  return p.excerpts.find(([zh,en])=>fold(zh).includes(q)||fold(en).includes(q))||
+    (!p.normalized.includes(q)&&p.excerpts[0])||[p.zh,''];
+}
 function searchResult(p,q){
   if(p.file){
-    const pair=p.excerpts.find(([zh,en])=>fold(zh).includes(q)||fold(en).includes(q))||
-      (!p.normalized.includes(q)&&p.excerpts[0]);
-    const [zh,en]=pair||[p.zh,''];
+    const [zh,en]=resultText(p,q);
     return `<a href="#${p.ref}" data-note="${p.index}"><small>${p.row.label} · Commentary · ${p.author} <b lang="zh">${p.han}</b></small>${excerpt(en,q)}<span lang="zh">${excerpt(zh,q)}</span></a>`;
   }
   return `<a href="#${p.ref}"><small>${p.row.label} · p. ${p.page}</small>${excerpt(p.en,q)}<span lang="zh">${excerpt(p.zh,q)}</span></a>`;
@@ -549,15 +554,21 @@ function citation(s){
   const row=m[3]?rows.get(key+'-'+m[3]):sections.get(key)?.rows[0];
   return row?.pairs[0];
 }
-function excerpt(s,q) {
+function matchRange(s,q) {
+  if(!q||!fold(s).includes(q))return [0,0];
   let indexes=[],str='';
   for(let i=0;i<s.length;){
     const char=String.fromCodePoint(s.codePointAt(i)),key=fold(char);
     for(let k=0;k<key.length;k++)indexes.push(i);
     str+=key;i+=char.length;
   }
-  let i=q?str.indexOf(q):-1;
-  const a=i>=0?indexes[i]:0, b=i>=0?indexes[i+q.length-1]+1:0;
+  const i=str.indexOf(q);
+  if(i<0)return [0,0];
+  const last=indexes[i+q.length-1];
+  return [indexes[i],last+(s.codePointAt(last)>0xffff?2:1)];
+}
+function excerpt(s,q) {
+  const [a,b]=matchRange(s,q);
   const start=Math.max(0,a-42),end=Math.min(s.length,Math.max(b+85,start+155));
   return (start?'…':'')+escapeText(s.slice(start,a))+
     (b?'<mark>'+escapeText(s.slice(a,b))+'</mark>':'')+escapeText(s.slice(b,end))+(end<s.length?'…':'');
@@ -584,6 +595,9 @@ function search() {
   }
   if(ref&&ref.section.b.id!==scope)scope='';
   matches=all.filter(p=>!scope||p.section.b.id===scope);
+  const pdf=$('download-pdf');
+  pdf.disabled=!matches.length||pdf.hasAttribute('aria-busy');
+  if(!pdf.hasAttribute('aria-busy'))$('pdf-status').textContent='';
   $('scope').innerHTML=['',...ids].map(id=>{
     const count=id?all.filter(p=>p.section.b.id===id).length:all.length;
     return `<button data-scope="${id}" aria-pressed="${id===scope}" aria-label="${id?books[id].short:'All books'}">${id?'<b lang="zh">'+books[id].name+'</b>':'All'}${q?' '+count:''}</button>`;
