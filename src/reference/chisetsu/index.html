@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <title>Chisetsu 知説 · On Knowledge — Nishi Amane (1874)</title>
+  <link rel="icon" href="seal.svg">
+  <link rel="stylesheet" href="reader.css">
+  <script defer src="text.js"></script>
+  <script defer src="glossary.js"></script>
+  <script defer src="reader.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#book">Skip to text</a>
+  <header>
+    <div class="brand">
+      <a href="#top"><img src="seal.svg" alt="" width="35" height="35">Chisetsu</a>
+      <button id="rail-toggle" class="square" aria-controls="rail" aria-label="Toggle bookmarks" title="Toggle bookmarks" data-icon="panel"></button>
+    </div>
+    <div class="tools">
+      <button data-open="find" data-icon="search" aria-label="Search" title="Search (/)"><span>Search</span></button>
+      <button data-open="terms" data-icon="book" aria-label="Glossary" title="Glossary"><span>Glossary</span></button>
+      <button data-open="edition" data-icon="info" aria-label="About this edition" title="About this edition"><span>Edition</span></button>
+      <button data-open="display" aria-label="Reading settings" title="Reading settings"><span class="type">Aa</span><span data-icon="down"></span></button>
+    </div>
+    <div class="meter"><div id="progress"></div></div>
+  </header>
+  <div id="scrim" hidden></div>
+  <aside id="rail" aria-label="Bookmarks">
+    <div class="rail-scroll">
+      <div class="rail-title"><h2>Bookmarks</h2><button id="hide-rail" class="square" data-icon="close" aria-label="Close bookmarks"></button></div>
+      <nav id="contents" aria-label="Parts and topics"></nav>
+      <p class="rail-note">Titles in parentheses are editorial.</p>
+      <div class="saves">
+        <h3 data-icon="save">Saved passages <span id="total"></span></h3>
+        <div id="saved"></div>
+      </div>
+    </div>
+    <div class="status"><span id="where">Part I</span><span id="percent">0%</span></div>
+  </aside>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="front">
+        <div>
+          <p class="eyebrow">Meiroku zasshi <span>·</span> 1874</p>
+          <h1>On Knowledge <span lang="ja">知説</span></h1>
+          <p class="author">Nishi Amane <span lang="ja">西 周</span></p>
+        </div>
+        <div class="print"><img src="../../assets/rice-fields-sarashina.webp" alt="Moonlit rice terraces in Sarashina, a woodblock print by Utagawa Hiroshige"></div>
+      </div>
+      <div class="compare">
+        <div class="columns">
+          <div>English <span>Translation</span></div>
+          <div><b lang="ja">日本語</b> <span>Original</span></div>
+        </div>
+        <button id="show-scan" data-icon="scan">View scan</button>
+      </div>
+      <noscript>Please enable JavaScript to read the aligned text and browse the scans.</noscript>
+      <article id="book" tabindex="-1" aria-label="Five installments of On Knowledge"></article>
+      <footer>
+        <p>End of Part V <span lang="ja">知説 五</span></p>
+        <button data-open="edition">Sources and editorial notes</button>
+        <a href="#top" data-icon="up">Back to top</a>
+      </footer>
+    </div>
+  </main>
+  <dialog id="find" aria-labelledby="find-title">
+    <div class="cap"><h2 id="find-title">Search the text</h2></div>
+    <div class="pad">
+      <input type="search" id="query" aria-label="Search English, Japanese or rōmaji" placeholder="English, 日本語 or rōmaji" autocomplete="off" autofocus>
+      <p id="hits" role="status"></p>
+      <div class="results" id="found"></div>
+    </div>
+  </dialog>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="cap"><h2 id="terms-title">Glossary</h2></div>
+    <div class="pad">
+      <input id="term-query" type="search" aria-label="Filter terms" placeholder="Filter by word, kanji or reading" autocomplete="off" autofocus>
+      <p id="term-total" role="status"></p>
+      <div class="results" id="dictionary"></div>
+    </div>
+  </dialog>
+  <dialog id="display" aria-labelledby="settings-title">
+    <div class="cap"><h2 id="settings-title">Reading settings</h2></div>
+    <div class="pad">
+      <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
+      <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
+      <label class="setting">Terms in the translation<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Printed readings in Japanese<input id="ruby" type="checkbox" checked></label>
+      <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
+      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight. Tap it again or press Escape to release it.</p>
+    </div>
+  </dialog>
+  <dialog id="edition" aria-labelledby="edition-title">
+    <div class="cap"><h2 id="edition-title">About this edition</h2></div>
+    <div class="pad prose">
+      <p>Nishi Amane <span lang="ja">西周</span> published <i>Chisetsu</i> <span lang="ja">知説</span> in five installments of <i>Meiroku zasshi</i> <span lang="ja">明六雑誌</span>, from July to December 1874. Part V ends with philology, short of the full program announced in Part IV. The reader ends where the printed series does.</p>
+      <h3>Reading across the page</h3>
+      <p>Hover over a sentence in either language or tap to hold a pair. Use the bookmark beside a paragraph to save it on this device. To find a passage in print, click or tap it and choose <b>View scan</b>. Otherwise the viewer follows the top of the reading area. A small vertical stroke in the Japanese marks a page turn within a passage.</p>
+      <h3>Text and translation</h3>
+      <p>The English is an AI-generated working translation, prepared for comparison with the Japanese. <i>On Knowledge</i>, the paragraph divisions, glosses, and all topic titles in parentheses are editorial. The five numbered parts are Nishi’s. His claims about race, languages, and natural science reflect the period and include errors. For example, Persian is an Indo-European language, and Sanskrit is related to European languages through a common ancestor.</p>
+      <p>The reading text follows the 1874 printing, using the <a href="https://doi.org/10.15084/00003337">NINJAL Meiroku Zasshi Corpus, version 1.1</a> to check the transcription. The corpus is distributed under <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a>. No linguistic annotations or corpus files are reproduced here.</p>
+      <p>Katakana and historical spellings are retained, with some variant forms normalized for display. The small type next to the original words appears above them here. Spacing and alignment are interpretive. Consult the scans for exact type, line breaks, and marks of emphasis. The faint character after <span lang="ja">學ト術ト</span> in Part IV is read as <span lang="ja">ハ</span>. The last engineering specialty in Part II is uncertain. Part V follows the printing where a closing parenthesis after <span lang="ja">思量體</span> is missing.</p>
+      <h3>Original issues</h3>
+      <p>Page images from the <a href="https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=meirokuzassi">National Institute for Japanese Language and Linguistics</a>, <span lang="ja">国立国語研究所蔵『明六雑誌』</span>, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Full pages are reproduced unchanged, including portions of adjacent articles. Page numbers in the viewer count printed sides from the start of each issue’s text.</p>
+      <div id="issues"></div>
+      <h3>Further reading</h3>
+      <p>Hansun Hsiung, “A Social Science of Science in Early Meiji Japan,” <i>Historia Scientiarum</i> 34, no. 2 (2025), on Nishi’s language of war, science, and authority.</p>
+      <h3>Frontispiece</h3>
+      <p>Utagawa Hiroshige, <a href="https://www.metmuseum.org/art/collection/search/44980"><i>Reflections of the Moon in the Rice Fields of Sarashina in Shinshu</i></a>, ca. 1832. The Metropolitan Museum of Art, public domain. Detail.</p>
+    </div>
+  </dialog>
+  <dialog id="scan" aria-labelledby="scan-title">
+    <div class="cap"><h2 id="scan-title">Original printing</h2></div>
+    <div class="scan-tools">
+      <button class="square" id="prev" aria-label="Previous scan" data-icon="left"></button>
+      <select id="pages" aria-label="Printed page"></select>
+      <button class="square" id="next" aria-label="Next scan" data-icon="right"></button>
+      <button class="square" id="zoom-out" aria-label="Zoom out" data-icon="minus"></button>
+      <button class="square" id="zoom-in" aria-label="Zoom in" data-icon="plus"></button>
+    </div>
+    <div id="viewer" tabindex="0"><img id="page" alt=""></div>
+    <div class="credit"><a href="https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=meirokuzassi" target="_blank" rel="noopener">NINJAL</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a><button id="to-text">Go to text</button></div>
+  </dialog>
+</body>
+</html>
