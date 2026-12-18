@@ -141,14 +141,15 @@ const commentators={
   a:['He Yan and others','何晏等','論語集解'],
   m:['Zhao Qi','趙岐','孟子章句'],
   l:['Zheng Xuan','鄭玄','禮記注'],
-  x:['Xing Bing','邢昺','論語疏']
+  x:['Xing Bing','邢昺','論語疏'],
+  k:['Kong Yingda','孔穎達','禮記正義']
 };
 const commentIndex=[];
 for(const row of rows.values()){
   const {b}=row.section;
   const key=b.key+(b.parts.indexOf(row.section)+(b.key==='g'?0:1))+'.'+row.mark.split('.').pop();
   row.notes=commentary[key].map((entries,i)=>{
-    const who=i===0?'z':key==='a13.13'?'x':'gd'.includes(b.key)?'l':b.key;
+    const who=i===0?'z':i===2?(b.key==='a'?'x':'k'):key==='a13.13'?'x':'gd'.includes(b.key)?'l':b.key;
     const [author,han,work]=commentators[who];
     const records=entries.map(([first,last,file,lemma,zh,excerpts])=>{
       const p=row.pairs[first];
@@ -194,7 +195,9 @@ function notesFor(group,p,hit,q){
   const {author,han,work,file}=sorted[0];
   const url='https://zh.wikisource.org/wiki/'+encodeURI(commentSources[file].replaceAll(' ','_'));
   const clips=sorted.flatMap(n=>n.excerpts.map(([text,en])=>({n,text,en})));
-  const special=p.row.id.startsWith('great-5-')&&p.row.id!=='great-5-1';
+  let crossReference;
+  if(p.row.id.startsWith('great-5-')&&p.row.id!=='great-5-1')crossReference='Great Learning T.4';
+  if(p.row.id==='analects-13-13'&&file.startsWith('za'))crossReference='Analects 12.17';
   const reveal=active&&active.normalized.includes(q)&&!clips.some(c=>c.n===active&&fold(c.text).includes(q));
   const render=({n,text,en})=>`<div class="reading">
       ${speaker(n,text)}
@@ -207,7 +210,7 @@ function notesFor(group,p,hit,q){
   return `<div class="tradition">
     <div class="byline"><h3>${author} <span lang="zh">${han}</span></h3>
       <a href="${url}" target="_blank" rel="noopener" aria-label="${author} · ${work} on Wikisource"><span lang="zh">${work}</span> ↗</a></div>
-    ${special?'<small>Related gloss on Great Learning T.4</small>':!relevant.length?'<small>From the same passage · '+p.row.label+'</small>':''}
+    ${crossReference?'<small>Related gloss on '+crossReference+'</small>':!relevant.length?'<small>From the same passage · '+p.row.label+'</small>':''}
     ${main.map(render).join('')}
     ${extra.length?`<details><summary>More translated excerpts (${extra.length})</summary>${extra.map(render).join('')}</details>`:''}
     <details class="chinese"${reveal?' open':''}><summary>Chinese notes (${sorted.length})</summary>${original}</details></div>`;
