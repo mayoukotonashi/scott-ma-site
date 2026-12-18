@@ -203,3 +203,6 @@ nav a:last-child{color:var(--teal)}
 .footer-identity > a:first-child { margin-right: .45rem; }
 .footer-identity .social-icon { display: inline-flex; align-items: center; justify-content: center; min-width: 2rem; min-height: 2rem; }
 .footer-identity .social-icon:hover { opacity: .75; }
+
+.reference-links section{border-top:1px solid var(--rule);margin-top:1.5rem;padding-top:1.35rem}
+.reference-links section h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.25;margin-bottom:.45rem}

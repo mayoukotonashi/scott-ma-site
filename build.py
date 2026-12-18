@@ -27,7 +27,8 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV"}
+PUBLIC_REFERENCE_ROUTES = ("reference/dictionaries", "reference/four-books", "reference/chisetsu")
+NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV", "links": "Links"}
 
 
 def inline(text):
@@ -684,7 +685,7 @@ def build():
                 source = OUTPUT / new / filename
                 if source.is_file():
                     shutil.copyfile(source, OUTPUT / old / filename)
-    urls = [origin_url(route) for route in [*PROFILE_PAGES, *(f'publications/{paper["slug"]}' for paper in PUBLICATIONS)]]
+    urls = [origin_url(route) for route in [*PROFILE_PAGES, *PUBLIC_REFERENCE_ROUTES, *(f'publications/{paper["slug"]}' for paper in PUBLICATIONS)]]
     urls.extend(f'{origin_url(f"publications/{paper["slug"]}")}{publication_pdf_name(paper)}'
                 for paper in PUBLICATIONS if publication_pdf_name(paper))
     entries = "\n".join(f"  <url><loc>{escape(url)}</loc></url>" for url in urls)
@@ -692,7 +693,7 @@ def build():
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n',
         encoding="utf-8",
     )
-    (OUTPUT / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE["url"]}/sitemap.xml\n', encoding="utf-8")
+    (OUTPUT / "robots.txt").write_text(f'User-agent: *\nAllow: /\nDisallow: /reference/dictionaries/scans/\nSitemap: {SITE["url"]}/sitemap.xml\n', encoding="utf-8")
     (OUTPUT / ".nojekyll").touch()
     print(f"Built {len(urls)} public content pages in {OUTPUT}")
 
