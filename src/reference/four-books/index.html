@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="reader.css">
   <script defer src="text.js"></script>
   <script defer src="glossary.js"></script>
+  <script defer src="commentary.js"></script>
   <script defer src="reader.js"></script>
 </head>
 <body id="top">
@@ -51,6 +52,7 @@
           <p class="eyebrow" id="kicker"></p>
           <h1 id="title"></h1>
           <p class="author">Translated by James Legge</p>
+          <p class="comment-hint">Select a passage for commentaries</p>
         </div>
         <div class="print"><img src="mountains.jpg" width="1263" height="346" alt="Blue-green peaks and pines in Chen Ruyan’s Mountains of the Immortals"></div>
       </div>
@@ -74,10 +76,15 @@
     <div class="cap"><h2 id="find-title">Search the text</h2></div>
     <div class="pad">
       <input type="search" id="query" aria-label="Search texts and references" placeholder="English, Chinese, glossary reading or reference" autocomplete="off" autofocus>
+      <label class="include"><input type="checkbox" id="include-notes"> Include commentaries</label>
       <div id="scope" aria-label="Filter results by book"></div>
       <p id="hits" role="status"></p>
       <div class="results" id="found"></div>
     </div>
+  </dialog>
+  <dialog id="notes" aria-labelledby="notes-title">
+    <div class="cap"><h2 id="notes-title">Commentaries</h2><span id="notes-cite"></span></div>
+    <div class="pad" id="notes-body"></div>
   </dialog>
   <dialog id="terms" aria-labelledby="terms-title">
     <div class="cap"><h2 id="terms-title">Glossary</h2></div>
@@ -95,7 +102,7 @@
       <label class="setting">Inline glossary links<input id="glosses" type="checkbox" checked></label>
       <label class="setting">Japanese readings in glosses<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
-      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight. Tap it again or press Escape to release it.</p>
+      <p class="hint">Hover over either language to compare. Select a passage in either language to open the commentaries. Press Escape to close them.</p>
     </div>
   </dialog>
   <dialog id="edition" aria-labelledby="edition-title">
@@ -103,8 +110,14 @@
     <div class="pad prose">
       <p>The Four Books <span lang="zh">四書</span> bring together the <i>Analects</i>, the <i>Great Learning</i>, the <i>Doctrine of the Mean</i> and <i>Mencius</i>. The two shorter works also form chapters of the <i>Record of Rites</i>. Here they follow the arrangement associated with Zhu Xi <span lang="zh">朱熹</span>.</p>
       <h3>Reading and citing</h3>
-      <p>Hover over either language, or tap to hold a pair. Use a passage number to bookmark it on this device. The link icon copies a reference to the passage. Open the library at the upper left to switch works or revisit your saved passages.</p>
+      <p>Hover over either language to compare a pair. Select a passage or press Enter on it for commentaries. Green terms open the glossary. Use a passage number to bookmark it on this device. The link icon copies a reference to the passage. Open the library at the upper left to switch works or revisit your saved passages.</p>
       <p>Press <b>/</b> to search all four texts. Try <b>Analects 2.15</b>, <b>2A.6</b>, <b>Great Learning 5</b> or <b>Mean 20</b>. In the Great Learning, T denotes the opening text and 1–10 the commentary. Zhu Xi’s reconstruction at chapter 5 is labelled separately. In Mencius, A and B are the two halves of each book. The Analects follows Legge’s divisions, which sometimes differ from modern references.</p>
+      <h3>Reading the commentaries</h3>
+      <p>Each passage opens a selection from the notes on its numbered unit. A quotation may explain one clause or several lines together. Expand the Chinese notes to see the wording each gloss addresses. Where the editions divide the text differently, the alignments follow the wording and are partly automated. Some commentators leave individual lines unglossed.</p>
+      <p>The English beneath each Chinese excerpt is an AI-generated working translation for this reader. The longer Chinese notes are provided for context. Check the linked editions before citing. In Search, select <b>Include commentaries</b> to search those notes, the translated selections and the names of the principal commentators alongside the texts.</p>
+      <p><b>Zhu Xi 朱熹</b> (1130–1200) compiled the <a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)">四書章句集註</a>. His collections include earlier voices such as the Cheng brothers. The <i>Great Learning</i> supplement here is paired with readings of the opening text on investigating things.</p>
+      <p>Earlier readings come from <b>He Yan 何晏</b> and his collaborators’ collected explanations of the <a href="https://zh.wikisource.org/wiki/論語註疏_(底本不詳)/卷01"><i>Analects</i></a>, <b>Zhao Qi 趙岐</b> on <a href="https://zh.wikisource.org/wiki/孟子註疏_(底本不詳)/卷01"><i>Mencius</i></a>, and <b>Zheng Xuan 鄭玄</b> on the <a href="https://zh.wikisource.org/wiki/禮記正義/60"><i>Great Learning</i></a> and <a href="https://zh.wikisource.org/wiki/禮記正義/52"><i>Doctrine of the Mean</i></a> in the <i>Record of Rites</i>. On Analects 13.13 the later subcommentary by Xing Bing fills a gap. Collection headings identify the transmitting work, which often quotes other scholars.</p>
+      <p>The commentary links lead to the corresponding volumes at Chinese Wikisource. Running notes have been separated from their base texts, with some sound glosses, editorial apparatus and later subcommentaries omitted. Adapted text and translations are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
       <h3>Chinese and English texts</h3>
       <p>The traditional Chinese follows the public-domain texts at Chinese Wikisource, with punctuation, character forms and divisions adapted for comparison. For example, the name 北宮錡 at Mencius 5B.2 follows the character form in the Ko transcription. Follow each title for versions and contributor histories.</p>
       <p lang="zh"><a href="https://zh.wikisource.org/wiki/論語">論語</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句">大學章句</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句">中庸章句</a>　<a href="https://zh.wikisource.org/wiki/孟子">孟子</a></p>

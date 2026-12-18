@@ -115,6 +115,7 @@ for(const id of ids) {
       const cite=number+'.'+(j+1);
       const label=b.short+' '+cite;
       const row={id:ref,label,section,cite,mark:id==='mean'||id==='great'?String(j+1):cite};
+      row.order=rows.size;
       rows.set(ref,row);
       row.pairs=group.map(([zh,en,page],k)=>{
         const ref=row.id+(k?'-'+(k+1):'');
@@ -132,6 +133,134 @@ for(const id of ids) {
     return section;
   });
 }
+
+// Keep the two traditions separate. Several printed glosses can cover one
+// numbered passage, and a single gloss can span several aligned segments.
+const commentators={
+  z:['Zhu Xi','朱熹','四書章句集註'],
+  a:['He Yan and others','何晏等','論語集解'],
+  m:['Zhao Qi','趙岐','孟子章句'],
+  l:['Zheng Xuan','鄭玄','禮記注'],
+  x:['Xing Bing','邢昺','論語疏']
+};
+const commentIndex=[];
+for(const row of rows.values()){
+  const {b}=row.section;
+  const key=b.key+(b.parts.indexOf(row.section)+(b.key==='g'?0:1))+'.'+row.mark.split('.').pop();
+  row.notes=commentary[key].map((entries,i)=>{
+    const who=i===0?'z':key==='a13.13'?'x':'gd'.includes(b.key)?'l':b.key;
+    const [author,han,work]=commentators[who];
+    const records=entries.map(([first,last,file,lemma,zh,excerpts])=>{
+      const p=row.pairs[first];
+      const item={row,section:row.section,ref:p.ref,first,last,file,lemma,zh,excerpts,author,han,work,
+        en:excerpts.map(entry=>entry[1]).join(' '), index:commentIndex.length};
+      commentIndex.push(item);
+      return item;
+    });
+    return records;
+  }).filter(group=>group.length);
+}
+const citedBy={馬:'Ma Rong',王:'Wang Su',包:'Bao Xian',孔:'Kong Anguo',鄭:'Zheng Xuan',何:'He Yan',周:'Zhou Shenglie',陳:'Chen Qun'};
+function speaker(note,text){
+  const before=note.zh.slice(0,note.zh.indexOf(text));
+  // Only label quotations inside a direct, named speech.
+  const quote=before.slice(Math.max(before.lastIndexOf('」'),before.lastIndexOf('○'),before.lastIndexOf('◯'))+1);
+  let author=quote.match(/([\p{Script=Han}]{1,4})曰[：:]?「[^「」]*$/u)?.[1];
+  if(author==='又')author=[...before.matchAll(/([一-龥][氏子])曰[：:]?「/gu)].at(-1)?.[1];
+  if(!author)return '';
+  const name=note.file.startsWith('ea')?citedBy[author]:null;
+  if(!name&&!/^[\p{Script=Han}]{1,2}[氏子]$/u.test(author))return '';
+  return `<small class="speaker"> <span lang="zh">${author}曰</span>${name?' · '+name:''}</small>`;
+}
+function emphasize(text,query){
+  if(!query)return escapeText(text);
+  const compact=fold(text),at=compact.indexOf(query);
+  if(at<0)return escapeText(text);
+  let left=0,pos=0,end=0;
+  for(const char of text){
+    const len=fold(char).length;
+    if(pos<=at && len)left=end;
+    pos+=len;end+=char.length;
+    if(pos>=at+query.length)break;
+  }
+  return escapeText(text.slice(0,left))+'<mark>'+escapeText(text.slice(left,end))+'</mark>'+escapeText(text.slice(end));
+}
+function notesFor(group,p,hit,q){
+  const index=p.row.pairs.indexOf(p);
+  const covers=n=>n.first<=index&&n.last>=index;
+  const active=group.includes(hit)?hit:null;
+  const rank=n=>n===active?0:covers(n)?1:2;
+  const sorted=group.slice().sort((a,b)=>rank(a)-rank(b));
+  const {author,han,work,file}=sorted[0];
+  const url='https://zh.wikisource.org/wiki/'+encodeURI(commentSources[file].replaceAll(' ','_'));
+  const clips=sorted.flatMap(n=>n.excerpts.map(([text,en])=>({n,text,en})));
+  const special=p.row.id.startsWith('great-5-')&&p.row.id!=='great-5-1';
+  const reveal=active&&active.normalized.includes(q)&&!clips.some(c=>c.n===active&&fold(c.text).includes(q));
+  const render=({n,text,en})=>`<div class="reading">
+      ${speaker(n,text)}
+      <p lang="zh">${emphasize(text,n===active?q:'')}</p>
+      <p>${emphasize(en,n===active?q:'')}</p></div>`;
+  const relevant=clips.filter(c=>rank(c.n)<2);
+  const main=relevant.length?relevant:clips.slice(0,1);
+  const extra=clips.filter(c=>!main.includes(c));
+  const original=sorted.map(n=>`<div class="full-note${n===active?' match-note':''}" lang="zh"><div>${escapeText(n.lemma)}</div>${emphasize(n.zh,n===active?q:'')}</div>`).join('');
+  return `<div class="tradition">
+    <div class="byline"><h3>${author} <span lang="zh">${han}</span></h3>
+      <a href="${url}" target="_blank" rel="noopener" aria-label="${author} · ${work} on Wikisource"><span lang="zh">${work}</span> ↗</a></div>
+    ${special?'<small>Related gloss on Great Learning T.4</small>':!relevant.length?'<small>From the same passage · '+p.row.label+'</small>':''}
+    ${main.map(render).join('')}
+    ${extra.length?`<details><summary>More translated excerpts (${extra.length})</summary>${extra.map(render).join('')}</details>`:''}
+    <details class="chinese"${reveal?' open':''}><summary>Chinese notes (${sorted.length})</summary>${original}</details></div>`;
+}
+function comment(p,hit){
+  const q=hit?fold($('query').value):'';
+  const groups=p.row.notes.slice().sort((a,b)=>Number(b.includes(hit))-Number(a.includes(hit)));
+  $('notes-cite').textContent=p.row.label;
+  const text=`<p lang="zh">${escapeText(p.zh)}</p><p>${escapeText(p.en)}</p>`;
+  const lead=p.en.length>250?`<details><summary lang="zh">${escapeText(p.zh.slice(0,25))}…</summary>${text}</details>`:text;
+  $('notes-body').innerHTML=`<div class="lemma">${lead}</div>
+    <div class="note-info">Selected excerpts · AI working translations</div>
+    ${groups.map(group=>notesFor(group,p,hit,q)).join('')}
+    ${hit?'<button class="return-search">Back to search results</button>':''}`;
+  openDialog('notes');
+  $('notes-body').scrollTop=0;
+  if(hit){
+    const back=$('notes-body').querySelector('.return-search');
+    back.onclick=()=>{$('notes').close();$('find').showModal();$('found').querySelector(`[data-note="${hit.index}"]`)?.focus();};
+    const m=$('notes-body').querySelector('mark');
+    if(m && m.getBoundingClientRect().bottom>$('notes-body').getBoundingClientRect().bottom)m.scrollIntoView({block:'center'});
+  }
+}
+function matchingNotes(q,ref){
+  const seen=new Set();
+  return commentIndex.filter(n=>{
+    if(!n.normalized){
+      n.normalized=fold(n.zh);
+      n.english=fold(n.en);
+      n.byline=fold(n.author+n.han+n.work);
+    }
+    if(ref?ref.row!==n.row:!n.normalized.includes(q)&&!n.english.includes(q)&&!n.byline.includes(q))return false;
+    // Some annotations straddle the paragraph breaks in Legge.
+    const key=n.file+n.lemma+n.zh;
+    if(seen.has(key))return false;
+    seen.add(key);
+    return true;
+  });
+}
+function searchResult(p,q){
+  if(p.file){
+    const pair=p.excerpts.find(([zh,en])=>fold(zh).includes(q)||fold(en).includes(q))||
+      (!p.normalized.includes(q)&&p.excerpts[0]);
+    const [zh,en]=pair||[p.zh,''];
+    return `<a href="#${p.ref}" data-note="${p.index}"><small>${p.row.label} · Commentary · ${p.author} <b lang="zh">${p.han}</b></small>${excerpt(en,q)}<span lang="zh">${excerpt(zh,q)}</span></a>`;
+  }
+  return `<a href="#${p.ref}"><small>${p.row.label} · p. ${p.page}</small>${excerpt(p.en,q)}<span lang="zh">${excerpt(p.zh,q)}</span></a>`;
+}
+$('include-notes').checked=read('includeNotes',false);
+$('include-notes').onchange=()=>{
+  store('includeNotes',$('include-notes').checked);
+  search();
+};
 
 function labelOf(section) {
   const {b,number}=section;
@@ -177,7 +306,7 @@ function renderRow(row) {
   const groups=separate?row.pairs.map(p=>[p]):[row.pairs];
   return supplement+groups.map((group,i)=>{
     const ref=group[0].ref;
-    const attrs=p=>`class="segment" data-ref="${p.ref}"`;
+    const attrs=p=>`class="segment" aria-haspopup="dialog" title="Commentaries" data-ref="${p.ref}"`;
     const en=group.map(p=>`<span ${attrs(p)} tabindex="0" id="${p.ref}">${gloss(p,used)}</span>`);
     const zh=group.map(p=>`<span ${attrs(p)}>${escapeText(p.zh)}</span>`);
     return `<div class="columns row${i?' continuation':''}" data-row="${ref}">
@@ -307,9 +436,10 @@ book.onclick=async e=>{
   }
   if(!getSelection().isCollapsed)return;
   const ref=refOf(e.target);
-  held=held===ref?null:ref;
+  held=ref;
   focusRef=null;
   compare();
+  if(ref)comment(pairs.get(ref));
 };
 function jump(id) {
   if(narrow.matches)toggleRail(false);
@@ -340,6 +470,7 @@ document.addEventListener('click',e=>{
   e.preventDefault();
   a.closest('dialog')?.close();
   go(a.hash.slice(1));
+  if(a.hasAttribute('data-note'))comment(pairs.get(a.hash.slice(1)),commentIndex[a.dataset.note]);
 });
 history.scrollRestoration='manual';
 addEventListener('hashchange',()=>jump(location.hash.slice(1)||'analects'));
@@ -402,7 +533,7 @@ function moreResults(){
   $('more-hits')?.remove();
   const showing=matches.slice(shown,shown+40);
   shown+=showing.length;
-  $('found').insertAdjacentHTML('beforeend',showing.map(p=>`<a href="#${p.ref}"><small>${p.row.label} · p. ${p.page}</small>${excerpt(p.en,q)}<span lang="zh">${excerpt(p.zh,q)}</span></a>`).join(''));
+  $('found').insertAdjacentHTML('beforeend',showing.map(p=>searchResult(p,q)).join(''));
   if(shown<matches.length){
     $('found').insertAdjacentHTML('beforeend','<button id="more-hits">Show more results</button>');
     $('more-hits').onclick=moreResults;
@@ -412,6 +543,11 @@ function search() {
   const s=$('query').value,q=fold(s),ref=citation(s);
   const terms=dictionary.filter(t=>t.reads.includes(q)||t.forms[0]===q);
   const all=ref?[ref]:!q?[]:[...pairs.values()].filter(p=>p.normalized.includes(q)||p.english.includes(q)||terms.some(t=>p.terms.includes(t)));
+  const include=$('include-notes').checked;
+  if(q&&include){
+    all.push(...matchingNotes(q,ref));
+    all.sort((a,b)=>a.row.order-b.row.order);
+  }
   if(ref&&ref.section.b.id!==scope)scope='';
   matches=all.filter(p=>!scope||p.section.b.id===scope);
   $('scope').innerHTML=['',...ids].map(id=>{
@@ -419,6 +555,10 @@ function search() {
     return `<button data-scope="${id}" aria-pressed="${id===scope}" aria-label="${id?books[id].short:'All books'}">${id?'<b lang="zh">'+books[id].name+'</b>':'All'}${q?' '+count:''}</button>`;
   }).join('');
   $('hits').textContent=q?matches.length+' matching passage'+(matches.length===1?'':'s'):'Try “benevolence”, “格物”, “gakumon”, “Analects 1.1” or “2A.6”.';
+  if(q&&include){
+    const n=matches.filter(p=>p.file).length;
+    $('hits').textContent=(matches.length-n)+' text · '+n+' commentary';
+  }
   $('found').replaceChildren();
   shown=0;moreResults();
   $('found').scrollTop=0;
@@ -489,7 +629,7 @@ document.addEventListener('keydown',e=>{
     hover=held=focusRef=null;compare();
   }
   if(e.key==='/'){e.preventDefault();openDialog('find');}
-  if(e.key==='Enter'&&e.target.classList.contains('segment'))e.target.click();
+  if(e.key==='Enter'&&e.target.classList.contains('segment')){e.preventDefault();e.target.click();}
 });
 applyPrefs();showSaved();
 jump(location.hash.slice(1)||'analects');

@@ -96,7 +96,6 @@ section h3{font:italic 25px/1.25 var(--serif);letter-spacing:-.035em;color:var(-
 .term span{font-size:.89em;letter-spacing:0}
 .no-glosses .term,.no-ruby rt{display:none}
 .segment{cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:2px;transition:background-color .12s}
-.no-highlight .segment{cursor:text}
 .segment.lit{background-color:var(--lit);box-shadow:0 1px var(--lit),0 -1px var(--lit)}
 .original .segment+.segment{margin-left:.46em}
 .row p{min-width:0}
@@ -354,3 +353,51 @@ a.copy:focus-visible{opacity:1}
 
 .glued{white-space:nowrap}
 .glued .term{max-width:95%;white-space:normal}
+
+.comment-hint{margin-top:10px;font-size:14px;color:var(--teal)}
+.include{display:flex;gap:8px;align-items:center;margin-top:12px;align-self:flex-start;font-size:15px;cursor:pointer}
+.include input{margin:0;width:17px;height:17px;accent-color:var(--teal)}
+#found a[data-note] small,.speaker{color:var(--teal)}
+#notes{width:min(710px,94vw);max-height:88dvh}
+#notes .cap{justify-content:flex-start}
+#notes .cap button{margin-left:auto;flex-shrink:0}
+#notes-cite{color:var(--red);font-size:14px;font-weight:600}
+#notes-body{overflow-wrap:anywhere}
+.lemma{border-left:2px solid var(--red);padding:1px 16px;background:var(--wash);font:calc(17px * var(--scale))/1.5 var(--serif)}
+.lemma p,.lemma summary{margin:8px 0}
+.lemma [lang=zh]{font-size:1.02em;line-height:1.6}
+.note-info{font-size:13px;color:var(--light);margin-top:19px}
+.tradition{padding:14px 0 12px}
+.tradition+.tradition{border-top:1px solid var(--line);padding-top:20px}
+.byline{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.byline h3{font:600 16px/1.5 var(--sans);color:var(--red)}
+.byline h3 span{margin-left:5px}
+.byline a{font-size:14px;color:var(--teal);text-decoration:none}
+.byline a:hover{text-decoration:underline}
+.tradition>small{color:var(--light)}
+.reading{margin:10px 0 6px;font:calc(19px * var(--scale))/1.55 var(--serif);letter-spacing:-.01em}
+.reading [lang=zh]{letter-spacing:.035em}
+.reading p[lang=zh]{line-height:1.8;margin-bottom:4px}
+.speaker{font:14px/1.5 var(--sans)}
+.speaker span{font-size:13px}
+.tradition summary,.return-search{font:600 14px/1.4 var(--sans);color:var(--teal);padding:7px 0}
+#notes summary{cursor:pointer}
+#notes summary:hover{color:var(--red)}
+.full-note{font-size:calc(17px * var(--scale));line-height:1.95;padding:8px 14px 12px;background:var(--wash)}
+.full-note div{color:var(--red);margin-bottom:4px;font-size:.91em}
+.full-note+.full-note{border-top:1px solid var(--line)}
+@media(max-width:560px){
+  .comment-hint{font-size:12px;margin-top:6px}
+  #notes .cap{gap:9px}
+  #notes .cap h2{font-size:21px}
+  #notes-cite{font-size:12px}
+  .lemma,.reading{font-size:calc(16px * var(--scale))}
+  .lemma{padding-inline:10px}
+  .byline h3{font-size:15px}
+  .byline a{font-size:13px}
+}
+@media(max-height:530px){
+  #find{height:94dvh;max-height:94dvh}
+  #find .pad{overflow:auto}
+  #found{overflow:visible}
+}
