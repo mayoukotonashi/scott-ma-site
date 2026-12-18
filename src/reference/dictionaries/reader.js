@@ -2,15 +2,15 @@
 const $=id=>document.getElementById(id);
 const entries=Object.values(library);
 const editions=['e67','e72','e88'];
-const worker=new Worker('search.js?v=4');
+const worker=new Worker('search.js?v=5');
 let seq=0, state={}, results=[], failed=[], completed=0, expected=0;
 let selection=null, hits=[], hit=0, zoom=100, loaded=false, timer, pendingLink;
 const mobile=()=>window.matchMedia('(max-width: 820px)').matches;
 const alternates=[
  '聖賢 せいけん セイケン seiken Cheiken',
  '学 學 がく gaku gacou gakou','学問 學問 がくもん gakumon gacoumon gakou-mon',
- '専業 專業 sengyō sen-giyō','究理 きゅうり kyūri kiuri','音楽 音樂 ongaku','樂 楽 gaku','術 じゅつ jutsu jutsz','専門 專門 せんもん senmon semmon','専 專 もっぱら moppara',
- '芸術 藝術 geijutsu gei-jutsu','物理 ぶつり butsuri butsu-ri','物理学 物理學 butsurigaku butsu-ri-gaku',
+ '専業 專業 sengyō sen-giyō','究理 きゅうり kyūri kiuri','究理学 究理學 kiurigaku kyūrigaku','音楽 音樂 ongaku','樂 楽 gaku','術 じゅつ jutsu jutsz djutsu','専門 專門 せんもん senmon semmon','専 專 もっぱら moppara',
+ '技芸 技藝 ぎげい gigei gi-gei','芸術 藝術 geijutsu gei-jutsu','物理 ぶつり butsuri butsu-ri','物理学 物理學 butsurigaku butsu-ri-gaku',
  '理 り ri','学術 學術 gakujutsu','哲学 哲學 tetsugaku','科学 科學 かがく kagaku',
  '学校 學校 がっこう gakkō gakkau','日本 nihon nippon','辞書 辭書 jisho','辞引 字引 jibiki zi-biki',
  '水 みず ミヅ mizu midz','火 ひ hi','天 てん ten','心 こころ kokoro','道 みち michi dō',
@@ -40,7 +40,10 @@ function ref(b,n){
  const range=b.ranges.find(([from,to])=>from<=n&&n<=to);
  return range?range[3]+' · p. '+(n-range[0]+range[2]):b.lang+' · Scan '+n;
 }
-function archive(b,n){return 'https://archive.org/details/'+b.archive+'/page/n'+(n-1)+'/mode/1up'}
+function archive(b,n){
+ if(b.ndl)return 'https://dl.ndl.go.jp/pid/'+b.ndl.pid+(n?'/1/'+(b.ndl.start+Math.floor(n/2)):'');
+ return 'https://archive.org/details/'+b.archive+'/page/n'+((n||b.start)-1)+'/mode/1up';
+}
 function filtered(language){return entries.filter(b=>!language||b.lang.includes(language))}
 function setScope(language,value){
  const select=$('scope');
@@ -113,7 +116,7 @@ function currentReading(row){
  return match?{...row,...match}:row;
 }
 function saveResults(rows){
- const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan','Reading','Matched line','Suggested modern form (inferred)','Reader link','Local PDF','Archive link','Match basis','Reading basis']];
+ const cells=[['Query','Date','Source','Title','Language paired with Japanese','Section','Scan or page','Reading','Matched line','Suggested modern form (inferred)','Reader link','Local PDF','Archive link','Match basis','Reading basis']];
  for(const r of rows.map(currentReading)){
    const b=library[r.id], u=urlFor();
    u.searchParams.set('book',r.id);
@@ -313,7 +316,7 @@ let renderer=null, pageSerial=0, bitmap=null;
 function pageURL(b,n){return 'scans/'+b.id+'.pdf#page='+(b.pages.indexOf(n)+1)}
 function showImage(b,n){
  if(bitmap){bitmap.width=1;bitmap=null}
- const serial=++pageSerial, label=b.title+', scan '+n;
+ const serial=++pageSerial, label=b.title+(b.ndl?', page ':', scan ')+n;
  const placeholder=make('img');placeholder.id='scan';placeholder.alt=label;
  $('scan').replaceWith(placeholder);
  const complete=()=>{
@@ -389,6 +392,12 @@ function openPage(id,n,push=false,scroll=false,line=0,occ=1,index=null){
  $('viewer').hidden=false;
  $('title').textContent=sourceName(b,n);
  $('section').textContent=ref(b,n);
+ $('pageUnit').textContent=b.ndl?'Page':'Scan';
+ $('page').setAttribute('aria-label',b.ndl?'Go to page':'Go to scan');
+ for(const [button,action] of [['prev','Previous'],['next','Next']]){
+   $(button).title=action+(b.ndl?' page':' scan');
+   $(button).setAttribute('aria-label',$(button).title);
+ }
  $('page').min=b.pages[0];$('page').max=b.pages.at(-1);$('page').value=n;
  $('total').textContent='/ '+b.pages.at(-1);
  $('prev').disabled=n===b.pages[0];$('next').disabled=n===b.pages.at(-1);
@@ -532,21 +541,20 @@ function openInfo(guide){
  $('dialogTitle').textContent=guide?'Search guide':'Sources';
  $('guide').hidden=!guide;$('catalog').hidden=guide;$('info').showModal();$('info').scrollTop=0;
 }
-$('catalog').append(make('p','Eleven sources pair Japanese with five languages. Open a title to browse the translations or download a PDF from this site. Scan numbers follow the full volumes. The original copies include the omitted introductions and other material.'));
+$('catalog').append(make('p','Twelve sources pair Japanese with five languages. Open a title to browse the translations or download a PDF from this site. The original copies include the omitted introductions and other material.'));
 for(const b of entries){
  const article=make('article');
  const btn=make('button',b.title,'sourceTitle');
  btn.onclick=()=>{$('info').close();$('q').value='';$('language').value='';setScope('',b.id);run({id:b.id,n:b.start});if(mobile())scrollToPage()};
  const a=make('a','Full original ↗'),pdf=make('a','Translation PDF ↓');
- a.href=archive(b,b.start);pdf.href='scans/'+b.id+'.pdf';pdf.download=b.name+' '+b.year+' - '+b.title+'.pdf';
+ a.href=archive(b);pdf.href='scans/'+b.id+'.pdf';pdf.download=b.name+' '+b.year+' - '+b.title+'.pdf';
  for(const link of [a,pdf]){link.target='_blank';link.rel='noopener noreferrer'}
- article.append(make('strong',(b.id==='nl'?'1881 / 1892':b.year)+'   ·   '+b.name+'   /   '+b.lang),btn,make('p',b.note),make('p','Scans '+included[b.id].map(pair=>pair.join('–')).join(', '),'coverage'),pdf,a);
+ article.append(make('strong',(b.id==='nl'?'1881 / 1892':b.year)+'   ·   '+b.name+'   /   '+b.lang),btn,make('p',b.note),make('p',(b.ndl?'Pages ':'Scans ')+included[b.id].map(pair=>pair.join('–')).join(', '),'coverage'),pdf,a);
  $('catalog').append(article);
 }
 const moreBooks=make('article');
 moreBooks.append(make('strong','Further reading · outside this index'));
 for(const [label,url] of [
- ['Rudolf Lehmann, Woeterbuch der japanischen und deutschen Sprache (1877) ↗','https://dl.ndl.go.jp/pid/1700007'],
  ['Hepburn editions at Meiji Gakuin University Library ↗','https://mgda.meijigakuin.ac.jp/waei/']
 ]){
  const a=make('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';moreBooks.append(a);
