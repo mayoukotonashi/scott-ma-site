@@ -1,6 +1,6 @@
 // Local full text search. Each page holds the checked readings, archive OCR,
 // then any extra character recognition, with line boxes in thousandths.
-const forms = Object.fromEntries(('櫻桜 貓猫 亞亜 惡悪 壓圧 圍囲 爲為 醫医 壹壱 稻稲 飮飲 隱隠 營営 榮栄 衞衛 驛駅 圓円 緣縁 應応 歐欧 毆殴 奧奥 橫横 溫温 假仮 價価 畫画 會会 壞壊 懷懐 繪絵 开開 覺覚 學学 樂楽 氣気 歸帰 龜亀 舊旧 擧挙 虛虚 廣広 區区 經経 變変 藝芸 擊撃 缺欠 縣県 劍剣 險険 權権 见見 硏研 顯顕 驗験 嚴厳 效効 國国 黑黒 濟済 齊斉 雜雑 參参 蠶蚕 贊賛 殘残 絲糸 兒児 辭辞 實実 寫写 釋釈 壽寿 收収 從従 澁渋 獸獣 縱縦 處処 敍叙 將将 燒焼 稱称 證証 剩剰 條条 淨浄 疊畳 乘乗 眞真 盡尽 圖図 髓髄 數数 樞枢 聲声 靜静 齒歯 戰戦 專専 錢銭 组組 雙双 壯壮 搜捜 總総 續続 體体 對対 臺台 瀧滝 單単 團団 斷断 蟲虫 點点 傳伝 黨党 當当 燈灯 讀読 獨独 內内 貳弐 腦脳 廢廃 發発 髮髪 賣売 麥麦 祕秘 佛仏 竝並 辯弁 辨弁 瓣弁 寶宝 萬万 滿満 彌弥 藥薬 譯訳 與与 豫予 來来 亂乱 龍竜 兩両 禮礼 戀恋 爐炉 勞労 學学 门門 术術 从従 义義 乐楽 东東 书書 语語 电電 发発 气気 车車 业業 实実 说説 读読 爱愛 译訳').split(' ').map(s=>[s[0],s[1]]));
+const forms = Object.fromEntries(('櫻桜 貓猫 亞亜 惡悪 壓圧 圍囲 爲為 醫医 壹壱 稻稲 飮飲 隱隠 營営 榮栄 衞衛 驛駅 圓円 緣縁 應応 歐欧 毆殴 奧奥 橫横 溫温 假仮 價価 畫画 會会 壞壊 懷懐 繪絵 开開 覺覚 學学 樂楽 氣気 歸帰 龜亀 舊旧 擧挙 虛虚 廣広 區区 經経 變変 藝芸 擊撃 缺欠 縣県 劍剣 險険 權権 见見 硏研 顯顕 驗験 嚴厳 效効 國国 黑黒 濟済 齊斉 雜雑 參参 蠶蚕 贊賛 殘残 絲糸 兒児 辭辞 實実 寫写 釋釈 壽寿 收収 從従 澁渋 獸獣 縱縦 處処 敍叙 將将 燒焼 稱称 證証 剩剰 條条 淨浄 疊畳 乘乗 眞真 盡尽 圖図 髓髄 數数 樞枢 聲声 靜静 齒歯 戰戦 專専 錢銭 组組 雙双 壯壮 搜捜 總総 續続 體体 對対 臺台 瀧滝 單単 團団 斷断 蟲虫 點点 傳伝 黨党 當当 燈灯 讀読 獨独 內内 貳弐 腦脳 廢廃 發発 髮髪 賣売 麥麦 祕秘 佛仏 竝並 辯弁 辨弁 瓣弁 寶宝 萬万 滿満 彌弥 藥薬 譯訳 與与 豫予 來来 亂乱 龍竜 兩両 禮礼 戀恋 爐炉 勞労 學学 门門 从従 义義 乐楽 东東 书書 语語 电電 发発 气気 车車 业業 实実 说説 读読 爱愛 译訳').split(' ').map(s=>[s[0],s[1]]));
 const jpChar=/[\u3041-\u30ff\u3400-\u9fff々]/;
 const latin=/[a-z0-9]/;
 const word=/[a-z0-9\u3041-\u30ff\u3400-\u9fff々]/;
@@ -29,19 +29,19 @@ async function loadBook(id){
   if(loaded.has(id))return loaded.get(id);
   if(pending.has(id))return pending.get(id);
   const job=(async()=>{
-    const r=await fetch('index/'+id+'.gz');
+    const r=await fetch('index/'+id+'.gz?v=2');
     if(!r.ok)throw Error(id);
     const bytes=new Uint8Array(await r.arrayBuffer());
     const stream=new Blob([bytes]).stream();
     const data=await new Response(bytes[0]===31?stream.pipeThrough(new DecompressionStream('gzip')):stream).json();
-    for(const p of data)p.push(fold(p[2]));
+    for(const p of data)p[5]=fold(p[2]);
     loaded.set(id,data);
     return data;
   })();
   pending.set(id,job);
   try{return await job}finally{pending.delete(id)}
 }
-function find([checked,extra,text,boxes,norm],q,whole,detail){
+function find([checked,extra,text,boxes,corrections,norm],q,whole,detail){
   if(!norm.includes(q))return [];
   const rows=text.split('\n'), lines=norm.split('\n'), hits=[];
   for(let i=0;i<lines.length;i++){
@@ -51,9 +51,10 @@ function find([checked,extra,text,boxes,norm],q,whole,detail){
       const exact=!(latin.test(q[0])&&latin.test(left) || latin.test(q.at(-1))&&latin.test(right));
       if(whole && !exact)continue;
       const head=pos<5&&!word.test(s.slice(0,pos));
-      const type=i<checked?'checked':i>=extra?'supplement':'ocr';
+      const type=i<checked||corrections?.includes(i)?'checked':i>=extra?'supplement':'ocr';
+      const standalone=jpChar.test(q)&&!jpChar.test(left)&&!jpChar.test(right);
       const entry=head&&exact&&/^[,，. ]/.test(right)&&/^[A-Z]/.test(rows[i].trim());
-      const score=(entry?8:0)+(exact?40:0)+(head?24:0)+(type==='checked'?48:0)+(s.length>q.length+3?2:0)
+      const score=(standalone?14:0)+(entry?8:0)+(exact?40:0)+(head?24:0)+(type==='checked'?48:0)+(s.length>q.length+3?2:0)
         +(pos===0?1:0)+(jpChar.test(q)&&type==='supplement'?7:0);
       const rect=boxes.slice(4*i,4*i+4);
       hits.push({i,pos,score,type,rect});
@@ -67,21 +68,9 @@ function find([checked,extra,text,boxes,norm],q,whole,detail){
     // Several OCR layers can describe the very same line on the leaf.
     if(list.some(h=>Math.abs(h.rect[0]-rect[0])<90 && h.rect[1]<=rect[3]-3 && rect[1]<=h.rect[3]-3))continue;
     const line=rows[i], [a,b]=offsets(line,q,pos);
-    let before='',after='';
-    if(type==='supplement'){
-      const y=(rect[1]+rect[3])/2;
-      let near=-1,dist=10;
-      for(let j=checked;j<extra;j++){
-        const d=Math.abs(y-(boxes[j*4+1]+boxes[j*4+3])/2);
-        if(d<dist&&Math.abs(boxes[j*4]-rect[0])<100){near=j;dist=d}
-      }
-      if(near>=0)after=' · '+rows[near];
-    }
-    if(type==='ocr'){
-      if(i>checked && a>0 && Math.abs(boxes[i*4-4]-rect[0])<100)before=rows[i-1];
-      if(i+1<extra && Math.abs(boxes[i*4+4]-rect[0])<100)after=rows[i+1];
-    }
-    list.push({...hit,line,a,b,before,after});
+    // The index contains only reviewed sections. An entry never borrows
+    // text from the adjacent headword or an overlapping OCR layer.
+    list.push({...hit,line,a,b});
     if(!detail)break;
   }
   return list;

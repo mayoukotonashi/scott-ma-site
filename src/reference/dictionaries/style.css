@@ -185,3 +185,5 @@ article a{display:inline-block;font-size:14px;color:var(--teal);margin:6px 22px 
  #alternates:not(:empty){gap:7px 11px}
 }
 @media(max-width:365px){#examples button:nth-child(n+5),#fitBtn{display:none}.lang{font-size:11px}.group button{min-width:25px}}
+
+.coverage{color:var(--dim);font-size:14px;margin-top:7px}
