@@ -81,6 +81,8 @@ for (const dialog of document.querySelectorAll('dialog')) {
 
 const ids = Object.keys(books);
 const prefs = {size:100,parallel:false,glosses:true,ruby:false,highlight:true,...read('settings',{})};
+const translation=$('translation');
+translation.value=read('translation','modern')==='legge'?'legge':'modern';
 const saved = new Set(read('saves',[]));
 const sources = new Map(), rows = new Map(), pairs = new Map();
 const sections = new Map();
@@ -102,6 +104,28 @@ function partNumber(key,i) {
   if(key==='mencius')return (1+Math.floor(i/2))+(i%2?'B':'A');
   return String(i+1);
 }
+function setEnglish(p){
+  p.en=translation.value==='modern'?p.modern:p.legge;
+  p.english=fold(p.en);
+}
+function credit(){
+  $('translation-credit').textContent=translation.value==='modern'
+    ?'Modern translation by ChatGPT':'Translated by James Legge';
+}
+translation.addEventListener('change',()=>{
+  const first=inView();
+  const offset=first&&$(first.ref).getBoundingClientRect().top;
+  const top=scrollY===0;
+  for(const p of pairs.values())setEnglish(p);
+  store('translation',translation.value);
+  credit();
+  book.innerHTML=current.parts.map(renderSection).join('');
+  lit=hover=focusRef=null;
+  compare();
+  showSaved();
+  if(first&&!top)scrollBy(0,$(first.ref).getBoundingClientRect().top-offset);
+  position();
+});
 // One index spans all four works. Only the selected work needs to be in the DOM.
 for(const id of ids) {
   const b=books[id];
@@ -121,7 +145,8 @@ for(const id of ids) {
         const ref=row.id+(k?'-'+(k+1):'');
         const normalized=fold(zh);
         const terms=dictionary.filter(t=>t.forms.some(q=>normalized.includes(q)));
-        const p={ref,row,section,zh,en,page,terms,normalized,english:fold(en)};
+        const p={ref,row,section,zh,page,terms,normalized,legge:en,modern:modern[ref]};
+        setEnglish(p);
         pairs.set(ref,p);
         for(const t of terms)t.refs.push(p);
         const source=b.volume+'-'+page;
@@ -220,8 +245,12 @@ function comment(p,hit){
   const groups=p.row.notes.slice().sort((a,b)=>Number(b.includes(hit))-Number(a.includes(hit)));
   $('notes-cite').textContent=p.row.label;
   const text=`<p lang="zh">${escapeText(p.zh)}</p><p>${escapeText(p.en)}</p>`;
-  const lead=p.en.length>250?`<details><summary lang="zh">${escapeText(p.zh.slice(0,25))}…</summary>${text}</details>`:text;
-  $('notes-body').innerHTML=`<div class="lemma">${lead}</div>
+  const comparison=`<details class="other-english"><summary>Compare with ${translation.value==='modern'?'James Legge':'modern English'}</summary>
+    <p>${escapeText(translation.value==='modern'?p.legge:p.modern)}</p></details>`;
+  const explanation=choices[p.ref]||choices[p.row.id];
+  const reasoning=explanation?`<details class="other-english"><summary>${translation.value==='modern'?'Why this translation?':'About the modern translation'}</summary><p>${escapeText(explanation)}</p></details>`:'';
+  const lead=p.en.length>250?`<details><summary lang="zh">${escapeText(p.zh.length>28?p.zh.slice(0,25)+'…':p.zh)}</summary>${text}</details>`:text;
+  $('notes-body').innerHTML=`<div class="lemma">${lead}</div>${comparison}${reasoning}
     <div class="note-info">Selected excerpts · AI working translations</div>
     ${groups.map(group=>notesFor(group,p,hit,q)).join('')}
     ${hit?'<button class="return-search">Back to search results</button>':''}`;
@@ -305,7 +334,8 @@ function gloss(p,used) {
 function renderRow(row) {
   const used=new Set();
   const supplement=row.id==='great-5-2'?'<h3 class="supplement">(Zhu Xi’s supplement <span lang="zh">朱熹補傳</span>)</h3>':'';
-  const separate=row.pairs.reduce((n,p)=>n+p.en.length,0)>440;
+  // Keep existing bookmark targets and paragraph breaks stable across translations.
+  const separate=row.pairs.reduce((n,p)=>n+p.legge.length,0)>440;
   const groups=separate?row.pairs.map(p=>[p]):[row.pairs];
   return supplement+groups.map((group,i)=>{
     const ref=group[0].ref;
@@ -331,6 +361,7 @@ $('library').innerHTML=ids.map(id=>`<a href="#${id}">${books[id].short}<span lan
 function selectBook(b) {
   if(b===current)return;
   current=b;
+  credit();
   chapter=null;
   document.title=b.title+' '+b.name+' · The Four Books';
   $('kicker').innerHTML=`The Four Books <span>·</span> ${b.reading}`;
@@ -557,11 +588,12 @@ function search() {
     const count=id?all.filter(p=>p.section.b.id===id).length:all.length;
     return `<button data-scope="${id}" aria-pressed="${id===scope}" aria-label="${id?books[id].short:'All books'}">${id?'<b lang="zh">'+books[id].name+'</b>':'All'}${q?' '+count:''}</button>`;
   }).join('');
-  $('hits').textContent=q?matches.length+' matching passage'+(matches.length===1?'':'s'):'Try “benevolence”, “格物”, “gakumon”, “Analects 1.1” or “2A.6”.';
+  $('hits').textContent=q?matches.length+' matching passage'+(matches.length===1?'':'s'):'Try “'+(translation.value==='modern'?'humaneness':'benevolence')+'”, “格物”, “gakumon”, “Analects 1.1” or “2A.6”.';
   if(q&&include){
     const n=matches.filter(p=>p.file).length;
     $('hits').textContent=(matches.length-n)+' text · '+n+' commentary';
   }
+  if(q)$('hits').textContent+=' · '+(translation.value==='modern'?'Modern English':'Legge');
   $('found').replaceChildren();
   shown=0;moreResults();
   $('found').scrollTop=0;

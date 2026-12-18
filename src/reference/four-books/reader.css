@@ -401,3 +401,12 @@ a.copy:focus-visible{opacity:1}
   #find .pad{overflow:auto}
   #found{overflow:visible}
 }
+
+#translation{width:auto;max-width:100%;font:600 15px/1.3 var(--sans);padding:6px 4px 6px 0;color:var(--teal);border:0;cursor:pointer}
+#translation:hover{color:var(--red)}
+.other-english{border-bottom:1px solid var(--line)}
+.other-english summary{font:600 14px/1.4 var(--sans);padding:9px 0;color:var(--teal)}
+.other-english p{font:calc(17px * var(--scale))/1.55 var(--serif);margin:2px 0 14px}
+.lemma+.other-english{margin-top:5px}
+@media(max-width:560px){#translation{font-size:13px;padding-right:0}}
+@media(max-width:360px){#show-scan{font-size:0;gap:0}}
