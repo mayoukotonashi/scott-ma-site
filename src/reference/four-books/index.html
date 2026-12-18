@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <title>The Four Books 四書 · A bilingual reader</title>
+  <script defer src="books.js"></script>
+  <link rel="icon" href="seal.svg">
+  <link rel="stylesheet" href="reader.css">
+  <script defer src="text.js"></script>
+  <script defer src="glossary.js"></script>
+  <script defer src="reader.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#book">Skip to text</a>
+  <header>
+    <div class="brand">
+      <a href="#top"><img src="seal.svg" alt="" width="35" height="35">Four Books</a>
+      <button id="rail-toggle" class="square" aria-controls="rail" aria-label="Books and bookmarks" title="Books and bookmarks" data-icon="panel"></button>
+    </div>
+    <div class="tools">
+      <button data-open="find" data-icon="search" aria-label="Search" title="Search (/)"><span>Search</span></button>
+      <button data-open="terms" data-icon="book" aria-label="Glossary" title="Glossary"><span>Glossary</span></button>
+      <button data-open="edition" data-icon="info" aria-label="About this edition" title="About this edition"><span>Edition</span></button>
+      <button data-open="display" aria-label="Reading settings" title="Reading settings"><span class="type">Aa</span><span data-icon="down"></span></button>
+    </div>
+    <div class="meter"><div id="progress"></div></div>
+  </header>
+  <div id="scrim" hidden></div>
+  <aside id="rail" aria-label="Library">
+    <div class="books">
+      <div class="rail-title"><h2>The Four Books <span lang="zh">四書</span></h2><button id="hide-rail" class="square" data-icon="close" aria-label="Close library"></button></div>
+      <nav id="library" aria-label="Choose a book"></nav>
+    </div>
+    <div class="tabs">
+      <button id="chapters" aria-pressed="true" aria-controls="contents">Contents</button>
+      <button id="marks" aria-pressed="false" aria-controls="saved">Saved <span id="total"></span></button>
+    </div>
+    <div class="rail-scroll">
+      <nav id="contents" aria-label="Chapters"></nav>
+      <div id="saved" hidden></div>
+    </div>
+    <div class="status"><span id="where"></span><span id="percent"></span></div>
+  </aside>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="front">
+        <div>
+          <p class="eyebrow" id="kicker"></p>
+          <h1 id="title"></h1>
+          <p class="author">Translated by James Legge</p>
+        </div>
+        <div class="print"><img src="mountains.jpg" width="1263" height="346" alt="Blue-green peaks and pines in Chen Ruyan’s Mountains of the Immortals"></div>
+      </div>
+      <div class="compare">
+        <div class="columns">
+          <div>English <span>Translation</span></div>
+          <div><b lang="zh">原文</b> <span>Classical Chinese</span></div>
+        </div>
+        <button id="show-scan" data-icon="scan" aria-label="View scan">View scan</button>
+      </div>
+      <noscript>Enable JavaScript to read the bilingual text and browse the scans.</noscript>
+      <article id="book" tabindex="-1"></article>
+      <footer>
+        <a id="continue"></a>
+        <button data-open="edition">Sources and editorial notes</button>
+        <a href="#top" data-icon="up">Back to top</a>
+      </footer>
+    </div>
+  </main>
+  <dialog id="find" aria-labelledby="find-title">
+    <div class="cap"><h2 id="find-title">Search the text</h2></div>
+    <div class="pad">
+      <input type="search" id="query" aria-label="Search texts and references" placeholder="English, Chinese, glossary reading or reference" autocomplete="off" autofocus>
+      <div id="scope" aria-label="Filter results by book"></div>
+      <p id="hits" role="status"></p>
+      <div class="results" id="found"></div>
+    </div>
+  </dialog>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="cap"><h2 id="terms-title">Glossary</h2></div>
+    <div class="pad">
+      <input id="term-query" type="search" aria-label="Filter terms" placeholder="English, Chinese, pinyin or rōmaji" autocomplete="off" autofocus>
+      <p id="term-total" role="status"></p>
+      <div class="results" id="dictionary"></div>
+    </div>
+  </dialog>
+  <dialog id="display" aria-labelledby="settings-title">
+    <div class="cap"><h2 id="settings-title">Reading settings</h2></div>
+    <div class="pad">
+      <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
+      <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
+      <label class="setting">Inline glossary links<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Japanese readings in glosses<input id="ruby" type="checkbox" checked></label>
+      <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
+      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight. Tap it again or press Escape to release it.</p>
+    </div>
+  </dialog>
+  <dialog id="edition" aria-labelledby="edition-title">
+    <div class="cap"><h2 id="edition-title">About this edition</h2></div>
+    <div class="pad prose">
+      <p>The Four Books <span lang="zh">四書</span> bring together the <i>Analects</i>, the <i>Great Learning</i>, the <i>Doctrine of the Mean</i> and <i>Mencius</i>. The two shorter works also form chapters of the <i>Record of Rites</i>. Here they follow the arrangement associated with Zhu Xi <span lang="zh">朱熹</span>.</p>
+      <h3>Reading and citing</h3>
+      <p>Hover over either language, or tap to hold a pair. Use a passage number to bookmark it on this device. The link icon copies a reference to the passage. Open the library at the upper left to switch works or revisit your saved passages.</p>
+      <p>Press <b>/</b> to search all four texts. Try <b>Analects 2.15</b>, <b>2A.6</b>, <b>Great Learning 5</b> or <b>Mean 20</b>. In the Great Learning, T denotes the opening text and 1–10 the commentary. Zhu Xi’s reconstruction at chapter 5 is labelled separately. In Mencius, A and B are the two halves of each book. The Analects follows Legge’s divisions, which sometimes differ from modern references.</p>
+      <h3>Chinese and English texts</h3>
+      <p>The traditional Chinese follows the public-domain texts at Chinese Wikisource, with punctuation, character forms and divisions adapted for comparison. For example, the name 北宮錡 at Mencius 5B.2 follows the character form in the Ko transcription. Follow each title for versions and contributor histories.</p>
+      <p lang="zh"><a href="https://zh.wikisource.org/wiki/論語">論語</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句">大學章句</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句">中庸章句</a>　<a href="https://zh.wikisource.org/wiki/孟子">孟子</a></p>
+      <p>Chinese Wikisource contributors’ editorial material and adaptations are available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Comparison texts include the transcriptions by Rick Davis and Tsia Hsin Ko (<a href="https://www.gutenberg.org/ebooks/4094">Analects</a>, <a href="https://www.gutenberg.org/ebooks/24178">Mencius</a>).</p>
+      <p>James Legge’s English comes from the <a href="https://www.gutenberg.org/ebooks/3330">Analects</a>, the Internet Sacred Text Archive’s <a href="https://archive.sacred-texts.com/cfu/conf2.htm">Great Learning</a> and <a href="https://archive.sacred-texts.com/cfu/conf3.htm">Doctrine of the Mean</a>, and <a href="https://oll.libertyfund.org/titles/legge-the-chinese-classics-vol-2-the-life-and-teachings-of-mencius"><i>The Life and Teachings of Mencius</i></a> (London, 1875). Punctuation, spacing and some transcription errors have been edited. Brackets in <i>Mencius</i> are Legge’s additions.</p>
+      <h3>Comparing the printed edition</h3>
+      <p>The scans reproduce the text pages of Legge’s <i>The Chinese Classics</i>, second edition, Oxford, Clarendon Press. The copies belong to Princeton Theological Seminary Library and were digitized by the Internet Archive. The page images are reduced in size and contrast-adjusted for this reader.</p>
+      <p><a href="https://archive.org/details/chineseclassics01legg">Vol. I (1893), pp. 137–434</a><br><a href="https://archive.org/details/chineseclassics02legg">Vol. II (1895), pp. 125–502</a></p>
+      <p>The 1895 <i>Mencius</i> revises the 1875 English, including the spellings of names. The Chinese also has variant readings. Alignments and page links are editorial aids, partly matched by software. A passage may cross a page. Check the scan before quoting a particular edition.</p>
+      <h3>Glossary and search</h3>
+      <p>Parenthetical headings and green links are editorial. Each entry gives modern Mandarin and a Japanese reading for comparison. The readings do not reconstruct ancient pronunciation. Links suggest a reading in context, and the concordance finds written forms across senses. Search folds common character variants, spaces and accents.</p>
+      <h3>Frontispiece</h3>
+      <p>Chen Ruyan, <a href="https://clevelandart.org/art/1997.95"><i>Mountains of the Immortals</i></a> <span lang="zh">仙山圖</span>, 1300–1370, detail. Cleveland Museum of Art, open access, CC0.</p>
+    </div>
+  </dialog>
+  <dialog id="scan" aria-labelledby="scan-title">
+    <div class="cap"><h2 id="scan-title">Original printing</h2></div>
+    <div class="scan-tools">
+      <button class="square" id="prev" aria-label="Previous scan" data-icon="left"></button>
+      <select id="pages" aria-label="Printed page"></select>
+      <button class="square" id="next" aria-label="Next scan" data-icon="right"></button>
+      <button class="square" id="zoom-out" aria-label="Zoom out" data-icon="minus"></button>
+      <button class="square" id="zoom-in" aria-label="Zoom in" data-icon="plus"></button>
+    </div>
+    <div id="viewer" tabindex="0"><img id="page" alt=""></div>
+    <div class="credit"><a id="source" target="_blank" rel="noopener">Internet Archive ↗</a><button id="to-text">Go to text</button></div>
+  </dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>
