@@ -110,8 +110,9 @@ function setEnglish(p){
   p.english=fold(p.en);
 }
 function credit(){
-  $('translation-credit').textContent=translation.value==='modern'
-    ?'Modern translation by ChatGPT':'Translated by James Legge';
+  const line=$('translation-credit');
+  line.hidden=translation.value==='modern';
+  line.textContent=line.hidden?'':'Translated by James Legge';
 }
 translation.addEventListener('change',()=>{
   const first=inView();

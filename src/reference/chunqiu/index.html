@@ -504,6 +504,9 @@ body[data-lang=en] .record .pair+.pair,body[data-lang=zh] .record .pair+.pair{ma
 .pin select:focus-visible{outline:0}
 .toolbar .pin select{font-size:inherit}
 
+aside a.resources{margin-top:0;border-top:0;padding-top:12px}
+aside a.resources svg{width:18px}
+
 .inGuide main{margin:0}
 .inGuide:not(.drawer) aside,.inGuide .startGuide,.inGuide .skip{display:none}
 .inGuide{scroll-padding-top:calc(var(--top) + 64px)}
@@ -944,6 +947,7 @@ END OF TERMS AND CONDITIONS
   <button class="legendStars" data-surprise data-icon="shuffle">Surprise me</button>
   <button class="legendStars" data-open="notable"><span aria-hidden="true">✧</span> Notable passages</button></div>
   <a href="#guide" class="guide" data-icon="compass">Reader’s guide</a>
+  <a class="guide resources" href="https://www.scott-ma.com/resources/" data-icon="back">Resources</a>
 </aside>
 <main id="top">
   <section id="handbook" hidden aria-label="Reader’s guide">
@@ -1104,6 +1108,7 @@ const families={
 };
 const branches=Object.keys(families), levels=['Annals','Commentary','Annotation','Subcommentary','Pronunciation'];
 const paths={
+ back:'M21 12H3m7-7-7 7 7 7',
  link:'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8',
  pin:'M8 3h8l-1 8 4 4H5l4-4Zm4 12v7',
  compass:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0ZM16.5 7.5l-3 6-6 3 3-6Z',
@@ -1189,8 +1194,20 @@ function ranges(s,q){
  return a;
 }
 const normalize=s=>foldText(s).replace(/[\p{P}\s]/gu,'');
-function indexText(){for(const r of data)r.search=[r.zh,r.en].map(normalize)}
-indexText();
+// Build the index between frames. Searching early completes any remaining work.
+let indexed=0;
+function indexText(deadline){
+ do{
+  if(indexed===data.length)return;
+  const r=data[indexed++];r.search=[r.zh,r.en].map(normalize);
+ }while(!deadline||deadline.timeRemaining()>2);
+ if(indexed<data.length)queueIndex();
+}
+function queueIndex(){
+ if(window.requestIdleCallback)requestIdleCallback(indexText);
+ else setTimeout(()=>{const until=performance.now()+6;indexText({timeRemaining:()=>until-performance.now()})},16);
+}
+queueIndex();
 function lit(s,q='',limit=0){
  const hits=ranges(s,q);let left=limit&&hits.length?Math.max(0,hits[0][0]-Math.floor(limit*.35)):0;
  let right=limit?Math.min(s.length,Math.max(left+limit,(hits[0]?.[1]||0)+15)):s.length;
@@ -1214,9 +1231,27 @@ function nameTag(key,html){
  return '<span class="entity" data-pop="'+key+'" aria-haspopup="dialog" aria-expanded="false" aria-controls="contextBox"'+attrs+'>'+html+'</span>';
 }
 const aliasData=guideData.aliases;
-const terms=Object.keys(aliasData).sort((a,b)=>b.length-a.length);
-const safeToken=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const wordPattern=new RegExp(terms.map(t=>/^[a-z]/i.test(t)?"(?<![a-zA-Züúǐè’-])"+safeToken(t)+"(?![a-zA-Züúǐè-])":safeToken(t)).join('|'),'gu');
+// Match the longest alias at each position, retaining the English word edges.
+// All indices use UTF-16, like the stored passage-specific name ranges.
+const namesRoot=Object.create(null);
+for(const name of Object.keys(aliasData)){
+ let node=namesRoot;
+ for(let i=0;i<name.length;i++)node=node[name[i]]??=Object.create(null);
+ node.name=name;
+}
+function* aliasesIn(text){
+ for(let i=0;i<text.length;){
+  let j=i,node=namesRoot,token='';
+  const latin=/^[a-z]$/i.test(text[i]);
+  if(latin&&i&&/[a-zA-Züúǐè’-]/.test(text[i-1])){i++;continue}
+  while(j<text.length&&(node=node[text[j]])){
+   j++;
+   if(node.name&&(!latin||j===text.length||!/[a-zA-Züúǐè-]/.test(text[j])))token=node.name;
+  }
+  if(token)yield {0:token,index:i};
+  i+=token.length||1;
+ }
+}
 const bareState=/^(?:魯|宋|齊|鄭|衛|晉|邾|莒|滕|薛|杞|鄫|鄧|蔡|秦|楚|郕|陳|曹|許|吳|徐|紀|虞|燕|越|鄖|郯|胡|鄀|邢|郜|鄅|邿|夔|鄟|郳|萊|鄣|溫|隨|虢|梁|周|江|沈|狄|戎)$/u;
 function termsIn(s,r,field){
  const spans=[...(guideData.links[r.id]?.[field]||[])],isEnglish=field==='en'||field==='editorial';
@@ -1247,7 +1282,7 @@ function termsIn(s,r,field){
    const q=m[0][1];if(!guideData.states[q])add(m.index+1,m.index+2,guideData.sites[q])
   }
  }
- for(const m of s.matchAll(wordPattern)){
+ for(const m of aliasesIn(s)){
    const t=m[0],a=m.index,b=a+t.length,prev=s.slice(Math.max(0,a-26),a),next=s.slice(b,b+8);
    let k=aliasData[t];
    if(isEnglish){
@@ -1277,11 +1312,18 @@ function termsIn(s,r,field){
  }
  return spans.sort((a,b)=>a[0]-b[0]);
 }
+// Both columns are split into display rows. Compute passage-wide work once.
+const rangesByRecord=new WeakMap();
 function annotated(r,field,q='',paired=false,from=0,to=Infinity){
- const s=field==='editorial'?guideData.notes[r.id].body:r[field],links=termsIn(s,r,field);
- if(!links&&!paired)return lit(s,q);
- // A search match may cross multiple names. Keep both the hit and the link ranges intact.
- const hits=ranges(s,q);
+ const s=field==='editorial'?guideData.notes[r.id].body:r[field];
+ let cache=rangesByRecord.get(r);
+ if(!cache){cache={};rangesByRecord.set(r,cache)}
+ const line=cache[field]??={links:termsIn(s,r,field)};
+ const links=line.links;
+ if(q&&(line.query!==q||line.fold!==state.variants)){
+  line.query=q;line.fold=state.variants;line.hits=ranges(s,q);
+ }
+ const hits=q?line.hits:[];
  const fragment=(lo,hi)=>{
    let out='',pos=lo;
    for(const [a,b] of hits){
@@ -1292,11 +1334,13 @@ function annotated(r,field,q='',paired=false,from=0,to=Infinity){
    }
    return out+esc(s.slice(pos,hi));
  };
- const boundaries=paired?[0,...(r.parts||[]).map(c=>c[field==='en'?1:0]),s.length]:[];
+ const boundaries=paired?(line.bounds??=[0,...(r.parts||[]).map(c=>c[field==='en'?1:0]),s.length]):[];
+ let cursor=0;
  const part=(lo,hi)=>{
    if(!paired)return fragment(lo,hi);
    let html='';
-   for(let i=0;i<boundaries.length-1;i++){
+   while(cursor+1<boundaries.length&&boundaries[cursor+1]<=lo)cursor++;
+   for(let i=cursor;i<boundaries.length-1&&boundaries[i]<hi;i++){
      const a=Math.max(lo,boundaries[i]),b=Math.min(hi,boundaries[i+1]);
      if(a<b)html+='<span data-unit="'+i+'">'+fragment(a,b)+'</span>';
    }
@@ -1305,7 +1349,8 @@ function annotated(r,field,q='',paired=false,from=0,to=Infinity){
  let out='',pos=from;
  to=Math.min(to,s.length);
  for(const [start,end,key] of links||[]){
-   if(end<=from||start>=to)continue;
+   if(start>=to)break;
+   if(end<=from)continue;
    const lo=Math.max(start,from),hi=Math.min(end,to);
    out+=part(pos,lo)+nameTag(key,part(lo,hi));pos=hi;
  }
@@ -1839,10 +1884,14 @@ function jump(id,q='',push=true){
  let el=document.getElementById(id);
  if(!el)return;
  if(r.l){
-  el.outerHTML=record(r,q);el=document.getElementById(id);
+  // expand() already rendered the target. Only search hits need new markup.
+  if(q){el.outerHTML=record(r,q);el=document.getElementById(id)}
   for(let c=el.parentElement;c;c=c.parentElement)if(c.tagName==='DETAILS')c.open=true;
   if(q&&el.querySelector('.full mark')&&!el.querySelector('.pair mark'))el.querySelector('.full').open=true;
- }else{el.querySelector('.pair').outerHTML=pair(r,q);el=el.querySelector('.line')}
+ }else{
+  if(q||el.querySelector('.line mark'))el.querySelector('.pair').outerHTML=pair(r,q);
+  el=el.querySelector('.line');
+ }
  $$('.flash').forEach(e=>e.classList.remove('flash'));el.classList.add('flash');
  el.tabIndex=-1;el.focus({preventScroll:true});
  requestAnimationFrame(()=>{(el.querySelector('mark')||el).scrollIntoView({block:'start'});nav()});
@@ -1956,10 +2005,11 @@ function refresh(){
  if(!saved){
   state.query=$('#query').value;state.limit=80;
   if(state.variants!==$('#variants').checked){
-   state.variants=$('#variants').checked;write('foldScripts',state.variants);indexText();
+   state.variants=$('#variants').checked;write('foldScripts',state.variants);indexed=0;queueIndex();
   }
  }
  const q=state.term=saved?'':normalize(state.query);
+ if(q)indexText();
  const res=state.matches=sorted.filter(r=>saved?marks.has(r.id):q&&
   chosen.dates.has(r.year)&&chosen.tier.has(tierOf(r))&&(!r.l||chosen.scope.has(r.b))&&
   (!state.parallelOnly||(r.en&&(!r.quote||r.search[1].includes(q)||normalize(r.quote).includes(q))))&&

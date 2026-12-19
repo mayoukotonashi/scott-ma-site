@@ -16,7 +16,7 @@ PROFILE_PAGES = {
     "research/new-work": ("Science, Nature, and the Meiji Restoration",
                          "Work in progress on Confucian statecraft and scientific authority in modern Japan."),
     "publications": ("Publications", "Peer-reviewed articles by Scott Ma, with full-text readers and citations."),
-    "links": ("Links", "Searchable research tools for historical Japanese dictionaries, the Confucian Four Books, and Nishi Amane’s Chisetsu."),
+    "resources": ("Resources", "Digital editions of historical Japanese dictionaries, the Four Books, the Spring and Autumn Annals, and Nishi Amane’s Chisetsu."),
     "cv": ("CV", "Scott Ma’s research fields, education, visiting appointments, and publications."),
     "privacy": ("Privacy", "Privacy and external links."),
 }
@@ -78,7 +78,7 @@ def write_profile_pages(site, publication_listing):
         slug = route.rsplit("/", 1)[-1] or "home"
         body = Template((site.SOURCE / "pages" / (slug + ".html")).read_text(encoding="utf-8"))
         links = []
-        for label, href in (("Research", "#research"), ("Publications", "publications/"), ("CV", "cv/"), ("Links", "links/")):
+        for label, href in (("Research", "#research"), ("Publications", "publications/"), ("CV", "cv/"), ("Resources", "resources/")):
             current = ' aria-current="page"' if href == route + "/" else ""
             links.append(f'<a href="{root}{href}"{current}>{label}</a>')
         page_title = f'{title} | {site.SITE["name"]}'
