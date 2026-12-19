@@ -27,7 +27,7 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-PUBLIC_REFERENCE_ROUTES = ("reference/dictionaries", "reference/four-books", "reference/chisetsu")
+PUBLIC_REFERENCE_ROUTES = ("reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu")
 NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV", "links": "Links"}
 
 
