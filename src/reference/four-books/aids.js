@@ -17,11 +17,13 @@ const profiles=people.map(([zh,en,dates,bio,other,wiki,identity,passage],id)=>{
 const isProfile=term=>headwords.has(term);
 const knownAs=Object.fromEntries(profiles.map(p=>[p.zh,p]));
 // A shortened name in direct address can be a common verb, title, place or
-// another person's name elsewhere. Restrict these to attested Analects rows.
+// another person's name elsewhere. Restrict these to attested passages.
 // Keeping them out of card.forms avoids using them as evidence for other hits.
 for(const [head,rows,forms] of [
   ['曾參','4-15 11-17','參 Shen Shan'],
-  ['冉求','5-7 6-6 11-21 11-25 16-1','求 Qiu Ch’iu Ch‘iu'],
+  ['冉求','5-7 6-6 11-16 11-21 11-23 11-25 16-1','求 Qiu Ch’iu Ch‘iu'],
+  ['孔鯉','16-13','鯉'],
+  ['子貢','5-8','賜'],
   ['公西華','5-7 6-3 11-21 11-25','赤 Chi Ch’ih Ch‘ih'],
   ['曾皙','11-25','點 Dian Tien'],
   ['仲弓','5-4 6-1','雍 Yong Yung'],
@@ -33,12 +35,17 @@ for(const [head,rows,forms] of [
   ['子游','2-7 6-12 17-4','偃 Yan Yen'],
   ['宰我','5-9 17-21','Yu'],
   ['子路','5-6 5-7 5-25 6-6 11-12 11-14 11-17 11-21 11-23 11-25 13-3 13-28','由'],
+  // Both early and later glosses identify the ruler as Zhe here. In
+  // Mencius 5B.4 the identification is only proposed in Zhu Xi's note.
+  ['衛出公','7-14 13-3',['衛君','衞君','ruler of Wei','Wei’s ruler','衛輒','出公','輒']],
+  ['衛出公','7-14 13-3 mencius-5B-4',['出公輒','Duke Chu','Zhe']],
+  ['季孫意如','16-3','平子 平 Pingzi'],
 ]){
-  for(const word of forms.split(' ')){
+  for(const word of Array.isArray(forms)?forms:forms.split(' ')){
     let node=namesTree;
     for(const ch of word)node=node[ch]??=Object.create(null);
     const uses=node.local??=Object.create(null);
-    for(const row of rows.split(' '))uses['analects-'+row]=knownAs[head];
+    for(const row of rows.split(' '))uses[row.startsWith('mencius-')?row:'analects-'+row]=knownAs[head];
   }
 }
 function identify(candidates,word,ctx,s,end){
@@ -49,7 +56,14 @@ function identify(candidates,word,ctx,s,end){
   const inEnglish=p=>p.forms.some(t=>!p.han.includes(t)&&en.includes(t));
   // The same title can refer to an interlocutor or to a much later interpreter.
   if(word==='Master Yang'||word==='楊氏'){
+    if(word==='Master Yang'&&before.endsWith('Music '))return;
     return knownAs[/楊朱|楊子|楊氏為我|楊墨|楊氏之道/.test(zh)||/for himself|himself alone|Yang Zhu/.test(en)&&!zh.includes('楊氏曰')?'楊朱':'楊時'];
+  }
+  if(word==='Ran You')return knownAs[zh.includes('然友')||ctx.row?.id==='mencius-3A-2'?'然友':'冉求'];
+  if(word==='Zeng Xi')return knownAs[zh.includes('曾西')||ctx.row?.id==='mencius-2A-1'?'曾西':'曾皙'];
+  if(['Master Gao','Gaozi','Kaou-tsze'].includes(word)){
+    if(zh.includes('高子'))return knownAs['高子'];
+    return word!=='Master Gao'||zh.includes('告子')?knownAs['告子']:undefined;
   }
   if(word==='Master You'&&zh.includes('游氏'))return knownAs['游酢'];
   if(word==='Master Zhang'){
@@ -62,12 +76,13 @@ function identify(candidates,word,ctx,s,end){
   }
   if(word==='Master Zhao'&&!zh.includes('趙氏'))return;
   if(word==='Master Wu'&&zh.includes('吳氏'))return;
-  if(word==='Master Gao'&&!zh.includes('告子'))return;
   if(word==='Master Yi'&&!zh.includes('夷子'))return;
   if(word==='Master Cheng'&&/程子|二程|程氏/.test(zh)===false)return;
   // Legge uses the same romanization for distinct people.
   if(word==='Yen Yu'&&!/言[游遊]/.test(zh))return /冉有|求/.test(zh)?knownAs['冉求']:undefined;
   if(word==='Tsze-yu')return knownAs[zh.includes('子羽')?'子羽':'子游'];
+  if(word==='Hsieh'&&zh.includes('薛'))return knownAs['薛'];
+  if(word==='Liang'&&before.endsWith('Wang '))return;
   if(word==='子羽'||word==='Ziyu'){
     if(ctx.row?.id==='analects-6-12')return knownAs['澹臺滅明'];
     return ctx.row?.id==='analects-14-9'?knownAs['子羽']:undefined;
@@ -137,14 +152,8 @@ function identify(candidates,word,ctx,s,end){
   if(['King Wen','King Wu','Duke Ai','Shun','Zeng','Zhou','Song','Shang','Tang','Chen','Master You','Master Lu'].includes(word)||candidates.length>1||word.length<4)return candidates.find(supported);
   return candidates[0];
 }
-function named(s,ctx,q=''){
-  const [from,to]=q?matchRange(s,q):[0,0];
-  const render=(a,b)=>{
-    if(!to||a>=to||b<=from)return escapeText(s.slice(a,b));
-    const start=Math.max(a,from),end=Math.min(b,to);
-    return escapeText(s.slice(a,start))+'<mark>'+escapeText(s.slice(start,end))+'</mark>'+escapeText(s.slice(end,b));
-  };
-  let html='',last=0;
+// Text rendering and the passage index must resolve the same names.
+function scanNames(s,ctx,visit){
   const latin=/[a-zA-ZüŏăîâêûôěîǎŵĕŬŭé-]/u;
   for(let i=0;i<s.length;){
     if(i&&latin.test(s[i])&&latin.test(s[i-1])){i++;continue;}
@@ -157,11 +166,24 @@ function named(s,ctx,q=''){
       if(card){end=j;hit=card;}
     }
     if(hit){
-      const attrs=prefs.names?' role="button" tabindex="0"':'';
-      html+=render(last,i)+'<span class="entity" data-id="'+hit.id+'" aria-haspopup="dialog" aria-expanded="false"'+attrs+'>'+render(i,end)+'</span>';
-      i=last=end;
+      visit(hit,i,end);
+      i=end;
     }else i++;
   }
+}
+function named(s,ctx,q=''){
+  const [from,to]=q?matchRange(s,q):[0,0];
+  const render=(a,b)=>{
+    if(!to||a>=to||b<=from)return escapeText(s.slice(a,b));
+    const start=Math.max(a,from),end=Math.min(b,to);
+    return escapeText(s.slice(a,start))+'<mark>'+escapeText(s.slice(start,end))+'</mark>'+escapeText(s.slice(end,b));
+  };
+  let html='',last=0;
+  scanNames(s,ctx,(hit,i,end)=>{
+    const attrs=prefs.names?' role="button" tabindex="0"':'';
+    html+=render(last,i)+'<span class="entity" data-id="'+hit.id+'" aria-haspopup="dialog" aria-expanded="false"'+attrs+'>'+render(i,end)+'</span>';
+    last=end;
+  });
   return html+render(last,s.length);
 }
 function syncNames(){
@@ -220,8 +242,9 @@ function profileBody(card){
   const nameLine=card.identity?'<div class="other-name">'+bilingual(card.identity)+'</div>':'';
   const where=passage?`<a href="#${passage.ref}">${escapeText(passage.row.label)} →</a>`:'';
   const more=card.wiki?wikiLink(card.wiki,'Read more'):'';
+  const all=card.empty?'':`<button data-mentions="${card.id}" aria-haspopup="dialog" aria-label="All passages for ${escapeText(card.en)}">All passages ${icon('right')}</button>`;
   return `${nameLine}<small>${escapeText(card.dates)}</small><p>${bilingual(card.bio)}</p>
-    ${where||more?'<div class="identity-links">'+where+more+'</div>':''}`;
+    ${all||where||more?'<div class="identity-links">'+all+where+more+'</div>':''}`;
 }
 function showIdentity(el,pin=false){
   if(!prefs.names||!el.isConnected)return;
@@ -253,7 +276,7 @@ function startAids(){
   $('surprise').onclick=()=>surprise();
   $('star-random').onclick=()=>surprise($('star-book').value);
   const box=$('identity');
-  box.onclick=e=>{if(e.target.closest('button')){const old=anchor;closeIdentity();old?.focus({preventScroll:true});}};
+  box.onclick=e=>{if(e.target.closest('.square')){const old=anchor;closeIdentity();old?.focus({preventScroll:true});}};
   document.addEventListener('pointerover',e=>{
     if(e.pointerType==='touch'||locked)return;
     const el=e.target.closest('.entity');

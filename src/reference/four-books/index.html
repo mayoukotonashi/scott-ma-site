@@ -13,18 +13,19 @@
   <meta property="og:url" content="https://www.scott-ma.com/reference/four-books/">
   <script defer src="books.js"></script>
   <link rel="icon" href="seal.svg">
-  <link rel="stylesheet" href="reader.css?v=7">
+  <link rel="stylesheet" href="reader.css?v=8">
   <script defer src="text.js?v=3"></script>
   <script defer src="modern.js?v=3"></script>
   <script defer src="glossary.js"></script>
   <script defer src="variants.js"></script>
   <script defer src="alignments.js"></script>
-  <script defer src="people.js?v=2"></script>
+  <script defer src="people.js?v=3"></script>
   <script defer src="notable.js"></script>
-  <script defer src="aids.js?v=2"></script>
+  <script defer src="aids.js?v=3"></script>
   <script defer src="commentary.js?v=3"></script>
-  <script defer src="reader.js?v=8"></script>
-  <script defer src="results-pdf.js?v=7"></script>
+  <script defer src="reader.js?v=9"></script>
+  <script defer src="passages.js?v=1"></script>
+  <script defer src="results-pdf.js?v=8"></script>
 </head>
 <body id="top">
   <a class="skip" href="#book">Skip to text</a>
@@ -113,6 +114,24 @@
       <div class="results" id="found"></div>
     </div>
   </dialog>
+  <dialog id="mentions" aria-labelledby="mentions-title">
+    <div class="cap"><h2 id="mentions-title"></h2></div>
+    <div class="pad">
+      <div id="mentions-tabs" class="tabs" role="group" aria-label="Kinds of passages">
+        <button data-kind="text" aria-controls="mentions-list">Text</button>
+        <button data-kind="notes" aria-controls="mentions-list">Notes</button>
+        <button data-kind="author" aria-controls="mentions-list" hidden>As author</button>
+      </div>
+      <div class="search-options">
+        <details class="filters" id="mentions-books"><summary>All books</summary><div></div></details>
+        <details class="filters" id="mentions-sources" hidden><summary>All sources</summary><div></div></details>
+        <button id="mentions-pdf" data-icon="download" aria-label="Download these passages as a PDF" title="Download these passages as a PDF" disabled>PDF</button>
+      </div>
+      <p id="mentions-pdf-status" aria-live="polite"></p>
+      <p id="mentions-status" role="status"></p>
+      <div class="results" id="mentions-list"></div>
+    </div>
+  </dialog>
   <dialog id="notable" aria-labelledby="star-title">
     <div class="cap"><h2 id="star-title">Notable passages</h2></div>
     <div class="pad">
@@ -157,7 +176,9 @@
       <p>Press <b>/</b> to search all four texts. Try <b>Analects 2.15</b>, <b>2A.6</b>, <b>Great Learning 5</b> or <b>Mean 20</b>. In the Great Learning, T denotes the opening text and 1–10 the commentary. Zhu Xi’s reconstruction at chapter 5 is labelled separately. In Mencius, A and B are the two halves of each book. The Analects follows Legge’s divisions, which sometimes differ from modern references.</p>
       <h3>How to read a name</h3>
       <p>One person may appear under several names. An adult’s courtesy name (字) was a respectful way to refer to someone outside the family. The disciple Yan Yan (言偃) had the family name Yán (言), the given name Yǎn (偃) and the courtesy name Ziyou (子游). In Analects 19.12 Zixia calls him Yan You (言游), combining his family name with the short form of his courtesy name. A title such as Master Zeng (曾子) honors a teacher. Rulers and officials are often remembered by names bestowed after death.</p>
-      <p>To look up either name, open <b>Profiles</b> in the Glossary. Many profiles link to a passage in this edition. For early biographies of the disciples, see <a href="https://zh.wikisource.org/wiki/史記三家註/卷067">Sima Qian’s Records of the Grand Historian, chapter 67</a>. The <a href="https://zh.wikisource.org/wiki/禮記/禮運">“Evolution of Rites” chapter of the Record of Rites</a> calls Ziyou by his personal name in the exchange about the Great Unity.</p>
+      <p>Open <b>Glossary</b> and choose <b>Profiles</b>, or hover over a dotted name in the text. On a touchscreen, tap the name. Choose <b>All passages</b> to see where the person appears under different names and spellings.</p>
+      <p><b>Text</b> counts numbered passages in the Chinese or the selected English translation. A translator sometimes supplies a speaker’s name, so counts can change when you switch translations. <b>Notes</b> counts notes that mention the person in the body of the note. <b>As author</b> lists notes credited to a scholar or collection. The index follows the identifications in the popups. It can miss or misidentify ambiguous names.</p>
+      <p>For early biographies of the disciples, see <a href="https://zh.wikisource.org/wiki/史記三家註/卷067">Sima Qian’s Records of the Grand Historian, chapter 67</a>. The <a href="https://zh.wikisource.org/wiki/禮記/禮運">“Evolution of Rites” chapter of the Record of Rites</a> calls Ziyou by his personal name in the exchange about the Great Unity.</p>
       <h3>Reading the commentaries</h3>
       <p>Open a name below a passage for that scholar’s notes. To follow one reading throughout the book, change <b>Notes on demand</b> beside the translation. The choice carries over between books. Selecting an earlier commentator follows the corresponding collection in each work. Subcommentaries appear under their own names where included.</p>
       <p>Each note begins with the wording it explains. The same note may gloss several lines. When the sources divide a passage differently, its placement follows the wording and is partly automated. The English renders each Chinese note included here in full. These are working translations made with ChatGPT. Check them against the linked texts before quoting.</p>

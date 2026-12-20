@@ -1,7 +1,6 @@
 'use strict';
 
 (() => {
-  const button=$('download-pdf'), status=$('pdf-status');
   const site='https://www.scott-ma.com/reference/four-books/';
   const fonts={Han:'han.woff2',Serif:'../../assets/type/spectral-regular.ttf',Sans:'../../assets/type/instrument-semibold.ttf'};
   const ink='#212d30', muted='#656963', red='#a03c28', teal='#235a59';
@@ -40,7 +39,7 @@
       summary:$('hits').textContent,modern:translation.value==='modern'};
   }
 
-  async function makePDF({query,q,entries,book,summary,modern}){
+  async function makePDF({query,q,entries,book,summary,modern},status){
     await loadLibrary();
     const data=await Promise.all(Object.keys(fonts).map(loadFont));
     const doc=new PDFDocument({size:'A4',margin:0,autoFirstPage:false,
@@ -54,7 +53,8 @@
     });
 
     const attribution=modern?'Modern English by ChatGPT':'English by James Legge';
-    const source=attribution+(entries.some(e=>e.author&&e.en)?'   ·   Commentary selections translated by ChatGPT':'');
+    const source=[entries.some(e=>!e.author)&&attribution,
+      entries.some(e=>e.author&&e.en)&&'Commentary selections translated by ChatGPT'].filter(Boolean).join('   ·   ');
     const left=43, body=76, top=84;
     let right, bottom, page=0, y;
     const width=(s,font,size)=>doc.font(font).fontSize(size).widthOfString(s);
@@ -105,9 +105,9 @@
 
     // Wrap at English words and Chinese characters, keeping closing
     // punctuation on its line. Offsets refer to the original, unfolded text.
-    function paragraph(text,zh){
+    function paragraph(text,zh,hit){
       const size=zh?12:11.5, leading=zh?19:16;
-      const [a,b]=matchRange(text,q);
+      const [a,b]=hit||matchRange(text,q);
       const tokens=zh?/[「『《〈（【“‘]*.[，、。！？；：」』》〉）】”’…]*/gu:/\s+|\S+/gu;
       const lines=[];
       let start=0, used=0;
@@ -160,8 +160,8 @@
     newPage();
     let lastPaint=performance.now();
     for(const [i,entry] of entries.entries()){
-      const lines=paragraph(entry.zh,true);
-      if(entry.en)lines.push(...paragraph(entry.en,false));
+      const lines=paragraph(entry.zh,true,entry.zhHit);
+      if(entry.en)lines.push(...paragraph(entry.en,false,entry.enHit));
       const height=lines.reduce((sum,line)=>sum+line.leading,7);
       if(y+height>bottom&&y>top)newPage();
       else if(i)rule(y-17);
@@ -185,30 +185,34 @@
     return complete;
   }
 
-  button.onclick=async()=>{
-    if(button.disabled)return;
-    button.disabled=true;
-    button.setAttribute('aria-busy','true');
-    status.textContent='Preparing PDF…';
-    try{
-      const search=snapshot();
-      const pdf=await makePDF(search);
-      const link=document.createElement('a');
-      const name=Array.from(search.query).slice(0,50).join('').replace(/[^\p{L}\p{M}\p{N}.-]+/gu,'-');
-      const book=search.scope?search.book.replaceAll(' ','-')+'-':'';
-      link.download='Four-Books-'+book+name+(search.modern?'':'-Legge')+'.pdf';
-      link.href=URL.createObjectURL(pdf);
-      document.body.append(link);
-      link.click();
-      link.remove();
-      setTimeout(()=>URL.revokeObjectURL(link.href),60000);
-      status.textContent='';
-    }catch(error){
-      console.error('PDF export failed',error);
-      status.textContent='Couldn’t create the PDF. Please try again.';
-    }finally{
-      button.removeAttribute('aria-busy');
-      button.disabled=!matches.length;
-    }
-  };
+  function bind(button,status,capture,hasResults){
+    button.onclick=async()=>{
+      if(button.disabled)return;
+      button.disabled=true;
+      button.setAttribute('aria-busy','true');
+      status.textContent='Preparing PDF…';
+      try{
+        const search=capture();
+        const pdf=await makePDF(search,status);
+        const link=document.createElement('a');
+        const name=Array.from(search.query).slice(0,50).join('').replace(/[^\p{L}\p{M}\p{N}.-]+/gu,'-');
+        const book=search.scope?search.book.replaceAll(' ','-')+'-':'';
+        link.download='Four-Books-'+book+name+(search.modern?'':'-Legge')+'.pdf';
+        link.href=URL.createObjectURL(pdf);
+        document.body.append(link);
+        link.click();
+        link.remove();
+        setTimeout(()=>URL.revokeObjectURL(link.href),60000);
+        status.textContent='';
+      }catch(error){
+        console.error('PDF export failed',error);
+        status.textContent='Couldn’t create the PDF. Please try again.';
+      }finally{
+        button.removeAttribute('aria-busy');
+        button.disabled=!hasResults();
+      }
+    };
+  }
+  bind($('download-pdf'),$('pdf-status'),snapshot,()=>matches.length);
+  bind($('mentions-pdf'),$('mentions-pdf-status'),passageList.snapshot,passageList.hasResults);
 })();

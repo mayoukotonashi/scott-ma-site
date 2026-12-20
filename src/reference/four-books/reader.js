@@ -595,6 +595,8 @@ book.onclick=async e=>{
 };
 function jump(id,fromResults=false) {
   closeIdentity();
+  $('back-mentions')?.remove();
+  for(const el of book.querySelectorAll('.mention-hit'))el.classList.remove('mention-hit');
   if(narrow.matches)toggleRail(false);
   const note=noteRefs.get(id),star=starRefs.get(id);
   const p=note?note.row.pairs[note.first]:star?.p||pairs.get(id),s=sections.get(id);
@@ -702,7 +704,7 @@ function listTerms(){
 }
 const searchBooks=new Set(ids),searchLayers=new Set(['base','z','a','l','m']);
 const searchGroups={base:'Main text',z:'Zhu Xi',a:'He Yan et al.',l:'Zheng Xuan',m:'Zhao Qi',x:'Xing Bing · subcommentary',k:'Kong Yingda · subcommentary'};
-function makeFilter(id,options,selection,kind,initial){
+function makeFilter(id,options,selection,kind,initial,update=search){
   const elem=$(id),box=elem.querySelector('div'),summary=elem.querySelector('summary');
   const keys=Object.keys(options);
   box.innerHTML=keys.map(k=>`<label><input type="checkbox" value="${k}">${options[k]}</label>`).join('')+
@@ -717,14 +719,14 @@ function makeFilter(id,options,selection,kind,initial){
   box.onchange=e=>{
     if(e.target.checked)selection.add(e.target.value);
     else selection.delete(e.target.value);
-    sync();search();
+    sync();update();
   };
   box.onclick=e=>{
     const key=e.target.dataset.set;
     if(!key)return;
     selection.clear();
     if(key!=='none')for(const k of key==='default'&&initial?initial:keys)selection.add(k);
-    sync();search();
+    sync();update();
   };
   elem.ontoggle=()=>{if(elem.open)closeFilters(elem);};
   return sync;
@@ -779,7 +781,7 @@ function matchRange(s,q) {
   return [indexes[i],last+(s.codePointAt(last)>0xffff?2:1)];
 }
 function excerpt(s,q) {
-  const [a,b]=matchRange(s,q);
+  const [a,b]=Array.isArray(q)?q:matchRange(s,q);
   const start=Math.max(0,a-42),end=Math.min(s.length,Math.max(b+85,start+155));
   return (start?'…':'')+escapeText(s.slice(start,a))+
     (b?'<mark>'+escapeText(s.slice(a,b))+'</mark>':'')+escapeText(s.slice(b,end))+(end<s.length?'…':'');

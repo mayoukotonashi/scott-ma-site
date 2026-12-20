@@ -491,8 +491,8 @@ a.copy:focus-visible{opacity:1}
 :is(#identity,.profile) .other-name [lang=zh]{white-space:nowrap;color:var(--light)}
 :is(#identity,.profile) .identity-links{display:flex;flex-wrap:wrap;gap:0 18px}
 :is(#identity,.profile) small{display:block;font:600 13px/1.45 var(--sans);color:var(--teal);margin:4px 0 7px}
-#identity button{position:absolute;right:4px;top:6px;color:var(--light)}
-#identity button svg{width:16px}
+#identity .square{position:absolute;right:4px;top:6px;color:var(--light)}
+#identity .square svg{width:16px}
 #identity a,.further a,.open-facsimile,.star-nav button{color:var(--teal);font:600 13px/1.45 var(--sans);text-decoration:none}
 #identity a{display:inline-block;margin-top:10px}
 #identity a:hover,.further a:hover{text-decoration:underline}
@@ -586,3 +586,31 @@ a.copy:focus-visible{opacity:1}
   .rail-title h2 span{letter-spacing:.07em}
   #library a{font-size:17px}
 }
+
+/* The same action in a name popup and in the glossary. */
+:is(#identity,.profile) .identity-links{gap:0 13px;align-items:baseline}
+.identity-links [data-mentions]{margin-top:10px;gap:3px;color:var(--teal);font:600 13px/1.45 var(--sans);white-space:nowrap}
+.profile .identity-links [data-mentions]{font-size:14px}
+.identity-links [data-mentions] svg{width:13px;height:13px;align-self:center}
+.identity-links [data-mentions]:hover,#back-mentions:hover{text-decoration:underline;text-underline-offset:3px}
+#mentions{height:min(80dvh,720px);width:min(660px,94vw)}
+#mentions-title span{font-size:.76em;color:var(--red);letter-spacing:0;white-space:nowrap}
+#mentions .pad{display:flex;flex-direction:column;overflow:hidden;padding-top:6px}
+#mentions-tabs{margin:0;gap:22px;justify-content:start;flex-wrap:wrap}
+#mentions-tabs button{letter-spacing:.05em}
+#mentions .search-options{justify-content:start}
+#mentions-pdf{margin-left:auto;gap:5px;color:var(--teal);font:600 14px var(--sans);padding:7px 2px}
+#mentions-pdf svg{width:16px}
+#mentions-pdf-status:not(:empty){margin-top:8px;color:var(--teal);font-size:14px}
+#mentions-status{padding:10px 0}
+#more-mentions{padding:12px 6px;color:var(--teal);font:600 14px var(--sans)}
+.mention-hit,#mentions-list mark{color:inherit;background:#f7e1b2}
+#back-mentions{display:flex;width:fit-content}
+@media(max-width:540px){
+  #mentions-tabs{gap:0 15px}
+  #mentions-tabs button{letter-spacing:0;font-size:11px}
+  #mentions-status{font-size:13px}
+  #mentions .filters summary{max-width:39vw}
+  #mentions .search-options{gap:5px}
+}
+@media print{#back-mentions{display:none}}
