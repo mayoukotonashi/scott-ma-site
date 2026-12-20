@@ -3,9 +3,9 @@
 // Alias lookup is case sensitive. Short names with more than one reading
 // require supporting evidence from the parallel text.
 const namesTree=Object.create(null), headwords=new Set();
-const profiles=people.map(([zh,en,dates,bio,other,wiki],id)=>{
+const profiles=people.map(([zh,en,dates,bio,other,wiki,identity,passage],id)=>{
   const forms=[...new Set([zh,en,...(other||'').split('/')].filter(Boolean))];
-  const card={id,zh,en,dates,bio,wiki,forms,han:forms.filter(s=>/\p{sc=Han}/u.test(s))};
+  const card={id,zh,en,dates,bio,wiki,identity,passage,forms,han:forms.filter(s=>/\p{sc=Han}/u.test(s))};
   for(const form of forms){
     headwords.add(form);
     let node=namesTree;
@@ -16,6 +16,31 @@ const profiles=people.map(([zh,en,dates,bio,other,wiki],id)=>{
 });
 const isProfile=term=>headwords.has(term);
 const knownAs=Object.fromEntries(profiles.map(p=>[p.zh,p]));
+// A shortened name in direct address can be a common verb, title, place or
+// another person's name elsewhere. Restrict these to attested Analects rows.
+// Keeping them out of card.forms avoids using them as evidence for other hits.
+for(const [head,rows,forms] of [
+  ['曾參','4-15 11-17','參 Shen Shan'],
+  ['冉求','5-7 6-6 11-21 11-25 16-1','求 Qiu Ch’iu Ch‘iu'],
+  ['公西華','5-7 6-3 11-21 11-25','赤 Chi Ch’ih Ch‘ih'],
+  ['曾皙','11-25','點 Dian Tien'],
+  ['仲弓','5-4 6-1','雍 Yong Yung'],
+  ['子羔','11-17','柴 Chai Ch’ai Ch‘ai'],
+  ['原憲','14-1','憲 Xian Hsien'],
+  ['子夏','3-8 11-15','商 Shang'],
+  ['子張','11-15 11-17','師 Shi Shih'],
+  ['子張','19-15 19-16','張 Zhang Chang'],
+  ['子游','2-7 6-12 17-4','偃 Yan Yen'],
+  ['宰我','5-9 17-21','Yu'],
+  ['子路','5-6 5-7 5-25 6-6 11-12 11-14 11-17 11-21 11-23 11-25 13-3 13-28','由'],
+]){
+  for(const word of forms.split(' ')){
+    let node=namesTree;
+    for(const ch of word)node=node[ch]??=Object.create(null);
+    const uses=node.local??=Object.create(null);
+    for(const row of rows.split(' '))uses['analects-'+row]=knownAs[head];
+  }
+}
 function identify(candidates,word,ctx,s,end){
   const chinese=/\p{sc=Han}/u.test(word);
   const {zh,en,source}=ctx;
@@ -24,10 +49,13 @@ function identify(candidates,word,ctx,s,end){
   const inEnglish=p=>p.forms.some(t=>!p.han.includes(t)&&en.includes(t));
   // The same title can refer to an interlocutor or to a much later interpreter.
   if(word==='Master Yang'||word==='楊氏'){
-    return knownAs[/楊朱|楊子|楊氏為我|楊墨|楊氏之道/.test(zh)||/for himself|himself alone|Yang Zhu/.test(en)&&!zh.includes('楊氏曰')?'楊朱':'楊氏'];
+    return knownAs[/楊朱|楊子|楊氏為我|楊墨|楊氏之道/.test(zh)||/for himself|himself alone|Yang Zhu/.test(en)&&!zh.includes('楊氏曰')?'楊朱':'楊時'];
   }
-  if(word==='Master You'&&zh.includes('游氏'))return knownAs['游氏'];
-  if(word==='Master Zhang'&&!zh.includes('張子'))return;
+  if(word==='Master You'&&zh.includes('游氏'))return knownAs['游酢'];
+  if(word==='Master Zhang'){
+    if(zh.includes('章子'))return knownAs['匡章'];
+    if(!zh.includes('張子'))return;
+  }
   if(word==='Master Xu'){
     if(zh.includes('許行'))return knownAs['許行'];
     if(!/徐辟|夷子/.test(zh))return;
@@ -37,6 +65,26 @@ function identify(candidates,word,ctx,s,end){
   if(word==='Master Gao'&&!zh.includes('告子'))return;
   if(word==='Master Yi'&&!zh.includes('夷子'))return;
   if(word==='Master Cheng'&&/程子|二程|程氏/.test(zh)===false)return;
+  // Legge uses the same romanization for distinct people.
+  if(word==='Yen Yu'&&!/言[游遊]/.test(zh))return /冉有|求/.test(zh)?knownAs['冉求']:undefined;
+  if(word==='Tsze-yu')return knownAs[zh.includes('子羽')?'子羽':'子游'];
+  if(word==='子羽'||word==='Ziyu'){
+    if(ctx.row?.id==='analects-6-12')return knownAs['澹臺滅明'];
+    return ctx.row?.id==='analects-14-9'?knownAs['子羽']:undefined;
+  }
+  if((word==='子游'||word==='子遊')&&!/Ziyou|Tsze-y[uûë]|Tsze-hsia|Yan Yan|Yan You/.test(en))return;
+  if(word==='子思'&&zh.includes('原憲'))return knownAs['原憲'];
+  if(word==='穆公'||word==='Duke Mu'){
+    if(/鄒|Zou|Tsow/.test(zh+en))return knownAs['鄒穆公'];
+    if(/秦|Qin|Ts[‘’]in/.test(zh+en))return knownAs['秦穆公'];
+    if(!/繆公|魯穆公|Zisi|of Lu/.test(zh+en))return;
+    return knownAs['魯繆公'];
+  }
+  if(ctx.row?.id==='mencius-7A-9'&&['Goujian','句踐','宋','Song'].includes(word))return knownAs['宋句踐'];
+  if(word==='燕'&&/^[居樂飲]/.test(after))return;
+  if((word==='Yan'||word==='Yen')&&!/燕(?![居樂飲])/.test(zh))return;
+  if(word==='子我'&&!/Zai Yu|Zai Wo|Ziwo/.test(en))return;
+  if(word==='子遲'&&!/Fan Xu|Fan Chi|Zichi/.test(en))return;
   if(chinese){
     if(/^[王孔鄭何包馬陳周]曰$/.test(word)&&(!source?.startsWith('ea')||!en.includes(candidates[0].en)))return;
     if(['有若','有子'].includes(word)&&!/You Ruo|Master You|Youzi|philosopher Yu|Yû Jo/.test(en))return;
@@ -69,7 +117,6 @@ function identify(candidates,word,ctx,s,end){
   }
   if(word==='Tsze-hsia'&&zh.startsWith('子游曰'))return;
   if(word==='Duke Wen'&&!/滕|Teng/.test(zh+en))return;
-  if(word==='Duke Mu'&&!/繆公|魯穆公|Zisi/.test(zh+en))return;
   if(word==='Zhongzi'&&!zh.includes('仲子'))return;
   if(word==='Xu Bi'&&zh.includes('徐辟'))return knownAs['徐辟'];
   if(word==='Bo Yi'&&zh.includes('伯益')&&!zh.includes('伯夷'))return knownAs['益'];
@@ -104,8 +151,9 @@ function named(s,ctx,q=''){
     let node=namesTree,j=i,end=i,hit;
     while(j<s.length&&(node=node[s[j]])){
       j++;
-      if(!node.hits||latin.test(s[i])&&j<s.length&&latin.test(s[j]))continue;
-      const card=identify(node.hits,s.slice(i,j),ctx,s,j);
+      if(latin.test(s[i])&&j<s.length&&latin.test(s[j]))continue;
+      const local=node.local?.[ctx.row?.id];
+      const card=local&&!(s[i]==='由'&&s[j]==='於')?local:node.hits&&identify(node.hits,s.slice(i,j),ctx,s,j);
       if(card){end=j;hit=card;}
     }
     if(hit){
@@ -158,13 +206,22 @@ function surprise(scope=''){
   go(st.ref);
   $(st.ref).querySelector('summary').focus({preventScroll:true});
 }
-let anchor=null,locked=false,leaveIdentity,enterIdentity;
+let anchor=null,anchorTop=0,locked=false,leaveIdentity,enterIdentity;
 function closeIdentity(){
   clearTimeout(leaveIdentity);clearTimeout(enterIdentity);
   if(!anchor)return;
   anchor.setAttribute('aria-expanded','false');
   $('identity').hidden=true;
   anchor=null;locked=false;
+}
+function profileBody(card){
+  const passage=pairs.get(card.passage);
+  const bilingual=text=>escapeText(text).replace(/(\p{Script=Han}+)/gu,'<span lang="zh">$1</span>');
+  const nameLine=card.identity?'<div class="other-name">'+bilingual(card.identity)+'</div>':'';
+  const where=passage?`<a href="#${passage.ref}">${escapeText(passage.row.label)} →</a>`:'';
+  const more=card.wiki?wikiLink(card.wiki,'Read more'):'';
+  return `${nameLine}<small>${escapeText(card.dates)}</small><p>${bilingual(card.bio)}</p>
+    ${where||more?'<div class="identity-links">'+where+more+'</div>':''}`;
 }
 function showIdentity(el,pin=false){
   if(!prefs.names||!el.isConnected)return;
@@ -176,9 +233,11 @@ function showIdentity(el,pin=false){
   if(box.parentElement!==host)host.append(box);
   box.innerHTML=`<button aria-label="Close identification" class="square">${icon('close')}</button>
     <h2 id="identity-title">${card.en} <span lang="zh">${card.zh}</span></h2>
-    <small>${card.dates}</small><p>${escapeText(card.bio)}</p>${card.wiki?wikiLink(card.wiki,'Read more'):''}`;
+    ${profileBody(card)}`;
   box.hidden=false;
+  box.scrollTop=0;
   const r=el.getBoundingClientRect(),w=box.offsetWidth,h=box.offsetHeight;
+  anchorTop=r.top;
   box.style.left=Math.max(10,Math.min(innerWidth-w-10,r.left+r.width/2-w/2))+'px';
   box.style.top=Math.max(8,r.bottom+h+16<=innerHeight?r.bottom+7:r.top-h-7)+'px';
 }
@@ -201,7 +260,7 @@ function startAids(){
     clearTimeout(enterIdentity);
     if(box.contains(e.target)||el&&el===anchor){clearTimeout(leaveIdentity);return;}
     if(anchor){clearTimeout(leaveIdentity);leaveIdentity=setTimeout(closeIdentity,220);}
-    if(el)enterIdentity=setTimeout(()=>showIdentity(el),130);
+    if(el)enterIdentity=setTimeout(()=>{if(el.matches(':hover'))showIdentity(el);},130);
   });
   document.addEventListener('click',e=>{
     if(box.contains(e.target)||!getSelection().isCollapsed)return;
@@ -217,7 +276,11 @@ function startAids(){
       e.preventDefault();showIdentity(e.target.closest('.entity'),true);box.querySelector('button').focus({preventScroll:true});
     }else if(e.key==='Tab'&&anchor&&!box.contains(e.target))closeIdentity();
   });
-  document.addEventListener('scroll',e=>{if(e.target!==box)closeIdentity();},true);
+  document.addEventListener('scroll',e=>{
+    // Loading a chapter above the viewport can change scrollY without
+    // moving the name. Leave its popup open while it stays in place.
+    if(anchor&&e.target!==box&&(!anchor.isConnected||Math.abs(anchor.getBoundingClientRect().top-anchorTop)>2))closeIdentity();
+  },true);
   document.addEventListener('close',e=>{if(e.target.contains(box))closeIdentity();},true);
   window.addEventListener('resize',closeIdentity);
   for(const host of [book,$('notes-body')]){

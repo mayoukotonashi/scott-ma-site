@@ -478,7 +478,19 @@ a.copy:focus-visible{opacity:1}
 #identity{position:fixed;z-index:30;width:min(350px,calc(100vw - 20px));max-height:63dvh;overflow:auto;color:var(--ink);font:16.5px/1.5 var(--serif);background:#fffdf8;border:1px solid #d5cdbc;box-shadow:0 7px 36px #231c1026;border-radius:7px;padding:17px 19px 16px;overscroll-behavior:contain}
 #identity h2{display:block;font:22px/1.25 var(--serif);letter-spacing:-.03em;padding:0 20px 0 0}
 #identity h2 span{font-size:.78em;color:var(--red);white-space:nowrap}
-#identity small{display:block;font:600 13px/1.45 var(--sans);color:var(--teal);margin:4px 0 7px}
+#glossary-tabs{margin:4px 0 0;gap:22px;justify-content:flex-start}
+#glossary-tabs button{letter-spacing:.06em}
+#dictionary .profile{padding:16px 5px;border-bottom:1px solid var(--line);font:17.5px/1.48 var(--serif)}
+#dictionary .profile h3{font:21px/1.3 var(--serif)}
+#dictionary .profile h3 span{color:var(--red)}
+#dictionary .profile span{display:inline;font-size:.96em;line-height:inherit}
+#dictionary .profile .identity-links a{display:inline-block;border:0;padding:0;margin-top:9px;color:var(--teal);font:600 14px/1.5 var(--sans)}
+#dictionary .profile a:hover{text-decoration:underline}
+:is(#identity,.profile) p [lang=zh]{white-space:nowrap}
+:is(#identity,.profile) .other-name{font:15.5px/1.4 var(--serif);margin:3px 0 7px}
+:is(#identity,.profile) .other-name [lang=zh]{white-space:nowrap;color:var(--light)}
+:is(#identity,.profile) .identity-links{display:flex;flex-wrap:wrap;gap:0 18px}
+:is(#identity,.profile) small{display:block;font:600 13px/1.45 var(--sans);color:var(--teal);margin:4px 0 7px}
 #identity button{position:absolute;right:4px;top:6px;color:var(--light)}
 #identity button svg{width:16px}
 #identity a,.further a,.open-facsimile,.star-nav button{color:var(--teal);font:600 13px/1.45 var(--sans);text-decoration:none}

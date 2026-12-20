@@ -213,7 +213,7 @@ function noteLink(ref,title){
   return '<a class="cite-link" href="#'+ref+'" title="Copy link to '+title+'" aria-label="Copy link to '+title+'">'+icon('link')+'</a>';
 }
 function renderNote(n,q='',popup=false){
-  const context={zh:n.zh,en:n.en,source:n.file};
+  const context={zh:n.zh,en:n.en,source:n.file,row:n.row};
   const lines=[[],[]];
   for(const [i,both] of n.lines.entries()){
     for(const side of [0,1]){
@@ -227,7 +227,7 @@ function renderNote(n,q='',popup=false){
   if(n.row.id.startsWith('great-5-')&&n.row.id!=='great-5-1')see='Related reading on Great Learning T.4';
   if(n.row.id==='analects-13-13'&&n.who==='z')see='Related reading on Analects 12.17';
   return `<div class="full-note" ${popup?'':'id="'+n.ref+'"'}>
-    <div class="note-heading"><span lang="zh">${named(n.lemma,{zh:n.lemma,en:n.row.pairs[n.first].modern})}</span>
+    <div class="note-heading"><span lang="zh">${named(n.lemma,{row:n.row,zh:n.lemma,en:n.row.pairs[n.first].modern})}</span>
     ${noteLink(n.ref,n.author+' · '+n.row.label)}</div>
     ${see?'<small>'+see+'</small>':''}
     <div class="reading columns"><p>${lines[1].join('')}</p><p lang="zh">${lines[0].join('')}</p></div></div>`;
@@ -329,7 +329,7 @@ function comment(p){
   const text=`<p lang="zh">${named(p.zh,p)}</p><p>${named(p.en,p)}</p>`;
   const other=translation.value==='modern'?p.legge:p.modern;
   const comparison=`<details class="other-english"><summary>Compare with ${translation.value==='modern'?'James Legge':'modern English'}</summary>
-    <p>${named(other,{zh:p.zh,en:other})}</p></details>`;
+    <p>${named(other,{row:p.row,zh:p.zh,en:other})}</p></details>`;
   const printed=leggeNotes[p.ref]?'<details class="other-english"><summary>Legge’s note on this division</summary><p>'+escapeText(leggeNotes[p.ref])+'</p></details>':'';
   const explanation=choices[p.ref]||choices[p.row.id];
   const reasoning=explanation?`<details class="other-english"><summary>${translation.value==='modern'?'Why this translation?':'About the modern translation'}</summary><p>${escapeText(explanation)}</p></details>`:'';
@@ -581,6 +581,7 @@ book.onclick=async e=>{
   }
   const word=e.target.closest('.term');
   if(word){
+    glossaryView='terms';
     $('term-query').value=dictionary[word.dataset.term].term;
     openDialog('terms');
     return;
@@ -663,11 +664,35 @@ function openDialog(id) {
   $(id).querySelector('input[type=search]')?.select();
 }
 document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openDialog(b.dataset.open));
+const profileIndex=profiles.map(card=>({card,keys:card.forms.map(fold),description:fold(card.identity||'')}))
+  .sort((a,b)=>a.card.en.localeCompare(b.card.en,'en'));
+let glossaryView='';
+$('term-view').onclick=()=>{glossaryView='terms';listTerms();};
+$('profile-view').onclick=()=>{glossaryView='profiles';listTerms();};
+$('terms').addEventListener('close',()=>{glossaryView='';});
 function listTerms(){
   const q=fold($('term-query').value);
   const list=dictionary.filter(t=>!q||t.index.includes(q));
   if(q)list.sort((a,b)=>Number(a.forms[0]!==q)-Number(b.forms[0]!==q));
-  $('term-total').textContent=list.length+' of '+dictionary.length+' entries · Mandarin / Japanese';
+  const people=profileIndex.filter(p=>!q||p.keys.some(x=>x.includes(q))||p.description.includes(q));
+  if(q)people.sort((a,b)=>Number(b.keys.includes(q))-Number(a.keys.includes(q)));
+  // Prefer a name match for a new query. An explicit choice always wins.
+  const names=glossaryView?glossaryView==='profiles':!!q&&people.length>0&&
+    (!list.length||people[0].keys.includes(q));
+  $('term-view').setAttribute('aria-pressed',!names);
+  $('profile-view').setAttribute('aria-pressed',names);
+  $('term-view').textContent='Terms · '+list.length;
+  $('profile-view').textContent='Profiles · '+people.length;
+  $('term-total').textContent=names?people.length+' of '+profiles.length+' profiles · Includes alternate names':
+    list.length+' of '+dictionary.length+' entries · Mandarin / Japanese';
+  if(names){
+    $('dictionary').innerHTML=people.map(({card})=>`<article class="profile">
+      <h3>${escapeText(card.en)} <span lang="zh">${card.zh}</span></h3>
+      ${profileBody(card)}
+    </article>`).join('')||'<p>No matching profile. Try another spelling or the Chinese name.</p>';
+    $('dictionary').scrollTop=0;
+    return;
+  }
   $('dictionary').innerHTML=list.map(t=>`<div class="entry">
     <strong lang="zh">${t.term}</strong> <i>${t.py}</i> <span>/ ${t.jp}</span>
     <p>${escapeText(t.note)}</p>

@@ -13,17 +13,17 @@
   <meta property="og:url" content="https://www.scott-ma.com/reference/four-books/">
   <script defer src="books.js"></script>
   <link rel="icon" href="seal.svg">
-  <link rel="stylesheet" href="reader.css?v=6">
+  <link rel="stylesheet" href="reader.css?v=7">
   <script defer src="text.js?v=3"></script>
   <script defer src="modern.js?v=3"></script>
   <script defer src="glossary.js"></script>
   <script defer src="variants.js"></script>
   <script defer src="alignments.js"></script>
-  <script defer src="people.js"></script>
+  <script defer src="people.js?v=2"></script>
   <script defer src="notable.js"></script>
-  <script defer src="aids.js"></script>
+  <script defer src="aids.js?v=2"></script>
   <script defer src="commentary.js?v=3"></script>
-  <script defer src="reader.js?v=7"></script>
+  <script defer src="reader.js?v=8"></script>
   <script defer src="results-pdf.js?v=7"></script>
 </head>
 <body id="top">
@@ -127,7 +127,11 @@
   <dialog id="terms" aria-labelledby="terms-title">
     <div class="cap"><h2 id="terms-title">Glossary</h2></div>
     <div class="pad">
-      <input id="term-query" type="search" aria-label="Filter terms" placeholder="English, Chinese, pinyin or rōmaji" autocomplete="off" autofocus>
+      <input id="term-query" type="search" aria-label="Search terms and profiles" placeholder="A term, name or reading" autocomplete="off" autofocus>
+      <div id="glossary-tabs" class="tabs" role="group" aria-label="Glossary results">
+        <button id="term-view" aria-pressed="true" aria-controls="dictionary">Terms</button>
+        <button id="profile-view" aria-pressed="false" aria-controls="dictionary">Profiles</button>
+      </div>
       <p id="term-total" role="status"></p>
       <div class="results" id="dictionary"></div>
     </div>
@@ -151,6 +155,9 @@
       <h3>Reading and citing</h3>
       <p>Hover over either language to see the matching words in the other. Dotted names open brief identifications. A star opens a note about the passage and its afterlife. Find the list and <b>Surprise me</b> in the library. Select a passage or press Enter on it for commentaries. Green terms open the glossary. Use a passage number to bookmark it on this device. The link icons copy addresses for passages, individual notes and starred readings. Open the library at the upper left to switch works or revisit your saved passages.</p>
       <p>Press <b>/</b> to search all four texts. Try <b>Analects 2.15</b>, <b>2A.6</b>, <b>Great Learning 5</b> or <b>Mean 20</b>. In the Great Learning, T denotes the opening text and 1–10 the commentary. Zhu Xi’s reconstruction at chapter 5 is labelled separately. In Mencius, A and B are the two halves of each book. The Analects follows Legge’s divisions, which sometimes differ from modern references.</p>
+      <h3>How to read a name</h3>
+      <p>One person may appear under several names. An adult’s courtesy name (字) was a respectful way to refer to someone outside the family. The disciple Yan Yan (言偃) had the family name Yán (言), the given name Yǎn (偃) and the courtesy name Ziyou (子游). In Analects 19.12 Zixia calls him Yan You (言游), combining his family name with the short form of his courtesy name. A title such as Master Zeng (曾子) honors a teacher. Rulers and officials are often remembered by names bestowed after death.</p>
+      <p>To look up either name, open <b>Profiles</b> in the Glossary. Many profiles link to a passage in this edition. For early biographies of the disciples, see <a href="https://zh.wikisource.org/wiki/史記三家註/卷067">Sima Qian’s Records of the Grand Historian, chapter 67</a>. The <a href="https://zh.wikisource.org/wiki/禮記/禮運">“Evolution of Rites” chapter of the Record of Rites</a> calls Ziyou by his personal name in the exchange about the Great Unity.</p>
       <h3>Reading the commentaries</h3>
       <p>Open a name below a passage for that scholar’s notes. To follow one reading throughout the book, change <b>Notes on demand</b> beside the translation. The choice carries over between books. Selecting an earlier commentator follows the corresponding collection in each work. Subcommentaries appear under their own names where included.</p>
       <p>Each note begins with the wording it explains. The same note may gloss several lines. When the sources divide a passage differently, its placement follows the wording and is partly automated. The English renders each Chinese note included here in full. These are working translations made with ChatGPT. Check them against the linked texts before quoting.</p>
