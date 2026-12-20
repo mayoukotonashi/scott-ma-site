@@ -13,13 +13,18 @@
   <meta property="og:url" content="https://www.scott-ma.com/reference/four-books/">
   <script defer src="books.js"></script>
   <link rel="icon" href="seal.svg">
-  <link rel="stylesheet" href="reader.css">
-  <script defer src="text.js"></script>
-  <script defer src="modern.js"></script>
+  <link rel="stylesheet" href="reader.css?v=6">
+  <script defer src="text.js?v=3"></script>
+  <script defer src="modern.js?v=3"></script>
   <script defer src="glossary.js"></script>
-  <script defer src="commentary.js"></script>
-  <script defer src="reader.js?v=2"></script>
-  <script defer src="results-pdf.js"></script>
+  <script defer src="variants.js"></script>
+  <script defer src="alignments.js"></script>
+  <script defer src="people.js"></script>
+  <script defer src="notable.js"></script>
+  <script defer src="aids.js"></script>
+  <script defer src="commentary.js?v=3"></script>
+  <script defer src="reader.js?v=7"></script>
+  <script defer src="results-pdf.js?v=7"></script>
 </head>
 <body id="top">
   <a class="skip" href="#book">Skip to text</a>
@@ -50,6 +55,11 @@
       <nav id="contents" aria-label="Chapters"></nav>
       <div id="saved" hidden></div>
     </div>
+    <div class="discover">
+      <button id="surprise" data-icon="shuffle">Surprise me</button>
+      <button data-open="notable" data-icon="star">Notable passages</button>
+    </div>
+    <a class="resources-link" href="/resources/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>Resources</a>
     <div class="status"><span id="where"></span><span id="percent"></span></div>
   </aside>
 
@@ -60,7 +70,7 @@
           <p class="eyebrow" id="kicker"></p>
           <h1 id="title"></h1>
           <p class="author" id="translation-credit"></p>
-          <p class="comment-hint">Select a passage for commentaries</p>
+          <p class="comment-hint">Select a passage to compare readings. Hover or tap a dotted name.</p>
         </div>
         <div class="print"><img src="mountains.jpg" width="1263" height="346" alt="Blue-green peaks and pines in Chen Ruyan’s Mountains of the Immortals"></div>
       </div>
@@ -68,8 +78,14 @@
         <div class="columns">
           <div><select id="translation" aria-label="English translation">
             <option value="modern">Modern English</option><option value="legge">James Legge</option>
+          </select>
+          <select id="follow" aria-label="Keep a commentary open" title="Keep a commentary open as you read">
+            <option value="">Notes on demand</option>
+            <option value="z">Zhu Xi</option>
+            <option value="early">Earlier notes</option>
+            <option value="both">Both readings</option>
           </select></div>
-          <div><b lang="zh">原文</b> <span>Classical Chinese</span></div>
+          <div class="zh-heading"><b lang="zh">原文</b> <span>Classical Chinese</span></div>
         </div>
         <button id="show-scan" data-icon="scan" aria-label="View scan">View scan</button>
       </div>
@@ -87,13 +103,21 @@
     <div class="pad">
       <input type="search" id="query" aria-label="Search texts and references" placeholder="English, Chinese, glossary reading or reference" autocomplete="off" autofocus>
       <div class="search-options">
-        <label class="include"><input type="checkbox" id="include-notes"> Include commentaries</label>
+        <details class="filters" id="book-filter"><summary>All books</summary><div></div></details>
+        <details class="filters" id="layer-filter"><summary>Text &amp; commentaries</summary><div></div></details>
         <button id="download-pdf" data-icon="download" title="Download all search results as a PDF" aria-label="Download PDF of all search results" disabled><span><span class="download-label">Download </span>PDF</span></button>
       </div>
       <p id="pdf-status" aria-live="polite"></p>
-      <div id="scope" aria-label="Filter results by book"></div>
+
       <p id="hits" role="status"></p>
       <div class="results" id="found"></div>
+    </div>
+  </dialog>
+  <dialog id="notable" aria-labelledby="star-title">
+    <div class="cap"><h2 id="star-title">Notable passages</h2></div>
+    <div class="pad">
+      <div class="star-nav"><select id="star-book" aria-label="Notable passages by book"></select><button data-icon="shuffle" id="star-random">Surprise me</button></div>
+      <div class="results" id="star-list"></div>
     </div>
   </dialog>
   <dialog id="notes" aria-labelledby="notes-title">
@@ -113,10 +137,11 @@
     <div class="pad">
       <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
       <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
+      <label class="setting">Names and places<input id="names" type="checkbox" checked></label>
       <label class="setting">Inline glossary links<input id="glosses" type="checkbox" checked></label>
       <label class="setting">Japanese readings in glosses<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
-      <p class="hint">Hover over either language to compare. Select a passage in either language to open the commentaries. Press Escape to close them.</p>
+      <p class="hint">Hover over either language to compare. Choose a commentator beside the translation to keep that reading open across books. Select a passage to compare translations and notes.</p>
     </div>
   </dialog>
   <dialog id="edition" aria-labelledby="edition-title">
@@ -124,11 +149,12 @@
     <div class="pad prose">
       <p>The Four Books <span lang="zh">四書</span> bring together the <i>Analects</i>, the <i>Great Learning</i>, the <i>Doctrine of the Mean</i> and <i>Mencius</i>. The two shorter works also form chapters of the <i>Record of Rites</i>. Here they follow the arrangement associated with Zhu Xi <span lang="zh">朱熹</span>.</p>
       <h3>Reading and citing</h3>
-      <p>Hover over either language to compare a pair. Select a passage or press Enter on it for commentaries. Green terms open the glossary. Use a passage number to bookmark it on this device. The link icon copies a reference to the passage. Open the library at the upper left to switch works or revisit your saved passages.</p>
+      <p>Hover over either language to see the matching words in the other. Dotted names open brief identifications. A star opens a note about the passage and its afterlife. Find the list and <b>Surprise me</b> in the library. Select a passage or press Enter on it for commentaries. Green terms open the glossary. Use a passage number to bookmark it on this device. The link icons copy addresses for passages, individual notes and starred readings. Open the library at the upper left to switch works or revisit your saved passages.</p>
       <p>Press <b>/</b> to search all four texts. Try <b>Analects 2.15</b>, <b>2A.6</b>, <b>Great Learning 5</b> or <b>Mean 20</b>. In the Great Learning, T denotes the opening text and 1–10 the commentary. Zhu Xi’s reconstruction at chapter 5 is labelled separately. In Mencius, A and B are the two halves of each book. The Analects follows Legge’s divisions, which sometimes differ from modern references.</p>
       <h3>Reading the commentaries</h3>
-      <p>Each passage opens a selection from the notes on its numbered unit. A quotation may explain one clause or several lines together. Expand the Chinese notes to see the wording each gloss addresses. Where the editions divide the text differently, the alignments follow the wording and are partly automated. Some commentators leave individual lines unglossed.</p>
-      <p>The English beneath each Chinese excerpt is an AI-generated working translation for this reader. The longer Chinese notes are provided for context. Check the linked editions before citing. In Search, select <b>Include commentaries</b> to search those notes, the translated selections and the names of the principal commentators alongside the texts.</p>
+      <p>Open a name below a passage for that scholar’s notes. To follow one reading throughout the book, change <b>Notes on demand</b> beside the translation. The choice carries over between books. Selecting an earlier commentator follows the corresponding collection in each work. Subcommentaries appear under their own names where included.</p>
+      <p>Each note begins with the wording it explains. The same note may gloss several lines. When the sources divide a passage differently, its placement follows the wording and is partly automated. The English renders each Chinese note included here in full. These are working translations made with ChatGPT. Check them against the linked texts before quoting.</p>
+      <p>Small circles in the Chinese often separate readings or speakers. A <i>fanqie</i> spelling gives a pronunciation with two characters, the first supplying the initial sound and the second the rest of the syllable and tone. These spellings reflect earlier sound systems.</p>
       <p><b>Zhu Xi 朱熹</b> (1130–1200) compiled the <a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)">四書章句集註</a>. His collections include earlier voices such as the Cheng brothers. The <i>Great Learning</i> supplement here is paired with readings of the opening text on investigating things.</p>
       <p>Earlier readings come from <b>He Yan 何晏</b> and his collaborators’ collected explanations of the <a href="https://zh.wikisource.org/wiki/論語註疏_(底本不詳)/卷01"><i>Analects</i></a>, <b>Zhao Qi 趙岐</b> on <a href="https://zh.wikisource.org/wiki/孟子註疏_(底本不詳)/卷01"><i>Mencius</i></a>, and <b>Zheng Xuan 鄭玄</b> on the <a href="https://zh.wikisource.org/wiki/禮記正義/60"><i>Great Learning</i></a> and <a href="https://zh.wikisource.org/wiki/禮記正義/52"><i>Doctrine of the Mean</i></a> in the <i>Record of Rites</i>. Selections from <b>Xing Bing 邢昺</b> on the <i>Analects</i> and <b>Kong Yingda 孔穎達</b> on the <i>Record of Rites</i> show how later scholars expanded the earlier notes. At Analects 13.13, Xing Bing invokes the maxim in 12.17, so the reader also gives Zhu Xi’s collection on that parallel passage. Collection headings identify the transmitting work, which often quotes other scholars.</p>
       <p>The commentary links lead to the corresponding volumes at Chinese Wikisource. Running notes have been separated from their base texts, with some sound glosses, editorial apparatus and later subcommentaries omitted. Adapted text and translations are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
@@ -137,17 +163,17 @@
       <p>Use the menu over the English column to switch translations without losing your place. The reader remembers your choice on this device. English searches use the selected version. Select any passage to compare the other English rendering and consult the Chinese commentaries.</p>
       <h3>Chinese and English texts</h3>
       <p>The traditional Chinese follows the public-domain texts at Chinese Wikisource, with punctuation, character forms and divisions adapted for comparison. For example, the name 北宮錡 at Mencius 5B.2 follows the character form in the Ko transcription. Follow each title for versions and contributor histories.</p>
-      <p>Five readings in the <i>Analects</i> have been corrected against the texts in the commentaries. This edition reads <span lang="zh">求為可知也</span> at 4.14, <span lang="zh">據於德</span> at 7.6, <span lang="zh">執禮</span> at 7.17, <span lang="zh">直躬</span> at 13.18 and <span lang="zh">以直報怨</span> in the reply at 14.36.</p>
+      <p>At Analects 8.20 the punctuation separates serving Yin from the praise of Zhou. Five readings in the <i>Analects</i> have been corrected against the texts in the commentaries. This edition reads <span lang="zh">求為可知也</span> at 4.14, <span lang="zh">據於德</span> at 7.6, <span lang="zh">執禮</span> at 7.17, <span lang="zh">直躬</span> at 13.18 and <span lang="zh">以直報怨</span> in the reply at 14.36.</p>
       <p lang="zh"><a href="https://zh.wikisource.org/wiki/論語">論語</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句">大學章句</a>　<a href="https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句">中庸章句</a>　<a href="https://zh.wikisource.org/wiki/孟子">孟子</a></p>
       <p>Chinese Wikisource contributors’ editorial material and adaptations are available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Comparison texts include the transcriptions by Rick Davis and Tsia Hsin Ko (<a href="https://www.gutenberg.org/ebooks/4094">Analects</a>, <a href="https://www.gutenberg.org/ebooks/24178">Mencius</a>).</p>
-      <p>James Legge’s English comes from the <a href="https://www.gutenberg.org/ebooks/3330">Analects</a>, the Internet Sacred Text Archive’s <a href="https://archive.sacred-texts.com/cfu/conf2.htm">Great Learning</a> and <a href="https://archive.sacred-texts.com/cfu/conf3.htm">Doctrine of the Mean</a>, and <a href="https://oll.libertyfund.org/titles/legge-the-chinese-classics-vol-2-the-life-and-teachings-of-mencius"><i>The Life and Teachings of Mencius</i></a> (London, 1875). Punctuation, spacing and some transcription errors have been edited. Brackets in <i>Mencius</i> are Legge’s additions.</p>
+      <p>James Legge’s English comes from the <a href="https://www.gutenberg.org/ebooks/3330">Analects</a>, the Internet Sacred Text Archive’s <a href="https://archive.sacred-texts.com/cfu/conf2.htm">Great Learning</a> and <a href="https://archive.sacred-texts.com/cfu/conf3.htm">Doctrine of the Mean</a>, and <a href="https://oll.libertyfund.org/titles/legge-the-chinese-classics-vol-2-the-life-and-teachings-of-mencius"><i>The Life and Teachings of Mencius</i></a> (London, 1875). Punctuation, spacing and some transcription errors have been edited. Brackets in <i>Mencius</i> are Legge’s additions. His note on the division of the work at 4A.1 appears separately in Compare.</p>
       <h3>Comparing the printed edition</h3>
       <p>The scans reproduce the text pages of Legge’s <i>The Chinese Classics</i>, second edition, Oxford, Clarendon Press. The copies belong to Princeton Theological Seminary Library and were digitized by the Internet Archive. The page images are reduced in size and contrast-adjusted for this reader.</p>
       <p><a href="https://archive.org/details/chineseclassics01legg">Vol. I (1893), pp. 137–434</a><br><a href="https://archive.org/details/chineseclassics02legg">Vol. II (1895), pp. 125–502</a></p>
       <p>The 1895 <i>Mencius</i> revises the 1875 English, including the spellings of names. The Chinese also has variant readings. Alignments and page links are editorial aids, partly matched by software. A passage may cross a page. Check the scan before quoting a particular edition.</p>
       <h3>Glossary and search</h3>
-      <p>Choose <b>Download PDF</b> in Search to save every result for the selected book or all four books, including results beyond the first screen. The PDF uses your selected translation and commentary setting. Follow a passage reference in the PDF to return to the reader online.</p>
-      <p>Parenthetical headings and green links are editorial. Each entry gives modern Mandarin and a Japanese reading for comparison. The readings do not reconstruct ancient pronunciation. Links suggest a reading in context, and the concordance finds written forms across senses. Search folds common character variants, spaces and accents.</p>
+      <p>Choose <b>Download PDF</b> in Search to save every result for the selected books and sources, including results beyond the first screen. The PDF uses your selected translation and commentary setting. Follow a passage reference in the PDF to return to the reader online.</p>
+      <p>Parenthetical headings and green links are editorial. Each entry gives modern Mandarin and a Japanese reading for comparison. The readings do not reconstruct ancient pronunciation. Links suggest a reading in context, and the concordance finds written forms across senses. Search starts with the main texts and commentaries. Choose any combination of books and authors, including the selected subcommentaries. Common traditional, simplified and Japanese forms match in either direction, as do unaccented readings. Some modern forms represent several older words. Verify the sense in context. Search equivalences adapt the <a href="https://github.com/BYVoid/OpenCC">OpenCC</a> dictionaries by BYVoid and contributors under the <a href="opencc-license.txt">Apache 2.0 license</a>.</p>
       <h3>Frontispiece</h3>
       <p>Chen Ruyan, <a href="https://clevelandart.org/art/1997.95"><i>Mountains of the Immortals</i></a> <span lang="zh">仙山圖</span>, 1300–1370, detail. Cleveland Museum of Art, open access, CC0.</p>
     </div>
@@ -164,6 +190,7 @@
     <div id="viewer" tabindex="0"><img id="page" alt=""></div>
     <div class="credit"><a id="source" target="_blank" rel="noopener">Internet Archive ↗</a><button id="to-text">Go to text</button></div>
   </dialog>
+<div id="identity" role="dialog" aria-labelledby="identity-title" hidden></div>
 <div id="notice" role="status" hidden></div>
 </body>
 </html>

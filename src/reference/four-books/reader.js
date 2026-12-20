@@ -4,6 +4,8 @@ const narrow = matchMedia('(max-width: 1000px)');
 const root = document.documentElement;
 
 const paths = {
+  shuffle:'M3 6h3c4 0 7 12 11 12h4m-4-4 4 4-4 4M3 18h3c1.8 0 3.2-2.2 4.6-4.2M13.5 9C15 6.5 16 6 18 6h3m-4-4 4 4-4 4',
+  star:'M12 2l3.1 6.6L22 9.5l-5.2 4.8 1.5 7.2-6.3-3.6-6.3 3.6 1.5-7.2L2 9.5l6.9-.9Z',
   link:'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7 M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7',
   panel:'M3 4h18v16H3z M9 4v16',
   search:'M18.5 10.5a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16.5 16.5l5 5',
@@ -48,10 +50,11 @@ function applyPrefs() {
   $('size').value=prefs.size+'%';
   $('less').disabled=prefs.size<=80;
   $('more').disabled=prefs.size>=140;
-  for(const key of ['parallel','glosses','ruby','highlight']){
+  for(const key of ['parallel','glosses','ruby','highlight','names']){
     $(key).checked=prefs[key];
     root.classList.toggle('no-'+key,!prefs[key]);
   }
+  syncNames();
   compare();
 }
 function setPref(key,value){
@@ -65,7 +68,7 @@ function setPref(key,value){
 }
 $('more').onclick=()=>setPref('size',prefs.size+10);
 $('less').onclick=()=>setPref('size',prefs.size-10);
-for(const key of ['parallel','glosses','ruby','highlight']) $(key).onchange=()=>setPref(key,$(key).checked);
+for(const key of ['parallel','glosses','ruby','highlight','names']) $(key).onchange=()=>setPref(key,$(key).checked);
 
 for (const dialog of document.querySelectorAll('dialog')) {
   const close=document.createElement('button');
@@ -81,7 +84,7 @@ for (const dialog of document.querySelectorAll('dialog')) {
 }
 
 const ids = Object.keys(books);
-const prefs = {size:100,parallel:false,glosses:true,ruby:false,highlight:true,...read('settings',{})};
+const prefs = {size:100,names:true,parallel:false,glosses:true,ruby:false,highlight:true,...read('settings',{})};
 const translation=$('translation');
 translation.value=read('translation','modern')==='legge'?'legge':'modern';
 const saved = new Set(read('saves',[]));
@@ -91,7 +94,7 @@ const book = $('book');
 let current, chapter, held, hover, focusRef, lit;
 const escapeText = s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function fold(s) {
-  return Array.from(s.normalize('NFKD').toLowerCase().replace(/[\p{M}\p{P}\p{Z}\s]/gu,''),c=>variants[c]||c).join('');
+  return Array.from(s.normalize('NFKD').toLowerCase().replace(/[\p{M}\p{P}\p{Z}\s]/gu,''),c=>searchForms[c]||c).join('');
 }
 const equivalent = {誠意:'誠其意',正心:'正其心',齊家:'齊其家',慎獨:'慎其獨',井田:'方里而井',修身:'修其身',治國:'治其國'};
 const dictionary = vocabulary.map(([term,py,jp,note,cues],i)=>({
@@ -121,7 +124,7 @@ translation.addEventListener('change',()=>{
   for(const p of pairs.values())setEnglish(p);
   store('translation',translation.value);
   credit();
-  book.innerHTML=current.parts.map(renderSection).join('');
+  mountBook(first?.section);
   lit=hover=focusRef=null;
   compare();
   showSaved();
@@ -171,122 +174,209 @@ const commentators={
   x:['Xing Bing','邢昺','論語疏'],
   k:['Kong Yingda','孔穎達','禮記正義']
 };
-const commentIndex=[];
+const commentIndex=[], noteRefs=new Map(), displays=new Map();
 for(const row of rows.values()){
   const {b}=row.section;
   const key=b.key+(b.parts.indexOf(row.section)+(b.key==='g'?0:1))+'.'+row.mark.split('.').pop();
   row.notes=commentary[key].map((entries,i)=>{
     const who=i===0?'z':i===2?(b.key==='a'?'x':'k'):key==='a13.13'?'x':'gd'.includes(b.key)?'l':b.key;
     const [author,han,work]=commentators[who];
-    const records=entries.map(([first,last,file,lemma,zh,excerpts])=>{
-      const p=row.pairs[first];
-      const item={row,section:row.section,ref:p.ref,first,last,file,lemma,zh,excerpts,author,han,work,
-        en:excerpts.map(entry=>entry[1]).join(' '), index:commentIndex.length};
+    return entries.map(([first,last,file,lemma,lines],j)=>{
+      const ref=row.id+'-'+who+'-'+(j+1);
+      const item={row,section:row.section,ref,first,last,file,lemma,lines,author,han,work,who,
+        zh:lines.map(line=>line[0]).join(''),en:lines.map(line=>line[1]).join(' '),index:commentIndex.length};
       commentIndex.push(item);
+      noteRefs.set(ref,item);
       return item;
     });
-    return records;
   }).filter(group=>group.length);
+  // Keep original passage anchors, including large dialogues divided over several rows.
+  const separate=row.pairs.reduce((n,p)=>n+p.legge.length,0)>440;
+  row.groups=(separate?row.pairs.map(p=>[p]):[row.pairs]).map(group=>{
+    const ref=group[0].ref;
+    const notes=row.notes.map(g=>g.filter(n=>group.includes(row.pairs[n.first]))).filter(g=>g.length);
+    const display={ref,row,group,notes};
+    displays.set(ref,display);
+    for(const p of group)p.display=display;
+    for(const list of notes)for(const n of list)n.display=display;
+    return display;
+  });
 }
-const citedBy={馬:'Ma Rong',王:'Wang Su',包:'Bao Xian',孔:'Kong Anguo',鄭:'Zheng Xuan',何:'He Yan',周:'Zhou Shenglie',陳:'Chen Qun'};
-function speaker(note,text){
-  const before=note.zh.slice(0,note.zh.indexOf(text));
-  // Only label quotations inside a direct, named speech.
-  const quote=before.slice(Math.max(before.lastIndexOf('」'),before.lastIndexOf('○'),before.lastIndexOf('◯'))+1);
-  let author=quote.match(/([\p{Script=Han}]{1,4})曰[：:]?「[^「」]*$/u)?.[1];
-  if(author==='又')author=[...before.matchAll(/([一-龥][氏子])曰[：:]?「/gu)].at(-1)?.[1];
-  if(!author)return '';
-  const name=note.file.startsWith('ea')?citedBy[author]:null;
-  if(!name&&!/^[\p{Script=Han}]{1,2}[氏子]$/u.test(author))return '';
-  return `<small class="speaker"> <span lang="zh">${author}曰</span>${name?' · '+name:''}</small>`;
+const layerLabel={z:'Zhu Xi',a:'He Yan et al.',l:'Zheng Xuan',m:'Zhao Qi',x:'Xing Bing',k:'Kong Yingda'};
+const isSub=n=>n.who==='x'||n.who==='k';
+function selectedLayer(n){
+  if(isSub(n))return false;
+  const follow=$('follow').value;
+  return follow==='both'||follow===(n.who==='z'?'z':'early');
 }
-function emphasize(text,query){
-  if(!query)return escapeText(text);
-  const compact=fold(text),at=compact.indexOf(query);
-  if(at<0)return escapeText(text);
-  let left=0,pos=0,end=0;
-  for(const char of text){
-    const len=fold(char).length;
-    if(pos<=at && len)left=end;
-    pos+=len;end+=char.length;
-    if(pos>=at+query.length)break;
+function noteLink(ref,title){
+  return '<a class="cite-link" href="#'+ref+'" title="Copy link to '+title+'" aria-label="Copy link to '+title+'">'+icon('link')+'</a>';
+}
+function renderNote(n,q='',popup=false){
+  const context={zh:n.zh,en:n.en,source:n.file};
+  const lines=[[],[]];
+  for(const [i,both] of n.lines.entries()){
+    for(const side of [0,1]){
+      const str=both[side];
+      const boundary=i&&/^\s*[○◯]/u.test(both[0]);
+      const gap=boundary?'<br>':i&&side?' ':'';
+      lines[side].push(gap+'<span class="piece" data-align="'+n.ref+'-'+i+'">'+named(str,context,q)+'</span>');
+    }
   }
-  return escapeText(text.slice(0,left))+'<mark>'+escapeText(text.slice(left,end))+'</mark>'+escapeText(text.slice(end));
+  let see='';
+  if(n.row.id.startsWith('great-5-')&&n.row.id!=='great-5-1')see='Related reading on Great Learning T.4';
+  if(n.row.id==='analects-13-13'&&n.who==='z')see='Related reading on Analects 12.17';
+  return `<div class="full-note" ${popup?'':'id="'+n.ref+'"'}>
+    <div class="note-heading"><span lang="zh">${named(n.lemma,{zh:n.lemma,en:n.row.pairs[n.first].modern})}</span>
+    ${noteLink(n.ref,n.author+' · '+n.row.label)}</div>
+    ${see?'<small>'+see+'</small>':''}
+    <div class="reading columns"><p>${lines[1].join('')}</p><p lang="zh">${lines[0].join('')}</p></div></div>`;
 }
-function notesFor(group,p,hit,q){
-  const index=p.row.pairs.indexOf(p);
-  const covers=n=>n.first<=index&&n.last>=index;
-  const active=group.includes(hit)?hit:null;
-  const rank=n=>n===active?0:covers(n)?1:2;
-  const sorted=group.slice().sort((a,b)=>rank(a)-rank(b));
-  const {author,han,work,file}=sorted[0];
+function notesFor(group,hit,q='',popup=false){
+  const {author,han,work,file}=group[0];
   const url='https://zh.wikisource.org/wiki/'+encodeURI(commentSources[file].replaceAll(' ','_'));
-  const clips=sorted.flatMap(n=>n.excerpts.map(([text,en])=>({n,text,en})));
-  let crossReference;
-  if(p.row.id.startsWith('great-5-')&&p.row.id!=='great-5-1')crossReference='Great Learning T.4';
-  if(p.row.id==='analects-13-13'&&file.startsWith('za'))crossReference='Analects 12.17';
-  const reveal=active&&active.normalized.includes(q)&&!clips.some(c=>c.n===active&&fold(c.text).includes(q));
-  const render=({n,text,en})=>`<div class="reading">
-      ${speaker(n,text)}
-      <p lang="zh">${emphasize(text,n===active?q:'')}</p>
-      <p>${emphasize(en,n===active?q:'')}</p></div>`;
-  const relevant=clips.filter(c=>rank(c.n)<2);
-  const main=relevant.length?relevant:clips.slice(0,1);
-  const extra=clips.filter(c=>!main.includes(c));
-  const original=sorted.map(n=>`<div class="full-note${n===active?' match-note':''}" lang="zh"><div>${escapeText(n.lemma)}</div>${emphasize(n.zh,n===active?q:'')}</div>`).join('');
-  return `<div class="tradition">
-    <div class="byline"><h3>${author} <span lang="zh">${han}</span></h3>
-      <a href="${url}" target="_blank" rel="noopener" aria-label="${author} · ${work} on Wikisource"><span lang="zh">${work}</span> ↗</a></div>
-    ${crossReference?'<small>Related gloss on '+crossReference+'</small>':!relevant.length?'<small>From the same passage · '+p.row.label+'</small>':''}
-    ${main.map(render).join('')}
-    ${extra.length?`<details><summary>More translated excerpts (${extra.length})</summary>${extra.map(render).join('')}</details>`:''}
-    <details class="chinese"${reveal?' open':''}><summary>Chinese notes (${sorted.length})</summary>${original}</details></div>`;
+  const heading=`<div class="byline"><h3>${named(author,{zh:han,en:author})} <span lang="zh">${han}</span></h3>
+    <a href="${url}" target="_blank" rel="noopener" aria-label="${author} · ${work} on Wikisource"><span lang="zh">${work}</span> ↗</a></div>`;
+  return '<div class="tradition">'+heading+group.map(n=>renderNote(n,n===hit?q:'',popup)).join('')+'</div>';
 }
-function comment(p,hit){
-  const q=hit?fold($('query').value):'';
-  const groups=p.row.notes.slice().sort((a,b)=>Number(b.includes(hit))-Number(a.includes(hit)));
+function controls(d){
+  const choices=d.notes.map(group=>{
+    const n=group[0],sub=isSub(n);
+    return `<button data-layer="${n.who}" aria-expanded="${selectedLayer(n)}" aria-controls="notes-${d.ref}-${n.who}"${sub?' class="sub"':''}>${layerLabel[n.who]} <span lang="zh">${n.han}</span>${sub?'<small>Subcommentary</small>':''}${icon('down')}</button>`;
+  });
+  return `<div class="layers"><div class="choices">${choices.join('')}<button class="compare-notes" data-compare>${icon('book')}Compare</button></div>
+    ${d.group.map(p=>starBlock(p)).join('')}
+    ${d.notes.map(group=>'<div class="layer" id="notes-'+d.ref+'-'+group[0].who+'" hidden></div>').join('')}</div>`;
+}
+function renderLayer(d,group,open,hit,q){
+  const who=group[0].who;
+  const panel=$('notes-'+d.ref+'-'+who);
+  const toggle=panel.parentElement.querySelector('[data-layer="'+who+'"]');
+  toggle.setAttribute('aria-expanded',open);
+  if(open&&(!panel.hasChildNodes()||hit))panel.innerHTML=notesFor(group,hit,q);
+  panel.hidden=!open;
+}
+// A pinned reading grows as it enters the viewport. Keep the first visible
+// line in place when the observer also fills rows above it.
+function retainPosition(run){
+  if(!scrollY){run();return;}
+  const first=inView(),node=first&&$(first.ref);
+  const before=node?.getBoundingClientRect().top;
+  run();
+  if(node?.isConnected){
+    const shift=node.getBoundingClientRect().top-before;
+    if(Math.abs(shift)>1)scrollBy(0,shift);
+  }
+}
+function fillPinned(target){
+  pinnedNotes.unobserve(target);
+  const d=displays.get(target.dataset.row);
+  for(const g of d.notes){
+    const control=target.querySelector('[data-layer="'+g[0].who+'"]');
+    if(control.getAttribute('aria-expanded')==='true')renderLayer(d,g,true);
+  }
+}
+const pinnedNotes=new IntersectionObserver(items=>{
+  const nodes=items.filter(v=>v.isIntersecting&&v.target.isConnected).map(v=>v.target);
+  if(nodes.length)retainPosition(()=>nodes.forEach(fillPinned));
+},{rootMargin:'740px 0px'});
+function fillSection(s){
+  const node=$(s.id);
+  if(!node?.classList.contains('pending'))return;
+  upcoming.unobserve(node);
+  node.classList.remove('pending');
+  node.insertAdjacentHTML('beforeend',s.rows.map(renderRow).join(''));
+  if($('follow').value)for(const row of node.querySelectorAll('.row'))pinnedNotes.observe(row);
+}
+const upcoming=new IntersectionObserver(items=>{
+  const list=items.filter(e=>e.isIntersecting&&e.target.isConnected&&e.target.classList.contains('pending'));
+  if(list.length)retainPosition(()=>list.forEach(e=>fillSection(sections.get(e.target.id))));
+},{rootMargin:'1600px 0px'});
+let mountVersion=0;
+function mountBook(first){
+  pinnedNotes.disconnect();
+  upcoming.disconnect();
+  const version=++mountVersion;
+  book.innerHTML=current.parts.map(renderSection).join('');
+  fillSection(first||current.parts[0]);
+  const pending=current.parts.filter(s=>$(s.id).classList.contains('pending'));
+  for(const s of pending)upcoming.observe($(s.id));
+  // Hydrate the rest for native Find and printing when the reader is idle.
+  const next=()=>{
+    if(version!==mountVersion||!pending.length)return;
+    const s=pending.shift();
+    if($(s.id).classList.contains('pending'))retainPosition(()=>fillSection(s));
+    if(pending.length)(window.requestIdleCallback||setTimeout)(next);
+  };
+  (window.requestIdleCallback||setTimeout)(next);
+}
+window.addEventListener('beforeprint',()=>{
+  current.parts.forEach(fillSection);
+  if($('follow').value)for(const row of book.querySelectorAll('.row'))fillPinned(row);
+});
+$('follow').value=read('follow','');
+$('follow').onchange=()=>{
+  const p=inView(),y=p&&$(p.ref).getBoundingClientRect().top;
+  const top=!scrollY;
+  store('follow',$('follow').value);
+  closeIdentity();
+  mountBook(p?.section);
+  lit=null;compare();
+  if(!top&&p)scrollBy(0,$(p.ref).getBoundingClientRect().top-y);
+};
+function comment(p){
   $('notes-cite').textContent=p.row.label;
-  const text=`<p lang="zh">${escapeText(p.zh)}</p><p>${escapeText(p.en)}</p>`;
+  const text=`<p lang="zh">${named(p.zh,p)}</p><p>${named(p.en,p)}</p>`;
+  const other=translation.value==='modern'?p.legge:p.modern;
   const comparison=`<details class="other-english"><summary>Compare with ${translation.value==='modern'?'James Legge':'modern English'}</summary>
-    <p>${escapeText(translation.value==='modern'?p.legge:p.modern)}</p></details>`;
+    <p>${named(other,{zh:p.zh,en:other})}</p></details>`;
+  const printed=leggeNotes[p.ref]?'<details class="other-english"><summary>Legge’s note on this division</summary><p>'+escapeText(leggeNotes[p.ref])+'</p></details>':'';
   const explanation=choices[p.ref]||choices[p.row.id];
   const reasoning=explanation?`<details class="other-english"><summary>${translation.value==='modern'?'Why this translation?':'About the modern translation'}</summary><p>${escapeText(explanation)}</p></details>`:'';
   const lead=p.en.length>250?`<details><summary lang="zh">${escapeText(p.zh.length>28?p.zh.slice(0,25)+'…':p.zh)}</summary>${text}</details>`:text;
-  $('notes-body').innerHTML=`<div class="lemma">${lead}</div>${comparison}${reasoning}
-    <div class="note-info">Selected excerpts · AI working translations</div>
-    ${groups.map(group=>notesFor(group,p,hit,q)).join('')}
-    ${hit?'<button class="return-search">Back to search results</button>':''}`;
+  const i=p.row.pairs.indexOf(p);
+  const covers=n=>n.first<=i&&n.last>=i;
+  const relevant=p.row.notes.map(g=>g.filter(covers)).filter(g=>g.length);
+  const extra=p.row.notes.map(g=>g.filter(n=>!covers(n))).filter(g=>g.length);
+  const content=groups=>groups.map(g=>notesFor(g,null,'',true)).join('');
+  $('notes-body').innerHTML=`<div class="lemma">${lead}</div>${comparison}${printed}${reasoning}
+    ${content(relevant)}
+    ${!extra.length?'':!relevant.length?'<div class="note-info">Notes on the same passage</div>'+content(extra):
+      '<details class="other-english"><summary>Other lines of '+p.row.label+'</summary>'+content(extra)+'</details>'}`;
   openDialog('notes');
   $('notes-body').scrollTop=0;
-  if(hit){
-    const back=$('notes-body').querySelector('.return-search');
-    back.onclick=()=>{$('notes').close();$('find').showModal();$('found').querySelector(`[data-note="${hit.index}"]`)?.focus();};
-    const m=$('notes-body').querySelector('mark');
-    if(m && m.getBoundingClientRect().bottom>$('notes-body').getBoundingClientRect().bottom)m.scrollIntoView({block:'center'});
-  }
 }
+function indexNote(n){
+  if(n.normalized!==undefined)return;
+  n.normalized=fold(n.zh);
+  n.english=fold(n.en);
+  n.byline=fold(n.author+n.han+n.work);
+}
+let indexed=0;
+function warmSearch(){
+  const start=performance.now();
+  while(indexed<commentIndex.length&&performance.now()-start<8)indexNote(commentIndex[indexed++]);
+  if(indexed<commentIndex.length)(window.requestIdleCallback||setTimeout)(warmSearch);
+}
+(window.requestIdleCallback||setTimeout)(warmSearch);
 function matchingNotes(q,ref){
   const seen=new Set();
   return commentIndex.filter(n=>{
-    if(!n.normalized){
-      n.normalized=fold(n.zh);
-      n.english=fold(n.en);
-      n.byline=fold(n.author+n.han+n.work);
-    }
+    if(!searchLayers.has(n.who)||!searchBooks.has(n.section.b.id))return false;
+    indexNote(n);
     if(ref?ref.row!==n.row:!n.normalized.includes(q)&&!n.english.includes(q)&&!n.byline.includes(q))return false;
-    // Some annotations straddle the paragraph breaks in Legge.
     const key=n.file+n.lemma+n.zh;
     if(seen.has(key))return false;
     seen.add(key);
     return true;
   });
 }
-// Share the selection between the on-screen preview and the full PDF entry.
 function resultText(p,q){
   if(!p.file)return [p.zh,p.en];
-  return p.excerpts.find(([zh,en])=>fold(zh).includes(q)||fold(en).includes(q))||
-    (!p.normalized.includes(q)&&p.excerpts[0])||[p.zh,''];
+  return p.lines.find(([zh,en])=>fold(zh).includes(q)||fold(en).includes(q))||
+    (p.normalized.includes(q)||p.english.includes(q)?[p.zh,p.en]:p.lines[0]);
 }
+
 function searchResult(p,q){
   if(p.file){
     const [zh,en]=resultText(p,q);
@@ -294,11 +384,6 @@ function searchResult(p,q){
   }
   return `<a href="#${p.ref}"><small>${p.row.label} · p. ${p.page}</small>${excerpt(p.en,q)}<span lang="zh">${excerpt(p.zh,q)}</span></a>`;
 }
-$('include-notes').checked=read('includeNotes',false);
-$('include-notes').onchange=()=>{
-  store('includeNotes',$('include-notes').checked);
-  search();
-};
 
 function labelOf(section) {
   const {b,number}=section;
@@ -322,50 +407,63 @@ function gloss(p,used) {
     if(picks.length>=2)break;
     if(used.size>=5&&item.t.refs.length>=15)continue;
     if(picks.some(other=>other.at<item.end&&other.end>item.at))continue;
-    if(item.t.term==='孟子' && p.row.cite!=='1A.1')continue;
+    if(isProfile(item.t.term)||['孔子','仲尼'].includes(item.t.term))continue;
     if(item.t.term==='天' && p.zh.includes('天下'))continue;
     if(item.t.term==='知' && p.zh.includes('致知'))continue;
     if(item.t.term==='書' && !/書[^，]{0,3}(云|曰)/.test(p.zh))continue;
     used.add(item.t.term);
     picks.push(item);
   }
-  let html='', start=0;
-  for(const {end,t} of picks.sort((a,b)=>a.at-b.at)) {
-    const tail=p.en.slice(end).match(/^[,.:;?!’”"]*/u)[0];
-    html+=escapeText(p.en.slice(start,end))+`<span class="glued"><button class="term" data-term="${t.i}" title="${t.term} · ${t.py} · ${t.jp}"> (<span lang="zh">${t.term}</span> <i>${t.py}</i><i class="jp"> · ${t.jp}</i>)</button>${tail}</span>`;
-    start=end+tail.length;
-  }
-  return html+escapeText(p.en.slice(start));
+  return parallel(p,1,picks.sort((a,b)=>a.at-b.at));
 }
 function renderRow(row) {
   const used=new Set();
   const supplement=row.id==='great-5-2'?'<h3 class="supplement">(Zhu Xi’s supplement <span lang="zh">朱熹補傳</span>)</h3>':'';
-  // Keep existing bookmark targets and paragraph breaks stable across translations.
-  const separate=row.pairs.reduce((n,p)=>n+p.legge.length,0)>440;
-  const groups=separate?row.pairs.map(p=>[p]):[row.pairs];
-  return supplement+groups.map((group,i)=>{
-    const ref=group[0].ref;
-    const attrs=p=>`class="segment" aria-haspopup="dialog" title="Commentaries" data-ref="${p.ref}"`;
+  return supplement+row.groups.map((d,i)=>{
+    const {ref,group}=d;
+    const attrs=p=>`class="segment" aria-haspopup="dialog" data-ref="${p.ref}"`;
     const en=group.map(p=>`<span ${attrs(p)} tabindex="0" id="${p.ref}">${gloss(p,used)}</span>`);
-    const zh=group.map(p=>`<span ${attrs(p)}>${escapeText(p.zh)}</span>`);
+    const zh=group.map(p=>`<span ${attrs(p)}>${parallel(p,0)}</span>`);
     return `<div class="columns row${i?' continuation':''}" data-row="${ref}">
       <div class="actions">
         <button class="mark" title="Save ${row.label}" aria-label="Bookmark ${row.label}" aria-pressed="${saved.has(ref)}">${icon('save')}<span>${i?'·':row.mark}</span></button>
         <a class="copy" href="#${ref}" title="Copy link to ${row.label}" aria-label="Copy link to ${row.label}">${icon('link')}</a>
       </div>
       <p class="english">${en.join(' ')}</p><p class="original" lang="zh">${zh.join('')}</p>
+      ${controls(d)}
     </div>`;
   }).join('');
 }
+function parallel(p,side,picks=[]){
+  const src=side?p.en:p.zh;
+  const splits=alignment[p.ref]?.[translation.value==='modern'?0:1]||[];
+  const bounds=splits.map(pair=>pair[side]).concat(src.length);
+  let html='',at=0;
+  for(const [i,stop] of bounds.entries()){
+    let inner='';
+    for(const {end,t} of picks){
+      if(end<=at||end>stop)continue;
+      const tail=src.slice(end,stop).match(/^[,.:;?!’”"]*/u)[0];
+      inner+=named(src.slice(at,end),p)+`<span class="glued"><button class="term" data-term="${t.i}" title="${t.term} · ${t.py} · ${t.jp}"> (<span lang="zh">${t.term}</span> <i>${t.py}</i><i class="jp"> · ${t.jp}</i>)</button>${tail}</span>`;
+      at=end+tail.length;
+    }
+    inner+=named(src.slice(at,stop),p);
+    html+=`<span class="piece" data-align="${p.ref}-s${i}">${inner}</span>`;
+    at=stop;
+  }
+  return html;
+}
+
 function renderSection(s){
-  return `<section class="part" id="${s.id}" tabindex="-1">
+  const estimate=85+s.rows.reduce((height,row)=>height+row.groups.length*120+row.pairs.reduce((n,p)=>n+p.en.length,0)*(innerWidth<760?1.5:.72),0);
+  return `<section class="part pending" id="${s.id}" tabindex="-1" style="--estimate:${Math.round(estimate)}px">
     <h2>${labelOf(s)} <span lang="zh">${s.zh}</span><small>${s.b.short} · ${s.number}</small></h2>
-    <h3>(${s.title})</h3>${s.rows.map(renderRow).join('')}
+    <h3>(${s.title})</h3>
   </section>`;
 }
 $('library').innerHTML=ids.map(id=>`<a href="#${id}">${books[id].short}<span lang="zh">${books[id].name}</span></a>`).join('');
-function selectBook(b) {
-  if(b===current)return;
+function selectBook(b,at) {
+  if(b===current){if(at)fillSection(at);return;}
   current=b;
   credit();
   chapter=null;
@@ -379,7 +477,8 @@ function selectBook(b) {
   }
   $('contents').innerHTML=b.parts.map(s=>`<a href="#${s.id}"><b>${s.number}</b><span>(${s.title})</span></a>`).join('');
   book.setAttribute('aria-label',b.title);
-  book.innerHTML=b.parts.map(renderSection).join('');
+  $('follow').querySelector('[value=early]').textContent=layerLabel[b.key==='a'?'a':b.key==='m'?'m':'l'];
+  mountBook(at);
   const next=books[ids[(ids.indexOf(b.id)+1)%4]];
   $('continue').href='#'+next.id;
   $('continue').innerHTML=next.title+icon('right');
@@ -451,6 +550,10 @@ function notify(message) {
   timer=setTimeout(()=>$('notice').hidden=true,2200);
 }
 book.onclick=async e=>{
+  if(e.target.closest('.open-facsimile')){
+    scanRef=pairs.get('analects-19-14');
+    openDialog('scan');setZoom(1);showPage(scanRef.page);return;
+  }
   const mark=e.target.closest('.mark');
   if(mark){
     const id=mark.closest('.row').dataset.row;
@@ -461,11 +564,19 @@ book.onclick=async e=>{
     notify(saved.has(id)?'Bookmark saved':'Bookmark removed');
     return;
   }
-  const copy=e.target.closest('.copy');
-  if(copy){
-    e.preventDefault();
-    try {await navigator.clipboard.writeText(copy.href);notify('Passage link copied');}
-    catch {window.prompt('Copy passage link',copy.href);}
+  if(e.target.closest('.entity,.cite-link,.copy,.why'))return;
+  const layer=e.target.closest('[data-layer]');
+  if(layer){
+    const d=displays.get(layer.closest('.row').dataset.row);
+    renderLayer(d,d.notes.find(g=>g[0].who===layer.dataset.layer),layer.getAttribute('aria-expanded')!=='true');
+    return;
+  }
+  const cmp=e.target.closest('[data-compare]');
+  if(cmp){comment(pairs.get(cmp.closest('.row').dataset.row));return;}
+  const back=e.target.closest('[data-back]');
+  if(back){
+    $('find').showModal();
+    $('found').querySelector('[data-note="'+back.dataset.back+'"]')?.focus();
     return;
   }
   const word=e.target.closest('.term');
@@ -481,42 +592,71 @@ book.onclick=async e=>{
   compare();
   if(ref)comment(pairs.get(ref));
 };
-function jump(id) {
+function jump(id,fromResults=false) {
+  closeIdentity();
   if(narrow.matches)toggleRail(false);
-  const p=pairs.get(id),s=sections.get(id);
+  const note=noteRefs.get(id),star=starRefs.get(id);
+  const p=note?note.row.pairs[note.first]:star?.p||pairs.get(id),s=sections.get(id);
   const b=p?.section.b||s?.b||books[id]||current||books.analects;
-  selectBook(b);
+  selectBook(b,p?.section||s);
   hover=focusRef=null;
   held=p?.ref;
   compare();
+  for(const el of book.querySelectorAll('.target-note'))el.classList.remove('target-note');
+  if(note){
+    const d=note.display;
+    const group=d.notes.find(g=>g.includes(note));
+    renderLayer(d,group,true,note,fromResults?fold($('query').value):'');
+    $(id).classList.add('target-note');
+    if(fromResults)$(id).insertAdjacentHTML('afterbegin','<button class="return-search" data-back="'+note.index+'">← Back to search results</button>');
+  }
+  if(star)$(id).open=true;
   if(p||s){
-    const target=p?$(p.ref).closest('.row'):$(id);
+    const target=note?$(id):p?$(p.ref).closest('.row'):$(id);
     target.scrollIntoView({block:'start'});
-    if(p && $(p.ref).getBoundingClientRect().top>innerHeight*.58)$(p.ref).scrollIntoView({block:'center'});
+    if(note&&fromResults){
+      const m=target.querySelector('mark');
+      if(m&&m.getBoundingClientRect().bottom>innerHeight)m.scrollIntoView({block:'center'});
+    }
+    if(star){
+      const r=$(id).getBoundingClientRect();
+      if(r.bottom>innerHeight-20)scrollBy(0,Math.min(r.top-$('show-scan').parentElement.getBoundingClientRect().bottom-22,r.bottom-innerHeight+30));
+    }else if(!note&&p&&$(p.ref).getBoundingClientRect().top>innerHeight*.58)$(p.ref).scrollIntoView({block:'center'});
   } else if(id==='book')book.focus();
   else scrollTo(0,0);
   position();
 }
-function go(id) {
+function go(id,fromResults=false) {
   if(location.hash!=='#'+id) {
     try {history.pushState(null,'','#'+id);}
     catch {location.hash=id;}
   }
-  jump(id);
+  jump(id,fromResults);
 }
-document.addEventListener('click',e=>{
+document.addEventListener('click',async e=>{
   const a=e.target.closest('a[href^="#"]');
   if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
   e.preventDefault();
+  if(a.matches('.cite-link,.copy')){
+    try {
+      await navigator.clipboard.writeText(a.href);
+      const host=a.closest('dialog')||document.body;
+      host.append($('notice'));
+      notify(a.classList.contains('copy')?'Passage link copied':'Link copied');
+    }catch{window.prompt('Copy link',a.href);}
+    return;
+  }
   a.closest('dialog')?.close();
-  go(a.hash.slice(1));
-  if(a.hasAttribute('data-note'))comment(pairs.get(a.hash.slice(1)),commentIndex[a.dataset.note]);
+  go(a.hash.slice(1),a.hasAttribute('data-note'));
 });
+
 history.scrollRestoration='manual';
 addEventListener('hashchange',()=>jump(location.hash.slice(1)||'analects'));
 
 
 function openDialog(id) {
+  closeIdentity();
+  if(id==='notable')listStars();
   if(id==='find')search();
   if(id==='terms')listTerms();
   $(id).showModal();
@@ -535,21 +675,66 @@ function listTerms(){
     </div>`).join('')||'<p>No matching term. Try a character or a reading.</p>';
   $('dictionary').scrollTop=0;
 }
-let scope='', matches=[], shown=0;
+const searchBooks=new Set(ids),searchLayers=new Set(['base','z','a','l','m']);
+const searchGroups={base:'Main text',z:'Zhu Xi',a:'He Yan et al.',l:'Zheng Xuan',m:'Zhao Qi',x:'Xing Bing · subcommentary',k:'Kong Yingda · subcommentary'};
+function makeFilter(id,options,selection,kind,initial){
+  const elem=$(id),box=elem.querySelector('div'),summary=elem.querySelector('summary');
+  const keys=Object.keys(options);
+  box.innerHTML=keys.map(k=>`<label><input type="checkbox" value="${k}">${options[k]}</label>`).join('')+
+    '<div><button data-set="all">All</button><button data-set="none">None</button><button data-set="default">Reset</button></div>';
+  const sync=()=>{
+    for(const input of box.querySelectorAll('input'))input.checked=selection.has(input.value);
+    const n=selection.size;
+    summary.textContent=n===keys.length?'All '+kind:n===1?options[[...selection][0]].split(' · ')[0]:
+      initial&&selection.size===initial.length&&initial.every(k=>selection.has(k))?'Text & commentaries':n+' '+kind;
+  };
+  sync();
+  box.onchange=e=>{
+    if(e.target.checked)selection.add(e.target.value);
+    else selection.delete(e.target.value);
+    sync();search();
+  };
+  box.onclick=e=>{
+    const key=e.target.dataset.set;
+    if(!key)return;
+    selection.clear();
+    if(key!=='none')for(const k of key==='default'&&initial?initial:keys)selection.add(k);
+    sync();search();
+  };
+  elem.ontoggle=()=>{if(elem.open)closeFilters(elem);};
+  return sync;
+}
+function closeFilters(except){
+  for(const elem of document.querySelectorAll('.filters[open]'))if(elem!==except)elem.open=false;
+}
+const syncBooks=makeFilter('book-filter',Object.fromEntries(ids.map(id=>[id,books[id].short])),searchBooks,'books');
+const syncLayers=makeFilter('layer-filter',searchGroups,searchLayers,'sources',[...searchLayers]);
+$('find').addEventListener('click',e=>{if(!e.target.closest('.filters'))closeFilters();});
+$('find').onclose=()=>closeFilters();
+$('find').addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&e.target.closest('.filters[open]')){
+    e.preventDefault();e.stopPropagation();
+    e.target.closest('details').querySelector('summary').focus();closeFilters();
+  }
+});
+let matches=[],shown=0;
 $('dictionary').onclick=e=>{
   const btn=e.target.closest('[data-index]');
   if(!btn)return;
   $('terms').close();
   $('query').value=dictionary[btn.dataset.index].term;
-  scope='';
+  ids.forEach(id=>searchBooks.add(id));
+  searchLayers.clear();searchLayers.add('base');
+  syncBooks();syncLayers();
   openDialog('find');
 };
+
 function citation(s){
   const m=s.normalize('NFKC').trim().match(/^([^\d]*?)\s*([1-9]\d?[ab]?|[tT])(?:[.:。\s-]+(\d+))?$/i);
   if(!m)return;
   const prefix=fold(m[1]).replace(/^the/,'');
   let b=Object.values(books).find(b=>[b.name,b.short,b.title,b.reading,b.id].map(x=>fold(x).replace(/^the/,'')).includes(prefix));
-  if(!prefix)b=/[ab]/i.test(m[2])?books.mencius:scope?books[scope]:m[3]?books.analects:current;
+  if(!prefix)b=/[ab]/i.test(m[2])?books.mencius:searchBooks.size===1?books[[...searchBooks][0]]:m[3]?books.analects:current;
   if(!b)return;
   const key=b.id+'-'+m[2].toUpperCase();
   const row=m[3]?rows.get(key+'-'+m[3]):sections.get(key)?.rows[0];
@@ -588,35 +773,24 @@ function moreResults(){
 function search() {
   const s=$('query').value,q=fold(s),ref=citation(s);
   const terms=dictionary.filter(t=>t.reads.includes(q)||t.forms[0]===q);
-  const all=ref?[ref]:!q?[]:[...pairs.values()].filter(p=>p.normalized.includes(q)||p.english.includes(q)||terms.some(t=>p.terms.includes(t)));
-  const include=$('include-notes').checked;
-  if(q&&include){
-    all.push(...matchingNotes(q,ref));
-    all.sort((a,b)=>a.row.order-b.row.order);
+  matches=!q||!searchLayers.has('base')?[]:(ref?[ref]:[...pairs.values()]).filter(p=>
+    searchBooks.has(p.section.b.id)&&(ref||p.normalized.includes(q)||p.english.includes(q)||terms.some(t=>p.terms.includes(t))));
+  if(q&&searchBooks.size&&searchLayers.size){
+    matches.push(...matchingNotes(q,ref));
+    matches.sort((a,b)=>a.row.order-b.row.order);
   }
-  if(ref&&ref.section.b.id!==scope)scope='';
-  matches=all.filter(p=>!scope||p.section.b.id===scope);
   const pdf=$('download-pdf');
   pdf.disabled=!matches.length||pdf.hasAttribute('aria-busy');
   if(!pdf.hasAttribute('aria-busy'))$('pdf-status').textContent='';
-  $('scope').innerHTML=['',...ids].map(id=>{
-    const count=id?all.filter(p=>p.section.b.id===id).length:all.length;
-    return `<button data-scope="${id}" aria-pressed="${id===scope}" aria-label="${id?books[id].short:'All books'}">${id?'<b lang="zh">'+books[id].name+'</b>':'All'}${q?' '+count:''}</button>`;
-  }).join('');
-  $('hits').textContent=q?matches.length+' matching passage'+(matches.length===1?'':'s'):'Try “'+(translation.value==='modern'?'humaneness':'benevolence')+'”, “格物”, “gakumon”, “Analects 1.1” or “2A.6”.';
-  if(q&&include){
-    const n=matches.filter(p=>p.file).length;
-    $('hits').textContent=(matches.length-n)+' text · '+n+' commentary';
-  }
-  if(q)$('hits').textContent+=' · '+(translation.value==='modern'?'Modern English':'Legge');
+  const n=matches.filter(p=>p.file).length;
+  $('hits').textContent=!searchLayers.size||!searchBooks.size?'Select at least one book and one source.':q?
+    (matches.length-n)+' text · '+n+' commentary · '+(translation.value==='modern'?'Modern English':'Legge'):
+    'Try “格物”, “Analects 1.1” or “2A.6”. Traditional, simplified and Japanese forms are matched together.';
   $('found').replaceChildren();
   shown=0;moreResults();
   $('found').scrollTop=0;
 }
-$('scope').onclick=e=>{
-  const btn=e.target.closest('[data-scope]');
-  if(btn){scope=btn.dataset.scope;search();}
-};
+
 $('query').oninput=search;
 $('term-query').oninput=listTerms;
 $('query').onkeydown=e=>{if(e.key==='Enter')$('found').querySelector('a')?.click();};
@@ -627,9 +801,14 @@ function inView() {
     if(r&&r.bottom>110&&r.top<innerHeight)return pairs.get(held);
   }
   const edge=Math.min(155,$('show-scan').parentElement.getBoundingClientRect().bottom+10);
-  const segments=book.querySelectorAll('.segment');
-  for(const el of segments)if(el.getBoundingClientRect().bottom>edge)return pairs.get(el.dataset.ref);
-  return pairs.get(segments[segments.length-1]?.dataset.ref);
+  const segments=book.querySelectorAll('.english .segment');
+  if(!segments.length)return;
+  let lo=0,hi=segments.length-1;
+  while(lo<hi){
+    const mid=(lo+hi)>>1;
+    if(segments[mid].getBoundingClientRect().bottom>edge)hi=mid;else lo=mid+1;
+  }
+  return pairs.get(segments[lo].dataset.ref);
 }
 let page, zoom=1, scanRef;
 function setZoom(z) {
@@ -668,7 +847,7 @@ $('to-text').onclick=()=>{
   go(ref?.ref||current.id);
 };
 document.addEventListener('keydown',e=>{
-  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;
   if($('scan').open&&e.target!==$('pages')){
     if(e.key==='ArrowLeft')showPage(page-1);
     if(e.key==='ArrowRight')showPage(page+1);
@@ -681,10 +860,11 @@ document.addEventListener('keydown',e=>{
   if(e.key==='/'){e.preventDefault();openDialog('find');}
   if(e.key==='Enter'&&e.target.classList.contains('segment')){e.preventDefault();e.target.click();}
 });
-applyPrefs();showSaved();
+startAids();applyPrefs();showSaved();
 jump(location.hash.slice(1)||'analects');
+const initialHash=location.hash;
 document.fonts.ready.then(()=>{
-  if(location.hash && scrollY>0)jump(location.hash.slice(1));
+  if(initialHash && initialHash===location.hash && scrollY>0)jump(initialHash.slice(1));
   else position();
 });
 

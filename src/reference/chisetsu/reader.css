@@ -254,3 +254,9 @@ input[type=search],select{padding:10px 14px;font:16px var(--sans);background:tra
   .row{break-inside:avoid}
   .segment.lit{background:none;box-shadow:none}
 }
+
+.resources-link{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--teal);font:600 14px/1.4 var(--sans);padding:13px 26px;border-top:1px solid var(--line)}
+.resources-link:hover{color:var(--red)}
+.resources-link svg{width:17px;height:17px}
+@media print{.resources-link{display:none}}
+@media(max-height:590px){.resources-link{padding:7px 16px}}

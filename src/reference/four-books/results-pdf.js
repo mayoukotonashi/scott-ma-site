@@ -35,7 +35,8 @@
       const [zh,en]=resultText(p,q);
       return {ref:p.ref,label:p.row.label,page:p.page,author:p.author,han:p.han,zh,en};
     });
-    return {query,q,entries,scope,book:scope?books[scope].short:'All four books',
+    const scope=searchBooks.size!==ids.length;
+    return {query,q,entries,scope,book:scope?[...searchBooks].map(id=>books[id].short).join(', '):'All four books',
       summary:$('hits').textContent,modern:translation.value==='modern'};
   }
 
@@ -90,7 +91,7 @@
       y=top;
       if(page===1){
         write(fit(query,queryFont,22,right-left),left,97,queryFont,22,ink);
-        write(book+'   /   '+summary,left,118,'Sans',10,muted);
+        write(fit(book+'   /   '+summary,'Sans',10,right-left),left,118,'Sans',10,muted);
         rule(132);
         y=155;
       }
