@@ -34,7 +34,7 @@
   function place() {
     if(!source) return;
     const rect=source.getBoundingClientRect();
-    const top=Math.max(10,Math.min(compareBar.getBoundingClientRect().bottom+6,illustrated?200:155));
+    const top=Math.max(10,Math.min(compareBar.getBoundingClientRect().bottom+6,155));
     if(!rect.width || rect.bottom<top || rect.top>innerHeight) return close();
     const {width,height}=card.getBoundingClientRect();
     const above=rect.top-top, below=innerHeight-rect.bottom-10;
@@ -72,7 +72,6 @@
     }
   }
   $('names').addEventListener('change',updateNames);
-  book.addEventListener('workchange',updateNames);
   if(!prefs.names) updateNames();
   dismiss.onclick=()=>close(true);
   find.onclick=()=>{

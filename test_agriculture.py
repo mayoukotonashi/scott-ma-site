@@ -19,32 +19,36 @@ class AgricultureTest(unittest.TestCase):
             for slug in ("nogyo-zensho", "nosei-honron", "nogyo-honron")
         }
 
-    def test_single_reader_and_legacy_links(self):
-        self.assertIn("reference/agriculture", build.PUBLIC_REFERENCE_ROUTES)
+    def test_independent_readers_and_legacy_links(self):
+        self.assertNotIn("reference/agriculture", build.PUBLIC_REFERENCE_ROUTES)
         resources = (build.SOURCE / "pages/resources.html").read_text(encoding="utf-8")
         with TemporaryDirectory() as tmp, patch.object(build, "OUTPUT", Path(tmp)):
             reference = build.OUTPUT / "reference"
-            reader = reference / "agriculture"
-            reader.mkdir(parents=True)
+            legacy = reference / "agriculture"
+            legacy.mkdir(parents=True)
             build.write_agricultural_readers()
-            html = (reader / "index.html").read_text(encoding="utf-8")
-            self.assertEqual(html.count('role="tabpanel"'), 1)
-            self.assertEqual(html.count('role="tab"'), len(self.books))
-            self.assertEqual(html.count('aria-selected="true"'), 1)
-            script = (reader / "texts.js").read_text(encoding="utf-8")
-            books = json.loads(script.removeprefix("const agriculturalBooks = ").rstrip(";\n"))
-            self.assertEqual(books.keys(), self.books.keys())
+            redirect = (legacy / "index.html").read_text(encoding="utf-8")
+            self.assertIn("location.replace(", redirect)
+            self.assertIn("location.hash", redirect)
+            self.assertFalse((legacy / "texts.js").exists())
             for slug, original in self.books.items():
                 with self.subTest(slug=slug):
-                    self.assertIn(f'href="#{slug}"', html)
-                    self.assertIn(f'../reference/agriculture/#{slug}', resources)
-                    self.assertNotIn(f"reference/{slug}", build.PUBLIC_REFERENCE_ROUTES)
-                    self.assertEqual(books[slug]["meta"], original["meta"])
-                    self.assertEqual(len(books[slug]["parts"]), len(original["parts"]))
-                    redirect = (reference / slug / "index.html").read_text(encoding="utf-8")
-                    self.assertIn(f"../agriculture/#{slug}", redirect)
-                    self.assertIn("location.replace(", redirect)
-                    self.assertIn("location.hash", redirect)
+                    route = f"reference/{slug}"
+                    self.assertIn(route, build.PUBLIC_REFERENCE_ROUTES)
+                    self.assertIn(f'<h2><a href="../{route}/">', resources)
+                    self.assertIn(slug, redirect)
+                    reader = reference / slug
+                    html = (reader / "index.html").read_text(encoding="utf-8")
+                    self.assertIn(f'rel="canonical" href="{build.origin_url(route)}"', html)
+                    self.assertIn(f'data-work="{slug}"', html)
+                    self.assertIn(original["meta"]["series"], html)
+                    self.assertNotIn('role="tab"', html)
+                    self.assertNotIn("location.replace(", html)
+                    self.assertIn('src="text.js?', html)
+                    script = (reader / "text.js").read_text(encoding="utf-8")
+                    data = script.split(";\n", 1)[0].removeprefix("const installments = ")
+                    self.assertEqual([p["name"] for p in json.loads(data)],
+                                     [p["name"] for p in original["parts"]])
 
     def test_glossary_and_popup_keys_are_unique(self):
         for slug, book in self.books.items():

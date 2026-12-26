@@ -1,10 +1,3 @@
-body[data-edition=agriculture]{--tabs:54px;--offset:calc(var(--top) + var(--tabs) + 76px)}
-.compare{top:calc(var(--top) + var(--tabs))}
-.works{display:grid;gap:0;height:var(--tabs);grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line);margin-top:0}
-.works a{display:flex;justify-content:center;align-items:baseline;gap:10px;padding:12px 0;font:20px/1.35 var(--serif);color:var(--teal);text-decoration:none;border-bottom:2px solid transparent}
-.works a[aria-selected=true]{color:var(--red);border-color:currentColor}
-.works a:hover{background:var(--wash)}
-.works span{font:14px var(--jp)}
 .front{padding-top:26px}
 .print{border-radius:2px;background:var(--paper)}
 .print img{object-position:center}
@@ -30,27 +23,14 @@ figcaption{margin-top:8px;color:var(--light);font:15px/1.5 var(--serif)}
 .plate-scroll{overflow:auto;overscroll-behavior:contain}
 .plate-scroll img{display:block;max-width:100%;max-height:78dvh;margin:auto;cursor:zoom-in}
 .plate-scroll img.zoomed{max-width:none;max-height:none;cursor:zoom-out}
-@media(max-width:1050px){
-  body[data-edition=agriculture]{--tabs:68px}
-  .works a{display:block;font-size:17px;text-align:center}
-  .works span{display:block;margin-top:5px}
-}
 @media(max-width:760px){
-  body[data-edition=agriculture]{--tabs:60px}
-  .works a{font-size:15px;padding:8px 2px;letter-spacing:-.03em}
-  .works span{font-size:13px}
-
   .no-parallel .row:before{display:none}
   .no-parallel .row .original{margin-top:8px}
   .part h2 span{margin-left:0;padding-right:4px}
   .part h2{font-size:27px;column-gap:10px}
   .compare .columns span{display:none}
 }
-@media(max-width:460px){
-  .works a{font-size:clamp(11px,3.55vw,14px)}
-  .works span{display:block;font-size:12px}
-}
-@media print{.works{display:none}figure{break-inside:avoid}}
+@media print{figure{break-inside:avoid}}
 @font-face{font-family:FarmMincho;src:url(supplement.woff2) format("woff2");font-display:swap}
 :root{--jp:GuideMincho,EditionMincho,FarmMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 .english,.original{overflow-wrap:anywhere}
