@@ -29,9 +29,11 @@ GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
 MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon")
+AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (
     "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
     *(f"reference/{slug}" for slug in MEIJI_READERS),
+    *(f"reference/{slug}" for slug in AGRICULTURAL_READERS),
 )
 NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV", "resources": "Resources"}
 
@@ -772,6 +774,47 @@ def write_meiji_readers():
         )
 
 
+def write_agricultural_readers():
+    layout = Template((SOURCE / "templates/agriculture.html").read_text(encoding="utf-8"))
+    editions = {slug: json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
+                for slug in AGRICULTURAL_READERS}
+    for slug, edition in editions.items():
+        links = []
+        for key, book in editions.items():
+            current = ' aria-current="page"' if key == slug else ""
+            links.append(f'<a href="../{key}/"{current}>{escape(book["meta"]["series"])}'
+                         f'<span lang="ja">{escape(book["meta"]["japanese"])}</span></a>')
+        pages = set()
+        for part in edition["parts"]:
+            for section in part["sections"]:
+                if not section["paragraphs"]:
+                    raise ValueError(f"Empty topic in {slug}, {section['title']}")
+                for paragraph in section["paragraphs"]:
+                    if not paragraph:
+                        raise ValueError(f"Empty paragraph in {slug}, {section['title']}")
+                    for english, japanese, first, last, *plates in paragraph:
+                        if not english.strip() or not japanese.strip() or first > last:
+                            raise ValueError(f"Invalid passage in {slug}, {section['title']}")
+                        pages.update(range(first, last + 1))
+                        for plate in plates[0] if plates else []:
+                            if not (SOURCE / "reference/agriculture/plates" / plate["file"]).is_file():
+                                raise ValueError(f"Missing plate in {slug}, {plate['file']}")
+        for start, end in edition["ranges"]:
+            missing = set(range(start, end + 1)) - pages
+            if missing:
+                raise ValueError(f"Unrepresented pages in {slug}: {sorted(missing)}")
+        route = f"reference/{slug}"
+        destination = OUTPUT / route
+        destination.mkdir()
+        html = layout.substitute(slug=slug, tabs="".join(links), canonical=escape(origin_url(route)), **edition["meta"])
+        (destination / "index.html").write_text(html, encoding="utf-8")
+        (destination / "text.js").write_text(
+            f"const installments = {json.dumps(edition['parts'], ensure_ascii=False)};\n"
+            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n",
+            encoding="utf-8",
+        )
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -784,6 +827,7 @@ def build():
     shutil.copyfile(asset_path("favicon.ico"), OUTPUT / "favicon.ico")
     shutil.copytree(SOURCE / "reference", OUTPUT / "reference")
     write_meiji_readers()
+    write_agricultural_readers()
     publication_listing = write_publications()
     write_profile_pages(sys.modules[__name__], publication_listing)
     for old, new in site_aliases().items():
