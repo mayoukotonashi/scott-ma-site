@@ -12,9 +12,9 @@
   <meta property="og:url" content="$canonical">
   <link rel="icon" href="../meiji/seal.svg">
   <link rel="stylesheet" href="../chisetsu/reader.css?v=7">
-  <link rel="stylesheet" href="../meiji/guide.css?v=1">
-  <script defer src="text.js?v=1"></script>
-  <script defer src="../chisetsu/reader.js?v=8"></script>
+  <link rel="stylesheet" href="../meiji/guide.css?v=2">
+  <script defer src="text.js?v=2"></script>
+  <script defer src="../chisetsu/reader.js?v=9"></script>
 </head>
 <body id="top" data-work="$slug">
   <a class="skip" href="#book">Skip to text</a>
@@ -57,17 +57,17 @@
         <div class="print"><img src="../../assets/$image" alt="$image_alt"></div>
       </div>
       <p class="editorial">$intro</p>
+      $tabs
       <div class="compare">
         <div class="columns">
-          <div>English <span>Reading guide</span></div>
-          <div><b lang="ja">日本語</b> <span>$text_label</span></div>
+          <div>English <span>Translation</span></div>
+          <div><b lang="ja" id="source-label">日本語</b> <span id="source-kind">$text_label</span></div>
         </div>
         <div class="reading-tools">
           <button id="copy-link" data-icon="link" title="Copy link to the selected or first visible passage">Copy link</button>
-          <button id="show-scan" data-icon="scan" title="$scan_title" aria-label="$scan_title">View scan</button>
         </div>
       </div>
-      <noscript>Please enable JavaScript to read the aligned text and browse the scans.</noscript>
+      <noscript>Please enable JavaScript to read the aligned text.</noscript>
       <article id="book" tabindex="-1" aria-label="$title"></article>
       <footer>
         <p>End of <span lang="ja">$japanese</span></p>
@@ -97,7 +97,7 @@
     <div class="pad">
       <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
       <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
-      <label class="setting">Show English reading guide<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Show English translation<input id="glosses" type="checkbox" checked></label>
       <label class="setting">$reading_label<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
       <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
@@ -108,8 +108,8 @@
     <div class="pad prose">
       $notes
       <h3>Using this reader</h3>
-      <p>Select a passage in either column to hold the highlight. Choose <b>Copy link</b> to share it or <b>View scan</b> to open $library in another tab. With no selection, both controls follow the top of the reading area.</p>
-      <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, hide the guide, or read side by side on a phone.</p>
+      <p>Select a passage in either column to hold the highlight. Choose <b>Copy link</b> to share that phrase. With no selection, the link goes to the first visible passage.</p>
+      <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, hide the translation, or read side by side on a phone.</p>
       <h3>Frontispiece</h3>
       <p>$image_credit</p>
     </div>

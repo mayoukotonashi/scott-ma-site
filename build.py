@@ -675,33 +675,46 @@ def write_meiji_readers():
     for slug in MEIJI_READERS:
         edition = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
         parts = edition["parts"]
-        sources = []
-        for part in parts:
-            part_sources = set()
+        notes = edition.get("notebooks", [])
+        if slug == "hyakugaku-renkan" and not notes:
+            raise ValueError("Nishi’s notebooks are missing")
+        if slug == "gakumon-no-susume" and len(parts) != 17:
+            raise ValueError("Expected seventeen installments")
+        pages = []
+        for part in parts + notes:
+            if not part["title"] or not part["sections"]:
+                raise ValueError(f"Missing topic in {slug}")
             for section in part["sections"]:
                 rows = section.pop("rows")
                 if not rows:
                     raise ValueError(f"Empty section in {slug}, {section['title']}")
-                for guide, japanese, source in rows:
-                    if not (guide.strip() and japanese.strip() and isinstance(source, int) and source > 0):
+                paragraphs = section["paragraphs"] = []
+                for page, phrases in rows:
+                    if notes:
+                        if not isinstance(page, int) or page < 5 or (page >= 295) != (part in notes):
+                            raise ValueError(f"Unexpected page {page} in {part['title']}")
+                        pages.append(page)
+                    if not phrases or any(not text.strip() or "[pending]" in text
+                                          or len(text.splitlines()) != 1
+                                          for phrase in phrases for text in phrase):
                         raise ValueError(f"Invalid passage in {slug}, {section['title']}")
-                    sources.append(source)
-                    part_sources.add(source)
-                # Each guide entry aligns with a whole paragraph or printed page.
-                section["paragraphs"] = [[row] for row in rows]
-            if slug == "gakumon-no-susume" and len(part_sources) != 1:
-                raise ValueError(f"Expected a single Keio volume for {part['jpTitle']}")
-        if slug == "hyakugaku-renkan" and sources != sorted(set(sources)):
+                    paragraphs.append([[en, ja, page] for en, ja in phrases])
+        if pages != sorted(set(pages)):
             raise ValueError("Printed page numbers must be unique and in order")
-        if slug == "gakumon-no-susume" and (len(parts) != 17 or len(set(sources)) != 17):
-            raise ValueError("Expected seventeen installments and seventeen Keio volumes")
         route = f"reference/{slug}"
         destination = OUTPUT / route
         destination.mkdir()
-        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), **edition["meta"])
+        tabs = ""
+        if notes:
+            tabs = """<div role="tablist" aria-label="Choose text">
+        <a href="#lectures" role="tab" id="lecture-tab" aria-controls="lectures" aria-selected="true">Lecture record <span lang="ja">百學連環</span></a>
+        <a href="#notes" role="tab" id="notes-tab" aria-controls="notes" aria-selected="false" tabindex="-1">Nishi’s notes <span lang="ja">覺書</span></a>
+      </div>"""
+        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs, **edition["meta"])
         (destination / "index.html").write_text(html, encoding="utf-8")
         (destination / "text.js").write_text(
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
+            f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
             f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n",
             encoding="utf-8",
         )
