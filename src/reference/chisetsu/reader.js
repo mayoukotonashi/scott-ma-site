@@ -6,6 +6,7 @@ const roman = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XI
 const work = document.body.dataset.work || 'chisetsu';
 const isEdition = work !== 'chisetsu';
 const illustrated = document.body.dataset.edition === 'agriculture';
+const clauseLinks = illustrated || Boolean(document.body.dataset.ndl);
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -133,8 +134,8 @@ function renderPlate({file,alt,width,height}) {
     <img loading="lazy" decoding="async" width="${width}" height="${height}" src="../agriculture/plates/${file}" alt="${escapeText(alt)}">
     </button><figcaption>${escapeText(alt)}</figcaption></figure>`;
 }
-function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section) {
-  const links=concepts?.index(ref,en,ja,enNames,jaNames);
+function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, heading) {
+  const links=concepts?.index(ref,en,ja,enNames,jaNames,heading);
   const english = annotated(en,links?.en || enNames).replace(bracket, (_,key,reading) => {
     if (!terms.has(key)) terms.set(key,{reading,ref,label});
     return `<span class="term">(<span lang="ja">${key}</span> <i>${reading}</i>)</span>`;
@@ -175,12 +176,12 @@ function aligned(group,sides) {
     const length=Math.max(clean(ja).length,en.length/3);
     let block=blocks.at(-1);
     const prev=group[j-1]?.[1] || '';
-    const boundary=document.body.dataset.ndl
+    const boundary=clauseLinks
       ? /[.!?][”’)]*$/.test(group[j-1]?.[0] || '')
       : /[。！？][」』）]*$/.test(prev);
     if(!block || separate || j<=headings || marginal!==block.marginal ||
        (boundary && block.length+length>110) ||
-       (document.body.dataset.ndl && block.length+length>175) || (page && block.length>=180 && prev.endsWith('、'))) {
+       (clauseLinks && block.length+length>175) || (page && block.length>=180 && prev.endsWith('、'))) {
       block={marginal,length:0,en:[],ja:[]};
       blocks.push(block);
     }
@@ -252,24 +253,30 @@ function renderPart(part,i,text) {
     if (illustrated && glossary[heading]) {
       terms.set(heading,{reading:glossary[heading].reading,ref:sectionId,label:name});
     }
-    const rows = groups.map((group,row) => {
+    const rows = groups.map((passages,row) => {
+      const group=illustrated ? passages.flatMap(p=>p[2]) : passages;
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
       let folio = '';
-      if(illustrated && group[0][2]) {
-        const first=group[0][2], last=group.at(-1)[3];
+      if(illustrated && passages[0][0]) {
+        const first=passages[0][0], last=passages.at(-1)[1];
         folio=first===last ? 'p. '+first : 'pp. '+first+'–'+last;
-        for(const [, ,start,end] of group) {
+        for(const [start,end] of passages) {
           for(let n=start; n<=end; n++) if(!pageRefs.has(n)) pageRefs.set(n,id);
         }
       }
       const label = name+(byPage?' · p. ':' · ¶')+num+(folio?' · '+folio:'');
-      // In the agricultural texts the last two fields hold a page range end and plates.
-      const sides = group.map((p,j) => renderPair(illustrated?p.slice(0,3):p,id+'-'+(j+1),label,part.ndl,section));
-      const excerpt=clean(document.body.dataset.ndl ? group.map(p=>p[0]).join(' ') : group[0][0]);
+      // The first clause keeps the original passage link. Subdivisions get
+      // a suffix so existing links to later passages keep their destinations.
+      const refs=illustrated ? passages.flatMap(([, ,clauses],j)=>
+        clauses.map((_,c)=>id+'-'+(j+1)+(c ? '.'+(c+1) : '')))
+        : group.map((_,j)=>id+'-'+(j+1));
+      const sides=group.map((p,j)=>renderPair(p,refs[j],label,part.ndl,section,
+        illustrated && !row && !j ? heading : undefined));
+      const excerpt=clean(clauseLinks ? group.map(p=>p[0]).join(' ') : group[0][0]);
       paragraphs.set(id,{label,excerpt});
-      if(document.body.dataset.ndl) {
-        const run=group.map((_,j)=>pairs.get(id+'-'+(j+1)));
+      if(clauseLinks) {
+        const run=refs.map(ref=>pairs.get(ref));
         searchRows.push({run,en:fold(excerpt),ja:fold(run.map(p=>p.ja).join(''))});
       }
       const see = related?.[row+1]?.map(([p,s,text]) =>
@@ -283,9 +290,12 @@ function renderPart(part,i,text) {
         <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p>`}
         ${folio?`<small class="folio">${folio}</small>`:''}
         ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>
-        ${illustrated ? group.flatMap(pair=>pair[4] || []).map(renderPlate).join('') : ''}`;
+        ${illustrated ? passages.flatMap(p=>p[3] || []).map(renderPlate).join('') : ''}`;
     }).join('');
-    const subtitle = heading ? `<span lang="ja">${withReturnMarks(heading)}</span>` : '';
+    // A handful of headings are the only place the crop name is printed.
+    const titleJa=illustrated && glossary[heading]
+      ? annotated(heading,[[0,Array.from(heading).length,heading]]) : heading;
+    const subtitle = heading ? `<span lang="ja">${withReturnMarks(titleJa)}</span>` : '';
     const header = sameTitle ? (!byPage && heading ? `<h3>${subtitle}</h3>` : '') :
       k || isEdition ?`<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>` : '';
     return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
@@ -534,7 +544,7 @@ function jump(id,scroll=true) {
   const anchor=sections.find(s=>s.sectionId===id)?.anchor || id;
   if(scroll) {
     let target = held && isEdition ? $(id).closest('.aligned') : $(anchor);
-    if(held && document.body.dataset.ndl) {
+    if(held && clauseLinks) {
       target=target.querySelector(`.${prefs.glosses?'english':'original'} [data-ref="${id}"]`);
     }
     target.scrollIntoView({block:held && !isEdition?'center':'start'});
@@ -631,7 +641,7 @@ function search(nameIndex) {
   if(nameIndex!=null) matches=[...pairs.values()].filter(p=>p.names?.includes(nameIndex));
   else if(value) matches=searchRows.length ? searchRows.flatMap(row=>searchRow(row,value))
     : [...pairs.values()].filter(p=>p.index.includes(value));
-  if(illustrated && value) {
+  if(illustrated && value && nameIndex==null) {
     for(const [key,{reading,ref,label}] of terms) {
       if(ref.startsWith('part-') && fold([key,reading,glossary[key].definition].join(' ')).includes(value)) {
         matches.unshift({ref,label,en:glossary[key].definition,ja:key});

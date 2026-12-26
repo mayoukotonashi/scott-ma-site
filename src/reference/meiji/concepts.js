@@ -2,18 +2,18 @@
 'use strict';
 function createConcepts() {
   const entries=Object.entries(glossary).map(([key,g])=>{
-    const forms=[key,...(g.forms || [])].map(fold);
+    const forms=[...new Set([key,...(g.forms || [])].map(fold))];
     const readings=[...g.reading.split(' · '),g.kana].filter(Boolean).map(fold);
     return {...g,key,forms,refs:[],readings,
-      cue:g.cue && new RegExp('\\b(?:'+g.cue+')\\b','iu'),
+      cue:g.cue && new RegExp('\\b(?:'+g.cue+')(?![\\p{L}\\p{N}_])','iu'),
       search:[...forms,...readings,fold(g.definition)],
-      group:g.name?'Names':key.length===1?'Characters':'Concepts'};
+      group:g.name?'Names':g.crop?'Crops':key.length===1?'Characters':'Concepts'};
   });
   // Prefer a specific expression to a shorter term within it, e.g. 共和政治 over 政治.
   entries.sort((a,b)=>b.key.length-a.key.length);
-  // In Renkan, names share the glossary but use the bilingual identifications
+  // In Renkan and the agricultural works, names share the glossary but use the bilingual identifications
   // made at build time. A lone 菅 or 江 in another context is not a family.
-  const names=byPage ? nameNotes.map(([title,native,period,note])=>({
+  const names=byPage || illustrated ? nameNotes.map(([title,native,period,note])=>({
     key:native,reading:title,definition:period+' · '+note,group:'Names',
     forms:[fold(native)],readings:[fold(title)],refs:[],occurrences:new Map(),
     search:[native,title,period,note].map(fold)
@@ -60,7 +60,7 @@ function createConcepts() {
     spans.push([start,end,key]);
   }
   let lastCharacterRow;
-  function index(ref,en,ja,enNames=[],jaNames=[]) {
+  function index(ref,en,ja,enNames=[],jaNames=[],heading) {
     const original=source(ja);
     const left=[...enNames],right=[...jaNames],keywords=[];
     if(names.length && enNames.length) {
@@ -68,25 +68,37 @@ function createConcepts() {
         const t=names[id];
         t.refs.push(ref);
         const hits=[enNames,jaNames].map(spans=>spans.filter(s=>s[2]===id));
-        t.occurrences.set(ref,hits);
         for(const [side,text] of [en,ja].entries()) {
           const chars=Array.from(text);
           for(const [a,b] of hits[side]) {
             const alias=fold(chars.slice(a,b).join(''));
             if(!t.search.includes(alias)) t.search.push(alias);
           }
+          // The glossary excerpts omit return marks. Keep the original
+          // offsets for the reader and use plain-text offsets in this list.
+          if(illustrated && clean(text)!==text) {
+            const offset=i=>Array.from(clean(chars.slice(0,i).join(''))).length;
+            hits[side]=hits[side].map(([a,b])=>[offset(a),offset(b)]);
+          }
         }
+        t.occurrences.set(ref,hits);
       }
     }
     for(const t of entries) {
-      if(!t.forms.some(form=>original.normalized.includes(form))) continue;
+      // Some crop names occur only in the heading. Count the opening
+      // clause once and show the heading with it in the results.
+      const underHeading=t.key===heading;
+      if(!underHeading && !t.forms.some(form=>original.normalized.includes(form))) continue;
       const spans=ranges(original,t);
-      if(!spans.length) continue;
+      if(!spans.length && !underHeading) continue;
+      const m=t.cue?.exec(en);
+      if(underHeading && !spans.length) (t.openings ||= new Set()).add(ref);
       t.refs.push(ref);
       // Avoid flooding full-text search with short syllables such as ri or gi.
       if(t.group!=='Characters' || t.reading.length>4) keywords.push(...t.readings);
-      if(t.group==='Names') continue;
-      const m=t.cue?.exec(en);
+      // A short crop name can occur inside a different one (麥 in 小麥).
+      // Keep the source tally, but avoid linking barley in a passage on wheat.
+      if(t.group==='Names' || (t.crop && !m && (t.key.length===1 || !original.normalized.includes(t.forms[0])))) continue;
       if(t.group==='Characters') {
         // Single characters include many unrelated senses. Link at most one
         // per paragraph, with a matching translation and no competing term.
@@ -149,7 +161,7 @@ function createConcepts() {
     showIndex();
     const q=fold(query.value);
     function rank(t) {
-      if(!q) return {Concepts:0,Characters:1,Names:2}[t.group];
+      if(!q) return {Concepts:0,Crops:1,Characters:2,Names:3}[t.group];
       return t.forms.includes(q) || t.readings.includes(q) ? 0 : 1;
     }
     const matches=terms.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
@@ -173,15 +185,16 @@ function createConcepts() {
     const t=selected;
     const items=t.refs.map(ref=>pairs.get(ref)).filter(p=>!scope.value || textOf(p)===scope.value);
     const variants=t.forms.length>1 ? ' · Includes '+glossary[t.key].forms.join(', ') : '';
-    const note=t.group==='Characters' ? ' · Includes compounds and other senses' : '';
+    const note=t.group==='Characters' || (t.crop && t.key.length===1) ? ' · Includes compounds and other senses' : '';
     passages.innerHTML=`<div class="term-note"><i>${escapeText(t.reading)}</i>
       <p>${escapeText(t.definition)}</p><div role="status">${count(items.length)}${variants}${note}</div></div>`+
       items.map(p=>{
         const hits=t.occurrences?.get(p.ref);
         const label=textOf(p)+(byPage?' · p. '+p.page:'')+' · '+p.section.title;
+        const heading=t.openings?.has(p.ref) ? '<mark>'+escapeText(t.key)+'</mark> · ' : '';
         return `<div class="result">
           <a href="#${p.ref}"><small>${escapeText(label)}</small>
-          ${highlightedEnglish(p.en,t,hits)}<span lang="ja">${highlighted(p.ja,t,hits)}</span></a>
+          ${highlightedEnglish(p.en,t,hits)}<span lang="ja">${heading}${highlighted(p.ja,t,hits)}</span></a>
           ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`;
       }).join('');
     passages.scrollTop=0;
@@ -198,7 +211,8 @@ function createConcepts() {
       const name=textOf(pairs.get(ref));
       counts.set(name,(counts.get(name)||0)+1);
     }
-    scope.replaceChildren(new Option((library || byPage?'All texts':'All volumes')+' · '+t.refs.length,''));
+    const all=library || byPage?'All texts':work==='nogyo-honron'?'All chapters':work==='nosei-honron'?'All scrolls':'All volumes';
+    scope.replaceChildren(new Option(all+' · '+t.refs.length,''));
     for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));
     scope.hidden=counts.size<2;
     renderPassages();
