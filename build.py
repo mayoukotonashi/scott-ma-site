@@ -28,7 +28,7 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon")
+MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "seidan", "keizairoku")
 AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (
     "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
@@ -688,6 +688,10 @@ def write_meiji_readers():
         used_names = set()
         pages = []
         images = []
+        if slug == "seidan" and len(parts) != 4:
+            raise ValueError("Expected all four books of Seidan")
+        if slug == "keizairoku" and len(parts) != 11:
+            raise ValueError("Expected the introductory material and ten books of Keizairoku")
         if slug == "seiyo-jijo" and len(parts) != 10:
             raise ValueError("Expected three, three and four volumes of Seiyo jijo")
         if slug == "yakugen-wakumon":
@@ -752,14 +756,14 @@ def write_meiji_readers():
         concept_script = ""
         concept_setting = ""
         if meta["ndl"] or notes:
-            concept_script = '<script defer src="../meiji/concepts.js?v=2"></script>'
+            concept_script = '<script defer src="../meiji/concepts.js?v=4"></script>'
             concept_setting = '<label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>'
         if meta["ndl"]:
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
         names_script = ""
         name_setting = ""
         if names:
-            names_script = '<script defer src="../meiji/names.js?v=2"></script>'
+            names_script = '<script defer src="../meiji/names.js?v=4"></script>'
             name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
         html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
                                  concept_script=concept_script, concept_setting=concept_setting,

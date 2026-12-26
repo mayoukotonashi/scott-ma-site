@@ -12,9 +12,9 @@
   document.body.append(card);
   const dismiss=card.querySelector('.dismiss');
   const find=card.querySelector('.find-name');
-  // Renkan and the agricultural works also preview technical vocabulary. Activating a term still
+  // Readers with indexed names also preview technical vocabulary. Activating a term still
   // opens its full list of passages directly, including on touch devices.
-  const targets=byPage || illustrated ? '.entity,.concept' : '.entity';
+  const targets=indexedNames ? '.entity,.concept' : '.entity';
   let source, pinned=false, enter, leave, restoring=false;
   function close(restore=false) {
     clearTimeout(enter);

@@ -1,5 +1,5 @@
 @font-face{font-family:GuideMincho;src:url(serif-jp.woff2?v=2) format("woff2");font-display:swap}
-@font-face{font-family:EditionMincho;src:url(edition-jp.woff2?v=2) format("woff2");font-display:swap}
+@font-face{font-family:EditionMincho;src:url(edition-jp.woff2?v=3) format("woff2");font-display:swap}
 :root{--jp:GuideMincho,EditionMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 .brand a{font-size:24px;letter-spacing:-.8px;white-space:nowrap}
 #rail select{font:14px var(--sans);color:var(--teal);background:var(--paper);padding:7px 10px;border:1px solid var(--line);border-radius:4px;width:calc(100% - 20px);margin:0 10px 14px}
@@ -148,7 +148,7 @@ body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
 #library a span{font-size:14px;letter-spacing:.07em;white-space:nowrap}
 #library a[aria-current]{background:var(--rose);color:var(--red);border-color:var(--red)}
 .rail-tabs{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);margin:0 26px}
-.rail-tabs button,.flat h3{font:600 11px/1.45 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--light)}
+.rail-tabs button,.topics h3,.flat h3{font:600 11px/1.45 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--light)}
 .rail-tabs button{padding:10px 0}
 .rail-tabs button[aria-pressed=true]{color:var(--ink);border-bottom:2px solid var(--ink);margin-bottom:-1px}
 .rail-tabs+.rail-scroll{padding:10px 16px 20px}
@@ -158,18 +158,18 @@ body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
 .rail-tabs+.rail-scroll .ordinal{flex:0 0 20px;text-align:center;font:14px/1.2 var(--serif)}
 .rail-tabs+.rail-scroll .topics{margin:1px 0 8px 14px}
 .rail-tabs+.rail-scroll .topics a,.flat a{font:14px/1.35 var(--sans);padding-block:7px}
-.flat h3{margin:20px 6px 6px 10px;letter-spacing:.07em}
-.flat h3:first-child{margin-top:6px}
+.topics h3,.flat h3{margin:20px 6px 6px 10px;letter-spacing:.07em}
+.topics h3:first-child,.flat h3:first-child{margin-top:6px}
 .flat a{gap:9px;align-items:baseline;color:#444f50;padding-inline:5px 7px;border-left:2px solid transparent}
 #contents b{font-weight:400;font-size:12px;flex:0 0 21px;text-align:right;font-variant-numeric:tabular-nums;color:var(--light)}
 .flat a[aria-current]{color:var(--red);background:var(--rose);border-color:var(--red);font-weight:600}
 .flat a[aria-current] b{color:inherit}
 #library a:hover,.flat a:hover{background:#a03c280d;color:var(--red)}
 /* Keep the link beside a wrapping title and return marks inline in the subtitle. */
-[data-work=yakugen-wakumon] section h3{
+[data-ndl]:not([data-ndl=""]) section h3{
   display:grid;width:fit-content;max-width:100%;grid-template-columns:minmax(0,auto) auto;align-items:start
 }
-[data-work=yakugen-wakumon] section h3>span[lang=ja]{grid-column:1/-1}
+[data-ndl]:not([data-ndl=""]) section h3>span[lang=ja]{grid-column:1/-1}
 @media(max-width:1000px){
   [data-work=yakugen-wakumon]{--rail:min(320px,92vw)}
   [data-work=yakugen-wakumon] #rail{padding-top:7px}
