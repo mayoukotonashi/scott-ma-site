@@ -92,7 +92,7 @@ function createConcepts() {
       const spans=ranges(original,t);
       if(!spans.length && !underHeading) continue;
       const m=t.cue?.exec(en);
-      if(underHeading && !spans.length) (t.openings ||= new Set()).add(ref);
+      if(underHeading && !original.normalized.includes(t.forms[0])) (t.openings ||= new Set()).add(ref);
       t.refs.push(ref);
       // Avoid flooding full-text search with short syllables such as ri or gi.
       if(t.group!=='Characters' || t.reading.length>4) keywords.push(...t.readings);
