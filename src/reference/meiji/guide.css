@@ -20,6 +20,8 @@
 [role=tablist]+.compare{top:calc(var(--top) + 48px)}
 [data-work=hyakugaku-renkan]{--offset:calc(var(--top) + 120px)}
 [role=tabpanel],.aligned{scroll-margin-top:var(--offset)}
+/* Hanging full-width spaces in the notebook lists can exceed the phone gutter. */
+#notes .original{overflow-x:clip;overflow-clip-margin:6px}
 .attribution{font:15px/1.55 var(--sans);color:var(--light);padding-top:18px}
 .aligned{align-items:start}
 .aligned+.aligned{margin-top:15px}

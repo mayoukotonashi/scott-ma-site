@@ -751,14 +751,15 @@ def write_meiji_readers():
         scan = ""
         concept_script = ""
         concept_setting = ""
-        if meta["ndl"]:
-            concept_script = '<script defer src="../meiji/concepts.js?v=1"></script>'
+        if meta["ndl"] or notes:
+            concept_script = '<script defer src="../meiji/concepts.js?v=2"></script>'
             concept_setting = '<label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>'
+        if meta["ndl"]:
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
         names_script = ""
         name_setting = ""
         if names:
-            names_script = '<script defer src="../meiji/names.js?v=1"></script>'
+            names_script = '<script defer src="../meiji/names.js?v=2"></script>'
             name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
         html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
                                  concept_script=concept_script, concept_setting=concept_setting,
