@@ -1,0 +1,69 @@
+@font-face{font-family:GuideMincho;src:url(serif-jp.woff2) format("woff2");font-display:swap}
+:root{--jp:GuideMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+.brand a{font-size:24px;letter-spacing:-.8px;white-space:nowrap}
+#rail select{font:14px var(--sans);color:var(--teal);background:var(--paper);padding:7px 10px;border:1px solid var(--line);border-radius:4px;width:calc(100% - 20px);margin:0 10px 14px}
+.marginal{display:block;font-size:.86em;color:var(--light);border-top:1px dotted var(--line);margin-top:14px;padding-top:10px}
+.no-ruby .marginal{display:none}
+@media(min-width:761px){
+  .columns{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .row:before{left:calc(40% + var(--gutter)*.1)}
+}
+.brand{padding-left:20px;gap:6px}
+.brand img{width:32px;height:32px}
+.front{padding-bottom:22px}
+h1{font-size:clamp(36px,3.5vw,56px);line-height:1.06;letter-spacing:-.05em}
+h1 span{display:block;font-size:.62em;border:0;padding:0;margin:16px 0 20px;color:var(--red)}
+.print{flex:none;width:26%}
+.editorial{font-size:14px;color:var(--light);margin:0 0 20px;max-width:78ch}
+.editorial a{color:var(--teal)}
+.part h2{flex-wrap:wrap;padding-bottom:6px}
+.part h2 span{font-size:18px;letter-spacing:.04em}
+section h3{padding:16px 0 10px}
+section h3 span{display:block;font:17px/1.6 var(--jp);color:var(--light);letter-spacing:.02em;margin-top:4px}
+.original{font-size:calc(18px * var(--scale));line-height:1.92;letter-spacing:.02em}
+.original em{text-emphasis:sesame;font-style:normal}
+.original .segment{white-space:pre-line}
+.english{position:sticky;top:var(--offset);font-size:calc(19px * var(--scale))}
+.part-nav>div:first-child a{font-size:18px;gap:8px}
+.part-nav a span{font-size:13px;letter-spacing:.02em;white-space:nowrap}
+.part-nav{margin-bottom:1px}
+.results .result>a:first-child{min-width:0;overflow-wrap:anywhere}
+.results .result a span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.row:target .mark{background:var(--rose);border-radius:4px}
+#book .row:target .original{border-inline-end:2px solid var(--red);padding-right:6px}
+.no-glosses .english,.no-glosses .compare .columns>div:first-child,.no-glosses .row:before{display:none}
+:root.no-glosses .row.columns,:root.no-glosses .compare .columns{display:block}
+:root.no-glosses .row .original{margin-top:0}
+:root.no-glosses .compare .columns>div+div{border:0;padding:0}
+.no-glosses .wrap{max-width:800px}
+#found mark{background:var(--lit)}
+#issues{flex-wrap:wrap}
+#issues a{margin:0}
+.prose p{overflow-wrap:anywhere}
+@media(max-width:1100px){
+  .brand a{font-size:21px}
+  .english{font-size:calc(18px * var(--scale))}
+  .original{font-size:calc(17px * var(--scale))}
+}
+@media(max-width:760px){
+  .brand{padding-left:7px}
+  .brand img{width:26px;height:26px}
+  .brand a{font-size:19px;gap:6px}
+  .print{width:22%}
+  h1{font-size:clamp(29px,6vw,39px)}
+  h1 span{font-size:20px;margin:12px 0}
+  .part h2 span{font-size:16px}
+  .part small{font-size:10px}
+  .original{font-size:calc(17px * var(--scale))}
+  .english{position:static}
+  .editorial{font-size:13px}
+  .front{padding-bottom:16px}
+  section h3 span{font-size:15px}
+}
+@media(max-width:500px){
+  .print{display:none}
+  .brand a{font-size:18px}
+  .part h2 small{margin:5px 0 0;width:100%}
+}
+@media(max-width:370px){.brand img{display:none}}
+@media print{.english{position:static}.row{break-inside:auto}}

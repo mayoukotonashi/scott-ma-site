@@ -16,6 +16,11 @@ The website builds to ordinary HTML, CSS, and JavaScript. The source has no pack
 | Historical images and credits | `src/assets` and the relevant page in `src/pages/` |
 | Profile and research page design | `src/templates/profile.html` and `src/assets/identity.css` |
 | Article reader design | `src/templates/base.html`, `src/assets/site.css`, and `src/assets/reader-chrome.css` |
+| Hyakugaku renkan and Gakumon no susume | `src/editions/*.json`, `src/templates/meiji.html`, and `src/reference/meiji/guide.css` |
+
+The two Meiji readers share the scripts and base styles in `src/reference/chisetsu/`. Each edition’s rows contain an English guide, Japanese text, and a source number. Preserve the printed page numbers in Nishi and the paragraph order within each installment of Fukuzawa so existing links keep working. Each edition’s notes credit the text and describe its preparation.
+
+Nishi’s working OCR uses the 1945 edition of [西周全集, volume 1](https://dl.ndl.go.jp/pid/1038131/1/43). Check corrections against the printed page. Small type follows `〔細字〕`. Keep scans and OCR intermediates out of the repository. Fukuzawa uses [Aozora Bunko](https://www.aozora.gr.jp/cards/000296/files/47061_29420.html) with `[base|reading]` for ruby, `《emphasis》` for emphasis, and Keio volume identifiers for scan links.
 
 The text files support paragraphs, second-level headings, bullets, and italic emphasis. Preserve existing publication slugs to keep their URLs working. Add an HTTPS publisher or DOI URL and any available public PDF link for new entries. The build sorts publications by year and generates the index, detail pages, filters, sitemap, and BibTeX exports.
 
