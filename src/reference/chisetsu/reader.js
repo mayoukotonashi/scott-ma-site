@@ -48,6 +48,7 @@ function store(key, value) {
 }
 
 const pairs = new Map();
+const searchRows = [];
 const terms = new Map();
 const paragraphs = new Map();
 const scans = [];
@@ -59,36 +60,88 @@ const saved = new Set(read('saves', []));
 const bracket = /\[([^|\]]+)\|([^\]]+)\]/g;
 const marks = /[㆐-㆟]/g;
 const clean = text => text.replace(marks, '').replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
-const modern = {敎:'教',濟:'済',譯:'訳',畵:'画',禮:'礼',繪:'絵',雜:'雑',亂:'乱',斷:'断',續:'続',錄:'録',壹:'壱',學:'学',觀:'観',眞:'真',經:'経',驗:'験',歸:'帰',體:'体',氣:'気',總:'総',爲:'為',辭:'辞',讀:'読',轉:'転',數:'数',讚:'賛',辨:'弁',戰:'戦',國:'国',權:'権',發:'発',歐:'欧',實:'実',廣:'広',當:'当',關:'関',畫:'画',變:'変',對:'対',醫:'医',藝:'芸',壓:'圧',萬:'万',擧:'挙',條:'条',點:'点',應:'応',聲:'声',圖:'図',證:'証',傳:'伝',靈:'霊',屬:'属',說:'説',獨:'独',與:'与',單:'単',來:'来',寫:'写',隨:'随',殘:'残',爭:'争',乘:'乗',會:'会',樣:'様',價:'価',樂:'楽',亞:'亜',歷:'歴',區:'区',擇:'択',舊:'旧',覺:'覚',惡:'悪',號:'号',聽:'聴',腦:'脳'};
+// Compare both spellings with one key. Keep the source and search excerpts intact.
+// Based on kyujipy 0.6.8 (see kyujipy-LICENSE.txt), with additional print variants.
+// NFKD already resolves the compatibility ideographs before lookup.
+const modern = {
+  乘:'乗',亂:'乱',亙:'亘',亞:'亜',佛:'仏',來:'来',倂:'併',假:'仮',傳:'伝',僞:'偽',價:'価',儉:'倹',
+  儘:'侭',兒:'児',內:'内',兩:'両',冰:'氷',凜:'凛',剩:'剰',劍:'剣',劑:'剤',勞:'労',勳:'勲',勵:'励',
+  勸:'勧',區:'区',卷:'巻',卽:'即',參:'参',吳:'呉',吿:'告',啞:'唖',啟:'啓',單:'単',噓:'嘘',嚙:'噛',
+  嚴:'厳',囑:'嘱',圈:'圏',國:'国',圍:'囲',圓:'円',圖:'図',團:'団',堯:'尭',增:'増',墮:'堕',壓:'圧',
+  壘:'塁',壞:'壊',壤:'壌',壯:'壮',壹:'壱',壻:'婿',壽:'寿',奧:'奥',奬:'奨',娛:'娯',嬀:'媯',孃:'嬢',
+  學:'学',寢:'寝',實:'実',寫:'写',寬:'寛',寶:'宝',將:'将',專:'専',對:'対',尙:'尚',屆:'届',屛:'屏',
+  屬:'属',峯:'峰',峽:'峡',嶽:'岳',巓:'巔',巖:'巌',巢:'巣',帶:'帯',幷:'并',廚:'厨',廢:'廃',廣:'広',
+  廳:'庁',强:'強',彈:'弾',彌:'弥',彎:'弯',彥:'彦',徑:'径',從:'従',徵:'徴',德:'徳',恆:'恒',悅:'悦',
+  惠:'恵',惡:'悪',惱:'悩',愼:'慎',慘:'惨',應:'応',懷:'懐',戀:'恋',戰:'戦',戲:'戯',戶:'戸',戾:'戻',
+  拂:'払',拔:'抜',拜:'拝',挾:'挟',插:'挿',揭:'掲',搔:'掻',搖:'揺',搜:'捜',摑:'掴',擇:'択',擊:'撃',
+  擔:'担',據:'拠',擧:'挙',擴:'拡',攝:'摂',攪:'撹',收:'収',效:'効',敍:'叙',敎:'教',敕:'勅',敘:'叙',
+  數:'数',斷:'断',旣:'既',晄:'晃',晉:'晋',晚:'晩',晝:'昼',曆:'暦',曉:'暁',曾:'曽',會:'会',條:'条',
+  棧:'桟',榮:'栄',槇:'槙',槪:'概',樂:'楽',樓:'楼',樞:'枢',樣:'様',橫:'横',檜:'桧',檢:'検',櫻:'桜',
+  權:'権',歐:'欧',歡:'歓',步:'歩',歲:'歳',歷:'歴',歸:'帰',殘:'残',殼:'殻',毆:'殴',每:'毎',氣:'気',
+  沒:'没',涉:'渉',淚:'涙',淨:'浄',淸:'清',淺:'浅',渴:'渇',溪:'渓',溫:'温',滯:'滞',滿:'満',潑:'溌',
+  潛:'潜',澀:'渋',澁:'渋',澤:'沢',濕:'湿',濟:'済',濱:'浜',濾:'沪',瀆:'涜',瀧:'滝',瀨:'瀬',灣:'湾',
+  焰:'焔',燈:'灯',燒:'焼',營:'営',爐:'炉',爭:'争',爲:'為',犧:'犠',狀:'状',狹:'狭',獎:'奨',獨:'独',
+  獵:'猟',獸:'獣',獻:'献',瑤:'瑶',瓣:'弁',甁:'瓶',產:'産',畫:'画',畵:'画',當:'当',疊:'畳',瘦:'痩',
+  癡:'痴',發:'発',盜:'盗',盡:'尽',眞:'真',眾:'衆',硏:'研',碎:'砕',礦:'砿',祕:'秘',祿:'禄',禪:'禅',
+  禮:'礼',禰:'祢',禱:'祷',稅:'税',稱:'称',稻:'稲',穎:'頴',穗:'穂',穩:'穏',穰:'穣',窗:'窓',窻:'窓',
+  竈:'竃',竊:'窃',竝:'並',簞:'箪',籠:'篭',粹:'粋',絕:'絶',絲:'糸',經:'経',綠:'緑',緖:'緒',緣:'縁',
+  縣:'県',縱:'縦',總:'総',繡:'繍',繩:'縄',繪:'絵',繫:'繋',繼:'継',續:'続',纖:'繊',缺:'欠',罐:'缶',
+  羣:'群',聰:'聡',聲:'声',聽:'聴',肅:'粛',脫:'脱',腦:'脳',膽:'胆',臟:'臓',臺:'台',與:'与',舉:'挙',
+  舊:'旧',舍:'舎',舖:'舗',艷:'艶',莊:'荘',莖:'茎',萠:'萌',萬:'万',蔣:'蒋',薰:'薫',藏:'蔵',藝:'芸',
+  藥:'薬',藪:'薮',蘆:'芦',處:'処',虛:'虚',號:'号',螢:'蛍',蟲:'虫',蠅:'蝿',蠟:'蝋',蠶:'蚕',蠻:'蛮',
+  衞:'衛',裝:'装',襃:'褒',覺:'覚',覽:'覧',觀:'観',觸:'触',說:'説',謠:'謡',證:'証',譯:'訳',譽:'誉',
+  讀:'読',讃:'賛',變:'変',讓:'譲',讚:'賛',豐:'豊',豫:'予',貳:'弐',賣:'売',賴:'頼',贊:'賛',踐:'践',
+  軀:'躯',輕:'軽',輛:'輌',轉:'転',辨:'弁',辭:'辞',辯:'弁',遙:'遥',遞:'逓',遲:'遅',邊:'辺',郞:'郎',
+  鄉:'郷',鄕:'郷',鄰:'隣',醉:'酔',醫:'医',醬:'醤',醱:'醗',釀:'醸',釋:'釈',銳:'鋭',錄:'録',錢:'銭',
+  鍊:'錬',鎭:'鎮',鐵:'鉄',鑄:'鋳',鑛:'鉱',閱:'閲',關:'関',陷:'陥',隨:'随',險:'険',隱:'隠',隸:'隷',
+  雙:'双',雜:'雑',雞:'鶏',霸:'覇',靈:'霊',靑:'青',靜:'静',顏:'顔',顚:'顛',顯:'顕',飜:'翻',飮:'飲',
+  餘:'余',餠:'餅',騷:'騒',驅:'駆',驒:'騨',驗:'験',驛:'駅',髓:'髄',體:'体',髙:'高',髮:'髪',鬥:'闘',
+  鬪:'闘',鬬:'闘',鬭:'闘',鶯:'鴬',鷄:'鶏',鷗:'鴎',鹼:'鹸',鹽:'塩',麥:'麦',麴:'麹',麵:'麺',黃:'黄',
+  黑:'黒',默:'黙',點:'点',黨:'党',齊:'斉',齋:'斎',齒:'歯',齡:'齢',龍:'竜',龜:'亀',
+};
 function fold(text) {
   return Array.from(text.replace(marks,'').toLowerCase().normalize('NFKD').replace(/\p{M}|[’'\s]/gu,''), c =>
     modern[c] || (c>='ぁ' && c<='ゖ' ? String.fromCharCode(c.charCodeAt(0)+96) : c)).join('');
 }
-function renderPair([en,ja,page], ref, label) {
-  const english = escapeText(en).replace(bracket, (_,key,reading) => {
+function withNames(text, spans) {
+  if(!spans?.length) return escapeText(text);
+  const chars=Array.from(text);
+  const slice=(start,end)=>escapeText(chars.slice(start,end).join(''));
+  let html='', last=0;
+  for(const [start,end,index] of spans) {
+    html+=slice(last,start)+`<span class="entity" data-name="${index}" role="button" tabindex="0" aria-expanded="false" aria-haspopup="dialog" aria-controls="contextBox">${slice(start,end)}</span>`;
+    last=end;
+  }
+  return html+slice(last);
+}
+// Keep return marks with their base character at line breaks, including in headings.
+function withReturnMarks(html) {
+  if(work!=='yakugen-wakumon') return html;
+  return html.replace(/(.)([㆐-㆟]+)/gu,(_,base,signs)=>{
+    const label=signs.replace(marks,s=>'㆐レ一二三四上中下甲乙丙丁天地人'[s.codePointAt(0)-0x3190]);
+    return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
+  });
+}
+function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl) {
+  const english = withNames(en,enNames).replace(bracket, (_,key,reading) => {
     if (!terms.has(key)) terms.set(key,{reading,ref,label});
     return `<span class="term">(<span lang="ja">${key}</span> <i>${reading}</i>)</span>`;
   });
-  let jp = escapeText(ja).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
+  const jp = withReturnMarks(withNames(ja,jaNames)).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
     .replace(/《(.*?)》/g,'<em>$1</em>').replace('|','<span class="break"></span>');
 
-  if (work === 'yakugen-wakumon') {
-    // Keep each return mark with its base character even at a line break.
-    jp=jp.replace(/(.)([㆐-㆟]+)/gu,(_,base,signs)=>{
-      const label=signs.replace(marks,s=>'㆐レ一二三四上中下甲乙丙丁天地人'[s.codePointAt(0)-0x3190]);
-      return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
-    });
-  }
   const plain = clean(ja);
-  const keywords = [];
+  const names = enNames?.map(([, ,i])=>i);
+  const keywords = names?.flatMap(i=>nameNotes[i].slice(0,2)) || [];
   if(isEdition) {
     for(const [key,entry] of Object.entries(glossary)) {
       if(!plain.includes(key)) continue;
       if(!terms.has(key)) terms.set(key,{reading:entry.reading,ref,label});
       keywords.push(entry.reading);
+      if(entry.kana) keywords.push(entry.kana);
     }
   }
-  const pair = {ref,label,page,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
+  const pair = {ref,label,page,ndl,names,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
   pairs.set(ref,pair);
   if(!isEdition) scans[page].ref ||= ref;
   if (!isEdition && jp.includes('class="break"')) scans[page+1].ref ||= ref;
@@ -98,7 +151,7 @@ function renderPair([en,ja,page], ref, label) {
 // Keep short runs of phrases together without letting the two columns drift apart.
 function aligned(group,sides) {
   const blocks=[];
-  const page=group[0][2];
+  const page=byPage && group[0][2];
   // The outline, introductory headings and manuscript entries stand on their own.
   const separate=page && (page<=7 || page>=295);
   const headings=({11:2,41:2,73:3,111:3,159:1,203:1,259:3})[page] || 0;
@@ -109,9 +162,12 @@ function aligned(group,sides) {
     const length=Math.max(clean(ja).length,en.length/3);
     let block=blocks.at(-1);
     const prev=group[j-1]?.[1] || '';
-    const boundary=/[。！？][」』）]*$/.test(prev);
+    const boundary=document.body.dataset.ndl
+      ? /[.!?][”’)]*$/.test(group[j-1]?.[0] || '')
+      : /[。！？][」』）]*$/.test(prev);
     if(!block || separate || j<=headings || marginal!==block.marginal ||
-       (boundary && block.length+length>110) || (page && block.length>=180 && prev.endsWith('、'))) {
+       (boundary && block.length+length>110) ||
+       (document.body.dataset.ndl && block.length+length>175) || (page && block.length>=180 && prev.endsWith('、'))) {
       block={marginal,length:0,en:[],ja:[]};
       blocks.push(block);
     }
@@ -119,6 +175,11 @@ function aligned(group,sides) {
     block.en.push(sides[j][0]);
     if(block.ja.length && /[a-z.,]$/i.test(prev) && /^[a-z]/i.test(ja)) block.ja.push(' ');
     block.ja.push(sides[j][1]);
+  }
+  // A full-width table separator at the end of a line can hang outside the column.
+  if(work==='seiyo-jijo') for(const block of blocks) {
+    const last=block.ja.length-1;
+    block.ja[last]=block.ja[last].replace(/\u3000(?=<\/span>$)/,'');
   }
   return blocks.map(b=>`<div class="aligned columns${b.marginal?' marginal':''}">
     <p class="english">${b.en.join(' ')}</p><p class="original" lang="ja">${b.ja.join('')}</p></div>`).join('');
@@ -141,7 +202,7 @@ function renderPart(part,i,text) {
   let count = 0, links = '';
   const content = part.sections.map(({title,heading,paragraphs:groups,related},k) => {
     const sectionId = partId+'-'+(k+1);
-    sections.push({sectionId,partId,name,text,anchor:k ? sectionId : partId});
+    sections.push({sectionId,partId,name,text,title,heading,source:part.source,anchor:k ? sectionId : partId});
     const topic = isEdition ? title : '('+title+')';
     const sameTitle = isEdition && !k && title===part.title;
     if(!sameTitle) links += `<a href="#${sectionId}">${topic}</a>`;
@@ -149,8 +210,13 @@ function renderPart(part,i,text) {
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
       const label = name+(byPage?' · p. ':' · ¶')+num;
-      const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label));
-      paragraphs.set(id,{label,excerpt:clean(group[0][0])});
+      const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label,part.ndl));
+      const excerpt=clean(document.body.dataset.ndl ? group.map(p=>p[0]).join(' ') : group[0][0]);
+      paragraphs.set(id,{label,excerpt});
+      if(document.body.dataset.ndl) {
+        const run=group.map((_,j)=>pairs.get(id+'-'+(j+1)));
+        searchRows.push({run,en:fold(excerpt),ja:fold(run.map(p=>p.ja).join(''))});
+      }
       const see = related?.[row+1]?.map(([p,s,text]) =>
         `<a href="#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
       return `<div class="row${isEdition?'':' columns'}" id="${id}">
@@ -162,7 +228,7 @@ function renderPart(part,i,text) {
         <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p>`}
         ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>`;
     }).join('');
-    const subtitle = heading ? `<span lang="ja">${heading}</span>` : '';
+    const subtitle = heading ? `<span lang="ja">${withReturnMarks(heading)}</span>` : '';
     const header = sameTitle ? (!byPage && heading ? `<h3>${subtitle}</h3>` : '') :
       k || isEdition ?`<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>` : '';
     return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
@@ -239,7 +305,8 @@ selectText(panelFor(location.hash.slice(1)));
 // Keep keyboard focus, pointer hover, and a tap held across both languages in sync.
 const toggles = ['parallel','glosses','ruby','highlight'];
 if ($('source-text')) toggles.push('source-text');
-const prefs = {size:100,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
+if ($('names')) toggles.push('names');
+const prefs = {size:100,names:true,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
 if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
@@ -271,7 +338,7 @@ book.addEventListener('click',e=>{
   }
   if(!getSelection().isCollapsed) return;
   const ref=refOf(e.target);
-  held = held===ref ? null : ref;
+  held = held===ref && !e.target.closest('.entity') ? null : ref;
   focusRef=null;
   compare();
 });
@@ -322,6 +389,11 @@ function position() {
       node.classList.toggle('current',node===menu);
       expand(node,node===menu);
     }
+    if(work==='yakugen-wakumon') {
+      const [label,kind]=latest.source || ['漢文','Kanbun'];
+      $('source-label').textContent=label;
+      $('source-kind').textContent=kind;
+    }
     $('where').textContent=visibleParts[0].name ? latest.name : latest.name+' of '+roman[visibleParts.length-1];
   }
   current=latest;
@@ -340,6 +412,8 @@ function refresh() {
 addEventListener('scroll',refresh,{passive:true});
 new ResizeObserver(refresh).observe(book);
 function jump(id,scroll=true) {
+  if(id==='edition' && $('edition')) return openDialog('edition');
+  if($('edition')?.open) $('edition').close();
   if (narrow.matches) toggleRail(false);
   selectText(panelFor(id));
   if($(id)?.closest('.marginal') && !prefs.ruby) setPref('ruby',true);
@@ -349,7 +423,10 @@ function jump(id,scroll=true) {
   if(!$(id)) return;
   const anchor=sections.find(s=>s.sectionId===id)?.anchor || id;
   if(scroll) {
-    const target = held && isEdition ? $(id).closest('.aligned') : $(anchor);
+    let target = held && isEdition ? $(id).closest('.aligned') : $(anchor);
+    if(held && document.body.dataset.ndl) {
+      target=target.querySelector(`.${prefs.glosses?'english':'original'} [data-ref="${id}"]`);
+    }
     target.scrollIntoView({block:held && !isEdition?'center':'start'});
   }
   if($('menu-'+id)) expand($('menu-'+id),true);
@@ -415,26 +492,60 @@ function snippet(text,value) {
   return (first>24?'…':'')+slice(Math.max(0,first-24),first)+
     '<mark>'+slice(first,last)+'</mark>'+slice(last,last+55)+(last+55<chars.length?'…':'');
 }
-function search() {
+// A quotation may span several phrases. Link to the first and show the whole match.
+function searchRow(row,value) {
+  const matches=row.run.filter(p=>p.index.includes(value));
+  if(matches.length || value.length<2) return matches;
+  for(const side of ['en','ja']) {
+    const start=row[side].indexOf(value);
+    if(start<0) continue;
+    let offset=0;
+    const span=[];
+    for(const p of row.run) {
+      offset+=fold(p[side]).length;
+      if(offset>start) span.push(p);
+      if(offset>=start+value.length) break;
+    }
+    return [{...span[0],en:span.map(p=>p.en).join(' '),ja:span.map(p=>p.ja).join('')}];
+  }
+  return [];
+}
+function matchCount(n,unit) {
+  const hint=n ? ' · Enter cycles matches. Click or Ctrl + Enter to open.' : '';
+  return n+' '+unit+(n===1?'':'s')+hint;
+}
+function search(nameIndex) {
   const value=fold($('query').value);
-  const matches=value?[...pairs.values()].filter(p=>p.index.includes(value)):[];
-  $('hits').textContent=value?matches.length+' matching passage'+(matches.length===1?'':'s'):($('query').dataset.hint || 'Search all five parts. Try “principle”, “学術”, or “shōchi”.');
+  let matches=[];
+  if(nameIndex!=null) matches=[...pairs.values()].filter(p=>p.names?.includes(nameIndex));
+  else if(value) matches=searchRows.length ? searchRows.flatMap(row=>searchRow(row,value))
+    : [...pairs.values()].filter(p=>p.index.includes(value));
+  // A citation may give just a printed heading, absent from the passage text.
+  if(!matches.length && value && nameIndex==null && isEdition) {
+    for(const {sectionId,name,title,heading} of sections) {
+      const ja=clean(heading || '');
+      if(fold(title).includes(value) || fold(ja).includes(value))
+        matches.push({ref:sectionId,label:name,en:title,ja});
+    }
+  }
+  const hint=$('query').dataset.hint || 'Search all five parts. Try “principle”, “学術”, or “shōchi”.';
+  $('hits').textContent=value ? matchCount(matches.length,'matching passage') : hint;
   const list=$('found');
   list.replaceChildren();
   let offset=0;
   const more=document.createElement('button');
   more.textContent='Show more matches';
-  function showBatch() {
+  function showBatch(focusNew=false) {
     more.remove();
     const batch=isEdition?matches.slice(offset,offset+80):matches;
     list.insertAdjacentHTML('beforeend',batch.map(p=>`<div class="result">
       <a href="#${p.ref}"><small>${p.label}</small>${escapeText(p.en)}<span lang="ja">${snippet(p.ja,value)}</span></a>
-      ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join(''));
-    if(offset) list.children[offset].firstElementChild.focus({preventScroll:true});
+      ${copyLink(p.ref,p.ref.startsWith('part-') ? p.en : p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join(''));
+    if(focusNew) list.children[offset].firstElementChild.focus({preventScroll:true});
     offset+=batch.length;
     if(offset<matches.length) list.append(more);
   }
-  more.onclick=showBatch;
+  more.onclick=()=>showBatch(document.activeElement!==$('query'));
   showBatch();
   list.scrollTop=0;
 }
@@ -442,15 +553,38 @@ function dictionary() {
   const value=fold($('term-query').value);
   const definition=key=>isEdition ? glossary[key].definition : glossary[key];
   const results=[...terms].filter(([key,t])=>fold(key+' '+t.reading+' '+definition(key)).includes(value));
-  $('term-total').textContent=results.length+' terms in reading order. Select one to visit its passage.';
+  $('term-total').textContent=matchCount(results.length,'term');
   $('dictionary').innerHTML=results.map(([key,t])=>`<div class="result">
     <a href="#${t.ref}"><small>${t.label}</small><strong lang="ja">${key}</strong> <i>${t.reading}</i><div>${definition(key)}</div></a>
     ${copyLink(t.ref,key+' in '+t.label)}</div>`).join('');
 }
-$('query').oninput=search;
+$('query').oninput=()=>search();
 $('term-query').oninput=dictionary;
 for(const el of [$('query'),$('term-query')]){
-  el.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();el.parentElement.querySelector('a')?.click();}};
+  // Keep typing focus in the field, including when the IME commits a conversion.
+  const list=el.parentElement.querySelector('.results');
+  el.onkeydown=e=>{
+    if(e.key!=='Enter' || e.isComposing || e.keyCode===229) return;
+    e.preventDefault();
+    if(e.repeat) return;
+    const active=list.querySelector('[aria-current]');
+    if(e.ctrlKey || e.metaKey) {
+      (active || list.querySelector('.result>a'))?.click();
+      return;
+    }
+    const row=active?.parentElement;
+    let next=e.shiftKey ? row?.previousElementSibling : row?.nextElementSibling;
+    if(next?.matches('button')) {
+      // Load the next batch without transferring focus to its first link.
+      next.click();
+      next=row.nextElementSibling;
+    }
+    next ||= e.shiftKey ? list.querySelector('.result:last-of-type') : list.firstElementChild;
+    if(!next) return;
+    active?.removeAttribute('aria-current');
+    next.firstElementChild.setAttribute('aria-current','true');
+    next.scrollIntoView({block:'nearest'});
+  };
 }
 for (const dialog of document.querySelectorAll('dialog')) {
   const close=document.createElement('button');
@@ -464,8 +598,8 @@ for (const dialog of document.querySelectorAll('dialog')) {
     if(e.target===dialog && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close();
   };
 }
-function openDialog(id) {
-  if(id==='find') search();
+function openDialog(id,nameIndex) {
+  if(id==='find') search(nameIndex);
   if(id==='terms') dictionary();
   $(id).showModal();
   $(id).querySelector('input[type=search]')?.select();
@@ -507,8 +641,8 @@ $('copy-link').onclick=()=>copyUrl(new URL('#'+readingRef(),location.href).href)
 
 if (document.body.dataset.ndl) {
   $('show-scan').onclick=()=>{
-    const n=pairs.get(readingRef()).page;
-    window.open('https://dl.ndl.go.jp/pid/'+document.body.dataset.ndl+'/1/'+n,'_blank','noopener,noreferrer');
+    const {page,ndl}=pairs.get(readingRef());
+    window.open('https://dl.ndl.go.jp/pid/'+(ndl || document.body.dataset.ndl)+'/1/'+page,'_blank','noopener,noreferrer');
   };
 }
 if(!isEdition) {
@@ -561,7 +695,7 @@ document.addEventListener('keydown',e=>{
     held=hover=focusRef=null; compare();
   }
   if(e.key==='/'){e.preventDefault();openDialog('find');}
-  if(e.key==='Enter' && refOf(e.target)) e.target.click();
+  if(e.key==='Enter' && e.target.matches('.segment')) e.target.click();
 });
 position();
 document.fonts.ready.then(()=>{

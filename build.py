@@ -11,6 +11,7 @@ import sys
 from string import Template
 from urllib.parse import urlsplit
 
+import edition_names
 from profile_pages import PROFILE_PAGES, write_profile_pages
 
 
@@ -680,13 +681,16 @@ def write_meiji_readers():
             raise ValueError("Nishi’s notebooks are missing")
         if slug == "gakumon-no-susume" and len(parts) != 17:
             raise ValueError("Expected seventeen installments")
+        entries = edition.get("names", [])
+        names = edition_names.patterns(entries)
+        used_names = set()
         pages = []
         images = []
         if slug == "seiyo-jijo" and len(parts) != 10:
             raise ValueError("Expected three, three and four volumes of Seiyo jijo")
         if slug == "yakugen-wakumon":
-            if len(parts) != 9 or [len(p["sections"]) for p in parts[:2]] != [36, 13]:
-                raise ValueError("Expected Yakugen, its supplement and seven groups of questions")
+            if len(parts) != 10 or [len(parts[i]["sections"]) for i in (0, 1, 9)] != [36, 13, 23]:
+                raise ValueError("Expected Yakugen, its supplement, seven kanbun groups and 23 Japanese entries")
         for part in parts + notes:
             if not part["title"] or not part["sections"]:
                 raise ValueError(f"Missing topic in {slug}")
@@ -715,7 +719,18 @@ def write_meiji_readers():
                                           or len(text.splitlines()) != 1
                                           for phrase in phrases for text in phrase):
                         raise ValueError(f"Invalid passage in {slug}, {section['title']}")
-                    paragraphs.append([[en, ja, page] for en, ja in phrases])
+                    paragraph = []
+                    for en, ja in phrases:
+                        if "㆐" <= ja[0] <= "㆟":
+                            raise ValueError(f"Detached return mark in {slug}, {section['title']}")
+                        pair = edition_names.annotate(en, ja, page, names)
+                        if len(pair) > 3:
+                            used_names.update(index for _, _, index in pair[3])
+                        paragraph.append(pair)
+                    paragraphs.append(paragraph)
+        for index, entry in enumerate(entries):
+            if index not in used_names:
+                raise ValueError(f"Unmatched name in {slug}: {entry['name']}")
         if images != sorted(images):
             raise ValueError(f"NDL images out of order in {slug}")
         if pages != sorted(set(pages)):
@@ -734,12 +749,20 @@ def write_meiji_readers():
         scan = ""
         if meta["ndl"]:
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
-        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs, scan=scan, **meta)
+        names_script = ""
+        name_setting = ""
+        if names:
+            names_script = '<script defer src="../meiji/names.js?v=1"></script>'
+            name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
+        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
+                                 scan=scan, name_setting=name_setting, names_script=names_script, **meta)
         (destination / "index.html").write_text(html, encoding="utf-8")
+        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
         (destination / "text.js").write_text(
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
             f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
-            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n",
+            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
+            f"const nameNotes = {json.dumps(cards, ensure_ascii=False)};\n",
             encoding="utf-8",
         )
 
