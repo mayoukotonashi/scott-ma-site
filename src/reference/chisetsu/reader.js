@@ -9,7 +9,8 @@ const illustrated = document.body.dataset.edition === 'agriculture';
 const clauseLinks = illustrated || Boolean(document.body.dataset.ndl);
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
-const indexedNames = byPage || illustrated || work === 'seidan' || work === 'keizairoku';
+const byBook = work === 'seidan' || work === 'keizairoku';
+const indexedNames = byPage || illustrated || byBook;
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
@@ -453,7 +454,7 @@ function toggleRail(open) {
   $('main').inert=!$('scrim').hidden;
   document.querySelector('.tools').inert=!$('scrim').hidden;
   if(narrow.matches && open) $('hide-rail').focus();
-  if(open && library) requestAnimationFrame(followSection);
+  if(open && (library || byBook)) requestAnimationFrame(followSection);
 }
 toggleRail(!narrow.matches);
 narrow.onchange=()=>toggleRail(!narrow.matches);

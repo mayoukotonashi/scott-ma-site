@@ -21,58 +21,68 @@
     "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1\">Households</a><a href=\"#part-2\">Wealth</a><a href=\"#part-3\">Appointments</a><a href=\"#part-4\">Laws and customs</a></nav>",
     "text_label": "Transcription",
     "rail_note": "",
-    "notes": "<h3>Four books of 政談</h3>\n<p>Ogyū Sorai (1666–1728) addresses the Tokugawa government. In <a href=\"#part-1\">Book I</a> he proposes tying households to particular places. In <a href=\"#part-2\">Book II</a> the same argument explains the cost of living in town. <a href=\"#part-3\">Book III</a> asks how to choose and employ officials. <a href=\"#part-4\">Book IV</a> takes up particular customs and closes with <a href=\"#part-4-68\">Sorai’s account of the four books</a>.</p>\n<p>The Japanese follows <i>Seidan</i> 政談, edited by 鹽島仁吉 (Tokyo, 經濟雜誌社, 1894), pp. 1–326, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/783370/1/9\">images 9</a>–<a href=\"https://dl.ndl.go.jp/pid/783370/1/173\">173</a>. Both <a href=\"https://dl.ndl.go.jp/pid/783370/1/121\">121</a> and 122 show the same spread. It appears here once. The edition includes the main text of all four books, leaving the publisher’s preliminary matter and contents in the scan.</p>\n<h3>Which fields should a scholar study?</h3>\n<p>In <a href=\"#part-4-64\">Book IV</a> Sorai reports Hayashi Shunsai’s five fields and ten grades. He then recalls <a href=\"#part-4-65\">four branches of Japanese learning</a> before giving <a href=\"#part-4-66\">his own proposal</a>. The <a href=\"https://dl.ndl.go.jp/pid/783370/1/172\">1894 text</a> says “some eight fields” and names seven. The <a href=\"https://dl.ndl.go.jp/pid/783374/1/64\">1868 printing</a> includes history (歷史) between prose and law and <a href=\"https://dl.ndl.go.jp/pid/783374/1/65\">continues</a> with pupils (弟子) where 1894 has children (子供). The English follows 1894. Classical studies already belong to the scholars’ regular work.</p>\n<p>In <a href=\"#part-3-41\">Book III</a> Sorai reads <i>Analects</i> 2.12 through the work of employing people. The “all-purpose pill” (萬能丸) is his caricature of the view he attributes to Zhu Xi. Compare <a href=\"/reference/keizairoku/#part-7-18\">Shundai on the transmission of a specialty</a> and <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō on dividing study into fields</a>. The parallels leave open what Tansō took from each author.</p>\n<h3>Readings to check</h3>\n<p>In the <a href=\"https://dl.ndl.go.jp/pid/783370/1/67\">passage on rents</a> the figures for a property are fifty and two thousand ryō. The next sentence says 四千倍, “four thousandfold.” In Book III the discussion of <a href=\"https://dl.ndl.go.jp/pid/783370/1/85\">grades of merit</a> interrupts that of record keeping on <a href=\"https://dl.ndl.go.jp/pid/783370/1/88\">images 88–89</a>. Brackets mark the shifts in the English. The three circles after 虛 on <a href=\"https://dl.ndl.go.jp/pid/783370/1/111\">image 111</a> appear as […] in English.</p>\n<p>On <a href=\"https://dl.ndl.go.jp/pid/783370/1/119\">p. 220</a> the English reads 大和 as 大知, “great wisdom,” in light of the passage about Shun in chapter 6 of the <i>Mean</i>. The print breaks off abruptly in the discussion of a dissolved house on <a href=\"https://dl.ndl.go.jp/pid/783370/1/142\">image 142</a>. The <a href=\"https://dl.ndl.go.jp/pid/783370/1/173\">conclusion</a> calls the discussion of offices the second book. It is the third here.</p>\n<h3>Reading this edition</h3>\n<p>Both the Japanese transcription and the English translation are works in progress. The transcription draws on the scan and <a href=\"https://lab.ndl.go.jp/dl/book/783370\">National Diet Library OCR</a>. Selected readings have been checked against the images. It retains historical spellings with some regularization, expanded abbreviations and tentative corrections. Repeated page headings, emphasis dots and most small glosses are omitted. The numbered books and Japanese chapter titles follow the print. The shorter English headings and paragraph divisions are editorial.</p>\n<p>The main language is Japanese. Classical quotations appear within the Japanese text. Red subscripts give selected return marks (返り点) where legible. Use <b>Aa</b> to hide them. The English is an AI working translation from the source text and still needs independent scholarly review. It retains period judgments and discriminatory descriptions of people and occupations. Misread characters, incorrect names and figures, omissions and errors in translation or alignment are possible. Before quoting, check <b>View scan</b> for the image where a passage starts. It may continue onto the next image.</p>\n<p>Each phrase has a counterpart in the other column. Some clauses are grouped to accommodate changes in word order. Dotted names open notes. Choose a teal term to compare passages in the glossary. Counts cover distinct phrases containing the written form in the original, including modern character variants. Compounds may have other meanings. English links mark selected translations.</p>"
+    "notes": "<h3>Four books of 政談</h3>\n<p>Ogyū Sorai (1666–1728) addresses the Tokugawa government. In <a href=\"#part-1\">Book I</a> he proposes tying households to particular places. In <a href=\"#part-2\">Book II</a> the same argument explains the cost of living in town. <a href=\"#part-3\">Book III</a> asks how to choose and employ officials. <a href=\"#part-4\">Book IV</a> takes up particular customs and closes with <a href=\"#part-4-68\">Sorai’s account of the four books</a>.</p>\n<p>The Japanese follows <i>Seidan</i> 政談, edited by 鹽島仁吉 (Tokyo, 經濟雜誌社, 1894), pp. 1–326, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/783370/1/9\">images 9</a>–<a href=\"https://dl.ndl.go.jp/pid/783370/1/173\">173</a>. Both <a href=\"https://dl.ndl.go.jp/pid/783370/1/121\">121</a> and 122 show the same spread. It appears here once. The edition includes the main text of all four books, leaving the publisher’s preliminary matter and contents in the scan.</p>\n<h3>Which fields should a scholar study?</h3>\n<p>In <a href=\"#part-4-64\">Book IV</a> Sorai reports Hayashi Shunsai’s five fields and ten grades. He then recalls <a href=\"#part-4-65\">four branches of Japanese learning</a> before giving <a href=\"#part-4-66\">his own proposal</a>. The <a href=\"https://dl.ndl.go.jp/pid/783370/1/172\">1894 text</a> says “some eight fields” and names seven. The <a href=\"https://dl.ndl.go.jp/pid/783374/1/64\">1868 printing</a> includes history (歷史) between prose and law and <a href=\"https://dl.ndl.go.jp/pid/783374/1/65\">continues</a> with pupils (弟子) where 1894 has children (子供). The English follows 1894. Classical studies already belong to the scholars’ regular work.</p>\n<p>In <a href=\"#part-3-41\">Book III</a> Sorai reads <i>Analects</i> 2.12 through the work of employing people. The “all-purpose pill” (萬能丸) is his caricature of the view he attributes to Zhu Xi. Compare <a href=\"/reference/keizairoku/#part-7-18\">Shundai on the transmission of a specialty</a> and <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō on dividing study into fields</a>. The parallels leave open what Tansō took from each author.</p>\n<h3>Readings to check</h3>\n<p>In the <a href=\"https://dl.ndl.go.jp/pid/783370/1/67\">passage on rents</a> the figures for a property are fifty and two thousand ryō. The next sentence says 四千倍, “four thousandfold.” In Book III the discussion of <a href=\"https://dl.ndl.go.jp/pid/783370/1/85\">grades of merit</a> interrupts that of record keeping on <a href=\"https://dl.ndl.go.jp/pid/783370/1/88\">images 88–89</a>. Brackets mark the shifts in the English. The three circles after 虛 on <a href=\"https://dl.ndl.go.jp/pid/783370/1/111\">image 111</a> appear as […] in English.</p>\n<p>On <a href=\"https://dl.ndl.go.jp/pid/783370/1/119\">p. 220</a> the English reads 大和 as 大知, “great wisdom,” in light of the passage about Shun in chapter 6 of the <i>Mean</i>. The print breaks off abruptly in the discussion of a dissolved house on <a href=\"https://dl.ndl.go.jp/pid/783370/1/142\">image 142</a>. The <a href=\"https://dl.ndl.go.jp/pid/783370/1/173\">conclusion</a> calls the discussion of offices the second book. It is the third here.</p>\n<h3>Reading this edition</h3>\n<p>Both the Japanese transcription and the English translation are works in progress. The transcription draws on the scan and <a href=\"https://lab.ndl.go.jp/dl/book/783370\">National Diet Library OCR</a>. Selected readings have been checked against the images. It retains historical spellings with some regularization, expanded abbreviations and tentative corrections. Repeated page headings, emphasis dots and most small glosses are omitted. The numbered books and Japanese chapter titles follow the print. The shorter English headings and paragraph divisions are editorial.</p>\n<p>The main language is Japanese. Classical quotations appear within the Japanese text. Red subscripts give selected return marks (返り点) where legible. Use <b>Aa</b> to hide them. The English is an AI working translation from the source text and still needs independent scholarly review. It retains period judgments and discriminatory descriptions of people and occupations. Misread characters, incorrect names and figures, omissions and errors in translation or alignment are possible. Before quoting, check <b>View scan</b> for the image where a passage starts. It may continue onto the next image.</p>\n<p>Each phrase has a counterpart in the other column. Some clauses are grouped to accommodate changes in word order. Dotted names open notes. Choose a teal term to compare passages in the glossary. Its Names index gathers the passages identified by each note, including alternate names. Counts cover distinct phrases containing the written form in the original, including modern character variants. Compounds may have other meanings. English links mark selected translations.</p>"
   },
   "glossary": {
     "學問": {
       "reading": "gakumon",
       "definition": "Study or learning, including the work of training for public service.",
-      "cue": "learning|study|studies|scholarship"
+      "cue": "learning|study|studies|scholarship",
+      "kana": "がくもん"
     },
     "君子": {
       "reading": "kunshi",
       "definition": "A gentleman. The term can mark a person’s standing, moral character or responsibility for governing others.",
-      "cue": "gentlem[ae]n"
+      "cue": "gentlem[ae]n",
+      "kana": "くんし"
     },
     "人才": {
       "reading": "jinzai",
       "definition": "Talented people considered for public employment. Read alongside the discussion of how their abilities come to light.",
-      "cue": "talent(?:ed men)?|men of talent|able men"
+      "cue": "talent(?:ed men)?|men of talent|able men",
+      "kana": "じんざい"
     },
     "儒者": {
       "reading": "jusha",
       "definition": "A Confucian scholar, especially one employed to study, teach and advise a governing house.",
-      "cue": "Confucian scholars?|scholars?"
+      "cue": "Confucian scholars?|scholars?",
+      "kana": "じゅしゃ"
     },
     "學校": {
       "reading": "gakkō",
       "definition": "A school. The authors are particularly concerned with the schools that governments establish and maintain.",
-      "cue": "schools?"
+      "cue": "schools?",
+      "kana": "がっこう"
     },
     "文武": {
       "reading": "bunbu",
       "definition": "The civil and martial sides of learning, service or government.",
-      "cue": "civil and (?:military|martial)|letters and arms"
+      "cue": "civil and (?:military|martial)|letters and arms",
+      "kana": "ぶんぶ"
     },
     "聖人": {
       "reading": "seijin",
       "definition": "A sage. Frequently one of the ancient rulers credited with devising the institutions of civilized life.",
-      "cue": "sages?"
+      "cue": "sages?",
+      "kana": "せいじん"
     },
     "人情": {
       "reading": "ninjō",
       "definition": "Human feelings and inclinations. What people can ordinarily be expected to feel and do under given conditions.",
-      "cue": "human (?:feelings|nature)|feelings|inclinations"
+      "cue": "human (?:feelings|nature)|feelings|inclinations",
+      "kana": "にんじょう"
     },
     "風俗": {
       "reading": "fūzoku",
       "definition": "Customs, the habits of conduct that spread through a society by imitation and long practice.",
-      "cue": "customs?|manners|habits?|ways"
+      "cue": "customs?|manners|habits?|ways",
+      "kana": "ふうぞく"
     },
     "制度": {
       "reading": "seido",
       "definition": "Institutions or regulations. An established arrangement for ordering conduct, including distinctions of rank and limits on spending.",
-      "cue": "institutions?|regulations?|system|rules?"
+      "cue": "institutions?|regulations?|system|rules?",
+      "kana": "せいど"
     },
     "古法": {
       "reading": "kohō",
@@ -82,17 +92,20 @@
     "封建": {
       "reading": "hōken",
       "definition": "Enfeoffment. A ruler invests lords with territories and leaves the government of each to its lord and his successors.",
-      "cue": "enfeoffment|feudal(?: government| rule| system)?"
+      "cue": "enfeoffment|feudal(?: government| rule| system)?",
+      "kana": "ほうけん"
     },
     "郡縣": {
       "reading": "gunken",
       "definition": "Commanderies and counties, administrative districts governed by officials appointed from the center.",
-      "cue": "commanderies and counties|commandery and county"
+      "cue": "commanderies and counties|commandery and county",
+      "kana": "ぐんけん"
     },
     "戶籍": {
       "reading": "koseki",
       "definition": "A household register tying people to recognized households and places of residence.",
-      "cue": "household registers?|household registration"
+      "cue": "household registers?|household registration",
+      "kana": "こせき"
     },
     "人別帳": {
       "reading": "ninbetsuchō",
@@ -122,12 +135,14 @@
     "百姓": {
       "reading": "hyakushō",
       "definition": "Farm households or villagers. In passages on ancient government it can also mean the people at large.",
-      "cue": "farmers?|villagers?|peasants?|commoners?"
+      "cue": "farmers?|villagers?|peasants?|commoners?",
+      "kana": "ひゃくしょう"
     },
     "町人": {
       "reading": "chōnin",
       "definition": "Townspeople, especially merchant and artisan households in the towns under warrior government.",
-      "cue": "townsm[ae]n|townspeople"
+      "cue": "townsm[ae]n|townspeople",
+      "kana": "ちょうにん"
     },
     "年貢": {
       "reading": "nengu",
@@ -142,12 +157,14 @@
     "石": {
       "reading": "koku",
       "definition": "A dry measure of ten to or one hundred shō. Rice yields, fief assessments and stipends are often expressed in koku. The same graph can mean stone.",
-      "cue": "koku"
+      "cue": "koku",
+      "kana": "こく"
     },
     "兩": {
       "reading": "ryō",
       "definition": "A unit of account in gold. One ryō was divided into four bu. The same graph also means both.",
-      "cue": "ryō"
+      "cue": "ryō",
+      "kana": "りょう"
     },
     "儉約": {
       "reading": "ken’yaku",
@@ -162,37 +179,44 @@
     "器量": {
       "reading": "kiryō",
       "definition": "A person’s capacity or fitness. In choosing officials Sorai asks which particular work will call it forth.",
-      "cue": "ability|abilities|capacities|capacity|fitness"
+      "cue": "ability|abilities|capacities|capacity|fitness",
+      "kana": "きりょう"
     },
     "才智": {
       "reading": "saichi",
       "definition": "Talent and intelligence as they appear in the exercise of judgment. Sorai often asks what keeps subordinates from showing them.",
-      "cue": "talents?|ability|abilities|intelligence|judgment"
+      "cue": "talents?|ability|abilities|intelligence|judgment",
+      "kana": "さいち"
     },
     "賢才": {
       "reading": "kensai",
       "definition": "Worthy and able people whom a superior must recognize, appoint and put to work.",
-      "cue": "worthy and able(?: men)?|able men|talent"
+      "cue": "worthy and able(?: men)?|able men|talent",
+      "kana": "けんさい"
     },
     "得手": {
       "reading": "ete",
       "definition": "A particular strength or knack. In 得手不得手 the things a person does well are paired with those he does poorly.",
-      "cue": "strengths?(?: and weaknesses)?|strong point|knack"
+      "cue": "strengths?(?: and weaknesses)?|strong point|knack",
+      "kana": "えて"
     },
     "家業": {
       "reading": "kagyō",
       "definition": "The occupation of a house, passed on with its skills and resources. Sorai calls classical study the ordinary business of a scholar’s family.",
-      "cue": "family occupation|occupation|family business"
+      "cue": "family occupation|occupation|family business",
+      "kana": "かぎょう"
     },
     "五科": {
       "reading": "goka",
       "definition": "Shunsai’s five fields of study. The ten grades track pupils’ progress within them.",
-      "cue": "five fields"
+      "cue": "five fields",
+      "kana": "ごか"
     },
     "經學": {
       "reading": "keigaku",
       "definition": "Study and interpretation of the Confucian Classics.",
-      "cue": "classical studies|classics"
+      "cue": "classical studies|classics",
+      "kana": "けいがく"
     },
     "講釋": {
       "reading": "kōshaku",
@@ -232,12 +256,14 @@
     "大名": {
       "reading": "daimyō",
       "definition": "A territorial lord whose assessed holding under the Tokugawa is at least ten thousand koku.",
-      "cue": "daimyo|lords?"
+      "cue": "daimyo|lords?",
+      "kana": "だいみょう"
     },
     "旗本": {
       "reading": "hatamoto",
       "definition": "Bannermen. Direct shogunal retainers below daimyo rank with the privilege of audience.",
-      "cue": "bannerm[ae]n"
+      "cue": "bannerm[ae]n",
+      "kana": "はたもと"
     },
     "家來": {
       "reading": "kerai",
@@ -252,17 +278,20 @@
     "與力": {
       "reading": "yoriki",
       "definition": "A lieutenant serving under a commander or magistrate. In civil administration the yoriki supervised lower-ranking constables.",
-      "cue": "lieutenants?"
+      "cue": "lieutenants?",
+      "kana": "よりき"
     },
     "同心": {
       "reading": "dōshin",
       "definition": "A lower-ranking officer attached to a unit or magistrate’s staff, often a constable in Edo.",
-      "cue": "constables?"
+      "cue": "constables?",
+      "kana": "どうしん"
     },
     "譜代": {
       "reading": "fudai",
       "definition": "Hereditary service. Used of generations of dependents of one house and of lords long attached to the Tokugawa.",
-      "cue": "hereditary(?: retainers| servants| service)?|hereditary ties"
+      "cue": "hereditary(?: retainers| servants| service)?|hereditary ties",
+      "kana": "ふだい"
     },
     "奉公人": {
       "reading": "hōkōnin",
@@ -292,12 +321,14 @@
     "旅宿": {
       "reading": "ryoshuku",
       "definition": "Temporary lodging away from home. Sorai applies this even to warriors living for years in Edo at a distance from their land.",
-      "cue": "lodgings?|living away from home"
+      "cue": "lodgings?|living away from home",
+      "kana": "りょしゅく"
     },
     "城下": {
       "reading": "jōka",
       "definition": "The town below a castle. In appeals to the shogun the castle town usually means Edo.",
-      "cue": "castle town|Edo"
+      "cue": "castle town|Edo",
+      "kana": "じょうか"
     },
     "屋敷": {
       "reading": "yashiki",
@@ -307,7 +338,8 @@
     "浪人": {
       "reading": "rōnin",
       "definition": "A warrior without a lord, often after the dissolution of the house he served.",
-      "cue": "masterless warriors?|rōnin"
+      "cue": "masterless warriors?|rōnin",
+      "kana": "ろうにん"
     },
     "直段": {
       "reading": "nedan",
@@ -325,7 +357,8 @@
     "武家": {
       "reading": "buke",
       "definition": "A warrior house, the warrior estate or government by warrior houses, according to context.",
-      "cue": "warriors?|warrior (?:houses?|government)"
+      "cue": "warriors?|warrior (?:houses?|government)",
+      "kana": "ぶけ"
     },
     "直垂": {
       "reading": "hitatare",
@@ -5901,8 +5934,20 @@
               50,
               [
                 [
-                  "For instance, a summons dated to the hour orders appearance at the fourth hour but arrives halfway through the fifth, just half an hour of the old reckoning beforehand. No one considers distance or the urgency of the business. Or seven or eight days before a company sets out for garrison duty, an ordinary guardsman is made company head. In those few days he must equip a traveling retinue to match his new colleagues and set out.",
-                  "譬へは四つ時に罷出よと云ふ、刻付之ある召狀五つ半に到着す、是道の遠近を知らず事の緩急の了簡なき故斯の如し、又在番の組なと發足前七八日に成て平番の內より組頭を仰せ付けらるゝ類に、七八日の內に急に組頭を道中の供廻りを相役なみに支度して發足せねはならぬ事なるに、"
+                  "For instance, a summons dated to the hour orders appearance at the fourth hour but arrives halfway through the fifth, just half an hour of the old reckoning beforehand.",
+                  "譬へは四つ時に罷出よと云ふ、刻付之ある召狀五つ半に到着す、"
+                ],
+                [
+                  "No one considers distance or the urgency of the business.",
+                  "是道の遠近を知らず事の緩急の了簡なき故斯の如し、"
+                ],
+                [
+                  "Or seven or eight days before a company sets out for garrison duty, an ordinary guardsman is made company head.",
+                  "又在番の組なと發足前七八日に成て平番の內より組頭を仰せ付けらるゝ類に、"
+                ],
+                [
+                  "In those few days he must equip a traveling retinue to match his new colleagues and set out.",
+                  "七八日の內に急に組頭を道中の供廻りを相役なみに支度して發足せねはならぬ事なるに、"
                 ],
                 [
                   "In some cases he does not even receive the allowance of his office.",
@@ -7554,8 +7599,20 @@
               62,
               [
                 [
-                  "These standards extend from everyday conduct, dress, food, utensils, housing, employment of servants, the lady’s etiquette, greetings, presents, messengers, retinues in town and arrangements on the road to coming of age, marriage, funerals and sacrifices. They are neither ancient institutions nor rules prescribed by the shogunate. People looked around them, copied their equals and followed the growing splendor of the times. What fashion produced, years of observance have now made a “standard.”",
-                  "其格と云ふものは朝夕の身の持やう衣服食事器物家居人の使ひやう奧方の作法音信贈答使者の次第御城下徘徊の供廻道中の次第より冠婚葬祭の禮迄古の制度にもあらす、又公儀より定め玉ふ法にもあらす、世の風俗にて自然と奢美になりたるあたりを見合はせ、並を見合はせ時の風俗にて出來たることか年久しく取り行ふ故、當時に至りては之を格と名付け、"
+                  "These standards extend from everyday conduct, dress, food, utensils, housing, employment of servants, the lady’s etiquette, greetings, presents, messengers, retinues in town and arrangements on the road to coming of age, marriage, funerals and sacrifices.",
+                  "其格と云ふものは朝夕の身の持やう衣服食事器物家居人の使ひやう奧方の作法音信贈答使者の次第御城下徘徊の供廻道中の次第より冠婚葬祭の禮迄"
+                ],
+                [
+                  "They are neither ancient institutions nor rules prescribed by the shogunate.",
+                  "古の制度にもあらす、又公儀より定め玉ふ法にもあらす、"
+                ],
+                [
+                  "People looked around them, copied their equals and followed the growing splendor of the times.",
+                  "世の風俗にて自然と奢美になりたるあたりを見合はせ、並を見合はせ"
+                ],
+                [
+                  "What fashion produced, years of observance have now made a “standard.”",
+                  "時の風俗にて出來たることか年久しく取り行ふ故、當時に至りては之を格と名付け、"
                 ]
               ]
             ],
@@ -10084,8 +10141,20 @@
                   "老人女はつむぎまてを着用すへし、"
                 ],
                 [
-                  "Forbid all else, strictly excluding such evasions as counting Santome, kanaichi and imported cotton fabrics as ordinary cotton. In their houses forbid alcoves, staggered shelves, study windows, horizontal tie beams, verandas showing the end grain, papered sliding doors, wall coverings, red stain, white clay, screens with wooden bases, slatted doors, cedar doors, transoms and the like, as well as formal entrances with raised platforms and paneled ceilings.",
-                  "其外堅く用ゆへからす、斯の如く立つるときは假令さんとめ金市唐木綿を木綿の內なりとて用ゆるやうなる紛らかしたることをは堅く禁すへし、家居にはとこちがひたな書院つくりなげしつくり切り目ゑんからかみ障子はりつけ赤すり白土こし障子まいら戶杉戶らんまのたぐひ玄關しきたいを付け天井はることかたく禁すへし、"
+                  "Forbid all else, strictly excluding such evasions as counting Santome, kanaichi and imported cotton fabrics as ordinary cotton.",
+                  "其外堅く用ゆへからす、斯の如く立つるときは假令さんとめ金市唐木綿を木綿の內なりとて用ゆるやうなる紛らかしたることをは堅く禁すへし、"
+                ],
+                [
+                  "In their houses forbid alcoves, staggered shelves, study windows, horizontal tie beams,",
+                  "家居にはとこちがひたな書院つくりなげしつくり"
+                ],
+                [
+                  "verandas showing the end grain, papered sliding doors, wall coverings, red stain, white clay, screens with wooden bases, slatted doors, cedar doors, transoms and the like,",
+                  "切り目ゑんからかみ障子はりつけ赤すり白土こし障子まいら戶杉戶らんまのたぐひ"
+                ],
+                [
+                  "as well as formal entrances with raised platforms and paneled ceilings.",
+                  "玄關しきたいを付け天井はることかたく禁すへし、"
                 ]
               ]
             ],
@@ -11845,12 +11914,8 @@
                   "小六明神と云ふは小六と云ふ馬かたなり、"
                 ],
                 [
-                  "A young man named Nezu in the household of Lord Seiyōin was executed. Fearing his curse people put up a little shrine.",
-                  "根津權現と云ふは淸揚院樣御家中にて根津某と云ふ稚きものゝ刑にあひたるか祟るとて小きほこらを立てたるが、"
-                ],
-                [
-                  "This is Nezu Gongen, now extraordinarily splendid through the subsequent attentions of the ladies.",
-                  "後には女中の取扱ひにて今は特の外に結搆になる、"
+                  "A young man named Nezu in the household of Lord Seiyōin was executed. Fearing his curse people put up a little shrine. This is Nezu Gongen, now extraordinarily splendid through the subsequent attentions of the ladies.",
+                  "根津權現と云ふは淸揚院樣御家中にて根津某と云ふ稚きものゝ刑にあひたるか祟るとて小きほこらを立てたるが、後には女中の取扱ひにて今は特の外に結搆になる、"
                 ],
                 [
                   "Examples are countless.",
@@ -15537,8 +15602,12 @@
               119,
               [
                 [
-                  "Take the worthy and able man to mean a man of one particular capacity. Expect to find most such men among those with a quirk and employ them thoroughly so that they throw themselves into their duties.",
-                  "故に賢才と云ふは一器量ある人を云ひて、左樣の人は一癖ある人の內に多くはあるものなりと料見して、其の人の役儀にはまるやうに使ひ込むときは"
+                  "Take the worthy and able man to mean a man of one particular capacity.",
+                  "故に賢才と云ふは一器量ある人を云ひて、"
+                ],
+                [
+                  "Expect to find most such men among those with a quirk and employ them thoroughly so that they throw themselves into their duties.",
+                  "左樣の人は一癖ある人の內に多くはあるものなりと料見して、其の人の役儀にはまるやうに使ひ込むときは"
                 ],
                 [
                   "Then true worth and ability will appear.",
@@ -18526,8 +18595,20 @@
               143,
               [
                 [
-                  "If the castle becomes a shogunal guard post, even an officer of small means sent there will have enough guards with the addition of these country samurai. If it is granted to another lord, attach the country samurai to the castle. Order that he may advance those of any standing who please him or punish and execute offenders at his discretion just like his original retainers. Then the warriors of a daimyo household will never join their lord in wickedness.",
-                  "其城御番城になるときも小身ものを遣されても、番人は右の鄕さむらいを加へて事足るへし、又其城を別に下さるゝときも、其鄕さむらいをは城付として上下の氣に入り取たて候はんも、又罪ありて刑戮せんも、元來よりの家中にかはりなく心次第にせよと御定め有るへし、斯の如くなるときは大名の家中諸士長く主人の惡逆に組すること有まじ、"
+                  "If the castle becomes a shogunal guard post, even an officer of small means sent there will have enough guards with the addition of these country samurai.",
+                  "其城御番城になるときも小身ものを遣されても、番人は右の鄕さむらいを加へて事足るへし、"
+                ],
+                [
+                  "If it is granted to another lord, attach the country samurai to the castle.",
+                  "又其城を別に下さるゝときも、其鄕さむらいをは城付として"
+                ],
+                [
+                  "Order that he may advance those of any standing who please him or punish and execute offenders at his discretion just like his original retainers.",
+                  "上下の氣に入り取たて候はんも、又罪ありて刑戮せんも、元來よりの家中にかはりなく心次第にせよと御定め有るへし、"
+                ],
+                [
+                  "Then the warriors of a daimyo household will never join their lord in wickedness.",
+                  "斯の如くなるときは大名の家中諸士長く主人の惡逆に組すること有まじ、"
                 ]
               ]
             ],
@@ -23164,12 +23245,6 @@
       "note": "The Xia, Shang and Zhou. Their governments illustrate different ways of carrying on the work of the sages."
     },
     {
-      "name": "Yin",
-      "native": "殷",
-      "period": "Early China",
-      "note": "Another name for the Shang dynasty, associated with the last capital of the Shang kings."
-    },
-    {
       "name": "Zhou",
       "native": "周",
       "period": "c. 1046–256 BCE",
@@ -23822,6 +23897,13 @@
       "ja": "小六(?:明神)?"
     },
     {
+      "name": "Nezu Gongen",
+      "native": "根津權現",
+      "period": "Edo shrine",
+      "note": "Shrine at Nezu in Edo. Sorai’s account of its origin illustrates his suspicion of stories about local divinities.",
+      "ja": "根津[權権]現"
+    },
+    {
       "name": "Fushimi",
       "native": "伏見",
       "period": "Yamashiro province",
@@ -23927,6 +24009,20 @@
       "native": "大江匡房",
       "period": "1041–1111",
       "note": "Heian court scholar and poet remembered for his learning in precedent and military affairs."
+    },
+    {
+      "name": "Gaozong of Yin",
+      "native": "殷高宗",
+      "period": "Shang tradition",
+      "note": "Temple name of Wu Ding. In the traditional account he sees the minister Fu Yue in a dream before the two have met.",
+      "en": "Gaozong of Yin",
+      "ja": "高宗"
+    },
+    {
+      "name": "Fu Yue",
+      "native": "傅說",
+      "period": "Shang tradition",
+      "note": "Minister whom Wu Ding recognized from a dream. He is said to have been working on a rammed-earth wall when the king sought him out."
     }
   ]
 }

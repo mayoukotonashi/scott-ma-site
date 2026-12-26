@@ -17,62 +17,72 @@
     "dates": "Preface dated 1729",
     "description": "Read Dazai Shundai’s Keizairoku in Japanese and English. All ten books, the preface and notes on usage, with a glossary and National Diet Library scans.",
     "search_hint": "Try “経済”, “經濟” or “keizai”.",
-    "intro": "Shundai begins with a weaver arranging the warp. What holds a country together? His answers range from the pitch of a pipe to the price of rice, the education of a physician’s son and the moment to leave well enough alone. Hover over a phrase or tap it to compare. Teal terms open the glossary. Dotted names open notes.",
+    "intro": "Shundai explains statecraft through a weaver arranging the warp. What holds a country together? His answers range from the pitch of a pipe to the price of rice, the education of a physician’s son and the moment to leave well enough alone. Hover over a phrase or tap it to compare. Teal terms open the glossary. Dotted names open notes.",
     "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1\">Preface</a><a href=\"#part-2\">Statecraft</a><a href=\"#part-6\">Grain and money</a><a href=\"#part-7-13\">Education</a><a href=\"#part-11\">The Changes</a></nav>",
     "text_label": "Transcription",
     "rail_note": "",
-    "notes": "<h3>The preface and ten books of 經濟錄</h3>\n<p>Dazai Shundai (1680–1747) signs the <a href=\"#part-1\">preface</a> with his personal name Jun 純 and dates it to Kyōhō 14 (1729). His <a href=\"#part-1-2\">notes on usage</a> explain how he refers to rulers and ranks. In <a href=\"#part-2\">Book I</a> he defines 經濟 (<i>keizai</i>) as putting the world in order and bringing relief to the people. The word here includes government, ritual, education and the arts of war as well as the subjects now called economics.</p>\n<p>The Japanese follows <i>Keizairoku</i> 經濟錄, edited by 鹽島仁吉 (Tokyo, 經濟雜誌社, 1894). The National Diet Library scan gives the <a href=\"https://dl.ndl.go.jp/pid/799312/1/4\">preface</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/6\">凡例</a> and all ten books from <a href=\"https://dl.ndl.go.jp/pid/799312/1/11\">image 11</a> through <a href=\"https://dl.ndl.go.jp/pid/799312/1/218\">218</a>. Images <a href=\"https://dl.ndl.go.jp/pid/799312/1/194\">194</a> and 195 show the same spread, included once. The publisher’s introductory material, contents and colophon remain in the scan.</p>\n<h3>Specialization and family occupation</h3>\n<p>In <a href=\"#part-3-28\">Book II</a> Shundai credits court musicians with preserving a tradition. In <a href=\"#part-7-18\">Book VI</a> he defines 專門 (<i>senmon</i>) as establishing a house and passing down its occupation. He objects to restricting a child to that occupation. Read the <a href=\"#part-7-21\">physician’s son</a> alongside the <a href=\"#part-7-23\">examination subjects</a>, <a href=\"/reference/seidan/#part-4-66\">Sorai’s division of scholarly labor</a> and <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō’s use of 專門</a>.</p>\n<h3>Names, numbers and uncertain readings</h3>\n<p>Some lists and figures disagree even within the print. Examples include <a href=\"https://dl.ndl.go.jp/pid/799312/1/31\">ancestral temples</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/34\">village archery</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/50\">clerks and runners</a>, the <a href=\"https://dl.ndl.go.jp/pid/799312/1/52\">six boards</a> (four listed), and the <a href=\"https://dl.ndl.go.jp/pid/799312/1/134\">size of a township</a>. In Book III compare the titles for the autumn office on <a href=\"https://dl.ndl.go.jp/pid/799312/1/48\">image 48</a> and <a href=\"https://dl.ndl.go.jp/pid/799312/1/67\">image 67</a>. Arithmetic in the measures and coinage sections needs particular care.</p>\n<p>In Book V the earthquake and eruption dates on <a href=\"https://dl.ndl.go.jp/pid/799312/1/94\">image 94</a> follow the print. The Genroku earthquake fell on the twenty-third day of the eleventh month of Genroku 16 and the Fuji eruption began on the twenty-third day of the eleventh month of Hōei 4. The account of coins gives forms including 開通元祿 and 和同界珍. Compare the inscriptions 開元通寶 and 和同開珎. The account also varies in its dates for the death of Ienobu, who died in Shōtoku 2 (1712).</p>\n<p>Book VIII gives different figures from the <i>Records of the Grand Historian</i> for <a href=\"https://dl.ndl.go.jp/pid/799312/1/162\">Shang Yang’s reward</a>. The story about <a href=\"https://dl.ndl.go.jp/pid/799312/1/168\">the daughter who petitioned against mutilation</a> belongs to Tiying, daughter of Chunyu Yi 淳于意. The print names Chunyu Kun 淳于髡. Shundai’s claim that Christianity disappeared from Japan reflects the official view of his time.</p>\n<p>Where <a href=\"https://dl.ndl.go.jp/pid/799312/1/185\">Book IX</a> prints 鄭 (Zheng), the English reads Zeng 鄫. The entry under Duke Xiang, year 6, in the <i>Spring and Autumn Annals</i> is 莒人滅鄫. In Book X the argument about a person’s allotted years breaks off on <a href=\"https://dl.ndl.go.jp/pid/799312/1/213\">image 213</a>. The English marks the break with […].</p>\n<h3>Reading this edition</h3>\n<p>Both the Japanese transcription and the English translation are works in progress. The transcription draws on the scan and <a href=\"https://lab.ndl.go.jp/dl/book/799312\">National Diet Library OCR</a>. Selected readings have been checked against the images. It retains historical spellings with some regularization, expanded abbreviations and tentative corrections. Repeated page headings, emphasis dots and most small glosses are omitted. The numbered books and Japanese chapter titles follow the print. The shorter English headings and paragraph divisions are editorial.</p>\n<p>The main language is Japanese. Classical quotations appear within the Japanese text. Red subscripts give selected return marks (返り点) where legible. Use <b>Aa</b> to hide them. The English is an AI working translation from the source text and still needs independent scholarly review. It retains period judgments and discriminatory descriptions of people and occupations. Misread characters, incorrect names and figures, omissions and errors in translation or alignment are possible. Before quoting, check <b>View scan</b> for the image where a passage starts. It may continue onto the next image.</p>\n<p>Each phrase has a counterpart in the other column. Some clauses are grouped to accommodate changes in word order. Dotted names open notes. Choose a teal term to compare passages in the glossary. Counts cover distinct phrases containing the written form in the original, including modern character variants. Compounds may have other meanings. English links mark selected translations.</p>"
+    "notes": "<h3>The preface and ten books of 經濟錄</h3>\n<p>Dazai Shundai (1680–1747) signs the <a href=\"#part-1\">preface</a> with his personal name Jun 純 and dates it to Kyōhō 14 (1729). His <a href=\"#part-1-2\">notes on usage</a> explain how he refers to rulers and ranks. In <a href=\"#part-2\">Book I</a> he defines 經濟 (<i>keizai</i>) as putting the world in order and bringing relief to the people. The word here includes government, ritual, education and the arts of war as well as the subjects now called economics.</p>\n<p>The Japanese follows <i>Keizairoku</i> 經濟錄, edited by 鹽島仁吉 (Tokyo, 經濟雜誌社, 1894). The National Diet Library scan gives the <a href=\"https://dl.ndl.go.jp/pid/799312/1/4\">preface</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/6\">凡例</a> and all ten books from <a href=\"https://dl.ndl.go.jp/pid/799312/1/11\">image 11</a> through <a href=\"https://dl.ndl.go.jp/pid/799312/1/218\">218</a>. Images <a href=\"https://dl.ndl.go.jp/pid/799312/1/194\">194</a> and 195 show the same spread, included once. The publisher’s introductory material, contents and colophon remain in the scan.</p>\n<h3>Specialization and family occupation</h3>\n<p>In <a href=\"#part-3-28\">Book II</a> Shundai credits court musicians with preserving a tradition. In <a href=\"#part-7-18\">Book VI</a> (<a href=\"https://dl.ndl.go.jp/pid/799312/1/137\">p. 253</a>) he defines 專門 (<i>senmon</i>) as establishing a house and passing down its occupation. He objects to restricting a child to that occupation. Read the <a href=\"#part-7-21\">physician’s son</a> alongside the <a href=\"#part-7-23\">examination subjects</a>, <a href=\"/reference/seidan/#part-4-66\">Sorai’s division of scholarly labor</a> and <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō’s use of 專門</a>.</p>\n<h3>Names, numbers and uncertain readings</h3>\n<p>Some lists and figures disagree even within the print. Examples include <a href=\"https://dl.ndl.go.jp/pid/799312/1/31\">ancestral temples</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/34\">village archery</a>, <a href=\"https://dl.ndl.go.jp/pid/799312/1/50\">clerks and runners</a>, the <a href=\"https://dl.ndl.go.jp/pid/799312/1/52\">six boards</a> (four listed), and the <a href=\"https://dl.ndl.go.jp/pid/799312/1/134\">size of a township</a>. In Book III compare the titles for the autumn office on <a href=\"https://dl.ndl.go.jp/pid/799312/1/48\">image 48</a> and <a href=\"https://dl.ndl.go.jp/pid/799312/1/67\">image 67</a>. Arithmetic in the measures and coinage sections needs particular care.</p>\n<p>In Book V the earthquake and eruption dates on <a href=\"https://dl.ndl.go.jp/pid/799312/1/94\">image 94</a> follow the print. The Genroku earthquake fell on the twenty-third day of the eleventh month of Genroku 16 and the Fuji eruption began on the twenty-third day of the eleventh month of Hōei 4. The account of coins gives forms including 開通元祿 and 和同界珍. Compare the inscriptions 開元通寶 and 和同開珎. The account also varies in its dates for the death of Ienobu, who died in Shōtoku 2 (1712).</p>\n<p>Book VIII gives different figures from the <i>Records of the Grand Historian</i> for <a href=\"https://dl.ndl.go.jp/pid/799312/1/162\">Shang Yang’s reward</a>. The story about <a href=\"https://dl.ndl.go.jp/pid/799312/1/168\">the daughter who petitioned against mutilation</a> belongs to Tiying, daughter of Chunyu Yi 淳于意. The print names Chunyu Kun 淳于髡. Shundai’s claim that Christianity disappeared from Japan reflects the official view of his time.</p>\n<p>Where <a href=\"https://dl.ndl.go.jp/pid/799312/1/185\">Book IX</a> prints 鄭 (Zheng), the English reads Zeng 鄫. The entry under Duke Xiang, year 6, in the <i>Spring and Autumn Annals</i> is 莒人滅鄫. In Book X the argument about a person’s allotted years breaks off on <a href=\"https://dl.ndl.go.jp/pid/799312/1/213\">image 213</a>. The English marks the break with […].</p>\n<h3>Reading this edition</h3>\n<p>Both the Japanese transcription and the English translation are works in progress. The transcription draws on the scan and <a href=\"https://lab.ndl.go.jp/dl/book/799312\">National Diet Library OCR</a>. Selected readings have been checked against the images. It retains historical spellings with some regularization, expanded abbreviations and tentative corrections. Repeated page headings, emphasis dots and most small glosses are omitted. The numbered books and Japanese chapter titles follow the print. The shorter English headings and paragraph divisions are editorial.</p>\n<p>The main language is Japanese. Classical quotations appear within the Japanese text. Red subscripts give selected return marks (返り点) where legible. Use <b>Aa</b> to hide them. The English is an AI working translation from the source text and still needs independent scholarly review. It retains period judgments and discriminatory descriptions of people and occupations. Misread characters, incorrect names and figures, omissions and errors in translation or alignment are possible. Before quoting, check <b>View scan</b> for the image where a passage starts. It may continue onto the next image.</p>\n<p>Each phrase has a counterpart in the other column. Some clauses are grouped to accommodate changes in word order. Dotted names open notes. Choose a teal term to compare passages in the glossary. Its Names index gathers the passages identified by each note, including alternate names. Counts cover distinct phrases containing the written form in the original, including modern character variants. Compounds may have other meanings. English links mark selected translations.</p>"
   },
   "glossary": {
     "學問": {
       "reading": "gakumon",
       "definition": "Study or learning, including the work of training for public service.",
-      "cue": "learning|study|studies|scholarship"
+      "cue": "learning|study|studies|scholarship",
+      "kana": "がくもん"
     },
     "君子": {
       "reading": "kunshi",
       "definition": "A gentleman. The term can mark a person’s standing, moral character or responsibility for governing others.",
-      "cue": "gentlem[ae]n"
+      "cue": "gentlem[ae]n",
+      "kana": "くんし"
     },
     "人才": {
       "reading": "jinzai",
       "definition": "Talented people considered for public employment. Read alongside the discussion of how their abilities come to light.",
-      "cue": "talent(?:ed men)?|men of talent|able men"
+      "cue": "talent(?:ed men)?|men of talent|able men",
+      "kana": "じんざい"
     },
     "儒者": {
       "reading": "jusha",
       "definition": "A Confucian scholar, especially one employed to study, teach and advise a governing house.",
-      "cue": "Confucian scholars?|scholars?"
+      "cue": "Confucian scholars?|scholars?",
+      "kana": "じゅしゃ"
     },
     "學校": {
       "reading": "gakkō",
       "definition": "A school. The authors are particularly concerned with the schools that governments establish and maintain.",
-      "cue": "schools?"
+      "cue": "schools?",
+      "kana": "がっこう"
     },
     "文武": {
       "reading": "bunbu",
       "definition": "The civil and martial sides of learning, service or government.",
-      "cue": "civil and (?:military|martial)|letters and arms"
+      "cue": "civil and (?:military|martial)|letters and arms",
+      "kana": "ぶんぶ"
     },
     "聖人": {
       "reading": "seijin",
       "definition": "A sage. Frequently one of the ancient rulers credited with devising the institutions of civilized life.",
-      "cue": "sages?"
+      "cue": "sages?",
+      "kana": "せいじん"
     },
     "人情": {
       "reading": "ninjō",
       "definition": "Human feelings and inclinations. What people can ordinarily be expected to feel and do under given conditions.",
-      "cue": "human (?:feelings|nature)|feelings|inclinations"
+      "cue": "human (?:feelings|nature)|feelings|inclinations",
+      "kana": "にんじょう"
     },
     "風俗": {
       "reading": "fūzoku",
       "definition": "Customs, the habits of conduct that spread through a society by imitation and long practice.",
-      "cue": "customs?|manners|habits?|ways"
+      "cue": "customs?|manners|habits?|ways",
+      "kana": "ふうぞく"
     },
     "制度": {
       "reading": "seido",
       "definition": "Institutions or regulations. An established arrangement for ordering conduct, including distinctions of rank and limits on spending.",
-      "cue": "institutions?|regulations?|system|rules?"
+      "cue": "institutions?|regulations?|system|rules?",
+      "kana": "せいど"
     },
     "古法": {
       "reading": "kohō",
@@ -82,17 +92,20 @@
     "封建": {
       "reading": "hōken",
       "definition": "Enfeoffment. A ruler invests lords with territories and leaves the government of each to its lord and his successors.",
-      "cue": "enfeoffment|feudal(?: government| rule| system)?"
+      "cue": "enfeoffment|feudal(?: government| rule| system)?",
+      "kana": "ほうけん"
     },
     "郡縣": {
       "reading": "gunken",
       "definition": "Commanderies and counties, administrative districts governed by officials appointed from the center.",
-      "cue": "commanderies and counties|commandery and county"
+      "cue": "commanderies and counties|commandery and county",
+      "kana": "ぐんけん"
     },
     "戶籍": {
       "reading": "koseki",
       "definition": "A household register tying people to recognized households and places of residence.",
-      "cue": "household registers?|household registration"
+      "cue": "household registers?|household registration",
+      "kana": "こせき"
     },
     "人別帳": {
       "reading": "ninbetsuchō",
@@ -122,12 +135,14 @@
     "百姓": {
       "reading": "hyakushō",
       "definition": "Farm households or villagers. In passages on ancient government it can also mean the people at large.",
-      "cue": "farmers?|villagers?|peasants?|commoners?"
+      "cue": "farmers?|villagers?|peasants?|commoners?",
+      "kana": "ひゃくしょう"
     },
     "町人": {
       "reading": "chōnin",
       "definition": "Townspeople, especially merchant and artisan households in the towns under warrior government.",
-      "cue": "townsm[ae]n|townspeople"
+      "cue": "townsm[ae]n|townspeople",
+      "kana": "ちょうにん"
     },
     "年貢": {
       "reading": "nengu",
@@ -142,12 +157,14 @@
     "石": {
       "reading": "koku",
       "definition": "A dry measure of ten to or one hundred shō. Rice yields, fief assessments and stipends are often expressed in koku. The same graph can mean stone.",
-      "cue": "koku"
+      "cue": "koku",
+      "kana": "こく"
     },
     "兩": {
       "reading": "ryō",
       "definition": "A unit of account in gold. One ryō was divided into four bu. The same graph also means both.",
-      "cue": "ryō"
+      "cue": "ryō",
+      "kana": "りょう"
     },
     "儉約": {
       "reading": "ken’yaku",
@@ -162,7 +179,8 @@
     "經濟": {
       "reading": "keizai",
       "definition": "Statecraft. Shundai explains the word as ordering the world and bringing relief to the people.",
-      "cue": "statecraft|keizai"
+      "cue": "statecraft|keizai",
+      "kana": "けいざい"
     },
     "先王": {
       "reading": "sen’ō",
@@ -172,7 +190,8 @@
     "禮樂": {
       "reading": "reigaku",
       "definition": "Rites and music. Ceremony orders outward conduct and music gives shared form to feeling.",
-      "cue": "rites and music|ritual and music"
+      "cue": "rites and music|ritual and music",
+      "kana": "れいがく"
     },
     "禮義": {
       "reading": "reigi",
@@ -187,17 +206,20 @@
     "專門": {
       "reading": "senmon",
       "definition": "A specialty preserved by a lineage. In Book VI Shundai defines it as establishing a house and handing down an occupation. Compare the court musicians in Book II.",
-      "cue": "specialization|specialty|specialist lines|senmon"
+      "cue": "specialization|specialty|specialist lines|senmon",
+      "kana": "せんもん"
     },
     "科目": {
       "reading": "kamoku",
       "definition": "The named subjects in which candidates can be tested according to their different aptitudes.",
-      "cue": "(?:examination )?subjects?"
+      "cue": "(?:examination )?subjects?",
+      "kana": "かもく"
     },
     "學政": {
       "reading": "gakusei",
       "definition": "The public administration of learning, from schools to examinations and appointments.",
-      "cue": "educational policy|education|schools?|government of learning"
+      "cue": "educational policy|education|schools?|government of learning",
+      "kana": "がくせい"
     },
     "儒學": {
       "reading": "jugaku",
@@ -222,7 +244,8 @@
     "沙汰": {
       "reading": "sata",
       "definition": "Review or selection. Shundai compares removing unfit practitioners to washing the sand out of something valuable.",
-      "cue": "weeding out|weeded out|washing out|sata|wash out"
+      "cue": "weeding out|weeded out|washing out|sata|wash out",
+      "kana": "さた"
     },
     "天子": {
       "reading": "tenshi",
@@ -355,12 +378,14 @@
     "無爲": {
       "reading": "mui",
       "definition": "Nonaction. Shundai distinguishes the restraint possible after institutions are in order from the neglect of necessary work.",
-      "cue": "nonaction|inaction|doing nothing|non-action"
+      "cue": "nonaction|inaction|doing nothing|non-action",
+      "kana": "むい"
     },
     "易道": {
       "reading": "ekidō",
       "definition": "The way of the Changes, approached here through the time for action, number, and the alternation of yin and yang.",
-      "cue": "way of the Changes"
+      "cue": "way of the Changes",
+      "kana": "えきどう"
     },
     "陰陽": {
       "reading": "in’yō",
@@ -3030,8 +3055,20 @@
               21,
               [
                 [
-                  "Our country has never kept such detailed records as China, yet scattered notices in books and accounts handed down by word of mouth allow us to know the general outline. Government has roots and branches. Establish the root and the branches are easy to tend. As the Great Learning says, “There has never been a case of the root being in disorder and the branches in order.”",
-                  "吾國には古より異國の如く記載の詳なることなけれども、少分は諸書の中に雜出し、人の語り傳ふることも有て其大較をば知るべし、政事に本末あり、本を立れば末治め易し、其本亂而末治者否矣と大學に云へり、"
+                  "Our country has never kept such detailed records as China, yet scattered notices in books and accounts handed down by word of mouth allow us to know the general outline.",
+                  "吾國には古より異國の如く記載の詳なることなけれども、少分は諸書の中に雜出し、人の語り傳ふることも有て其大較をば知るべし、"
+                ],
+                [
+                  "Government has roots and branches.",
+                  "政事に本末あり、"
+                ],
+                [
+                  "Establish the root and the branches are easy to tend.",
+                  "本を立れば末治め易し、"
+                ],
+                [
+                  "As the Great Learning says, “There has never been a case of the root being in disorder and the branches in order.”",
+                  "其本亂而末治者否矣と大學に云へり、"
                 ],
                 [
                   "Establishing the root is the first business of statecraft.",
@@ -3941,8 +3978,24 @@
                   "冠禮は人の人となる初なる故に、古の聖人これを重んじたまへり、"
                 ],
                 [
-                  "Japan today need hardly copy Chinese capping rites exactly. Grasping the intent of the ancient rites, correcting the observances and establishing a fixed form would help transform our customs. At fifteen a girl puts a hairpin on her head. This corresponds to a boy’s capping. The Record of Rites says, “On betrothal a girl puts up her hair with a pin and receives a courtesy name.”",
-                  "今日本にて必ず中華の如くの冠禮を行ふべきにはあらねども、古禮の意を得て、其禮儀を正くして、定式を立置かんは風化の補なるべし、女子は十五歲になりて笄といふ物を首に着く、男子の冠すると同じ、禮記に女子許嫁笄而字と云へり、"
+                  "Japan today need hardly copy Chinese capping rites exactly.",
+                  "今日本にて必ず中華の如くの冠禮を行ふべきにはあらねども、"
+                ],
+                [
+                  "Grasping the intent of the ancient rites, correcting the observances and establishing a fixed form would help transform our customs.",
+                  "古禮の意を得て、其禮儀を正くして、定式を立置かんは風化の補なるべし、"
+                ],
+                [
+                  "At fifteen a girl puts a hairpin on her head.",
+                  "女子は十五歲になりて笄といふ物を首に着く、"
+                ],
+                [
+                  "This corresponds to a boy’s capping.",
+                  "男子の冠すると同じ、"
+                ],
+                [
+                  "The Record of Rites says, “On betrothal a girl puts up her hair with a pin and receives a courtesy name.”",
+                  "禮記に女子許嫁笄而字と云へり、"
                 ],
                 [
                   "The Inner Rules also says, “At fifteen she puts on the pin.”",
@@ -5727,8 +5780,20 @@
                   "天氣は降り地氣は升てこそ陰陽六氣和調して萬物其生を遂べけれ、"
                 ],
                 [
-                  "When heaven and earth have no intercourse and yin and yang fall out of tune, calamities arise and nothing grows. So too in the human body illness arises without the rise and fall of energies. How wise of the ancient sages to understand this and institute the banqueting rite! Even if we cannot easily perform it as of old today, occasional official banquets in its spirit to bring lord and retainers closer would benefit the state.",
-                  "天地交らず陰陽和せざれば妖災作り萬物育せず、たとへば人の身の內にて升降の氣なければ疾作るが如し、古の聖人是を知しめして燕禮を制作したまへるは誠に智慮也、されば今の世にも古の如く燕禮は行がたくとも、其意を得て時々に公燕をなして君臣上下の交を睦くせられば國家の爲に補益あるべし、"
+                  "When heaven and earth have no intercourse and yin and yang fall out of tune, calamities arise and nothing grows.",
+                  "天地交らず陰陽和せざれば妖災作り萬物育せず、"
+                ],
+                [
+                  "So too in the human body illness arises without the rise and fall of energies.",
+                  "たとへば人の身の內にて升降の氣なければ疾作るが如し、"
+                ],
+                [
+                  "How wise of the ancient sages to understand this and institute the banqueting rite!",
+                  "古の聖人是を知しめして燕禮を制作したまへるは誠に智慮也、"
+                ],
+                [
+                  "Even if we cannot easily perform it as of old today, occasional official banquets in its spirit to bring lord and retainers closer would benefit the state.",
+                  "されば今の世にも古の如く燕禮は行がたくとも、其意を得て時々に公燕をなして君臣上下の交を睦くせられば國家の爲に補益あるべし、"
                 ]
               ]
             ]
@@ -6718,11 +6783,27 @@
                 ],
                 [
                   "When Taira no Shigehira was a prisoner in Kamakura,",
-                  "平重衡囚となりて鎌倉に在るとき、千壽と云ふ"
+                  "平重衡囚となりて鎌倉に在るとき、"
                 ],
                 [
-                  "a singing girl called Senju came and played the sō for him. She is said to have played Goshōraku, Dōon and Ōjō and the like. In those days there was no other music, so high and low all played this elegant music for solace. The sole exception was the shirabyōshi favored by Taira no Kiyomori, song and dance by women entertainers in our native manner. Yet even their words have an elegance quite unlike songs today.",
-                  "妓女參て箏を彈せしにも、五常樂同音皇麞などを奏せしと也、凡其比は是より外に別の音樂なかりし故に、貴賤皆此雅樂を奏して心をなぐさめし也、但平淸盛の好まれし白拍子と云ふ者ばかり妓女の歌舞にて吾國の風俗なる者也、然れども其歌の調を見れば風雅の意ありて今の世の歌曲の如くには非ず、"
+                  "a singing girl called Senju came and played the sō for him.",
+                  "千壽と云ふ妓女參て箏を彈せしにも、"
+                ],
+                [
+                  "She is said to have played Goshōraku, Dōon and Ōjō and the like.",
+                  "五常樂同音皇麞などを奏せしと也、"
+                ],
+                [
+                  "In those days there was no other music, so high and low all played this elegant music for solace.",
+                  "凡其比は是より外に別の音樂なかりし故に、貴賤皆此雅樂を奏して心をなぐさめし也、"
+                ],
+                [
+                  "The sole exception was the shirabyōshi favored by Taira no Kiyomori, song and dance by women entertainers in our native manner.",
+                  "但平淸盛の好まれし白拍子と云ふ者ばかり妓女の歌舞にて吾國の風俗なる者也、"
+                ],
+                [
+                  "Yet even their words have an elegance quite unlike songs today.",
+                  "然れども其歌の調を見れば風雅の意ありて今の世の歌曲の如くには非ず、"
                 ]
               ]
             ],
@@ -12348,15 +12429,23 @@
               [
                 [
                   "A Ghost Mansion day is a day on which the Ghost Mansion takes its turn.",
-                  "○鬼宿日は鬼宿値日なり、値は當ると云ふ、"
+                  "○鬼宿日は鬼宿値日なり、"
                 ],
                 [
                   "The character means to fall due, what people call being on duty.",
-                  "俗にて當番と云ふ意なり、"
+                  "値は當ると云ふ、俗にて當番と云ふ意なり、"
                 ],
                 [
-                  "Assigning the twenty-eight lunar mansions to days comes from the Buddhist Sutra of Lunar Mansions and Planets and has no place among calendar makers. Among the twenty-eight, Ghost is said to preside over happy events, so its day is taken as lucky. If one favors and uses the day of Ghost one should also exclude the day of Kei, said to preside over misfortune.",
-                  "二十八宿を日に配すること佛家の宿曜經の說にて曆家になきことなり、二十八宿の中にて鬼宿は吉事を主どる星なりとて、此星の値る日を吉日とするなり、鬼宿の値るを好て用ふならば、圭宿は凶事を主とるといへば大圭宿の値る日をば除くべきなり、"
+                  "Assigning the twenty-eight lunar mansions to days comes from the Buddhist Sutra of Lunar Mansions and Planets and has no place among calendar makers.",
+                  "二十八宿を日に配すること佛家の宿曜經の說にて曆家になきことなり、"
+                ],
+                [
+                  "Among the twenty-eight, Ghost is said to preside over happy events, so its day is taken as lucky.",
+                  "二十八宿の中にて鬼宿は吉事を主どる星なりとて、此星の値る日を吉日とするなり、"
+                ],
+                [
+                  "If one favors and uses the day of Ghost one should also exclude the day of Kei, said to preside over misfortune.",
+                  "鬼宿の値るを好て用ふならば、圭宿は凶事を主とるといへば大圭宿の値る日をば除くべきなり、"
                 ],
                 [
                   "In general these turns of the twenty-eight mansions have no basis.",
@@ -20035,7 +20124,7 @@
           ]
         },
         {
-          "title": "Grain for Zihua",
+          "title": "Grain for Zihua’s mother",
           "heading": "",
           "rows": [
             [
@@ -21093,8 +21182,24 @@
                   "宗廟の制度斯の如し、"
                 ],
                 [
-                  "For a king they say “soil and grain on the right, ancestral temples on the left.” He establishes their altars to the right of the court and the temples to the left. Both Son of Heaven and lords invariably report any affair of state of the least weight to the ancestral temples before acting. There too they perform most great rites of state so they attend the ancestral temples very often. Officials such as the grand minister of rites and grand master of ceremonies have charge of temple ritual.",
-                  "王者は右社稷左宗廟といひて、朝庭の右に社稷を立て左に宗廟を立つ、天子も諸侯も國家の政事の少も重たちたる事をば必ず宗廟に吿げて行ふ、又國家の大禮をば多くは宗廟にて行ふが故に、天子諸侯は宗廟に朝せらるゝこと數〻なり、凡宗廟の禮式をば大宗伯太常などいふ官人これを掌る、"
+                  "For a king they say “soil and grain on the right, ancestral temples on the left.”",
+                  "王者は右社稷左宗廟といひて、"
+                ],
+                [
+                  "He establishes their altars to the right of the court and the temples to the left.",
+                  "朝庭の右に社稷を立て左に宗廟を立つ、"
+                ],
+                [
+                  "Both Son of Heaven and lords invariably report any affair of state of the least weight to the ancestral temples before acting.",
+                  "天子も諸侯も國家の政事の少も重たちたる事をば必ず宗廟に吿げて行ふ、"
+                ],
+                [
+                  "There too they perform most great rites of state so they attend the ancestral temples very often.",
+                  "又國家の大禮をば多くは宗廟にて行ふが故に、天子諸侯は宗廟に朝せらるゝこと數〻なり、"
+                ],
+                [
+                  "Officials such as the grand minister of rites and grand master of ceremonies have charge of temple ritual.",
+                  "凡宗廟の禮式をば大宗伯太常などいふ官人これを掌る、"
                 ],
                 [
                   "The Son of Heaven’s grave is called a mausoleum, those of lords and below tombs.",
@@ -22454,7 +22559,12 @@
                 [
                   "Thus the arts grow steadily less skillful and true proficiency becomes rare.",
                   "藝術漸々に拙くなりて堪能なる者出來ること稀り、"
-                ],
+                ]
+              ]
+            ],
+            [
+              137,
+              [
                 [
                   "In some cases the occupation itself comes to be despised",
                   "又事によりて其業も賤くなり、"
@@ -22475,7 +22585,7 @@
             ]
           ],
           "related": {
-            "1": [
+            "2": [
               [
                 3,
                 28,
@@ -24496,11 +24606,23 @@
                 ],
                 [
                   "Drawers are the old calf’s-nose drawers, the foreign skin band, so to show one’s legs like that amounts to going naked. Perhaps menservants alone could do it.",
-                  "褌子は即ち古の犢鼻褌にて、異國の「はだをび」なれば足を外に顯はすは赤裸なるに同じ義なり、"
+                  "褌子は即ち古の犢鼻褌にて、異國の「はだをび」なれば足を外に顯はすは赤裸なるに同じ義なり、奴隷の類ばかりもあるべきか、"
                 ],
                 [
-                  "It is no appearance for a man of rank or higher. What would there be to see in a painting of it? In the picture of the hunt on the plain of Fuji even among the servants one sees no one looking like today’s men of rank. This is the kind of thing one means by looking to antiquity as a mirror to understand today.",
-                  "奴隷の類ばかりもあるべきか、士大夫以上の躰には非ず、是を畫圖にすとも觀か有ん、富士野の獵の圖には奴隷の中にも今の士大夫の如くなる躰の者は見えず、古を鑑として今を知るは箇樣の事なり、"
+                  "It is no appearance for a man of rank or higher.",
+                  "士大夫以上の躰には非ず、"
+                ],
+                [
+                  "What would there be to see in a painting of it?",
+                  "是を畫圖にすとも觀か有ん、"
+                ],
+                [
+                  "In the picture of the hunt on the plain of Fuji even among the servants one sees no one looking like today’s men of rank.",
+                  "富士野の獵の圖には奴隷の中にも今の士大夫の如くなる躰の者は見えず、"
+                ],
+                [
+                  "This is the kind of thing one means by looking to antiquity as a mirror to understand today.",
+                  "古を鑑として今を知るは箇樣の事なり、"
                 ]
               ]
             ]
@@ -27457,8 +27579,16 @@
               168,
               [
                 [
-                  "The penal law of the Three Dynasties and earlier appears in the Canon of Shun and the Punishments of Lü in the Book of Documents, the Rites of Zhou and the Record of Rites. The Canon of Shun records the laws of Tang and Yu, the Punishments of Lü those of King Mu of Zhou and the Autumn Offices of the Rites of Zhou those of Zhou.",
-                  "三代以上の刑法は尙書の舜典呂刑周禮々記の中に見たり、舜典に記せるは唐虞の刑法なり、呂刑は周の穆王の法也、周禮の秋官は周の刑法也、"
+                  "The penal law of the Three Dynasties and earlier appears in the Canon of Shun and the Punishments of Lü in the Book of Documents, the Rites of Zhou and the Record of Rites.",
+                  "三代以上の刑法は尙書の舜典呂刑周禮々記の中に見たり、"
+                ],
+                [
+                  "The Canon of Shun records the laws of Tang and Yu,",
+                  "舜典に記せるは唐虞の刑法なり、"
+                ],
+                [
+                  "the Punishments of Lü those of King Mu of Zhou and the Autumn Offices of the Rites of Zhou those of Zhou.",
+                  "呂刑は周の穆王の法也、周禮の秋官は周の刑法也、"
                 ],
                 [
                   "We lack details for Xia and Yin.",
@@ -28293,12 +28423,24 @@
               172,
               [
                 [
-                  "The Book of Documents says,",
-                  "尙書に墨罰之屬千、"
+                  "The Book of Documents says, “For tattooing a thousand kinds of offense, for cutting off the nose a thousand, for cutting off the foot five hundred, for palace punishment three hundred and for the great penalty two hundred.",
+                  "尙書に墨罰之屬千、劓罰之屬千、剕罰之屬五百、宮罰之屬三百、大辟之罰其屬二百、"
                 ],
                 [
-                  "“For tattooing a thousand kinds of offense, for cutting off the nose a thousand, for cutting off the foot five hundred, for palace punishment three hundred and for the great penalty two hundred. For the five punishments three thousand kinds.” This gives the number of kinds of offense falling under each punishment. It hardly means three thousand kinds of punishment. Ancient penalties were few in articles and heavier in application than later codes.",
-                  "劓罰之屬千、剕罰之屬五百、宮罰之屬三百、大辟之罰其屬二百、五刑之屬三千と云へるは、其刑に入るべき罪の類是程あると云ふ義なり、刑罰の類三千あると云ふ義には非ず、古の刑はケ條少して其當る所は後世の律よりも重し、"
+                  "For the five punishments three thousand kinds.”",
+                  "五刑之屬三千と云へるは、"
+                ],
+                [
+                  "This gives the number of kinds of offense falling under each punishment.",
+                  "其刑に入るべき罪の類是程あると云ふ義なり、"
+                ],
+                [
+                  "It hardly means three thousand kinds of punishment.",
+                  "刑罰の類三千あると云ふ義には非ず、"
+                ],
+                [
+                  "Ancient penalties were few in articles and heavier in application than later codes.",
+                  "古の刑はケ條少して其當る所は後世の律よりも重し、"
                 ],
                 [
                   "Few articles meant broad discretion in administering punishment and that breadth made the penalty fall a little heavily.",
@@ -35729,7 +35871,12 @@
                 [
                   "Thus with the Classic of Changes added to the five classics above to make six, nothing in the way of governing the realm and state escapes them.",
                   "されば上の五經に易經を加へて六經となして、天下國家を治る道之に遁ることなし、"
-                ],
+                ]
+              ]
+            ],
+            [
+              218,
+              [
                 [
                   "A man who has made these meanings clear and knows he cannot do without knowing the way of the Changes already knows the way of the Changes.",
                   "此等の義を明して易道は知らずして叶はざることと知たる人は則ち易道を知れるなり、"
@@ -36253,14 +36400,16 @@
       "name": "Ban Gu",
       "native": "班固",
       "period": "32–92",
-      "note": "Historian responsible for much of the Book of Han. Its monographs on institutions provide one model for Shundai’s work."
+      "note": "Historian responsible for much of the Book of Han. Its monographs on institutions provide one model for Shundai’s work. Mengjian was his courtesy name.",
+      "en": "Ban Gu|Ban Mengjian",
+      "ja": "班固|班孟堅"
     },
     {
       "name": "Book of Han",
       "native": "漢書",
       "period": "Dynastic history",
       "note": "History of the Western Han begun by Ban Biao, continued by Ban Gu and completed with the help of Ban Zhao.",
-      "en": "Book of Han|History of Han|Han History"
+      "en": "Book of Han|History of (?:the )?Han|Han History"
     },
     {
       "name": "Six Dynasties",
@@ -36666,6 +36815,38 @@
       "native": "韻鏡",
       "period": "Chinese phonology",
       "note": "The Yunjing, a set of tables organizing syllables by initial, rhyme, tone and other distinctions. It circulated widely among Japanese scholars."
+    },
+    {
+      "name": "Shusun Ao",
+      "native": "叔孫敖",
+      "period": "State of Chu",
+      "note": "The name is transposed in this printing. The story is told of Sunshu Ao 孫叔敖, who killed and buried a two-headed snake to protect others from seeing a fatal omen."
+    },
+    {
+      "name": "Taira no Kiyomori",
+      "native": "平淸盛",
+      "period": "1118–1181",
+      "note": "Warrior and courtier who led the Taira to power at court. His patronage of shirabyōshi dancers is remembered in the Tale of the Heike.",
+      "ja": "平[淸清]盛"
+    },
+    {
+      "name": "Taira no Shigehira",
+      "native": "平重衡",
+      "period": "1158–1185",
+      "note": "Son of Kiyomori taken prisoner at the battle of Ichi-no-tani and sent east to Kamakura."
+    },
+    {
+      "name": "Senju",
+      "native": "千壽",
+      "period": "Kamakura",
+      "note": "Entertainer at the court of Minamoto no Yoritomo. Her meeting with the captive Taira no Shigehira became the subject of a Noh play.",
+      "ja": "千[壽寿]"
+    },
+    {
+      "name": "Great Plan",
+      "native": "洪範",
+      "period": "Book of Documents",
+      "note": "The Hongfan sets out nine categories of government. Shundai singles out its ordering of the eight concerns."
     }
   ]
 }
