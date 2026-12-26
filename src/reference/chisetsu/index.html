@@ -12,10 +12,10 @@
   <meta property="og:description" content="Read all five installments of Nishi Amane’s Chisetsu in Japanese and working English translation, with glossary, search, and original Meiroku Zasshi scans.">
   <meta property="og:url" content="https://www.scott-ma.com/reference/chisetsu/">
   <link rel="icon" href="seal.svg">
-  <link rel="stylesheet" href="reader.css?v=6">
+  <link rel="stylesheet" href="reader.css?v=7">
   <script defer src="text.js"></script>
   <script defer src="glossary.js"></script>
-  <script defer src="reader.js"></script>
+  <script defer src="reader.js?v=7"></script>
 </head>
 <body id="top">
   <a class="skip" href="#book">Skip to text</a>
@@ -62,7 +62,10 @@
           <div>English <span>Translation</span></div>
           <div><b lang="ja">日本語</b> <span>Original</span></div>
         </div>
-        <button id="show-scan" data-icon="scan">View scan</button>
+        <div class="reading-tools">
+          <button id="copy-link" data-icon="link" title="Copy link to the selected or first visible passage">Copy link</button>
+          <button id="show-scan" data-icon="scan" title="View scan">View scan</button>
+        </div>
       </div>
       <noscript>Please enable JavaScript to read the aligned text and browse the scans.</noscript>
       <article id="book" tabindex="-1" aria-label="Five installments of On Knowledge"></article>
@@ -97,7 +100,7 @@
       <label class="setting">Terms in the translation<input id="glosses" type="checkbox" checked></label>
       <label class="setting">Printed readings in Japanese<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
-      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight. Tap it again or press Escape to release it.</p>
+      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
     </div>
   </dialog>
   <dialog id="edition" aria-labelledby="edition-title">
@@ -105,7 +108,8 @@
     <div class="pad prose">
       <p>Nishi Amane <span lang="ja">西周</span> published <i>Chisetsu</i> <span lang="ja">知説</span> in five installments of <i>Meiroku zasshi</i> <span lang="ja">明六雑誌</span>, from July to December 1874. Part V ends with philology, short of the full program announced in Part IV. The reader ends where the printed series does.</p>
       <h3>Reading across the page</h3>
-      <p>Hover over a sentence in either language or tap to hold a pair. Use the bookmark beside a paragraph to save it on this device. To find a passage in print, click or tap it and choose <b>View scan</b>. Otherwise the viewer follows the top of the reading area. A small vertical stroke in the Japanese marks a page turn within a passage.</p>
+      <p>Hover over a sentence in either language to see its translation. Click or tap a passage, then choose <b>Copy link</b> to share it or <b>View scan</b> to find it in print. With no passage selected, both tools use the first visible passage. A small vertical stroke in the Japanese marks a page turn within a passage.</p>
+      <p>Use the paragraph number to bookmark it on this device. The link icon below the number copies a link to the whole paragraph. You can also copy links beside headings, search results, and glossary entries.</p>
       <h3>Text and translation</h3>
       <p>The English is an AI-generated working translation, prepared for comparison with the Japanese. <i>On Knowledge</i>, the paragraph divisions, glosses, and all topic titles in parentheses are editorial. The five numbered parts are Nishi’s. His claims about race, languages, and natural science reflect the period and include errors. For example, Persian is an Indo-European language, and Sanskrit is related to European languages through a common ancestor.</p>
       <p>The reading text follows the 1874 printing, using the <a href="https://doi.org/10.15084/00003337">NINJAL Meiroku Zasshi Corpus, version 1.1</a> to check the transcription. The corpus is distributed under <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a>. No linguistic annotations or corpus files are reproduced here.</p>
@@ -131,5 +135,6 @@
     <div id="viewer" tabindex="0"><img id="page" alt=""></div>
     <div class="credit"><a href="https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=meirokuzassi" target="_blank" rel="noopener">NINJAL</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a><button id="to-text">Go to text</button></div>
   </dialog>
+  <div id="notice" role="status"></div>
 </body>
 </html>
