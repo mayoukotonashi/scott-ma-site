@@ -5,6 +5,8 @@ const root = document.documentElement;
 const roman = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII'];
 const work = document.body.dataset.work || 'chisetsu';
 const isEdition = work !== 'chisetsu';
+const illustrated = document.body.dataset.edition === 'agriculture';
+const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
@@ -120,11 +122,16 @@ function annotated(text, spans) {
 }
 // Keep return marks with their base character at line breaks, including in headings.
 function withReturnMarks(html) {
-  if(work!=='yakugen-wakumon') return html;
+  if(work!=='yakugen-wakumon' && !illustrated) return html;
   return html.replace(/(.)([㆐-㆟]+)/gu,(_,base,signs)=>{
     const label=signs.replace(marks,s=>'㆐レ一二三四上中下甲乙丙丁天地人'[s.codePointAt(0)-0x3190]);
     return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
   });
+}
+function renderPlate({file,alt,width,height}) {
+  return `<figure><button class="plate" aria-label="Enlarge ${escapeText(alt)}">
+    <img loading="lazy" decoding="async" width="${width}" height="${height}" src="../agriculture/plates/${file}" alt="${escapeText(alt)}">
+    </button><figcaption>${escapeText(alt)}</figcaption></figure>`;
 }
 function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section) {
   const links=concepts?.index(ref,en,ja,enNames,jaNames);
@@ -242,11 +249,23 @@ function renderPart(part,i,text) {
     if(group) links+=`<h3>${group}</h3>`;
     const entry=library ? topic.replace(/^(\d+[a-c]?)\. /,'<b>$1</b>') : topic;
     if(!sameTitle) links+=`<a href="#${sectionId}">${entry}</a>`;
+    if (illustrated && glossary[heading]) {
+      terms.set(heading,{reading:glossary[heading].reading,ref:sectionId,label:name});
+    }
     const rows = groups.map((group,row) => {
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
-      const label = name+(byPage?' · p. ':' · ¶')+num;
-      const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label,part.ndl,section));
+      let folio = '';
+      if(illustrated && group[0][2]) {
+        const first=group[0][2], last=group.at(-1)[3];
+        folio=first===last ? 'p. '+first : 'pp. '+first+'–'+last;
+        for(const [, ,start,end] of group) {
+          for(let n=start; n<=end; n++) if(!pageRefs.has(n)) pageRefs.set(n,id);
+        }
+      }
+      const label = name+(byPage?' · p. ':' · ¶')+num+(folio?' · '+folio:'');
+      // In the agricultural texts the last two fields hold a page range end and plates.
+      const sides = group.map((p,j) => renderPair(illustrated?p.slice(0,3):p,id+'-'+(j+1),label,part.ndl,section));
       const excerpt=clean(document.body.dataset.ndl ? group.map(p=>p[0]).join(' ') : group[0][0]);
       paragraphs.set(id,{label,excerpt});
       if(document.body.dataset.ndl) {
@@ -262,7 +281,9 @@ function renderPart(part,i,text) {
         </div>
         ${isEdition?aligned(group,sides):`<p class="english">${sides.map(p=>p[0]).join(' ')}</p>
         <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p>`}
-        ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>`;
+        ${folio?`<small class="folio">${folio}</small>`:''}
+        ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>
+        ${illustrated ? group.flatMap(pair=>pair[4] || []).map(renderPlate).join('') : ''}`;
     }).join('');
     const subtitle = heading ? `<span lang="ja">${withReturnMarks(heading)}</span>` : '';
     const header = sameTitle ? (!byPage && heading ? `<h3>${subtitle}</h3>` : '') :
@@ -270,9 +291,9 @@ function renderPart(part,i,text) {
     return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
   }).join('');
   const ordinal=part.division || String(i+1).padStart(2,'0');
-  const navTitle = isEdition ? `<span class="ordinal">${ordinal}</span>${part.title}`
+  const navTitle = isEdition && !illustrated ? `<span class="ordinal">${ordinal}</span>${part.title}`
     : `${name} <span lang="ja">${jpTitle}</span>`;
-  const topics = !isEdition || part.sections.length>1;
+  const topics = illustrated || !isEdition || part.sections.length>1;
   const flat=library && !part.division;
   const menu=flat ? links : `
     <div><a href="#${partId}">${navTitle}</a>
@@ -281,7 +302,7 @@ function renderPart(part,i,text) {
   $('contents').insertAdjacentHTML('beforeend',`<div class="part-nav${flat?' flat':''}" id="menu-${partId}"
     ${library?`data-collection="${collection}"`:''}>${menu}</div>`);
   return `<div id="${partId}" class="part">
-    <h2>${part.division?part.division+'. ':''}${isEdition?part.title:name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>${info}</small></h2>
+    <h2>${part.division?part.division+'. ':''}${isEdition && !illustrated?part.title:name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>${info}</small></h2>
     ${content}</div>`;
 }
 const book = $('book');
@@ -312,20 +333,28 @@ if(byPage) {
     <div role="tabpanel" id="notes" aria-labelledby="notes-tab" hidden>
     <p class="attribution"><i>Hyakugaku renkan oboegaki</i> <span lang="ja">百學連環覺書</span> · Nishi’s handwritten notes, pp. 295–562. These excerpts include Japanese and Western languages. The transcription is partial.</p>
     ${render(notebooks,'notes')}</div>`;
+} else book.innerHTML=render(installments,'main');
+if(byPage || illustrated) {
   const picker=document.createElement('select');
   picker.setAttribute('aria-label','Jump to printed page');
   picker.add(new Option('Jump to page…',''));
-  for(const [id,{label}] of paragraphs) picker.add(new Option(label,id+'-1'));
+  if(illustrated) {
+    for(const [n,id] of pageRefs) picker.add(new Option('Page '+n,id));
+  } else {
+    for(const [id,{label}] of paragraphs) picker.add(new Option(label,id+'-1'));
+  }
   picker.onchange=()=>{
     const ref=picker.value;
     if(!ref) return;
     picker.value='';
     history.pushState(null,'','#'+ref);
     jump(ref);
-    if(prefs.glosses) $(ref).focus({preventScroll:true});
+    if(prefs.glosses && !illustrated) $(ref).focus({preventScroll:true});
     else book.focus({preventScroll:true});
   };
   $('contents').before(picker);
+}
+if(byPage) {
   document.querySelector('[role="tablist"]').onkeydown=e=>{
     if(!['ArrowLeft','ArrowRight','Home','End',' '].includes(e.key)) return;
     e.preventDefault();
@@ -335,7 +364,7 @@ if(byPage) {
     next.focus({preventScroll:true});
     next.click();
   };
-} else book.innerHTML=render(installments,'main');
+}
 function panelFor(id) {
   if(activeText && (id==='top' || id==='book')) return activeText;
   return byPage ? $(id)?.closest('[role="tabpanel"]')?.id || 'lectures' : 'main';
@@ -344,10 +373,11 @@ selectText(panelFor(location.hash.slice(1)));
 
 // Keep keyboard focus, pointer hover, and a tap held across both languages in sync.
 const toggles = ['parallel','glosses','ruby','highlight'];
+if (illustrated) toggles.push('folios');
 if ($('source-text')) toggles.push('source-text');
 if ($('names')) toggles.push('names');
 if (concepts) toggles.push('concept-links');
-const prefs = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
+const prefs = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true,...read('settings',{})};
 if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
@@ -368,6 +398,17 @@ book.addEventListener('focusin',e=>{focusRef=e.target.matches(':focus-visible') 
 book.addEventListener('focusout',()=>{focusRef=null; compare();});
 book.addEventListener('click',e=>{
   if(e.target.closest('.copy,.concept')) return;
+  const plate=e.target.closest('.plate');
+  if(plate) {
+    const source=plate.querySelector('img'), full=$('plate').querySelector('img');
+    full.src=source.src;
+    full.alt=$('plate-title').textContent=source.alt;
+    full.classList.remove('zoomed');
+    full.onclick=()=>full.classList.toggle('zoomed');
+    $('plate').showModal();
+    full.parentElement.scrollTo(0,0);
+    return;
+  }
   const mark=e.target.closest('.mark');
   if(mark){
     const id=mark.closest('.row').id;
@@ -590,6 +631,13 @@ function search(nameIndex) {
   if(nameIndex!=null) matches=[...pairs.values()].filter(p=>p.names?.includes(nameIndex));
   else if(value) matches=searchRows.length ? searchRows.flatMap(row=>searchRow(row,value))
     : [...pairs.values()].filter(p=>p.index.includes(value));
+  if(illustrated && value) {
+    for(const [key,{reading,ref,label}] of terms) {
+      if(ref.startsWith('part-') && fold([key,reading,glossary[key].definition].join(' ')).includes(value)) {
+        matches.unshift({ref,label,en:glossary[key].definition,ja:key});
+      }
+    }
+  }
   // A citation may give just a printed heading, absent from the passage text.
   if(!matches.length && value && nameIndex==null && isEdition) {
     for(const {sectionId,name,title,heading} of sections) {

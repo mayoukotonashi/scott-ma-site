@@ -1,0 +1,53 @@
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line);margin-top:20px}
+.works a{display:flex;justify-content:center;align-items:baseline;gap:10px;padding:12px 0;font:20px/1.35 var(--serif);color:var(--teal);text-decoration:none;border-bottom:2px solid transparent}
+.works a[aria-current]{color:var(--red);border-color:currentColor}
+.works a:hover{background:var(--wash)}
+.works span{font:14px var(--jp)}
+.front{padding-top:26px}
+.print{border-radius:2px;background:var(--paper)}
+.print img{object-position:center}
+.part-nav>div:first-child a{display:block;font-size:17px;letter-spacing:-.02em}
+.part-nav a span{display:block;margin-top:3px;font:13px/1.5 var(--jp);white-space:normal}
+.part-nav .topics a{font:14px/1.35 var(--sans)}
+.part h2{row-gap:8px}
+.part small{letter-spacing:.06em}
+.status{font-size:11px;letter-spacing:.06em;gap:12px}
+.english{position:static}
+.english,.original{hyphens:auto}
+.columns{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row:before{left:50%}
+.folio{position:absolute;bottom:0;right:0;letter-spacing:.04em;color:var(--light);font:11px/1.6 var(--sans);font-variant-numeric:tabular-nums}
+.no-folios .folio{display:none}
+figure{margin:16px auto 36px;max-width:790px}
+.plate{display:block;width:100%;height:auto;background:var(--wash);padding:0;border:1px solid var(--line);cursor:zoom-in}
+.plate img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+figcaption{margin-top:8px;color:var(--light);font:15px/1.5 var(--serif)}
+#plate{width:min(96vw,1500px);max-width:96vw;max-height:96dvh}
+#plate-title{font:18px/1.3 var(--serif)}
+#plate[open]{display:flex;flex-direction:column}
+.plate-scroll{overflow:auto;overscroll-behavior:contain}
+.plate-scroll img{display:block;max-width:100%;max-height:78dvh;margin:auto;cursor:zoom-in}
+.plate-scroll img.zoomed{max-width:none;max-height:none;cursor:zoom-out}
+@media(max-width:1050px){
+  .works a{display:block;font-size:17px;text-align:center}
+  .works span{display:block;margin-top:5px}
+}
+@media(max-width:760px){
+  .works{margin:8px 0 0}
+  .works a{font-size:15px;padding:8px 2px;letter-spacing:-.03em}
+  .works span{font-size:13px}
+
+  .no-parallel .row:before{display:none}
+  .no-parallel .row .original{margin-top:8px}
+  .part h2 span{margin-left:0;padding-right:4px}
+  .part h2{font-size:27px;column-gap:10px}
+  .compare .columns span{display:none}
+}
+@media(max-width:460px){
+  .works a{font-size:14px}
+  .works span{font-size:12px}
+}
+@media print{.works{display:none}figure{break-inside:avoid}}
+@font-face{font-family:FarmMincho;src:url(supplement.woff2) format("woff2");font-display:swap}
+:root{--jp:GuideMincho,EditionMincho,FarmMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+.english,.original{overflow-wrap:anywhere}
