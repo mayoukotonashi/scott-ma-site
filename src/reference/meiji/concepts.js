@@ -1,6 +1,6 @@
 // The tally is by aligned phrase in the source. English cues only supply links.
 'use strict';
-function createConcepts() {
+function createConceptIndex() {
   const entries=Object.entries(glossary).map(([key,g])=>{
     const forms=[...new Set([key,...(g.forms || [])].map(fold))];
     const readings=[...g.reading.split(' · '),g.kana].filter(Boolean).map(fold);
@@ -138,6 +138,13 @@ function createConcepts() {
     return html+slice(last);
   }
 
+  return {terms,byKey,index,highlightedEnglish,highlighted};
+}
+
+// The dialog and its event handlers live for the whole page. Rebuild only
+// the index when a different text replaces the one in the reading area.
+function createConcepts() {
+  let model=createConceptIndex();
   const dialog=$('terms'),query=$('term-query'),total=$('term-total'),dictionary=$('dictionary');
   dialog.classList.add('indexed');
   query.placeholder='Word, kanji or reading';
@@ -164,7 +171,7 @@ function createConcepts() {
       if(!q) return {Concepts:0,Crops:1,Characters:2,Names:3}[t.group];
       return t.forms.includes(q) || t.readings.includes(q) ? 0 : 1;
     }
-    const matches=terms.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
+    const matches=model.terms.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
       .sort((a,b)=>rank(a)-rank(b) || b.refs.length-a.refs.length);
     total.textContent=q ? matchCount(matches.length,'term') :
       'Choose a term to see its passages.';
@@ -194,7 +201,7 @@ function createConcepts() {
         const heading=t.openings?.has(p.ref) ? '<mark>'+escapeText(t.key)+'</mark> · ' : '';
         return `<div class="result">
           <a href="#${p.ref}"><small>${escapeText(label)}</small>
-          ${highlightedEnglish(p.en,t,hits)}<span lang="ja">${heading}${highlighted(p.ja,t,hits)}</span></a>
+          ${model.highlightedEnglish(p.en,t,hits)}<span lang="ja">${heading}${model.highlighted(p.ja,t,hits)}</span></a>
           ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`;
       }).join('');
     passages.scrollTop=0;
@@ -224,7 +231,7 @@ function createConcepts() {
     const button=e.target.closest('[data-term]');
     if(!button) return;
     returnTo=button;
-    showTerm(byKey.get(button.dataset.term));
+    showTerm(model.byKey.get(button.dataset.term));
   });
   $('all-terms').onclick=()=>{
     if(returnTo) {
@@ -253,7 +260,7 @@ function createConcepts() {
     const link=e.target.closest('[data-concept]');
     if(!enabled || !link || !getSelection().isCollapsed) return;
     destination=returnTo=null;
-    showTerm(byKey.get(link.dataset.concept));
+    showTerm(model.byKey.get(link.dataset.concept));
   });
   article.addEventListener('keydown',e=>{
     if(enabled && e.target.matches('[data-concept]') && ['Enter',' '].includes(e.key)) {
@@ -279,8 +286,17 @@ function createConcepts() {
     }
   }
   function preview(key) {
-    const t=byKey.get(key);
+    const t=model.byKey.get(key);
     return [t.reading,key,count(t.refs.length),t.definition];
   }
-  return {index,list,setLinks,resume,preview};
+  function reset() {
+    model=createConceptIndex();
+    selected=returnTo=destination=null;
+    enabled=true;
+    query.value='';
+    dictionary.replaceChildren();
+    passages.replaceChildren();
+    showIndex();
+  }
+  return {index:(...args)=>model.index(...args),list,setLinks,resume,preview,reset};
 }

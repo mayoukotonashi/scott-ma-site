@@ -3,9 +3,13 @@ const $ = id => document.getElementById(id);
 const narrow = matchMedia('(max-width: 1000px)');
 const root = document.documentElement;
 const roman = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII'];
-const work = document.body.dataset.work || 'chisetsu';
+let work = document.body.dataset.work || 'chisetsu';
 const isEdition = work !== 'chisetsu';
 const illustrated = document.body.dataset.edition === 'agriculture';
+const tabbed = illustrated && typeof agricultureTabs!=='undefined';
+// Only shared URLs need the work prefix. Bookmark storage stays compatible
+// with the former per-book readers, even when passage numbers overlap.
+const workId = id => tabbed ? work+'/'+id : id;
 const clauseLinks = illustrated || Boolean(document.body.dataset.ndl);
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
@@ -59,7 +63,7 @@ const sections = [];
 let visibleSections;
 let visibleParts;
 let activeText;
-const saved = new Set(read('saves', []));
+let saved = new Set(read('saves', []).map(workId));
 const bracket = /\[([^|\]]+)\|([^\]]+)\]/g;
 const marks = /[㆐-㆟]/g;
 const clean = text => text.replace(marks, '').replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
@@ -220,7 +224,7 @@ if(library) {
   scroll.querySelector('.rail-note').remove();
 }
 function renderPart(part,i,text) {
-  const partId = (text==='notes'?'notes-':'')+'part-'+(i+1);
+  const partId = workId((text==='notes'?'notes-':'')+'part-'+(i+1));
   if(part.collection) {
     const [title,jp]=part.collection;
     collection=partId;
@@ -256,7 +260,7 @@ function renderPart(part,i,text) {
     const rows = groups.map((passages,row) => {
       const group=illustrated ? passages.flatMap(p=>p[2]) : passages;
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
-      const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
+      const id = byPage ? 'page-'+num : workId('p'+(i+1)+'-'+num);
       let folio = '';
       if(illustrated && passages[0][0]) {
         const first=passages[0][0], last=passages.at(-1)[1];
@@ -322,7 +326,7 @@ function selectText(text) {
   activeText=text;
   visibleParts=text==='notes'?notebooks:installments;
   visibleSections=sections.filter(s=>s.text===text);
-  for(const tab of document.querySelectorAll('[role="tab"]')) {
+  if(byPage) for(const tab of document.querySelectorAll('[role="tab"]')) {
     const panel=$(tab.getAttribute('aria-controls'));
     const selected=panel.id===text;
     panel.hidden=!selected;
@@ -344,8 +348,10 @@ if(byPage) {
     <p class="attribution"><i>Hyakugaku renkan oboegaki</i> <span lang="ja">百學連環覺書</span> · Nishi’s handwritten notes, pp. 295–562. These excerpts include Japanese and Western languages. The transcription is partial.</p>
     ${render(notebooks,'notes')}</div>`;
 } else book.innerHTML=render(installments,'main');
-if(byPage || illustrated) {
+function addPagePicker() {
+  $('printed-pages')?.remove();
   const picker=document.createElement('select');
+  picker.id='printed-pages';
   picker.setAttribute('aria-label','Jump to printed page');
   picker.add(new Option('Jump to page…',''));
   if(illustrated) {
@@ -364,6 +370,7 @@ if(byPage || illustrated) {
   };
   $('contents').before(picker);
 }
+if(byPage || illustrated) addPagePicker();
 if(byPage) {
   document.querySelector('[role="tablist"]').onkeydown=e=>{
     if(!['ArrowLeft','ArrowRight','Home','End',' '].includes(e.key)) return;
@@ -387,7 +394,8 @@ if (illustrated) toggles.push('folios');
 if ($('source-text')) toggles.push('source-text');
 if ($('names')) toggles.push('names');
 if (concepts) toggles.push('concept-links');
-const prefs = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true,...read('settings',{})};
+const defaults = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true};
+const prefs = {...defaults,...read('settings',{})};
 if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
@@ -424,7 +432,7 @@ book.addEventListener('click',e=>{
     const id=mark.closest('.row').id;
     if(saved.has(id)) saved.delete(id); else saved.add(id);
     mark.setAttribute('aria-pressed',saved.has(id));
-    store('saves',[...saved]);
+    store('saves',[...saved].map(ref=>tabbed ? ref.slice(work.length+1) : ref));
     showSaved();
     return;
   }
@@ -530,7 +538,39 @@ function refresh() {
 }
 addEventListener('scroll',refresh,{passive:true});
 new ResizeObserver(refresh).observe(book);
+function switchWork(slug) {
+  for(const dialog of document.querySelectorAll('dialog[open]')) dialog.close();
+  held=hover=focusRef=active=current=activeText=null;
+  pairs.clear();
+  terms.clear();
+  paragraphs.clear();
+  pageRefs.clear();
+  searchRows.length=sections.length=0;
+  $('contents').replaceChildren();
+  $('query').value='';
+  $('found').replaceChildren();
+  $('plate').querySelector('img').removeAttribute('src');
+
+  agricultureTabs.select(slug);
+  work=slug;
+  saved=new Set(read('saves',[]).map(workId));
+  Object.assign(prefs,defaults,read('settings',{}));
+  concepts.reset();
+  book.innerHTML=render(installments,'main');
+  selectText('main');
+  addPagePicker();
+  showSaved();
+  applyPrefs();
+  book.dispatchEvent(new Event('workchange'));
+  $('contents').parentElement.scrollTop=0;
+}
 function jump(id,scroll=true) {
+  if(tabbed) {
+    const slug=agricultureTabs.workFor(id);
+    if(slug!==work) switchWork(slug);
+    if(id===slug || !id) id='top';
+    else if(['top','book','edition'].includes(id.split('/')[1])) id=id.split('/')[1];
+  }
   if(id==='edition' && $('edition')) return openDialog('edition');
   if($('edition')?.open) $('edition').close();
   if (narrow.matches) toggleRail(false);
@@ -643,7 +683,7 @@ function search(nameIndex) {
     : [...pairs.values()].filter(p=>p.index.includes(value));
   if(illustrated && value && nameIndex==null) {
     for(const [key,{reading,ref,label}] of terms) {
-      if(ref.startsWith('part-') && fold([key,reading,glossary[key].definition].join(' ')).includes(value)) {
+      if(ref.startsWith(workId('part-')) && fold([key,reading,glossary[key].definition].join(' ')).includes(value)) {
         matches.unshift({ref,label,en:glossary[key].definition,ja:key});
       }
     }
@@ -668,7 +708,7 @@ function search(nameIndex) {
     const batch=isEdition?matches.slice(offset,offset+80):matches;
     list.insertAdjacentHTML('beforeend',batch.map(p=>`<div class="result">
       <a href="#${p.ref}"><small>${p.label}</small>${escapeText(p.en)}<span lang="ja">${snippet(p.ja,value)}</span></a>
-      ${copyLink(p.ref,p.ref.startsWith('part-') ? p.en : p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join(''));
+      ${copyLink(p.ref,p.ref.startsWith(workId('part-')) ? p.en : p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join(''));
     if(focusNew) list.children[offset].firstElementChild.focus({preventScroll:true});
     offset+=batch.length;
     if(offset<matches.length) list.append(more);
