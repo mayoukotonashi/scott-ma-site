@@ -12,11 +12,11 @@
   <meta property="og:url" content="$canonical">
   <link rel="icon" href="../meiji/seal.svg">
   <link rel="stylesheet" href="../chisetsu/reader.css?v=7">
-  <link rel="stylesheet" href="../meiji/guide.css?v=2">
+  <link rel="stylesheet" href="../meiji/guide.css?v=3">
   <script defer src="text.js?v=2"></script>
-  <script defer src="../chisetsu/reader.js?v=9"></script>
+  <script defer src="../chisetsu/reader.js?v=10"></script>
 </head>
-<body id="top" data-work="$slug">
+<body id="top" data-work="$slug" data-ndl="$ndl">
   <a class="skip" href="#book">Skip to text</a>
   <header>
     <div class="brand">
@@ -57,14 +57,16 @@
         <div class="print"><img src="../../assets/$image" alt="$image_alt"></div>
       </div>
       <p class="editorial">$intro</p>
+      $shortcuts
       $tabs
       <div class="compare">
         <div class="columns">
-          <div>English <span>Translation</span></div>
-          <div><b lang="ja" id="source-label">日本語</b> <span id="source-kind">$text_label</span></div>
+          <div>English <span>$english_label</span></div>
+          <div><b lang="ja" id="source-label">$jp_label</b> <span id="source-kind">$text_label</span></div>
         </div>
         <div class="reading-tools">
           <button id="copy-link" data-icon="link" title="Copy link to the selected or first visible passage">Copy link</button>
+          $scan
         </div>
       </div>
       <noscript>Please enable JavaScript to read the aligned text.</noscript>
@@ -79,7 +81,7 @@
   <dialog id="find" aria-labelledby="find-title">
     <div class="cap"><h2 id="find-title">Search the text</h2></div>
     <div class="pad">
-      <input type="search" id="query" data-hint="$search_hint" aria-label="Search English, Japanese or rōmaji" placeholder="English, 日本語 or rōmaji" autocomplete="off" autofocus>
+      <input type="search" id="query" data-hint="$search_hint" aria-label="Search English, $jp_label or rōmaji" placeholder="English, $jp_label or rōmaji" autocomplete="off" autofocus>
       <p id="hits" role="status"></p>
       <div class="results" id="found"></div>
     </div>
@@ -98,6 +100,7 @@
       <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
       <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
       <label class="setting">Show English translation<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Show original text<input id="source-text" type="checkbox" checked></label>
       <label class="setting">$reading_label<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
       <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
@@ -109,7 +112,7 @@
       $notes
       <h3>Using this reader</h3>
       <p>Select a passage in either column to hold the highlight. Choose <b>Copy link</b> to share that phrase. With no selection, the link goes to the first visible passage.</p>
-      <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, hide the translation, or read side by side on a phone.</p>
+      <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, choose one or both languages, or read side by side on a phone.</p>
       <h3>Frontispiece</h3>
       <p>$image_credit</p>
     </div>

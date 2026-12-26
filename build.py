@@ -27,7 +27,7 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume")
+MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon")
 PUBLIC_REFERENCE_ROUTES = (
     "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
     *(f"reference/{slug}" for slug in MEIJI_READERS),
@@ -681,6 +681,12 @@ def write_meiji_readers():
         if slug == "gakumon-no-susume" and len(parts) != 17:
             raise ValueError("Expected seventeen installments")
         pages = []
+        images = []
+        if slug == "seiyo-jijo" and len(parts) != 10:
+            raise ValueError("Expected three, three and four volumes of Seiyo jijo")
+        if slug == "yakugen-wakumon":
+            if len(parts) != 9 or [len(p["sections"]) for p in parts[:2]] != [36, 13]:
+                raise ValueError("Expected Yakugen, its supplement and seven groups of questions")
         for part in parts + notes:
             if not part["title"] or not part["sections"]:
                 raise ValueError(f"Missing topic in {slug}")
@@ -688,8 +694,19 @@ def write_meiji_readers():
                 rows = section.pop("rows")
                 if not rows:
                     raise ValueError(f"Empty section in {slug}, {section['title']}")
+                for row, links in section.get("related", {}).items():
+                    if not 1 <= int(row) <= len(rows):
+                        raise ValueError(f"Missing cross-reference origin in {slug}")
+                    for part_no, section_no, label in links:
+                        if not (1 <= part_no <= len(parts) and label.strip()
+                                and 1 <= section_no <= len(parts[part_no - 1]["sections"])):
+                            raise ValueError(f"Broken cross-reference in {slug}")
                 paragraphs = section["paragraphs"] = []
                 for page, phrases in rows:
+                    if edition["meta"].get("ndl"):
+                        if not isinstance(page, int) or page <= 0:
+                            raise ValueError(f"Missing NDL image number in {slug}")
+                        images.append(page)
                     if notes:
                         if not isinstance(page, int) or page < 5 or (page >= 295) != (part in notes):
                             raise ValueError(f"Unexpected page {page} in {part['title']}")
@@ -699,6 +716,8 @@ def write_meiji_readers():
                                           for phrase in phrases for text in phrase):
                         raise ValueError(f"Invalid passage in {slug}, {section['title']}")
                     paragraphs.append([[en, ja, page] for en, ja in phrases])
+        if images != sorted(images):
+            raise ValueError(f"NDL images out of order in {slug}")
         if pages != sorted(set(pages)):
             raise ValueError("Printed page numbers must be unique and in order")
         route = f"reference/{slug}"
@@ -710,7 +729,12 @@ def write_meiji_readers():
         <a href="#lectures" role="tab" id="lecture-tab" aria-controls="lectures" aria-selected="true">Lecture record <span lang="ja">百學連環</span></a>
         <a href="#notes" role="tab" id="notes-tab" aria-controls="notes" aria-selected="false" tabindex="-1">Nishi’s notes <span lang="ja">覺書</span></a>
       </div>"""
-        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs, **edition["meta"])
+        meta = {"ndl": "", "jp_label": "日本語", "english_label": "Translation",
+                "shortcuts": "", **edition["meta"]}
+        scan = ""
+        if meta["ndl"]:
+            scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
+        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs, scan=scan, **meta)
         (destination / "index.html").write_text(html, encoding="utf-8")
         (destination / "text.js").write_text(
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
