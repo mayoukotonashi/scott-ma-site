@@ -785,6 +785,9 @@ def write_agricultural_readers():
             current = ' aria-current="page"' if key == slug else ""
             links.append(f'<a href="../{key}/"{current}>{escape(book["meta"]["series"])}'
                          f'<span lang="ja">{escape(book["meta"]["japanese"])}</span></a>')
+        entries = edition["names"]
+        names = edition_names.patterns(entries)
+        used_names = set()
         pages = set()
         for part in edition["parts"]:
             for section in part["sections"]:
@@ -793,13 +796,24 @@ def write_agricultural_readers():
                 for paragraph in section["paragraphs"]:
                     if not paragraph:
                         raise ValueError(f"Empty paragraph in {slug}, {section['title']}")
-                    for english, japanese, first, last, *plates in paragraph:
-                        if not english.strip() or not japanese.strip() or first > last:
+                    for first, last, clauses, *plates in paragraph:
+                        if not clauses or first > last:
                             raise ValueError(f"Invalid passage in {slug}, {section['title']}")
                         pages.update(range(first, last + 1))
+                        for i, (english, japanese) in enumerate(clauses):
+                            if not english.strip() or not japanese.strip() or "㆐" <= japanese[0] <= "㆟":
+                                raise ValueError(f"Invalid clause in {slug}, {section['title']}")
+                            pair = edition_names.annotate(english, japanese, first, names)
+                            if len(pair) > 3:
+                                used_names.update(index for _, _, index in pair[3])
+                            clauses[i] = pair
                         for plate in plates[0] if plates else []:
                             if not (SOURCE / "reference/agriculture/plates" / plate["file"]).is_file():
                                 raise ValueError(f"Missing plate in {slug}, {plate['file']}")
+        for index, entry in enumerate(entries):
+            if index not in used_names:
+                raise ValueError(f"Unmatched name in {slug}: {entry['name']}")
+        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
         for start, end in edition["ranges"]:
             missing = set(range(start, end + 1)) - pages
             if missing:
@@ -811,7 +825,8 @@ def write_agricultural_readers():
         (destination / "index.html").write_text(html, encoding="utf-8")
         (destination / "text.js").write_text(
             f"const installments = {json.dumps(edition['parts'], ensure_ascii=False)};\n"
-            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n",
+            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
+            f"const nameNotes = {json.dumps(cards, ensure_ascii=False)};\n",
             encoding="utf-8",
         )
 
