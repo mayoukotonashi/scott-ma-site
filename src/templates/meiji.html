@@ -12,9 +12,10 @@
   <meta property="og:url" content="$canonical">
   <link rel="icon" href="../meiji/seal.svg">
   <link rel="stylesheet" href="../chisetsu/reader.css?v=8">
-  <link rel="stylesheet" href="../meiji/guide.css?v=4">
-  <script defer src="text.js?v=3"></script>
-  <script defer src="../chisetsu/reader.js?v=11"></script>
+  <link rel="stylesheet" href="../meiji/guide.css?v=5">
+  <script defer src="text.js?v=4"></script>
+  $concept_script
+  <script defer src="../chisetsu/reader.js?v=12"></script>
   $names_script
 </head>
 <body id="top" data-work="$slug" data-ndl="$ndl">
@@ -103,6 +104,7 @@
       <label class="setting">Show English translation<input id="glosses" type="checkbox" checked></label>
       <label class="setting">Show original text<input id="source-text" type="checkbox" checked></label>
       <label class="setting">$reading_label<input id="ruby" type="checkbox" checked></label>
+      $concept_setting
       $name_setting
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
       <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>

@@ -17,17 +17,18 @@
     "description": "Read Hirose Tansō’s Yakugen, its supplement, and both the kanbun and Japanese Yakugen wakumon with English translations and links to the 1926 text.",
     "jp_label": "漢文",
     "text_label": "Kanbun",
-    "rail_note": "Kanbun I–VII group the questions by subject. The Japanese text follows the printed numbering. Passage numbers restart in each part.",
+    "rail_note": "",
     "search_hint": "Try “専門”, “專門” or “senmon”. Both old and modern forms work.",
     "reading_label": "Show return marks (kaeriten)",
-    "intro": "What do we owe Heaven, and what lies in our own hands? Read Tansō’s <i>Yakugen</i>, its supplement and two sets of questions on the work. The kanbun and Japanese texts each have their own English translation. Hover over a phrase or tap it to compare. Dotted names open notes.",
-    "shortcuts": "<nav class=\"paths\" aria-label=\"Jump to a text\"><a href=\"#part-1\">Words in Brief</a><a href=\"#part-2\">Supplement</a><a href=\"#part-3\">Kanbun questions</a><a href=\"#part-10\">Japanese questions</a><a href=\"#part-10-23\">§20 · Senmon</a><a href=\"#part-9-1\">Cross-references</a></nav>",
-    "notes": "<h3>Two sets of questions on the same work</h3>\n<p>The editors of <i>Tansō zenshū</i> 淡窓全集 (middle volume, 日田郡教育會, 1926) list <a href=\"https://dl.ndl.go.jp/pid/1913222/1/7\">two one-volume works</a> by Hirose Tansō (1782–1856) under the title <i>Yakugen wakumon</i>. Both explain <a href=\"#part-1\"><i>Yakugen</i></a> through questions and answers. They overlap in subject but differ in wording, order and scope. Each has its own pagination and English translation here.</p>\n<p><a href=\"#part-3\"><b>約言或問 · Kanbun</b></a> (<a href=\"https://dl.ndl.go.jp/pid/971007/1/278\">pp. 1–33</a>). The printed title has no language label. The editors call this text unfinished. It opens with life received from Heaven and ends with cross-references and an outline. The seven groups in this reader are editorial.</p>\n<p><a href=\"#part-10\"><b>約言或問（國文） · Japanese</b></a> (<a href=\"https://dl.ndl.go.jp/pid/1913222/1/298\">pp. 1–24</a>). The editors date this work to Tenpō 2 (1831). It opens with a question about Buddhism. The kanji and katakana form an independent Japanese text. Treating it as a <i>kundoku</i> reading of the preceding kanbun would leave entire questions unaccounted for. Its <a href=\"https://dl.ndl.go.jp/pid/1913222/1/297\">contents</a> count 23 entries under 20 numbers. §3 has two parts and §11 has three.</p>\n<p><a href=\"#part-10-23\"><b>§20 · 學ニ科目ヲ分ツノ辨</b></a> closes the Japanese work. Here Tansō extends 專門 (<i>senmon</i>, modern 専門) from a division of labor among students of the Six Classics to fields including astronomy and Western learning. He holds that everyone should learn the Way. See <a href=\"https://dl.ndl.go.jp/pid/1913222/1/309\">p. 23</a> and <a href=\"https://dl.ndl.go.jp/pid/1913222/1/310\">p. 24</a>. The next work, 性善論, begins on the facing page.</p>\n<h3>The edition and the scans</h3>\n<p>The <a href=\"https://dl.ndl.go.jp/pid/1913222/1/7\">editors’ introduction</a> dates <a href=\"https://dl.ndl.go.jp/pid/971007/1/266\"><i>Yakugen</i> 約言</a> (36 entries, pp. 15–28) to 1828. Its closing inscription bears the cyclical date 己丑 (1829). The <a href=\"https://dl.ndl.go.jp/pid/1913222/1/9\">editorial account</a> on <a href=\"https://dl.ndl.go.jp/pid/1913222/1/10\">pp. 7–8</a> includes <a href=\"https://dl.ndl.go.jp/pid/971007/1/275\"><i>Yakugen ho</i> 約言補</a> (13 entries, pp. 1–5) and both sets of questions among the drafts the editors arranged for publication.</p>\n<p>The two National Diet Library identifiers refer to scans of the same 1926 edition. Image numbers differ. For example, <a href=\"https://dl.ndl.go.jp/pid/971007/1/307\">971007, image 307</a> and <a href=\"https://dl.ndl.go.jp/pid/1913222/1/309\">1913222, image 309</a> both show pp. 22–23 of the Japanese work.</p>\n<h3>Text and readings</h3>\n<p>This edition gives Tansō’s main text and closing inscription. The other contributors’ prefaces and afterwords, Kamei Shōyō’s separate exchange and his critical annotations are available in the scans. The transcription draws on those images and corrected OCR from <a href=\"https://lab.ndl.go.jp/dl/book/971007\">NDL Lab’s Next Digital Library</a>. Some forms and punctuation have been regularized. Red subscripts are a working transcription of the printed return marks (返り点), partly identified by image recognition. Combined signs are expanded. Small glosses, emphasis dots and marginal headings are not systematically reproduced. The square in □越 in <a href=\"#part-10-4\">Japanese §3b</a> follows <a href=\"https://dl.ndl.go.jp/pid/1913222/1/300\">p. 5</a>. The translation tentatively reads 僭越, “overstepping one’s station.” Check the scans for uncertain characters, marks and variants.</p>\n<p>The English is an AI-assisted working translation made separately from each source. In the kanbun, the printed marks suggest a Japanese reading. The English also takes account of syntax, usage and the setting in which Tansō wrote. Use <b>Aa</b> to hide the return marks. Tansō’s <i>our country</i> is Japan. In the opening entry the lands to the west are China. The word 命 ranges from a command to an allotment or life itself.</p>\n<h3>Finding a parallel</h3>\n<p>The English headings, numbers supplied for the aphorisms, grouping of the kanbun questions and <b>Compare</b> links are editorial aids. In the kanbun, the numbered arguments, references 11–37 and final outline belong to the text. References to 初編 and numbered passages sometimes differ from the collected edition in wording or order. Links point to verbal or thematic parallels, leaving uncertain identifications open.</p><p>Choose <b>View scan</b> to open the National Diet Library image where the selected or first visible passage begins.</p><h3>Phrase links and names</h3><p>The alignments and name notes are editorial aids. Short phrases are grouped where the languages differ in word order or the correspondence is uncertain. Dotted names in either language open a note. Use <b>Find in text</b> for related occurrences or turn the notes off under <b>Aa</b>.</p><p>In the discussion of loyalty and life, the reading 皐陶稷契 and the accompanying return marks follow <a href=\"https://dl.ndl.go.jp/pid/971007/1/282\">image 282</a>. The names are Gao Yao, Ji and Xie.</p>"
+    "intro": "What do we owe Heaven, and what lies in our own hands? Read Tansō’s <i>Yakugen</i>, its supplement and two sets of questions on the work. The kanbun and Japanese texts each have their own English translation. Hover over a phrase or tap it to compare. Teal terms open the glossary. Dotted names open notes.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Jump to a text\"><a href=\"#part-1\">Words in Brief</a><a href=\"#part-2\">Supplement</a><a href=\"#part-3\">Kanbun questions</a><a href=\"#part-10\">Japanese questions</a></nav>",
+    "notes": "<h3>Two sets of questions on the same work</h3>\n<p>The editors of <i>Tansō zenshū</i> 淡窓全集 (middle volume, 日田郡教育會, 1926) list <a href=\"https://dl.ndl.go.jp/pid/1913222/1/7\">two one-volume works</a> by Hirose Tansō (1782–1856) under the title <i>Yakugen wakumon</i>. Both explain <a href=\"#part-1\"><i>Yakugen</i></a> through questions and answers. They overlap in subject but differ in wording, order and scope. Each has its own pagination and English translation here.</p>\n<p><a href=\"#part-3\"><b>約言或問 · Kanbun</b></a> (<a href=\"https://dl.ndl.go.jp/pid/971007/1/278\">pp. 1–33</a>). The printed title has no language label. The editors call this text unfinished. It opens with life received from Heaven and ends with cross-references and an outline. The seven groups in this reader are editorial.</p>\n<p><a href=\"#part-10\"><b>約言或問（國文） · Japanese</b></a> (<a href=\"https://dl.ndl.go.jp/pid/1913222/1/298\">pp. 1–24</a>). The editors date this work to Tenpō 2 (1831). It opens with a question about Buddhism. The kanji and katakana form an independent Japanese text. Treating it as a <i>kundoku</i> reading of the preceding kanbun would leave entire questions unaccounted for. Its <a href=\"https://dl.ndl.go.jp/pid/1913222/1/297\">contents</a> count 23 entries under 20 numbers. §3 has two parts and §11 has three.</p>\n<p>The <a href=\"https://dl.ndl.go.jp/pid/1913222/1/298\">printed contents</a> list the last two chapters of the Japanese text as <a href=\"#part-10-22\">§19 on statecraft</a> and <a href=\"#part-10-23\">§20 on dividing study into fields (學ニ科目ヲ分ツノ辨)</a>. In §20 Tansō extends 專門 (<i>senmon</i>, modern 専門) from the study of individual Classics to fields including astronomy and Western learning. Everyone, he says, should learn the Way. The chapter begins on <a href=\"https://dl.ndl.go.jp/pid/1913222/1/309\">p. 23</a> and ends on <a href=\"https://dl.ndl.go.jp/pid/1913222/1/310\">p. 24</a> with 約言或問終, “End of <i>Yakugen wakumon</i>.” The facing page opens a separate work, 性善論.</p>\n<h3>The edition and the scans</h3>\n<p>The <a href=\"https://dl.ndl.go.jp/pid/1913222/1/7\">editors’ introduction</a> dates <a href=\"https://dl.ndl.go.jp/pid/971007/1/266\"><i>Yakugen</i> 約言</a> (36 entries, pp. 15–28) to 1828. Its closing inscription bears the cyclical date 己丑 (1829). The <a href=\"https://dl.ndl.go.jp/pid/1913222/1/9\">editorial account</a> on <a href=\"https://dl.ndl.go.jp/pid/1913222/1/10\">pp. 7–8</a> includes <a href=\"https://dl.ndl.go.jp/pid/971007/1/275\"><i>Yakugen ho</i> 約言補</a> (13 entries, pp. 1–5) and both sets of questions among the drafts the editors arranged for publication.</p>\n<p>The two National Diet Library identifiers refer to scans of the same 1926 edition. Image numbers differ. For example, <a href=\"https://dl.ndl.go.jp/pid/971007/1/307\">971007, image 307</a> and <a href=\"https://dl.ndl.go.jp/pid/1913222/1/309\">1913222, image 309</a> both show pp. 22–23 of the Japanese work.</p>\n<h3>Text and readings</h3>\n<p>This edition gives Tansō’s main text and closing inscription. The other contributors’ prefaces and afterwords, Kamei Shōyō’s separate exchange and his critical annotations are available in the scans. The transcription draws on those images and corrected OCR from <a href=\"https://lab.ndl.go.jp/dl/book/971007\">NDL Lab’s Next Digital Library</a>. Some forms and punctuation have been regularized. Red subscripts are a working transcription of the printed return marks (返り点), partly identified by image recognition. Combined signs are expanded. Small glosses, emphasis dots and marginal headings are not systematically reproduced. The square in □越 in <a href=\"#part-10-4\">Japanese §3b</a> follows <a href=\"https://dl.ndl.go.jp/pid/1913222/1/300\">p. 5</a>. The translation tentatively reads 僭越, “overstepping one’s station.” Check the scans for uncertain characters, marks and variants.</p>\n<p>The English is an AI-assisted working translation made separately from each source. In the kanbun, the printed marks suggest a Japanese reading. The English also takes account of syntax, usage and the setting in which Tansō wrote. Use <b>Aa</b> to hide the return marks. Tansō’s <i>our country</i> is Japan. In the opening entry the lands to the west are China. The word 命 ranges from a command to an allotment or life itself.</p>\n<h3>Finding a parallel</h3>\n<p>The English headings, numbers supplied for the aphorisms, topic groups in Contents and <b>Compare</b> links are editorial aids. In the kanbun, the numbered arguments, references 11–37 and final outline belong to the text. References to 初編 and numbered passages sometimes differ from the collected edition in wording or order. Links point to verbal or thematic parallels, leaving uncertain identifications open.</p><p>Choose <b>View scan</b> to open the National Diet Library image where the selected or first visible passage begins.</p><h3>Glossary</h3><p>Choose a teal term or open <b>Glossary</b> to compare passages. Each count covers distinct aligned phrases containing the written form in the original, including older and newer character forms. A character can occur in compounds with different meanings. English links mark selected renderings. Use <b>Aa</b> to hide the links.</p><h3>Phrase links and names</h3><p>The alignments and name notes are editorial aids. Short phrases are grouped where the languages differ in word order or the correspondence is uncertain. Dotted names in either language open a note. Use <b>Find in text</b> for related occurrences or turn the notes off under <b>Aa</b>.</p><p>In the discussion of loyalty and life, the reading 皐陶稷契 and the accompanying return marks follow <a href=\"https://dl.ndl.go.jp/pid/971007/1/282\">image 282</a>. The names are Gao Yao, Ji and Xie.</p>"
   },
   "glossary": {
     "先王": {
       "reading": "sen’ō",
-      "definition": "Kings of old. In passages beginning 我先王, Tansō speaks of Japan’s early sovereigns."
+      "definition": "Kings of old. In passages beginning 我先王, Tansō speaks of Japan’s early sovereigns.",
+      "cue": "kings of old|ancient kings|former kings"
     },
     "西土": {
       "reading": "seido",
@@ -35,55 +36,73 @@
     },
     "六經": {
       "reading": "rikkei",
-      "definition": "The Six Classics of the Confucian tradition."
+      "definition": "The Six Classics of the Confucian tradition.",
+      "cue": "Six Classics"
     },
     "敬天": {
       "reading": "keiten",
-      "definition": "Reverence for Heaven, the organizing principle of Tansō’s teaching."
+      "definition": "Reverence for Heaven, the organizing principle of Tansō’s teaching.",
+      "forms": [
+        "天ヲ敬"
+      ],
+      "kana": "けいてん",
+      "cue": "reverence for Heaven|rever(?:e[sd]?|ing) Heaven"
     },
     "上帝": {
       "reading": "jōtei",
-      "definition": "Lord on High. A name for Heaven in its capacity as ruler."
+      "definition": "Lord on High. A name for Heaven in its capacity as ruler.",
+      "cue": "Lord on High"
     },
     "主宰": {
       "reading": "shusai",
-      "definition": "That which presides or governs. Tansō compares it to the heart’s rule over the body."
+      "definition": "That which presides or governs. Tansō compares it to the heart’s rule over the body.",
+      "cue": "presides?|governs?"
     },
     "天命": {
       "reading": "tenmei",
-      "definition": "Heaven’s mandate, command or allotment. Its force depends on whether Tansō is discussing rule, duty or circumstance."
+      "definition": "Heaven’s mandate, command or allotment. Its force depends on whether Tansō is discussing rule, duty or circumstance.",
+      "kana": "てんめい",
+      "cue": "Heaven’s (?:decree|mandate|command|allotment)s?|mandate of Heaven"
     },
     "天道": {
       "reading": "tendō",
-      "definition": "Heaven’s Way, the pattern by which Heaven acts."
+      "definition": "Heaven’s Way, the pattern by which Heaven acts.",
+      "cue": "Heaven’s Way|Way of Heaven"
     },
     "人事": {
       "reading": "jinji",
-      "definition": "Human actions and efforts, particularly what people can still do in circumstances they did not choose."
+      "definition": "Human actions and efforts, particularly what people can still do in circumstances they did not choose.",
+      "cue": "human (?:action|effort|affair)s?"
     },
     "革命": {
       "reading": "kakumei",
-      "definition": "A transfer of the mandate to a new ruling house. The precedents in these texts are dynastic changes in China."
+      "definition": "A transfer of the mandate to a new ruling house. The precedents in these texts are dynastic changes in China.",
+      "cue": "transfer of the mandate|revolution"
     },
     "心": {
       "reading": "kokoro · shin",
-      "definition": "The heart as the seat of thinking, feeling and moral judgment."
+      "definition": "The heart as the seat of thinking, feeling and moral judgment.",
+      "cue": "hearts?"
     },
     "神識": {
       "reading": "shinshiki",
-      "definition": "Conscious spirit, the faculty Tansō distinguishes from bodily substance."
+      "definition": "Conscious spirit, the faculty Tansō distinguishes from bodily substance.",
+      "cue": "conscious spirit|consciousness"
     },
     "形質": {
       "reading": "keishitsu",
-      "definition": "Bodily substance or constitution. Differences of endowment are often traced to it."
+      "definition": "Bodily substance or constitution. Differences of endowment are often traced to it.",
+      "cue": "bodily (?:substance|constitution)|physical constitution"
     },
     "氣質": {
       "reading": "kishitsu",
-      "definition": "The particular constitution or temperament of a person."
+      "definition": "The particular constitution or temperament of a person.",
+      "cue": "temperament|physical endowment"
     },
     "禍福": {
       "reading": "kafuku",
-      "definition": "Calamities and blessings, including inward states as well as outward circumstances."
+      "definition": "Calamities and blessings, including inward states as well as outward circumstances.",
+      "cue": "(?:calamit(?:y|ies)|misfortune) and blessings?|blessings? and (?:calamit(?:y|ies)|misfortune)"
     },
     "餘慶": {
       "reading": "yokei",
@@ -95,56 +114,70 @@
     },
     "宿命": {
       "reading": "shukumei",
-      "definition": "Prior destiny. Here, an outcome already determined by earlier generations."
+      "definition": "Prior destiny. Here, an outcome already determined by earlier generations.",
+      "cue": "prior destiny"
     },
     "正命": {
       "reading": "seimei",
-      "definition": "Proper destiny, the operation of recompense in its regular course."
+      "definition": "Proper destiny, the operation of recompense in its regular course.",
+      "cue": "proper destiny"
     },
     "隨命": {
       "reading": "zuimei",
-      "definition": "Accommodating destiny, where Heaven allows human action to take its course."
+      "definition": "Accommodating destiny, where Heaven allows human action to take its course.",
+      "cue": "accommodating destiny"
     },
     "天君": {
       "reading": "tenkun",
-      "definition": "The heavenly ruler within, the governing faculty of the heart."
+      "definition": "The heavenly ruler within, the governing faculty of the heart.",
+      "cue": "heavenly ruler"
     },
     "仁義": {
       "reading": "jingi",
-      "definition": "Benevolence and right conduct."
+      "definition": "Benevolence and right conduct.",
+      "cue": "benevolence and (?:righteousness|right conduct)"
     },
     "聖人": {
       "reading": "seijin",
-      "definition": "A sage, frequently one of the exemplary sovereigns of antiquity or Confucius."
+      "definition": "A sage, frequently one of the exemplary sovereigns of antiquity or Confucius.",
+      "cue": "sages?"
     },
     "鬼神": {
       "reading": "kishin",
-      "definition": "Spirits, with a range that varies between ancestral spirits and the powers of the world."
+      "definition": "Spirits, with a range that varies between ancestral spirits and the powers of the world.",
+      "cue": "spirits"
     },
     "神道": {
       "reading": "shintō",
-      "definition": "The way of the kami in Japan. The expression also appears in Tansō’s discussion of a Chinese classical formula."
+      "definition": "The way of the kami in Japan. The expression also appears in Tansō’s discussion of a Chinese classical formula.",
+      "cue": "Shintō|way of the kami"
     },
     "天職": {
       "reading": "tenshoku",
-      "definition": "A duty or calling assigned by Heaven."
+      "definition": "A duty or calling assigned by Heaven.",
+      "cue": "heavenly calling"
     },
     "專門": {
       "reading": "senmon",
       "definition": "Specialization (専門, せんもん). In Japanese §20, scholars divide the Six Classics among themselves. Tansō extends this division of labor to other fields.",
-      "kana": "せんもん"
+      "kana": "せんもん",
+      "cue": "specialization|specialized study"
     },
     "科目": {
       "reading": "kamoku",
-      "definition": "A field of study assigned to one or more scholars. One person may take several fields in a small domain."
+      "definition": "A field of study assigned to one or more scholars. One person may take several fields in a small domain.",
+      "kana": "かもく",
+      "cue": "fields?(?: of study)?|subjects?"
     },
     "蠻學": {
       "reading": "bangaku",
-      "definition": "Western learning. Tansō proposes a place for it within the domain school alongside Japanese studies and military studies."
+      "definition": "Western learning. Tansō proposes a place for it within the domain school alongside Japanese studies and military studies.",
+      "cue": "Western learning"
     },
     "經濟": {
       "reading": "keizai",
-      "definition": "Statecraft. In Japanese §19 this means governing in light of the time, the locality and one’s office."
+      "definition": "Statecraft. In Japanese §19 this means governing in light of the time, the locality and one’s office.",
+      "cue": "statecraft"
     },
     "耳根": {
       "reading": "jikon",
@@ -152,23 +185,142 @@
     },
     "窮理": {
       "reading": "kyūri",
-      "definition": "Fathoming or investigating principle. Tansō asks whether this work has to precede reverence for Heaven."
+      "definition": "Fathoming or investigating principle. Tansō asks whether this work has to precede reverence for Heaven.",
+      "kana": "きゅうり",
+      "cue": "(?:fathom(?:ing)?|investigat(?:e|ing)) principle|investigation of principle"
     },
     "良知": {
       "reading": "ryōchi",
-      "definition": "Innate moral knowledge, the capacity to know what is right without first learning it."
+      "definition": "Innate moral knowledge, the capacity to know what is right without first learning it.",
+      "cue": "innate (?:moral )?knowledge"
     },
     "持敬": {
       "reading": "jikei",
-      "definition": "Maintaining a state of reverent attentiveness. Tansō compares this with revering Heaven."
+      "definition": "Maintaining a state of reverent attentiveness. Tansō compares this with revering Heaven.",
+      "cue": "maintain(?:ing)? reverence"
     },
     "素讀": {
       "reading": "sodoku",
-      "definition": "Reading a text aloud under instruction before taking up its interpretation."
+      "definition": "Reading a text aloud under instruction before taking up its interpretation.",
+      "cue": "reading aloud"
     },
     "儒官": {
       "reading": "jukan",
-      "definition": "A Confucian scholar in the service of a domain."
+      "definition": "A Confucian scholar in the service of a domain.",
+      "cue": "Confucian scholars?"
+    },
+    "應報": {
+      "reading": "ōhō",
+      "definition": "Recompense for good or evil. Tansō asks how we can recognize it when a good person suffers.",
+      "cue": "recompense"
+    },
+    "善惡": {
+      "reading": "zen’aku",
+      "definition": "Good and evil, especially in judgments about human nature and the consequences of action.",
+      "cue": "good and evil"
+    },
+    "人心": {
+      "reading": "jinshin",
+      "definition": "The human heart, including people’s shared feelings and inclinations.",
+      "cue": "human heart"
+    },
+    "天理": {
+      "reading": "tenri",
+      "definition": "Heavenly principle, the order that guides what people ought to do.",
+      "cue": "heavenly principle|principle of Heaven"
+    },
+    "學問": {
+      "reading": "gakumon",
+      "definition": "Learning or study, including the work of shaping one’s conduct.",
+      "cue": "study|learning"
+    },
+    "忠孝": {
+      "reading": "chūkō",
+      "definition": "Loyalty to one’s lord and devotion to one’s parents.",
+      "cue": "loyalty and filial (?:piety|devotion)"
+    },
+    "人性": {
+      "reading": "jinsei",
+      "definition": "Human nature. Tansō considers what it means to say that people are good by nature.",
+      "cue": "human nature"
+    },
+    "讀書": {
+      "reading": "dokusho",
+      "definition": "Reading books, particularly the study of the Classics.",
+      "cue": "read(?:ing)? books"
+    },
+    "造化": {
+      "reading": "zōka",
+      "definition": "The creative activity through which things come into being and change."
+    },
+    "心性": {
+      "reading": "shinsei",
+      "definition": "The heart and its nature."
+    },
+    "天地": {
+      "reading": "tenchi",
+      "definition": "Heaven and Earth. Together they can designate the whole world in which we live.",
+      "cue": "Heaven and Earth"
+    },
+    "君子": {
+      "reading": "kunshi",
+      "definition": "A gentleman in the Confucian sense, someone whose conduct sets an example.",
+      "cue": "gentlem[ae]n"
+    },
+    "天德": {
+      "reading": "tentoku",
+      "definition": "Heaven’s virtue or beneficent power.",
+      "cue": "Heaven’s virtue"
+    },
+    "敬": {
+      "reading": "kei",
+      "definition": "Reverence and the attentiveness with which one carries out a duty.",
+      "cue": "reverence"
+    },
+    "道": {
+      "reading": "michi",
+      "definition": "The Way, a path or a course of conduct. In 天道 it is the Way of Heaven.",
+      "cue": "the Way"
+    },
+    "天": {
+      "reading": "ten",
+      "definition": "Heaven, to which Tansō attributes the gift of life.",
+      "cue": "Heaven"
+    },
+    "理": {
+      "reading": "ri",
+      "definition": "Principle, the reason or pattern in things.",
+      "cue": "principles?"
+    },
+    "性": {
+      "reading": "sei",
+      "definition": "Nature, the qualities with which a being is endowed.",
+      "cue": "nature"
+    },
+    "命": {
+      "reading": "mei",
+      "definition": "A command, a person’s allotted circumstances or life itself.",
+      "cue": "decree"
+    },
+    "仁": {
+      "reading": "jin",
+      "definition": "Benevolence, the disposition to care for others.",
+      "cue": "benevolence"
+    },
+    "義": {
+      "reading": "gi",
+      "definition": "What is right or fitting. In some compounds the character denotes meaning.",
+      "cue": "righteousness"
+    },
+    "德": {
+      "reading": "toku",
+      "definition": "Virtue, moral power or a benefit received.",
+      "cue": "virtue"
+    },
+    "學": {
+      "reading": "gaku",
+      "definition": "Learning, study or a discipline.",
+      "cue": "study|learning"
     }
   },
   "parts": [
@@ -305,7 +457,8 @@
                 "Japanese §15. Can one go without reading?"
               ]
             ]
-          }
+          },
+          "group": "Heaven and obligation"
         },
         {
           "title": "2. The whole import of the Six Classics",
@@ -1073,7 +1226,8 @@
                 "Questions VI · 4. Only the sage knows Heaven"
               ]
             ]
-          }
+          },
+          "group": "Knowledge, life and death"
         },
         {
           "title": "11. What comes after death",
@@ -1575,7 +1729,8 @@
                 "Questions II · The heart, the sages and the mandate"
               ]
             ]
-          }
+          },
+          "group": "The heart and destiny"
         },
         {
           "title": "17. How can anyone know the mandate?",
@@ -2574,7 +2729,8 @@
                 "Questions VI · 10. A further explanation of these distinctions"
               ]
             ]
-          }
+          },
+          "group": "Fortune and virtue"
         },
         {
           "title": "26. A thousand gold pieces",
@@ -2964,7 +3120,8 @@
                 "Japanese §16. Study brings reverence to fulfillment"
               ]
             ]
-          }
+          },
+          "group": "Learning, ritual and rule"
         },
         {
           "title": "30. What is a cart for?",
@@ -3677,7 +3834,11 @@
           }
         }
       ],
-      "title": "Yakugen"
+      "title": "Yakugen",
+      "collection": [
+        "Words in Brief",
+        "約言"
+      ]
     },
     {
       "name": "Supplement",
@@ -3745,7 +3906,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Fate and human action"
         },
         {
           "title": "2. Illness and medicine",
@@ -4116,7 +4278,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Conduct and learning"
         },
         {
           "title": "8. The use we make of the heart",
@@ -4689,10 +4852,14 @@
           }
         }
       ],
-      "title": "Supplement"
+      "title": "Supplement",
+      "collection": [
+        "Supplement",
+        "約言補"
+      ]
     },
     {
-      "name": "Kanbun I",
+      "name": "Kanbun I · Life and recompense",
       "jpTitle": "稟命於天",
       "info": "pp. 1–3",
       "sections": [
@@ -5410,10 +5577,15 @@
           }
         }
       ],
-      "title": "Kanbun I"
+      "title": "Life and recompense",
+      "collection": [
+        "Kanbun questions",
+        "漢文"
+      ],
+      "division": "I"
     },
     {
-      "name": "Kanbun II",
+      "name": "Kanbun II · Heaven and human duties",
       "jpTitle": "敬天",
       "info": "pp. 4–6",
       "sections": [
@@ -6031,10 +6203,11 @@
           }
         }
       ],
-      "title": "Kanbun II"
+      "title": "Heaven and human duties",
+      "division": "II"
     },
     {
-      "name": "Kanbun III",
+      "name": "Kanbun III · Destiny, wealth and lifespan",
       "jpTitle": "天地爲父母",
       "info": "pp. 7–11",
       "sections": [
@@ -7162,10 +7335,11 @@
           }
         }
       ],
-      "title": "Kanbun III"
+      "title": "Destiny, wealth and lifespan",
+      "division": "III"
     },
     {
-      "name": "Kanbun IV",
+      "name": "Kanbun IV · Good, evil and desire",
       "jpTitle": "理欲",
       "info": "pp. 12–17",
       "sections": [
@@ -8297,10 +8471,11 @@
           ]
         }
       ],
-      "title": "Kanbun IV"
+      "title": "Good, evil and desire",
+      "division": "IV"
     },
     {
-      "name": "Kanbun V",
+      "name": "Kanbun V · Heaven’s gifts and limits",
       "jpTitle": "天有與奪",
       "info": "pp. 18–23",
       "sections": [
@@ -9448,10 +9623,11 @@
           ]
         }
       ],
-      "title": "Kanbun V"
+      "title": "Heaven’s gifts and limits",
+      "division": "V"
     },
     {
-      "name": "Kanbun VI",
+      "name": "Kanbun VI · The heart of Confucian teaching",
       "jpTitle": "儒敎",
       "info": "pp. 24–30",
       "sections": [
@@ -10863,10 +11039,11 @@
           }
         }
       ],
-      "title": "Kanbun VI"
+      "title": "The heart of Confucian teaching",
+      "division": "VI"
     },
     {
-      "name": "Kanbun VII",
+      "name": "Kanbun VII · Cross-references and outline",
       "jpTitle": "構想",
       "info": "pp. 30–33",
       "sections": [
@@ -11551,7 +11728,8 @@
           ]
         }
       ],
-      "title": "Kanbun VII"
+      "title": "Cross-references and outline",
+      "division": "VII"
     },
     {
       "title": "Questions in Japanese",
@@ -11852,7 +12030,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Heaven and the sages"
         },
         {
           "title": "2. Do Confucians and Buddhists mean the same thing by Heaven?",
@@ -12649,7 +12828,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Conduct and recompense"
         },
         {
           "title": "5. Doing good without seeking a return",
@@ -13326,7 +13506,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Nature and principle"
         },
         {
           "title": "10. The evil of human nature",
@@ -14197,7 +14378,8 @@
                 "Yakugen §1 · Why write in brief?"
               ]
             ]
-          }
+          },
+          "group": "Study and reading"
         },
         {
           "title": "16. Study brings reverence to fulfillment",
@@ -15021,7 +15203,8 @@
                 "Yakugen §36 · Government and teaching"
               ]
             ]
-          }
+          },
+          "group": "Statecraft and specialization"
         },
         {
           "title": "20. Dividing study into fields (senmon)",
@@ -15293,6 +15476,10 @@
       "source": [
         "國文",
         "Japanese"
+      ],
+      "collection": [
+        "Japanese questions",
+        "國文"
       ]
     }
   ],

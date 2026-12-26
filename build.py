@@ -747,7 +747,11 @@ def write_meiji_readers():
         meta = {"ndl": "", "jp_label": "日本語", "english_label": "Translation",
                 "shortcuts": "", **edition["meta"]}
         scan = ""
+        concept_script = ""
+        concept_setting = ""
         if meta["ndl"]:
+            concept_script = '<script defer src="../meiji/concepts.js?v=1"></script>'
+            concept_setting = '<label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>'
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
         names_script = ""
         name_setting = ""
@@ -755,6 +759,7 @@ def write_meiji_readers():
             names_script = '<script defer src="../meiji/names.js?v=1"></script>'
             name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
         html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
+                                 concept_script=concept_script, concept_setting=concept_setting,
                                  scan=scan, name_setting=name_setting, names_script=names_script, **meta)
         (destination / "index.html").write_text(html, encoding="utf-8")
         cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
