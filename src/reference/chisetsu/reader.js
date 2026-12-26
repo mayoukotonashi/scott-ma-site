@@ -57,10 +57,11 @@ let visibleParts;
 let activeText;
 const saved = new Set(read('saves', []));
 const bracket = /\[([^|\]]+)\|([^\]]+)\]/g;
-const clean = text => text.replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
+const marks = /[㆐-㆟]/g;
+const clean = text => text.replace(marks, '').replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
 const modern = {敎:'教',濟:'済',譯:'訳',畵:'画',禮:'礼',繪:'絵',雜:'雑',亂:'乱',斷:'断',續:'続',錄:'録',壹:'壱',學:'学',觀:'観',眞:'真',經:'経',驗:'験',歸:'帰',體:'体',氣:'気',總:'総',爲:'為',辭:'辞',讀:'読',轉:'転',數:'数',讚:'賛',辨:'弁',戰:'戦',國:'国',權:'権',發:'発',歐:'欧',實:'実',廣:'広',當:'当',關:'関',畫:'画',變:'変',對:'対',醫:'医',藝:'芸',壓:'圧',萬:'万',擧:'挙',條:'条',點:'点',應:'応',聲:'声',圖:'図',證:'証',傳:'伝',靈:'霊',屬:'属',說:'説',獨:'独',與:'与',單:'単',來:'来',寫:'写',隨:'随',殘:'残',爭:'争',乘:'乗',會:'会',樣:'様',價:'価',樂:'楽',亞:'亜',歷:'歴',區:'区',擇:'択',舊:'旧',覺:'覚',惡:'悪',號:'号',聽:'聴',腦:'脳'};
 function fold(text) {
-  return Array.from(text.toLowerCase().normalize('NFKD').replace(/\p{M}|[’'\s]/gu,''), c =>
+  return Array.from(text.replace(marks,'').toLowerCase().normalize('NFKD').replace(/\p{M}|[’'\s]/gu,''), c =>
     modern[c] || (c>='ぁ' && c<='ゖ' ? String.fromCharCode(c.charCodeAt(0)+96) : c)).join('');
 }
 function renderPair([en,ja,page], ref, label) {
@@ -71,6 +72,13 @@ function renderPair([en,ja,page], ref, label) {
   let jp = escapeText(ja).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
     .replace(/《(.*?)》/g,'<em>$1</em>').replace('|','<span class="break"></span>');
 
+  if (work === 'yakugen-wakumon') {
+    // Keep each return mark with its base character even at a line break.
+    jp=jp.replace(/(.)([㆐-㆟]+)/gu,(_,base,signs)=>{
+      const label=signs.replace(marks,s=>'㆐レ一二三四上中下甲乙丙丁天地人'[s.codePointAt(0)-0x3190]);
+      return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
+    });
+  }
   const plain = clean(ja);
   const keywords = [];
   if(isEdition) {
@@ -117,7 +125,7 @@ function aligned(group,sides) {
 }
 function renderPart(part,i,text) {
   const partId = (text==='notes'?'notes-':'')+'part-'+(i+1);
-  const name = (text==='notes'?'Notes ':byPage?'Lectures ':'Part ')+roman[i];
+  const name = part.name || (text==='notes'?'Notes ':byPage?'Lectures ':'Part ')+roman[i];
   const jpTitle = part.jpTitle || '知説 '+'一二三四五'[i];
   const info = part.info || `No. ${part.issue} <em>·</em> ${part.month} 1874`;
   if(!isEdition) {
@@ -131,25 +139,28 @@ function renderPart(part,i,text) {
     $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   }
   let count = 0, links = '';
-  const content = part.sections.map(({title,heading,paragraphs:groups},k) => {
+  const content = part.sections.map(({title,heading,paragraphs:groups,related},k) => {
     const sectionId = partId+'-'+(k+1);
     sections.push({sectionId,partId,name,text,anchor:k ? sectionId : partId});
     const topic = isEdition ? title : '('+title+')';
     const sameTitle = isEdition && !k && title===part.title;
     if(!sameTitle) links += `<a href="#${sectionId}">${topic}</a>`;
-    const rows = groups.map(group => {
+    const rows = groups.map((group,row) => {
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
       const label = name+(byPage?' · p. ':' · ¶')+num;
       const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label));
       paragraphs.set(id,{label,excerpt:clean(group[0][0])});
+      const see = related?.[row+1]?.map(([p,s,text]) =>
+        `<a href="#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
       return `<div class="row${isEdition?'':' columns'}" id="${id}">
         <div class="actions">
           <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${num}</span>${icon('save')}</button>
           ${copyLink(id,label)}
         </div>
         ${isEdition?aligned(group,sides):`<p class="english">${sides.map(p=>p[0]).join(' ')}</p>
-        <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p>`}</div>`;
+        <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p>`}
+        ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>`;
     }).join('');
     const subtitle = heading ? `<span lang="ja">${heading}</span>` : '';
     const header = sameTitle ? (!byPage && heading ? `<h3>${subtitle}</h3>` : '') :
@@ -226,7 +237,10 @@ function panelFor(id) {
 selectText(panelFor(location.hash.slice(1)));
 
 // Keep keyboard focus, pointer hover, and a tap held across both languages in sync.
-const prefs = {size:100,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
+const toggles = ['parallel','glosses','ruby','highlight'];
+if ($('source-text')) toggles.push('source-text');
+const prefs = {size:100,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
+if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
   const ref = prefs.highlight && (hover || held || focusRef);
@@ -308,7 +322,7 @@ function position() {
       node.classList.toggle('current',node===menu);
       expand(node,node===menu);
     }
-    $('where').textContent=latest.name+' of '+roman[visibleParts.length-1];
+    $('where').textContent=visibleParts[0].name ? latest.name : latest.name+' of '+roman[visibleParts.length-1];
   }
   current=latest;
   const link=menu.querySelector(`a[href="#${latest.sectionId}"]`) || menu.querySelector('a');
@@ -362,7 +376,7 @@ function applyPrefs() {
   $('size').value=prefs.size+'%';
   $('less').disabled=prefs.size<=80;
   $('more').disabled=prefs.size>=140;
-  for(const key of ['parallel','glosses','ruby','highlight']){
+  for(const key of toggles){
     $(key).checked=prefs[key];
     root.classList.toggle('no-'+key,!prefs[key]);
   }
@@ -373,13 +387,16 @@ function setPref(key,value){
   const row=$(ref)?.closest('.row');
   const before=row?.getBoundingClientRect().top;
   prefs[key]=value;
+  if ($('source-text') && !prefs['source-text'] && !prefs.glosses) {
+    prefs[key==='glosses'?'source-text':'glosses']=true;
+  }
   applyPrefs();
   if(row && before<180) scrollBy(0,row.getBoundingClientRect().top-before);
   store('settings',prefs);
 }
 $('more').onclick=()=>setPref('size',prefs.size+10);
 $('less').onclick=()=>setPref('size',prefs.size-10);
-for(const key of ['parallel','glosses','ruby','highlight']) $(key).onchange=()=>setPref(key,$(key).checked);
+for(const key of toggles) $(key).onchange=()=>setPref(key,$(key).checked);
 applyPrefs();
 
 function snippet(text,value) {
@@ -488,6 +505,12 @@ function readingRef() {
 }
 $('copy-link').onclick=()=>copyUrl(new URL('#'+readingRef(),location.href).href);
 
+if (document.body.dataset.ndl) {
+  $('show-scan').onclick=()=>{
+    const n=pairs.get(readingRef()).page;
+    window.open('https://dl.ndl.go.jp/pid/'+document.body.dataset.ndl+'/1/'+n,'_blank','noopener,noreferrer');
+  };
+}
 if(!isEdition) {
   let page, zoom=1;
   function setZoom(value){

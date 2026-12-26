@@ -1,4 +1,4 @@
-Noto Serif CJK JP, subset for the two readers
+Noto Serif CJK JP, subsets for the bilingual readers
 © 2017-2024 Adobe (http://www.adobe.com/).
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------

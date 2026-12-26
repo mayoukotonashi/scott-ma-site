@@ -1,5 +1,6 @@
 @font-face{font-family:GuideMincho;src:url(serif-jp.woff2?v=2) format("woff2");font-display:swap}
-:root{--jp:GuideMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+@font-face{font-family:EditionMincho;src:url(edition-jp.woff2) format("woff2");font-display:swap}
+:root{--jp:GuideMincho,EditionMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 .brand a{font-size:24px;letter-spacing:-.8px;white-space:nowrap}
 #rail select{font:14px var(--sans);color:var(--teal);background:var(--paper);padding:7px 10px;border:1px solid var(--line);border-radius:4px;width:calc(100% - 20px);margin:0 10px 14px}
 [role=tablist]{
@@ -97,3 +98,19 @@ section h3 span{display:block;font:17px/1.6 var(--jp);color:var(--light);letter-
 @media(max-width:329px){[role=tab] span{display:none}}
 @media(max-width:370px){.brand img{display:none}}
 @media print{[role=tablist]{position:static}.row{break-inside:auto}.aligned{break-inside:avoid}}
+/* Aligned translations and return marks */
+body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
+.no-source-text .original,.no-source-text .compare .columns>div+div,.no-source-text .row:before{display:none}
+:root.no-source-text .aligned.columns,:root.no-source-text .compare .columns{display:block}
+.no-source-text .wrap{max-width:800px}
+.marked{white-space:nowrap}
+.kaeri{font:600 .58em/0 var(--jp);color:var(--red);letter-spacing:0;margin-inline:.04em .16em;vertical-align:-.38em}
+.no-ruby .kaeri{display:none}
+.paths,.related{display:flex;gap:6px 12px;flex-wrap:wrap;font:14px/1.5 var(--sans);color:var(--teal)}
+.paths{margin:0 0 24px;gap:10px 24px}
+.paths a{font-weight:600}
+.related{grid-column:1/-1;position:relative;background:var(--paper);padding-top:13px;font-size:13px}
+@media(max-width:760px){
+  .paths{gap:8px 15px;font-size:13px}
+  .related{font-size:12px}
+}
