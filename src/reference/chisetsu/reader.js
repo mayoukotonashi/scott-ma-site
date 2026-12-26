@@ -11,12 +11,28 @@ const paths = {
   down:'M6 9l6 6 6-6', up:'M12 20V4 M5 11l7-7 7 7', left:'M15 5l-7 7 7 7',
   right:'M9 5l7 7-7 7', close:'M5 5l14 14 M19 5L5 19', plus:'M4 12h16 M12 4v16', minus:'M4 12h16',
   scan:'M3 8V3h5 M16 3h5v5 M21 16v5h-5 M8 21H3v-5 M8 7v10 M12 7v7 M16 7v9',
+  link:'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7 M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7',
   save:'M6 3h12v18l-6-4-6 4z'
 };
 function icon(key) {
   return `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[key]}"/></svg>`;
 }
 for (const el of document.querySelectorAll('[data-icon]')) el.insertAdjacentHTML('afterbegin', icon(el.dataset.icon));
+
+function copyLink(ref,label) {
+  return `<a class="copy" href="#${ref}" title="Copy link to ${label}" aria-label="Copy link to ${label}">${icon('link')}</a>`;
+}
+let noticeTimer;
+async function copyUrl(url) {
+  try { await navigator.clipboard.writeText(url); }
+  catch { window.prompt('Copy link',url); return; }
+  const notice=$('notice');
+  // A modal dialog sits above the rest of the page, including fixed elements.
+  (document.querySelector('dialog[open]') || document.body).append(notice);
+  notice.textContent='Link copied';
+  clearTimeout(noticeTimer);
+  noticeTimer=setTimeout(()=>notice.textContent='',2000);
+}
 
 function read(key, fallback) {
   try { return JSON.parse(localStorage.getItem('chisetsu.'+key)) ?? fallback; }
@@ -77,18 +93,21 @@ function renderPart(part,i) {
       const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label));
       paragraphs.set(id,{label,excerpt:clean(group[0][0])});
       return `<div class="row columns" id="${id}">
-        <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${num}</span>${icon('save')}</button>
+        <div class="actions">
+          <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${num}</span>${icon('save')}</button>
+          ${copyLink(id,label)}
+        </div>
         <p class="english">${sides.map(p=>p[0]).join(' ')}</p>
         <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p></div>`;
     }).join('');
-    return `<section id="${sectionId}" aria-label="(${title})">${k?`<h3>(${title})</h3>`:''}${rows}</section>`;
+    return `<section id="${sectionId}" aria-label="(${title})">${k?`<h3>(${title})${copyLink(sectionId,title)}</h3>`:''}${rows}</section>`;
   }).join('');
   $('contents').insertAdjacentHTML('beforeend',`<div class="part-nav" id="menu-${partId}">
     <div><a href="#${partId}">${name} <span lang="ja">${jpTitle}</span></a>
     <button aria-label="Topics for ${name}" aria-controls="links-${partId}" aria-expanded="false" class="square">${icon('down')}</button></div>
     <div id="links-${partId}" class="topics" hidden>${links}</div></div>`);
   return `<div id="${partId}" class="part">
-    <h2>${name} <span lang="ja">${jpTitle}</span><small>No. ${part.issue} <em>·</em> ${part.month} 1874</small></h2>
+    <h2>${name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>No. ${part.issue} <em>·</em> ${part.month} 1874</small></h2>
     ${content}</div>`;
 }
 $('book').innerHTML = installments.map(renderPart).join('');
@@ -112,9 +131,10 @@ book.addEventListener('pointerleave',()=>{hover=null; compare();});
 book.addEventListener('focusin',e=>{focusRef=e.target.matches(':focus-visible') && refOf(e.target); compare();});
 book.addEventListener('focusout',()=>{focusRef=null; compare();});
 book.addEventListener('click',e=>{
+  if(e.target.closest('.copy')) return;
   const mark=e.target.closest('.mark');
   if(mark){
-    const id=mark.parentElement.id;
+    const id=mark.closest('.row').id;
     if(saved.has(id)) saved.delete(id); else saved.add(id);
     mark.setAttribute('aria-pressed',saved.has(id));
     store('saves',[...saved]);
@@ -203,8 +223,12 @@ function jump(id,scroll=true) {
 }
 document.addEventListener('click',e=>{
   const anchor=e.target.closest('a[href^="#"]');
-  if(!anchor) return;
+  if(!anchor || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
+  if(anchor.matches('.copy')) {
+    copyUrl(anchor.href);
+    return;
+  }
   anchor.closest('dialog')?.close();
   if(location.hash!==anchor.hash) history.pushState(null,'',anchor.hash);
   jump(anchor.hash.slice(1));
@@ -239,13 +263,17 @@ function search() {
   const value=fold($('query').value);
   const matches=value?[...pairs.values()].filter(p=>p.index.includes(value)):[];
   $('hits').textContent=value?matches.length+' matching passage'+(matches.length===1?'':'s'):'Search all five parts. Try “principle”, “学術”, or “shōchi”.';
-  $('found').innerHTML=matches.map(p=>`<a href="#${p.ref}"><small>${p.label}</small>${p.en}<span lang="ja">${p.ja}</span></a>`).join('');
+  $('found').innerHTML=matches.map(p=>`<div class="result">
+    <a href="#${p.ref}"><small>${p.label}</small>${p.en}<span lang="ja">${p.ja}</span></a>
+    ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join('');
 }
 function dictionary() {
   const value=fold($('term-query').value);
   const results=[...terms].filter(([key,t])=>fold(key+' '+t.reading+' '+glossary[key]).includes(value));
   $('term-total').textContent=results.length+' terms in reading order. Select one to visit its passage.';
-  $('dictionary').innerHTML=results.map(([key,t])=>`<a href="#${t.ref}"><small>${t.label}</small><strong lang="ja">${key}</strong> <i>${t.reading}</i><div>${glossary[key]}</div></a>`).join('');
+  $('dictionary').innerHTML=results.map(([key,t])=>`<div class="result">
+    <a href="#${t.ref}"><small>${t.label}</small><strong lang="ja">${key}</strong> <i>${t.reading}</i><div>${glossary[key]}</div></a>
+    ${copyLink(t.ref,key+' in '+t.label)}</div>`).join('');
 }
 $('query').oninput=search;
 $('term-query').oninput=dictionary;
@@ -272,13 +300,27 @@ function openDialog(id) {
 }
 document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openDialog(b.dataset.open));
 
+const compareBar=document.querySelector('.compare');
 function inView() {
-  const top=$('show-scan').parentElement.getBoundingClientRect().bottom;
+  const top=compareBar.getBoundingClientRect().bottom;
   // The first line still visible may be on the Japanese side in stacked mode.
   const start=Math.min(155,top+12);
-  const segment=[...book.querySelectorAll('.segment')].find(el=>el.getBoundingClientRect().bottom>start);
-  return segment?.dataset.ref;
+  const segments=[...book.querySelectorAll('.segment')];
+  const segment=segments.find(el=>el.getBoundingClientRect().bottom>start);
+  return (segment || segments.at(-1)).dataset.ref;
 }
+function readingRef() {
+  if(held) {
+    const top=compareBar.getBoundingClientRect().bottom;
+    for(const el of book.querySelectorAll(`[data-ref="${held}"]`)) {
+      const rect=el.getBoundingClientRect();
+      if(rect.bottom>top && rect.top<innerHeight) return held;
+    }
+  }
+  return inView();
+}
+$('copy-link').onclick=()=>copyUrl(new URL('#'+readingRef(),location.href).href);
+
 let page, zoom=1;
 function setZoom(value){
   zoom=Math.max(1,Math.min(4,value));
@@ -298,8 +340,7 @@ function showPage(n){
   $('viewer').scrollTo(0,0);
 }
 $('show-scan').onclick=()=>{
-  const ref=held && $(held)?.closest('.row').getBoundingClientRect();
-  const target=ref && ref.bottom>110 && ref.top<innerHeight ? held : inView();
+  const target=readingRef();
   openDialog('scan');
   setZoom(1);
   showPage(pairs.get(target)?.page || (scrollY?scans.length-1:1));
