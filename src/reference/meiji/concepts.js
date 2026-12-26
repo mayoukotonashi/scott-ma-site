@@ -11,7 +11,15 @@ function createConcepts() {
   });
   // Prefer a specific expression to a shorter term within it, e.g. 共和政治 over 政治.
   entries.sort((a,b)=>b.key.length-a.key.length);
-  const byKey=new Map(entries.map(t=>[t.key,t]));
+  // In Renkan, names share the glossary but use the bilingual identifications
+  // made at build time. A lone 菅 or 江 in another context is not a family.
+  const names=byPage ? nameNotes.map(([title,native,period,note])=>({
+    key:native,reading:title,definition:period+' · '+note,group:'Names',
+    forms:[fold(native)],readings:[fold(title)],refs:[],occurrences:new Map(),
+    search:[native,title,period,note].map(fold)
+  })) : [];
+  const terms=[...entries,...names];
+  const byKey=new Map(terms.map(t=>[t.key,t]));
 
   // Name annotations use code point offsets. Map folded offsets back to the
   // printed characters, keeping any trailing return marks with their base.
@@ -33,14 +41,19 @@ function createConcepts() {
     }
     return {normalized,chars,starts,ends};
   }
-  function ranges({normalized,starts,ends},t) {
+  function ranges({normalized,chars,starts,ends},t) {
     const spans=[];
     for(const form of t.forms) {
       for(let i=normalized.indexOf(form); i!==-1; i=normalized.indexOf(form,i+form.length)) {
-        spans.push([starts[i],ends[i+form.length],t.key]);
+        const a=starts[i],b=ends[i+form.length];
+        // Renkan also uses English words in the original. Folding removes
+        // spaces, so check boundaries in the print (logic vs. theological).
+        if(byPage && /^[a-z]/.test(form) &&
+            (/[a-z]/i.test(chars[a-1] || '') || /[a-z]/i.test(chars[b] || ''))) continue;
+        spans.push([a,b,t.key]);
       }
     }
-    return spans.sort((a,b)=>a[0]-b[0]);
+    return spans.sort((a,b)=>a[0]-b[0] || b[1]-a[1]);
   }
   function add(spans,[start,end,key]) {
     if(spans.some(([a,b])=>a<end && b>start)) return;
@@ -50,14 +63,30 @@ function createConcepts() {
   function index(ref,en,ja,enNames=[],jaNames=[]) {
     const original=source(ja);
     const left=[...enNames],right=[...jaNames],keywords=[];
+    if(names.length && enNames.length) {
+      for(const id of new Set(enNames.map(span=>span[2]))) {
+        const t=names[id];
+        t.refs.push(ref);
+        const hits=[enNames,jaNames].map(spans=>spans.filter(s=>s[2]===id));
+        t.occurrences.set(ref,hits);
+        for(const [side,text] of [en,ja].entries()) {
+          const chars=Array.from(text);
+          for(const [a,b] of hits[side]) {
+            const alias=fold(chars.slice(a,b).join(''));
+            if(!t.search.includes(alias)) t.search.push(alias);
+          }
+        }
+      }
+    }
     for(const t of entries) {
       if(!t.forms.some(form=>original.normalized.includes(form))) continue;
+      const spans=ranges(original,t);
+      if(!spans.length) continue;
       t.refs.push(ref);
       // Avoid flooding full-text search with short syllables such as ri or gi.
       if(t.group!=='Characters' || t.reading.length>4) keywords.push(...t.readings);
       if(t.group==='Names') continue;
       const m=t.cue?.exec(en);
-      const spans=ranges(original,t);
       if(t.group==='Characters') {
         // Single characters include many unrelated senses. Link at most one
         // per paragraph, with a matching translation and no competing term.
@@ -74,17 +103,23 @@ function createConcepts() {
     const order=(a,b)=>a[0]-b[0];
     return {en:left.sort(order),ja:right.sort(order),keywords};
   }
-  function highlightedEnglish(text,t) {
+  function highlightedEnglish(text,t,hits) {
+    if(hits) return marked(Array.from(text),hits[0]);
     const m=t.cue?.exec(text);
     if(!m || t.group==='Characters') return escapeText(text);
     return escapeText(text.slice(0,m.index))+'<mark>'+escapeText(m[0])+'</mark>'+
       escapeText(text.slice(m.index+m[0].length));
   }
-  function highlighted(text,t) {
+  function highlighted(text,t,hits) {
+    if(hits) return marked(Array.from(text),hits[1]);
     const original=source(text);
-    const slice=(a,b)=>escapeText(original.chars.slice(a,b).join(''));
+    return marked(original.chars,ranges(original,t));
+  }
+  function marked(chars,spans) {
+    const slice=(a,b)=>escapeText(chars.slice(a,b).join(''));
     let last=0,html='';
-    for(const [a,b] of ranges(original,t)) {
+    for(const [a,b] of spans) {
+      if(a<last) continue;
       html+=slice(last,a)+'<mark>'+slice(a,b)+'</mark>';
       last=b;
     }
@@ -117,7 +152,7 @@ function createConcepts() {
       if(!q) return {Concepts:0,Characters:1,Names:2}[t.group];
       return t.forms.includes(q) || t.readings.includes(q) ? 0 : 1;
     }
-    const matches=entries.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
+    const matches=terms.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
       .sort((a,b)=>rank(a)-rank(b) || b.refs.length-a.refs.length);
     total.textContent=q ? matchCount(matches.length,'term') :
       'Choose a term to see its passages.';
@@ -141,13 +176,18 @@ function createConcepts() {
     const note=t.group==='Characters' ? ' · Includes compounds and other senses' : '';
     passages.innerHTML=`<div class="term-note"><i>${escapeText(t.reading)}</i>
       <p>${escapeText(t.definition)}</p><div role="status">${count(items.length)}${variants}${note}</div></div>`+
-      items.map(p=>`<div class="result">
-        <a href="#${p.ref}"><small>${escapeText(textOf(p))} · ${escapeText(p.section.title)}</small>
-        ${highlightedEnglish(p.en,t)}<span lang="ja">${highlighted(p.ja,t)}</span></a>
-        ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join('');
+      items.map(p=>{
+        const hits=t.occurrences?.get(p.ref);
+        const label=textOf(p)+(byPage?' · p. '+p.page:'')+' · '+p.section.title;
+        return `<div class="result">
+          <a href="#${p.ref}"><small>${escapeText(label)}</small>
+          ${highlightedEnglish(p.en,t,hits)}<span lang="ja">${highlighted(p.ja,t,hits)}</span></a>
+          ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`;
+      }).join('');
     passages.scrollTop=0;
   }
-  const textOf=p=>p.section.collectionName || p.section.name;
+  const textOf=p=>byPage ? (p.section.text==='notes'?'Nishi’s notes':'Lecture record') :
+    p.section.collectionName || p.section.name;
   function showTerm(t) {
     selected=t;
     dictionary.hidden=query.hidden=total.hidden=true;
@@ -158,7 +198,7 @@ function createConcepts() {
       const name=textOf(pairs.get(ref));
       counts.set(name,(counts.get(name)||0)+1);
     }
-    scope.replaceChildren(new Option((library?'All texts':'All volumes')+' · '+t.refs.length,''));
+    scope.replaceChildren(new Option((library || byPage?'All texts':'All volumes')+' · '+t.refs.length,''));
     for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));
     scope.hidden=counts.size<2;
     renderPassages();
@@ -224,5 +264,9 @@ function createConcepts() {
       }
     }
   }
-  return {index,list,setLinks,resume};
+  function preview(key) {
+    const t=byKey.get(key);
+    return [t.reading,key,count(t.refs.length),t.definition];
+  }
+  return {index,list,setLinks,resume,preview};
 }

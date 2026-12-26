@@ -12,13 +12,16 @@
   document.body.append(card);
   const dismiss=card.querySelector('.dismiss');
   const find=card.querySelector('.find-name');
+  // Renkan also previews technical vocabulary. Activating a term still
+  // opens its full list of passages directly, including on touch devices.
+  const targets=byPage ? '.entity,.concept' : '.entity';
   let source, pinned=false, enter, leave, restoring=false;
   function close(restore=false) {
     clearTimeout(enter);
     clearTimeout(leave);
     if(!source) return;
     const old=source;
-    old.setAttribute('aria-expanded','false');
+    if(old.matches('.entity')) old.setAttribute('aria-expanded','false');
     source=null;
     pinned=false;
     card.hidden=true;
@@ -40,16 +43,18 @@
     card.style.left=Math.max(10,Math.min(rect.left-16,innerWidth-width-10))+'px';
   }
   function show(el, pin=false) {
-    if(!prefs.names || document.querySelector('dialog[open]')) return;
+    const term=el.dataset.concept;
+    if(!(term ? prefs['concept-links'] : prefs.names) || document.querySelector('dialog[open]')) return;
     close();
     source=el;
     pinned=pin;
-    const [title,native,period,note]=nameNotes[el.dataset.name];
+    const [title,native,period,note]=term ? concepts.preview(term) : nameNotes[el.dataset.name];
+    find.firstChild.textContent=term?'See passages ':'Find in text ';
     $('contextTitle').textContent=title;
     card.querySelector('[lang=ja]').textContent=native;
     card.querySelector('.dates').textContent=period;
     card.querySelector('p').textContent=note;
-    el.setAttribute('aria-expanded','true');
+    if(!term) el.setAttribute('aria-expanded','true');
     card.hidden=false;
     card.scrollTop=0;
     place();
@@ -70,13 +75,19 @@
   if(!prefs.names) updateNames();
   dismiss.onclick=()=>close(true);
   find.onclick=()=>{
+    if(source.matches('.concept')) {
+      const term=source;
+      close(true);
+      term.click();
+      return;
+    }
     const index=Number(source.dataset.name);
     $('query').value=nameNotes[index][0];
     close(true);
     openDialog('find',index);
   };
   book.addEventListener('pointerover',e=>{
-    const el=e.target.closest('.entity');
+    const el=e.target.closest(targets);
     if(!el || pinned || e.pointerType!=='mouse' || el.contains(e.relatedTarget)) return;
     clearTimeout(leave);
     clearTimeout(enter);
@@ -84,7 +95,7 @@
   });
   card.onpointerenter=()=>clearTimeout(leave);
   document.addEventListener('pointerout',e=>{
-    const el=e.target.closest('.entity,#contextBox');
+    const el=e.target.closest(targets+',#contextBox');
     if(!el || el.contains(e.relatedTarget) || pinned || e.pointerType!=='mouse') return;
     clearTimeout(enter);
     clearTimeout(leave);
@@ -97,11 +108,12 @@
   });
   document.addEventListener('focusin',e=>{
     if(restoring || card.contains(e.target)) return;
-    const el=e.target.closest('.entity');
+    const el=e.target.closest(targets);
     if(el && el.matches(':focus-visible')) show(el);
     else if(source && el!==source) close();
   });
   book.addEventListener('click',e=>{
+    if(byPage && e.target.closest('.concept')) return close();
     const el=e.target.closest('.entity');
     if(!el || !prefs.names || !getSelection().isCollapsed) return;
     if(el===source && pinned) return close();
