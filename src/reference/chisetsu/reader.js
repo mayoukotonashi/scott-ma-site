@@ -2,7 +2,11 @@
 const $ = id => document.getElementById(id);
 const narrow = matchMedia('(max-width: 1000px)');
 const root = document.documentElement;
-const roman = ['I','II','III','IV','V'];
+const roman = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII'];
+const work = document.body.dataset.work || 'chisetsu';
+const externalScans = work !== 'chisetsu';
+const byPage = work === 'hyakugaku-renkan';
+const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
   search:'M18.5 10.5a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16.5 16.5l5 5',
@@ -35,11 +39,11 @@ async function copyUrl(url) {
 }
 
 function read(key, fallback) {
-  try { return JSON.parse(localStorage.getItem('chisetsu.'+key)) ?? fallback; }
+  try { return JSON.parse(localStorage.getItem(work+'.'+key)) ?? fallback; }
   catch { return fallback; }
 }
 function store(key, value) {
-  try { localStorage.setItem('chisetsu.'+key, JSON.stringify(value)); }
+  try { localStorage.setItem(work+'.'+key, JSON.stringify(value)); }
   catch { /* Reading still works without persistent browser storage. */ }
 }
 
@@ -50,46 +54,61 @@ const scans = [];
 const sections = [];
 const saved = new Set(read('saves', []));
 const bracket = /\[([^|\]]+)\|([^\]]+)\]/g;
-const clean = text => text.replace(bracket, '$1').replaceAll('|', '');
-const modern = {學:'学',觀:'観',眞:'真',經:'経',驗:'験',歸:'帰',體:'体',氣:'気',總:'総',爲:'為',辭:'辞',讀:'読',轉:'転',數:'数',讚:'賛',辨:'弁',戰:'戦',國:'国',權:'権',發:'発',歐:'欧',實:'実',廣:'広',當:'当',關:'関',畫:'画',變:'変',對:'対',醫:'医',藝:'芸',壓:'圧',萬:'万',擧:'挙',條:'条',點:'点',應:'応',聲:'声',圖:'図',證:'証',傳:'伝',靈:'霊',屬:'属',說:'説',獨:'独',與:'与',單:'単',來:'来',寫:'写',隨:'随',殘:'残',爭:'争',乘:'乗',會:'会',樣:'様',價:'価',樂:'楽',亞:'亜',歷:'歴',區:'区',擇:'択',舊:'旧',覺:'覚',惡:'悪',號:'号',聽:'聴',腦:'脳'};
+const clean = text => text.replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
+const modern = {敎:'教',濟:'済',譯:'訳',畵:'画',禮:'礼',繪:'絵',雜:'雑',亂:'乱',斷:'断',續:'続',錄:'録',壹:'壱',學:'学',觀:'観',眞:'真',經:'経',驗:'験',歸:'帰',體:'体',氣:'気',總:'総',爲:'為',辭:'辞',讀:'読',轉:'転',數:'数',讚:'賛',辨:'弁',戰:'戦',國:'国',權:'権',發:'発',歐:'欧',實:'実',廣:'広',當:'当',關:'関',畫:'画',變:'変',對:'対',醫:'医',藝:'芸',壓:'圧',萬:'万',擧:'挙',條:'条',點:'点',應:'応',聲:'声',圖:'図',證:'証',傳:'伝',靈:'霊',屬:'属',說:'説',獨:'独',與:'与',單:'単',來:'来',寫:'写',隨:'随',殘:'残',爭:'争',乘:'乗',會:'会',樣:'様',價:'価',樂:'楽',亞:'亜',歷:'歴',區:'区',擇:'択',舊:'旧',覺:'覚',惡:'悪',號:'号',聽:'聴',腦:'脳'};
 function fold(text) {
   return Array.from(text.toLowerCase().normalize('NFKD').replace(/\p{M}|[’'\s]/gu,''), c =>
     modern[c] || (c>='ぁ' && c<='ゖ' ? String.fromCharCode(c.charCodeAt(0)+96) : c)).join('');
 }
 function renderPair([en,ja,page], ref, label) {
-  const english = en.replace(bracket, (_,key,reading) => {
+  const english = escapeText(en).replace(bracket, (_,key,reading) => {
     if (!terms.has(key)) terms.set(key,{reading,ref,label});
     return `<span class="term">(<span lang="ja">${key}</span> <i>${reading}</i>)</span>`;
   });
-  const jp = ja.replace(bracket,'<ruby>$1<rt>$2</rt></ruby>').replace('|','<span class="break"></span>');
-  const pair = {ref,label,page,en:clean(en),ja:clean(ja),index:fold([en,ja,clean(en),clean(ja)].join(' / '))};
+  let jp = escapeText(ja).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
+    .replace(/《(.*?)》/g,'<em>$1</em>').replace('|','<span class="break"></span>');
+  if(byPage) jp=jp.replace(/\n(〔細字〕.*)$/,'<span class="marginal">$1</span>');
+  const plain = clean(ja);
+  const keywords = [];
+  if(externalScans) {
+    for(const [key,entry] of Object.entries(glossary)) {
+      if(!plain.includes(key)) continue;
+      if(!terms.has(key)) terms.set(key,{reading:entry.reading,ref,label});
+      keywords.push(entry.reading);
+    }
+  }
+  const pair = {ref,label,page,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
   pairs.set(ref,pair);
-  scans[page].ref ||= ref;
-  if (jp.includes('class="break"')) scans[page+1].ref ||= ref;
+  if(!externalScans) scans[page].ref ||= ref;
+  if (!externalScans && jp.includes('class="break"')) scans[page+1].ref ||= ref;
   return [`<span class="segment" id="${ref}" data-ref="${ref}" tabindex="0">${english}</span>`,
     `<span class="segment" data-ref="${ref}">${jp}</span>`];
 }
 function renderPart(part,i) {
   const partId = 'part-'+(i+1);
   const name = 'Part '+roman[i];
-  const jpTitle = '知説 '+'一二三四五'[i];
-  for (let n=0; n<part.count; n++) {
-    const page = part.first+n;
-    const label = `No. ${part.issue} · p. ${part.folio+n}`;
-    scans[page]={name,label};
-    $('pages').add(new Option(label,page));
+  const jpTitle = part.jpTitle || '知説 '+'一二三四五'[i];
+  const info = part.info || `No. ${part.issue} <em>·</em> ${part.month} 1874`;
+  if(!externalScans) {
+    for (let n=0; n<part.count; n++) {
+      const page = part.first+n;
+      const label = `No. ${part.issue} · p. ${part.folio+n}`;
+      scans[page]={name,label};
+      $('pages').add(new Option(label,page));
+    }
+    const issue = String(part.issue).padStart(3,'0');
+    $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   }
-  const issue = String(part.issue).padStart(3,'0');
-  $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   let count = 0, links = '';
-  const content = part.sections.map(({title,paragraphs:groups},k) => {
+  const content = part.sections.map(({title,heading,paragraphs:groups},k) => {
     const sectionId = partId+'-'+(k+1);
     sections.push({sectionId,partId,name,anchor:k ? sectionId : partId});
-    links += `<a href="#${sectionId}">(${title})</a>`;
+    const topic = externalScans ? title : '('+title+')';
+    links += `<a href="#${sectionId}">${topic}</a>`;
     const rows = groups.map(group => {
-      const num = String(++count).padStart(2,'0');
-      const id = 'p'+(i+1)+'-'+num;
-      const label = name+' · ¶'+num;
+      const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
+      const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
+      const label = name+(byPage?' · p. ':' · ¶')+num;
       const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label));
       paragraphs.set(id,{label,excerpt:clean(group[0][0])});
       return `<div class="row columns" id="${id}">
@@ -100,17 +119,34 @@ function renderPart(part,i) {
         <p class="english">${sides.map(p=>p[0]).join(' ')}</p>
         <p class="original" lang="ja">${sides.map(p=>p[1]).join('')}</p></div>`;
     }).join('');
-    return `<section id="${sectionId}" aria-label="(${title})">${k?`<h3>(${title})${copyLink(sectionId,title)}</h3>`:''}${rows}</section>`;
+    const subtitle = heading ? `<span lang="ja">${heading}</span>` : '';
+    return `<section id="${sectionId}" aria-label="${topic}">${k||externalScans?`<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>`:''}${rows}</section>`;
   }).join('');
   $('contents').insertAdjacentHTML('beforeend',`<div class="part-nav" id="menu-${partId}">
     <div><a href="#${partId}">${name} <span lang="ja">${jpTitle}</span></a>
     <button aria-label="Topics for ${name}" aria-controls="links-${partId}" aria-expanded="false" class="square">${icon('down')}</button></div>
     <div id="links-${partId}" class="topics" hidden>${links}</div></div>`);
   return `<div id="${partId}" class="part">
-    <h2>${name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>No. ${part.issue} <em>·</em> ${part.month} 1874</small></h2>
+    <h2>${name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>${info}</small></h2>
     ${content}</div>`;
 }
 $('book').innerHTML = installments.map(renderPart).join('');
+if(byPage) {
+  const picker=document.createElement('select');
+  picker.setAttribute('aria-label','Jump to printed page');
+  picker.add(new Option('Jump to page…',''));
+  for(const [ref,pair] of pairs) picker.add(new Option('Page '+pair.page,ref));
+  picker.onchange=()=>{
+    const ref=picker.value;
+    if(!ref) return;
+    picker.value='';
+    history.pushState(null,'','#'+ref);
+    jump(ref);
+    if(prefs.glosses) $(ref).focus({preventScroll:true});
+    else book.focus({preventScroll:true});
+  };
+  $('contents').before(picker);
+}
 
 // Keep keyboard focus, pointer hover, and a tap held across both languages in sync.
 const prefs = {size:100,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
@@ -152,8 +188,8 @@ function showSaved() {
   $('total').textContent = list.length;
   $('saved').innerHTML=list.map(id=>{
     const {label,excerpt}=paragraphs.get(id);
-    return `<a href="#${id}"><small>${label}</small><span>${excerpt}</span></a>`;
-  }).join('') || '<p>Select a paragraph number to save your place.</p>';
+    return `<a href="#${id}"><small>${label}</small><span>${escapeText(excerpt)}</span></a>`;
+  }).join('') || `<p>Select a ${byPage?'page':'paragraph'} number to save your place.</p>`;
 }
 showSaved();
 
@@ -193,7 +229,7 @@ function position() {
       node.classList.toggle('current',node===menu);
       expand(node,node===menu);
     }
-    $('where').textContent=latest.name+' of V';
+    $('where').textContent=latest.name+' of '+roman[installments.length-1];
   }
   current=latest;
   const link=menu.querySelector(`a[href="#${latest.sectionId}"]`);
@@ -217,7 +253,10 @@ function jump(id,scroll=true) {
   compare();
   if(!$(id)) return;
   const anchor=sections.find(s=>s.sectionId===id)?.anchor || id;
-  if(scroll) $(anchor).scrollIntoView({block:held?'center':'start'});
+  if(scroll) {
+    const target = held && externalScans ? $(id).closest('.row') : $(anchor);
+    target.scrollIntoView({block:held && !externalScans?'center':'start'});
+  }
   if(id.startsWith('part-')) expand($('menu-'+id.split('-').slice(0,2).join('-')),true);
   position();
 }
@@ -259,20 +298,37 @@ $('less').onclick=()=>setPref('size',prefs.size-10);
 for(const key of ['parallel','glosses','ruby','highlight']) $(key).onchange=()=>setPref(key,$(key).checked);
 applyPrefs();
 
+function snippet(text,value) {
+  if(!externalScans) return escapeText(text);
+  // Keep the original spelling when a normalized query matches historical forms.
+  const start=fold(text).indexOf(value);
+  if(start<0) return escapeText(text.slice(0,80))+(text.length>80?'…':'');
+  const chars=Array.from(text);
+  let offset=0, first=0, last=0;
+  for(let i=0; i<chars.length; i++) {
+    if(offset<=start) first=i;
+    offset+=fold(chars[i]).length;
+    if(offset>=start+value.length) { last=i+1; break; }
+  }
+  const slice=(a,b)=>escapeText(chars.slice(a,b).join(''));
+  return (first>24?'…':'')+slice(Math.max(0,first-24),first)+
+    '<mark>'+slice(first,last)+'</mark>'+slice(last,last+55)+(last+55<chars.length?'…':'');
+}
 function search() {
   const value=fold($('query').value);
   const matches=value?[...pairs.values()].filter(p=>p.index.includes(value)):[];
-  $('hits').textContent=value?matches.length+' matching passage'+(matches.length===1?'':'s'):'Search all five parts. Try “principle”, “学術”, or “shōchi”.';
+  $('hits').textContent=value?matches.length+' matching passage'+(matches.length===1?'':'s'):($('query').dataset.hint || 'Search all five parts. Try “principle”, “学術”, or “shōchi”.');
   $('found').innerHTML=matches.map(p=>`<div class="result">
-    <a href="#${p.ref}"><small>${p.label}</small>${p.en}<span lang="ja">${p.ja}</span></a>
+    <a href="#${p.ref}"><small>${p.label}</small>${escapeText(p.en)}<span lang="ja">${snippet(p.ja,value)}</span></a>
     ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join('');
 }
 function dictionary() {
   const value=fold($('term-query').value);
-  const results=[...terms].filter(([key,t])=>fold(key+' '+t.reading+' '+glossary[key]).includes(value));
+  const definition=key=>externalScans ? glossary[key].definition : glossary[key];
+  const results=[...terms].filter(([key,t])=>fold(key+' '+t.reading+' '+definition(key)).includes(value));
   $('term-total').textContent=results.length+' terms in reading order. Select one to visit its passage.';
   $('dictionary').innerHTML=results.map(([key,t])=>`<div class="result">
-    <a href="#${t.ref}"><small>${t.label}</small><strong lang="ja">${key}</strong> <i>${t.reading}</i><div>${glossary[key]}</div></a>
+    <a href="#${t.ref}"><small>${t.label}</small><strong lang="ja">${key}</strong> <i>${t.reading}</i><div>${definition(key)}</div></a>
     ${copyLink(t.ref,key+' in '+t.label)}</div>`).join('');
 }
 $('query').oninput=search;
@@ -305,7 +361,7 @@ function inView() {
   const top=compareBar.getBoundingClientRect().bottom;
   // The first line still visible may be on the Japanese side in stacked mode.
   const start=Math.min(155,top+12);
-  const segments=[...book.querySelectorAll('.segment')];
+  const segments=[...book.querySelectorAll(externalScans?'.original .segment':'.segment')];
   const segment=segments.find(el=>el.getBoundingClientRect().bottom>start);
   return (segment || segments.at(-1)).dataset.ref;
 }
@@ -321,47 +377,58 @@ function readingRef() {
 }
 $('copy-link').onclick=()=>copyUrl(new URL('#'+readingRef(),location.href).href);
 
-let page, zoom=1;
-function setZoom(value){
-  zoom=Math.max(1,Math.min(4,value));
-  $('page').style.width=zoom*100+'%';
-  $('zoom-out').disabled=zoom===1;
-  $('zoom-in').disabled=zoom===4;
-}
-function showPage(n){
-  if(!scans[n]) return;
-  page=n;
-  $('pages').value=n;
-  $('scan-title').textContent=scans[n].name+' · '+n+' / '+(scans.length-1);
-  $('page').alt='Meiroku zasshi '+scans[n].label;
-  $('page').src='scans/'+String(n).padStart(2,'0')+'.jpg';
-  $('prev').disabled=n===1;
-  $('next').disabled=n===scans.length-1;
-  $('viewer').scrollTo(0,0);
-}
-$('show-scan').onclick=()=>{
-  const target=readingRef();
-  openDialog('scan');
-  setZoom(1);
-  showPage(pairs.get(target)?.page || (scrollY?scans.length-1:1));
-};
-$('pages').onchange=()=>showPage(Number($('pages').value));
-$('prev').onclick=()=>showPage(page-1);
-$('next').onclick=()=>showPage(page+1);
-$('zoom-in').onclick=()=>setZoom(zoom+.5);
-$('zoom-out').onclick=()=>setZoom(zoom-.5);
-$('to-text').onclick=()=>{
-  $('scan').close();
-  const ref=scans[page].ref;
-  history.pushState(null,'','#'+ref);
-  jump(ref);
-};
-document.addEventListener('keydown',e=>{
-  if(e.ctrlKey||e.metaKey||e.altKey) return;
-  if($('scan').open && e.target!==$('pages')){
+if(externalScans) {
+  $('show-scan').onclick=()=>{
+    const n=pairs.get(readingRef()).page;
+    // NDL image 43 contains printed pages 4 and 5. Keio uses one record per installment.
+    const url=byPage ? 'https://dl.ndl.go.jp/pid/1038131/1/'+(41+Math.floor(n/2))
+                     : 'https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a15/'+n;
+    window.open(url,'_blank','noopener,noreferrer');
+  };
+} else {
+  let page, zoom=1;
+  function setZoom(value){
+    zoom=Math.max(1,Math.min(4,value));
+    $('page').style.width=zoom*100+'%';
+    $('zoom-out').disabled=zoom===1;
+    $('zoom-in').disabled=zoom===4;
+  }
+  function showPage(n){
+    if(!scans[n]) return;
+    page=n;
+    $('pages').value=n;
+    $('scan-title').textContent=scans[n].name+' · '+n+' / '+(scans.length-1);
+    $('page').alt='Meiroku zasshi '+scans[n].label;
+    $('page').src='scans/'+String(n).padStart(2,'0')+'.jpg';
+    $('prev').disabled=n===1;
+    $('next').disabled=n===scans.length-1;
+    $('viewer').scrollTo(0,0);
+  }
+  $('show-scan').onclick=()=>{
+    const target=readingRef();
+    openDialog('scan');
+    setZoom(1);
+    showPage(pairs.get(target)?.page || (scrollY?scans.length-1:1));
+  };
+  $('pages').onchange=()=>showPage(Number($('pages').value));
+  $('prev').onclick=()=>showPage(page-1);
+  $('next').onclick=()=>showPage(page+1);
+  $('zoom-in').onclick=()=>setZoom(zoom+.5);
+  $('zoom-out').onclick=()=>setZoom(zoom-.5);
+  $('scan').addEventListener('keydown',e=>{
+    if(e.ctrlKey||e.metaKey||e.altKey||e.target===$('pages')) return;
     if(e.key==='ArrowLeft') showPage(page-1);
     if(e.key==='ArrowRight') showPage(page+1);
-  }
+  });
+  $('to-text').onclick=()=>{
+    $('scan').close();
+    const ref=scans[page].ref;
+    history.pushState(null,'','#'+ref);
+    jump(ref);
+  };
+}
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey) return;
   if(document.querySelector('dialog[open]')) return;
   if(e.key==='Escape'){
     if(narrow.matches) toggleRail(false);

@@ -16,7 +16,7 @@ PROFILE_PAGES = {
     "research/new-work": ("Science, Nature, and the Meiji Restoration",
                          "Work in progress on Confucian statecraft and scientific authority in modern Japan."),
     "publications": ("Publications", "Peer-reviewed articles by Scott Ma, with full-text readers and citations."),
-    "resources": ("Resources", "Digital editions of historical Japanese dictionaries, the Four Books, the Spring and Autumn Annals, and Nishi Amane’s Chisetsu."),
+    "resources": ("Resources", "Historical dictionaries, the Four Books, the Spring and Autumn Annals, and Japanese readers for works by Nishi Amane and Fukuzawa Yukichi."),
     "cv": ("CV", "Scott Ma’s research fields, education, visiting appointments, and publications."),
     "privacy": ("Privacy", "Privacy and external links."),
 }

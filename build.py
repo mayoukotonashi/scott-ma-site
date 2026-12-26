@@ -27,7 +27,11 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-PUBLIC_REFERENCE_ROUTES = ("reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu")
+MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume")
+PUBLIC_REFERENCE_ROUTES = (
+    "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
+    *(f"reference/{slug}" for slug in MEIJI_READERS),
+)
 NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV", "resources": "Resources"}
 
 
@@ -666,6 +670,43 @@ def site_aliases():
     return aliases
 
 
+def write_meiji_readers():
+    layout = Template((SOURCE / "templates/meiji.html").read_text(encoding="utf-8"))
+    for slug in MEIJI_READERS:
+        edition = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
+        parts = edition["parts"]
+        sources = []
+        for part in parts:
+            part_sources = set()
+            for section in part["sections"]:
+                rows = section.pop("rows")
+                if not rows:
+                    raise ValueError(f"Empty section in {slug}, {section['title']}")
+                for guide, japanese, source in rows:
+                    if not (guide.strip() and japanese.strip() and isinstance(source, int) and source > 0):
+                        raise ValueError(f"Invalid passage in {slug}, {section['title']}")
+                    sources.append(source)
+                    part_sources.add(source)
+                # Each guide entry aligns with a whole paragraph or printed page.
+                section["paragraphs"] = [[row] for row in rows]
+            if slug == "gakumon-no-susume" and len(part_sources) != 1:
+                raise ValueError(f"Expected a single Keio volume for {part['jpTitle']}")
+        if slug == "hyakugaku-renkan" and sources != sorted(set(sources)):
+            raise ValueError("Printed page numbers must be unique and in order")
+        if slug == "gakumon-no-susume" and (len(parts) != 17 or len(set(sources)) != 17):
+            raise ValueError("Expected seventeen installments and seventeen Keio volumes")
+        route = f"reference/{slug}"
+        destination = OUTPUT / route
+        destination.mkdir()
+        html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), **edition["meta"])
+        (destination / "index.html").write_text(html, encoding="utf-8")
+        (destination / "text.js").write_text(
+            f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
+            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n",
+            encoding="utf-8",
+        )
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -677,6 +718,7 @@ def build():
         shutil.copyfile(asset_path(name), OUTPUT / "assets" / name)
     shutil.copyfile(asset_path("favicon.ico"), OUTPUT / "favicon.ico")
     shutil.copytree(SOURCE / "reference", OUTPUT / "reference")
+    write_meiji_readers()
     publication_listing = write_publications()
     write_profile_pages(sys.modules[__name__], publication_listing)
     for old, new in site_aliases().items():

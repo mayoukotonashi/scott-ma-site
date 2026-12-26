@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>$title · $japanese | Scott Ma</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:title" content="$title · $japanese">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <link rel="icon" href="../meiji/seal.svg">
+  <link rel="stylesheet" href="../chisetsu/reader.css?v=7">
+  <link rel="stylesheet" href="../meiji/guide.css?v=1">
+  <script defer src="text.js?v=1"></script>
+  <script defer src="../chisetsu/reader.js?v=8"></script>
+</head>
+<body id="top" data-work="$slug">
+  <a class="skip" href="#book">Skip to text</a>
+  <header>
+    <div class="brand">
+      <a href="#top"><img src="../meiji/seal.svg" alt="" width="35" height="35">$short</a>
+      <button id="rail-toggle" class="square" aria-controls="rail" aria-label="Toggle contents and bookmarks" title="Toggle contents and bookmarks" data-icon="panel"></button>
+    </div>
+    <div class="tools">
+      <button data-open="find" data-icon="search" aria-label="Search" title="Search (/)"><span>Search</span></button>
+      <button data-open="terms" data-icon="book" aria-label="Glossary" title="Glossary"><span>Glossary</span></button>
+      <button data-open="edition" data-icon="info" aria-label="About this edition" title="About this edition"><span>Edition</span></button>
+      <button data-open="display" aria-label="Reading settings" title="Reading settings"><span class="type">Aa</span><span data-icon="down"></span></button>
+    </div>
+    <div class="meter"><div id="progress"></div></div>
+  </header>
+  <div id="scrim" hidden></div>
+  <aside id="rail" aria-label="Contents and bookmarks">
+    <div class="rail-scroll">
+      <div class="rail-title"><h2>Contents</h2><button id="hide-rail" class="square" data-icon="close" aria-label="Close contents and bookmarks"></button></div>
+      <nav id="contents" aria-label="Parts and topics"></nav>
+      <p class="rail-note">$rail_note</p>
+      <div class="saves">
+        <h3 data-icon="save">Saved passages <span id="total"></span></h3>
+        <div id="saved"></div>
+      </div>
+    </div>
+    <a class="resources-link" href="/resources/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>Resources</a>
+    <div class="status"><span id="where">Part I</span><span id="percent">0%</span></div>
+  </aside>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="front">
+        <div>
+          <p class="eyebrow">$series <span>·</span> $dates</p>
+          <h1>$title <span lang="ja">$japanese</span></h1>
+          <p class="author">$author <span lang="ja">$author_ja</span></p>
+        </div>
+        <div class="print"><img src="../../assets/$image" alt="$image_alt"></div>
+      </div>
+      <p class="editorial">$intro</p>
+      <div class="compare">
+        <div class="columns">
+          <div>English <span>Reading guide</span></div>
+          <div><b lang="ja">日本語</b> <span>$text_label</span></div>
+        </div>
+        <div class="reading-tools">
+          <button id="copy-link" data-icon="link" title="Copy link to the selected or first visible passage">Copy link</button>
+          <button id="show-scan" data-icon="scan" title="$scan_title" aria-label="$scan_title">View scan</button>
+        </div>
+      </div>
+      <noscript>Please enable JavaScript to read the aligned text and browse the scans.</noscript>
+      <article id="book" tabindex="-1" aria-label="$title"></article>
+      <footer>
+        <p>End of <span lang="ja">$japanese</span></p>
+        <button data-open="edition">Sources and editorial notes</button>
+        <a href="#top" data-icon="up">Back to top</a>
+      </footer>
+    </div>
+  </main>
+  <dialog id="find" aria-labelledby="find-title">
+    <div class="cap"><h2 id="find-title">Search the text</h2></div>
+    <div class="pad">
+      <input type="search" id="query" data-hint="$search_hint" aria-label="Search English, Japanese or rōmaji" placeholder="English, 日本語 or rōmaji" autocomplete="off" autofocus>
+      <p id="hits" role="status"></p>
+      <div class="results" id="found"></div>
+    </div>
+  </dialog>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="cap"><h2 id="terms-title">Glossary</h2></div>
+    <div class="pad">
+      <input id="term-query" type="search" aria-label="Filter terms" placeholder="Filter by word, kanji or reading" autocomplete="off" autofocus>
+      <p id="term-total" role="status"></p>
+      <div class="results" id="dictionary"></div>
+    </div>
+  </dialog>
+  <dialog id="display" aria-labelledby="settings-title">
+    <div class="cap"><h2 id="settings-title">Reading settings</h2></div>
+    <div class="pad">
+      <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
+      <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
+      <label class="setting">Show English reading guide<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">$reading_label<input id="ruby" type="checkbox" checked></label>
+      <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
+      <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
+    </div>
+  </dialog>
+  <dialog id="edition" aria-labelledby="edition-title">
+    <div class="cap"><h2 id="edition-title">About this edition</h2></div>
+    <div class="pad prose">
+      $notes
+      <h3>Using this reader</h3>
+      <p>Select a passage in either column to hold the highlight. Choose <b>Copy link</b> to share it or <b>View scan</b> to open $library in another tab. With no selection, both controls follow the top of the reading area.</p>
+      <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, hide the guide, or read side by side on a phone.</p>
+      <h3>Frontispiece</h3>
+      <p>$image_credit</p>
+    </div>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
