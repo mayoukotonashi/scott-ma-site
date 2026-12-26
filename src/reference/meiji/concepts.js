@@ -11,9 +11,9 @@ function createConcepts() {
   });
   // Prefer a specific expression to a shorter term within it, e.g. 共和政治 over 政治.
   entries.sort((a,b)=>b.key.length-a.key.length);
-  // In Renkan and the agricultural works, names share the glossary but use the bilingual identifications
+  // Indexed names share the glossary but use the bilingual identifications
   // made at build time. A lone 菅 or 江 in another context is not a family.
-  const names=byPage || illustrated ? nameNotes.map(([title,native,period,note])=>({
+  const names=indexedNames ? nameNotes.map(([title,native,period,note])=>({
     key:native,reading:title,definition:period+' · '+note,group:'Names',
     forms:[fold(native)],readings:[fold(title)],refs:[],occurrences:new Map(),
     search:[native,title,period,note].map(fold)
@@ -76,7 +76,7 @@ function createConcepts() {
           }
           // The glossary excerpts omit return marks. Keep the original
           // offsets for the reader and use plain-text offsets in this list.
-          if(illustrated && clean(text)!==text) {
+          if(clauseLinks && clean(text)!==text) {
             const offset=i=>Array.from(clean(chars.slice(0,i).join(''))).length;
             hits[side]=hits[side].map(([a,b])=>[offset(a),offset(b)]);
           }
@@ -211,7 +211,7 @@ function createConcepts() {
       const name=textOf(pairs.get(ref));
       counts.set(name,(counts.get(name)||0)+1);
     }
-    const all=library || byPage?'All texts':work==='nogyo-honron'?'All chapters':work==='nosei-honron'?'All scrolls':'All volumes';
+    const all=library || byPage?'All texts':work==='seidan' || work==='keizairoku'?'All books':work==='nogyo-honron'?'All chapters':work==='nosei-honron'?'All scrolls':'All volumes';
     scope.replaceChildren(new Option(all+' · '+t.refs.length,''));
     for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));
     scope.hidden=counts.size<2;

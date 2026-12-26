@@ -9,6 +9,7 @@ const illustrated = document.body.dataset.edition === 'agriculture';
 const clauseLinks = illustrated || Boolean(document.body.dataset.ndl);
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
+const indexedNames = byPage || illustrated || work === 'seidan' || work === 'keizairoku';
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
@@ -123,7 +124,7 @@ function annotated(text, spans) {
 }
 // Keep return marks with their base character at line breaks, including in headings.
 function withReturnMarks(html) {
-  if(work!=='yakugen-wakumon' && !illustrated) return html;
+  if(!clauseLinks) return html;
   return html.replace(/(.)([㆐-㆟]+)/gu,(_,base,signs)=>{
     const label=signs.replace(marks,s=>'㆐レ一二三四上中下甲乙丙丁天地人'[s.codePointAt(0)-0x3190]);
     return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
@@ -300,7 +301,7 @@ function renderPart(part,i,text) {
       k || isEdition ?`<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>` : '';
     return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
   }).join('');
-  const ordinal=part.division || String(i+1).padStart(2,'0');
+  const ordinal=part.ordinal || part.division || String(i+1).padStart(2,'0');
   const navTitle = isEdition && !illustrated ? `<span class="ordinal">${ordinal}</span>${part.title}`
     : `${name} <span lang="ja">${jpTitle}</span>`;
   const topics = illustrated || !isEdition || part.sections.length>1;
