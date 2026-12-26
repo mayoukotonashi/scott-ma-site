@@ -103,13 +103,17 @@ function fold(text) {
   return Array.from(text.replace(marks,'').toLowerCase().normalize('NFKD').replace(/\p{M}|[’'\s]/gu,''), c =>
     modern[c] || (c>='ぁ' && c<='ゖ' ? String.fromCharCode(c.charCodeAt(0)+96) : c)).join('');
 }
-function withNames(text, spans) {
+const concepts=typeof createConcepts==='function' ? createConcepts() : null;
+function annotated(text, spans) {
   if(!spans?.length) return escapeText(text);
   const chars=Array.from(text);
   const slice=(start,end)=>escapeText(chars.slice(start,end).join(''));
   let html='', last=0;
   for(const [start,end,index] of spans) {
-    html+=slice(last,start)+`<span class="entity" data-name="${index}" role="button" tabindex="0" aria-expanded="false" aria-haspopup="dialog" aria-controls="contextBox">${slice(start,end)}</span>`;
+    html+=slice(last,start);
+    if(typeof index==='string') {
+      html+=`<span class="concept" data-concept="${index}" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="terms">${slice(start,end)}</span>`;
+    } else html+=`<span class="entity" data-name="${index}" role="button" tabindex="0" aria-expanded="false" aria-haspopup="dialog" aria-controls="contextBox">${slice(start,end)}</span>`;
     last=end;
   }
   return html+slice(last);
@@ -122,18 +126,20 @@ function withReturnMarks(html) {
     return `<span class="marked">${base}<sub class="kaeri">${label}</sub></span>`;
   });
 }
-function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl) {
-  const english = withNames(en,enNames).replace(bracket, (_,key,reading) => {
+function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section) {
+  const links=concepts?.index(ref,en,ja,enNames,jaNames);
+  const english = annotated(en,links?.en || enNames).replace(bracket, (_,key,reading) => {
     if (!terms.has(key)) terms.set(key,{reading,ref,label});
     return `<span class="term">(<span lang="ja">${key}</span> <i>${reading}</i>)</span>`;
   });
-  const jp = withReturnMarks(withNames(ja,jaNames)).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
+  const jp = withReturnMarks(annotated(ja,links?.ja || jaNames)).replace(bracket,'<ruby>$1<rt>$2</rt></ruby>')
     .replace(/《(.*?)》/g,'<em>$1</em>').replace('|','<span class="break"></span>');
 
   const plain = clean(ja);
   const names = enNames?.map(([, ,i])=>i);
   const keywords = names?.flatMap(i=>nameNotes[i].slice(0,2)) || [];
-  if(isEdition) {
+  if(links) keywords.push(...links.keywords);
+  else if(isEdition) {
     for(const [key,entry] of Object.entries(glossary)) {
       if(!plain.includes(key)) continue;
       if(!terms.has(key)) terms.set(key,{reading:entry.reading,ref,label});
@@ -141,7 +147,7 @@ function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl) {
       if(entry.kana) keywords.push(entry.kana);
     }
   }
-  const pair = {ref,label,page,ndl,names,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
+  const pair = {ref,label,page,ndl,names,section,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
   pairs.set(ref,pair);
   if(!isEdition) scans[page].ref ||= ref;
   if (!isEdition && jp.includes('class="break"')) scans[page+1].ref ||= ref;
@@ -184,8 +190,35 @@ function aligned(group,sides) {
   return blocks.map(b=>`<div class="aligned columns${b.marginal?' marginal':''}">
     <p class="english">${b.en.join(' ')}</p><p class="original" lang="ja">${b.ja.join('')}</p></div>`).join('');
 }
+// In the Yakugen reader one work spans seven editorial divisions.
+const library=work==='yakugen-wakumon';
+let collection;
+let collectionName;
+if(library) {
+  const rail=$('rail');
+  const scroll=rail.querySelector('.rail-scroll');
+  const heading=scroll.querySelector('.rail-title');
+  heading.querySelector('h2').textContent='Texts';
+  rail.prepend(heading);
+  scroll.insertAdjacentHTML('beforebegin',`<nav id="library" aria-label="Choose a text"></nav>
+    <div class="rail-tabs">
+      <button id="chapters" aria-controls="contents" aria-pressed="true">Contents</button>
+      <button id="marks-tab" aria-controls="saved" aria-pressed="false">Saved </button>
+    </div>`);
+  $('saved').hidden=true;
+  $('marks-tab').append($('total'));
+  scroll.append($('saved'));
+  scroll.querySelector('.saves').remove();
+  scroll.querySelector('.rail-note').remove();
+}
 function renderPart(part,i,text) {
   const partId = (text==='notes'?'notes-':'')+'part-'+(i+1);
+  if(part.collection) {
+    const [title,jp]=part.collection;
+    collection=partId;
+    collectionName=title;
+    $('library').insertAdjacentHTML('beforeend',`<a href="#${partId}">${title}<span lang="ja">${jp}</span></a>`);
+  }
   const name = part.name || (text==='notes'?'Notes ':byPage?'Lectures ':'Part ')+roman[i];
   const jpTitle = part.jpTitle || '知説 '+'一二三四五'[i];
   const info = part.info || `No. ${part.issue} <em>·</em> ${part.month} 1874`;
@@ -200,17 +233,20 @@ function renderPart(part,i,text) {
     $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   }
   let count = 0, links = '';
-  const content = part.sections.map(({title,heading,paragraphs:groups,related},k) => {
+  const content = part.sections.map(({title,heading,group,paragraphs:groups,related},k) => {
     const sectionId = partId+'-'+(k+1);
-    sections.push({sectionId,partId,name,text,title,heading,source:part.source,anchor:k ? sectionId : partId});
+    const section={sectionId,partId,name,text,title,heading,collection,collectionName,source:part.source,anchor:k ? sectionId : partId};
+    sections.push(section);
     const topic = isEdition ? title : '('+title+')';
     const sameTitle = isEdition && !k && title===part.title;
-    if(!sameTitle) links += `<a href="#${sectionId}">${topic}</a>`;
+    if(group) links+=`<h3>${group}</h3>`;
+    const entry=library ? topic.replace(/^(\d+[a-c]?)\. /,'<b>$1</b>') : topic;
+    if(!sameTitle) links+=`<a href="#${sectionId}">${entry}</a>`;
     const rows = groups.map((group,row) => {
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
       const label = name+(byPage?' · p. ':' · ¶')+num;
-      const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label,part.ndl));
+      const sides = group.map((p,j) => renderPair(p,id+'-'+(j+1),label,part.ndl,section));
       const excerpt=clean(document.body.dataset.ndl ? group.map(p=>p[0]).join(' ') : group[0][0]);
       paragraphs.set(id,{label,excerpt});
       if(document.body.dataset.ndl) {
@@ -233,15 +269,19 @@ function renderPart(part,i,text) {
       k || isEdition ?`<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>` : '';
     return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
   }).join('');
-  const navTitle = isEdition ? `<span class="ordinal">${String(i+1).padStart(2,'0')}</span>${part.title}`
+  const ordinal=part.division || String(i+1).padStart(2,'0');
+  const navTitle = isEdition ? `<span class="ordinal">${ordinal}</span>${part.title}`
     : `${name} <span lang="ja">${jpTitle}</span>`;
   const topics = !isEdition || part.sections.length>1;
-  $('contents').insertAdjacentHTML('beforeend',`<div class="part-nav" id="menu-${partId}">
+  const flat=library && !part.division;
+  const menu=flat ? links : `
     <div><a href="#${partId}">${navTitle}</a>
     ${topics?`<button aria-label="Topics for ${name}" aria-controls="links-${partId}" aria-expanded="false" class="square">${icon('down')}</button>`:''}</div>
-    ${topics?`<div id="links-${partId}" class="topics" hidden>${links}</div>`:''}</div>`);
+    ${topics?`<div id="links-${partId}" class="topics" hidden>${links}</div>`:''}`;
+  $('contents').insertAdjacentHTML('beforeend',`<div class="part-nav${flat?' flat':''}" id="menu-${partId}"
+    ${library?`data-collection="${collection}"`:''}>${menu}</div>`);
   return `<div id="${partId}" class="part">
-    <h2>${isEdition?part.title:name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>${info}</small></h2>
+    <h2>${part.division?part.division+'. ':''}${isEdition?part.title:name} <span lang="ja">${jpTitle}</span>${copyLink(partId,name)}<small>${info}</small></h2>
     ${content}</div>`;
 }
 const book = $('book');
@@ -258,7 +298,7 @@ function selectText(text) {
     tab.setAttribute('aria-selected',selected);
     tab.tabIndex=selected?0:-1;
   }
-  for(const section of sections) $('menu-'+section.partId).hidden=section.text!==text;
+  if(byPage) for(const section of sections) $('menu-'+section.partId).hidden=section.text!==text;
   $('ruby').closest('label').hidden=text==='notes';
   if(byPage){
     $('source-label').textContent=text==='notes'?'原文':'日本語';
@@ -306,7 +346,8 @@ selectText(panelFor(location.hash.slice(1)));
 const toggles = ['parallel','glosses','ruby','highlight'];
 if ($('source-text')) toggles.push('source-text');
 if ($('names')) toggles.push('names');
-const prefs = {size:100,names:true,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
+if (concepts) toggles.push('concept-links');
+const prefs = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,highlight:true,...read('settings',{})};
 if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
@@ -326,7 +367,7 @@ book.addEventListener('pointerleave',()=>{hover=null; compare();});
 book.addEventListener('focusin',e=>{focusRef=e.target.matches(':focus-visible') && refOf(e.target); compare();});
 book.addEventListener('focusout',()=>{focusRef=null; compare();});
 book.addEventListener('click',e=>{
-  if(e.target.closest('.copy')) return;
+  if(e.target.closest('.copy,.concept')) return;
   const mark=e.target.closest('.mark');
   if(mark){
     const id=mark.closest('.row').id;
@@ -360,6 +401,7 @@ function toggleRail(open) {
   $('main').inert=!$('scrim').hidden;
   document.querySelector('.tools').inert=!$('scrim').hidden;
   if(narrow.matches && open) $('hide-rail').focus();
+  if(open && library) requestAnimationFrame(followSection);
 }
 toggleRail(!narrow.matches);
 narrow.onchange=()=>toggleRail(!narrow.matches);
@@ -374,6 +416,26 @@ $('contents').addEventListener('click',e=>{
   const button=e.target.closest('button');
   if(button) expand(button.closest('.part-nav'),button.getAttribute('aria-expanded')!=='true');
 });
+function followSection() {
+  const link=$('contents').querySelector('[aria-current]');
+  if(!link || !link.getClientRects().length) return;
+  const scroller=$('contents').parentElement;
+  const {top,bottom}=link.getBoundingClientRect();
+  const view=scroller.getBoundingClientRect();
+  if(top<view.top || bottom>view.bottom) scroller.scrollTop+=top-view.top-view.height*.3;
+}
+function savedView(show) {
+  $('saved').hidden=!show;
+  $('contents').hidden=show;
+  $('chapters').setAttribute('aria-pressed',!show);
+  $('marks-tab').setAttribute('aria-pressed',show);
+  if(show) $('saved').parentElement.scrollTop=0;
+  else followSection();
+}
+if(library) {
+  $('chapters').onclick=()=>savedView(false);
+  $('marks-tab').onclick=()=>savedView(true);
+}
 let current;
 function position() {
   const limit=root.scrollHeight-innerHeight;
@@ -385,24 +447,30 @@ function position() {
   if(current===latest) return;
   const menu=$('menu-'+latest.partId);
   if(current?.partId!==latest.partId) {
+    if(library && current?.collection!==latest.collection) {
+      for(const a of $('library').children) {
+        if(a.hash==='#'+latest.collection) a.setAttribute('aria-current','true');
+        else a.removeAttribute('aria-current');
+      }
+      for(const node of $('contents').children) node.hidden=node.dataset.collection!==latest.collection;
+      if(!$('contents').hidden) $('contents').parentElement.scrollTop=0;
+    }
     for(const node of document.querySelectorAll('.part-nav')){
       node.classList.toggle('current',node===menu);
       expand(node,node===menu);
     }
-    if(work==='yakugen-wakumon') {
+    if(library) {
       const [label,kind]=latest.source || ['漢文','Kanbun'];
       $('source-label').textContent=label;
       $('source-kind').textContent=kind;
     }
-    $('where').textContent=visibleParts[0].name ? latest.name : latest.name+' of '+roman[visibleParts.length-1];
+    $('where').textContent=library ? latest.name.split(' · ').at(-1) : visibleParts[0].name ? latest.name : latest.name+' of '+roman[visibleParts.length-1];
   }
   current=latest;
   const link=menu.querySelector(`a[href="#${latest.sectionId}"]`) || menu.querySelector('a');
   document.querySelector('#contents [aria-current]')?.removeAttribute('aria-current');
   link.setAttribute('aria-current','location');
-  const scroll=$('rail').firstElementChild;
-  const {top,bottom}=link.getBoundingClientRect();
-  if(top<80 || bottom>innerHeight-52) scroll.scrollTop+=top-160;
+  followSection();
 }
 let queued=false;
 function refresh() {
@@ -415,6 +483,7 @@ function jump(id,scroll=true) {
   if(id==='edition' && $('edition')) return openDialog('edition');
   if($('edition')?.open) $('edition').close();
   if (narrow.matches) toggleRail(false);
+  if(library) savedView(false);
   selectText(panelFor(id));
   if($(id)?.closest('.marginal') && !prefs.ruby) setPref('ruby',true);
   held=pairs.has(id)?id:null;
@@ -457,6 +526,7 @@ function applyPrefs() {
     $(key).checked=prefs[key];
     root.classList.toggle('no-'+key,!prefs[key]);
   }
+  concepts?.setLinks(prefs['concept-links']);
   compare();
 }
 function setPref(key,value){
@@ -550,6 +620,7 @@ function search(nameIndex) {
   list.scrollTop=0;
 }
 function dictionary() {
+  if(concepts) return concepts.list();
   const value=fold($('term-query').value);
   const definition=key=>isEdition ? glossary[key].definition : glossary[key];
   const results=[...terms].filter(([key,t])=>fold(key+' '+t.reading+' '+definition(key)).includes(value));
@@ -569,7 +640,7 @@ for(const el of [$('query'),$('term-query')]){
     if(e.repeat) return;
     const active=list.querySelector('[aria-current]');
     if(e.ctrlKey || e.metaKey) {
-      (active || list.querySelector('.result>a'))?.click();
+      (active || list.querySelector('.result>a,.result>button'))?.click();
       return;
     }
     const row=active?.parentElement;
@@ -582,7 +653,7 @@ for(const el of [$('query'),$('term-query')]){
     next ||= e.shiftKey ? list.querySelector('.result:last-of-type') : list.firstElementChild;
     if(!next) return;
     active?.removeAttribute('aria-current');
-    next.firstElementChild.setAttribute('aria-current','true');
+    next.querySelector('a,button').setAttribute('aria-current','true');
     next.scrollIntoView({block:'nearest'});
   };
 }
@@ -600,6 +671,7 @@ for (const dialog of document.querySelectorAll('dialog')) {
 }
 function openDialog(id,nameIndex) {
   if(id==='find') search(nameIndex);
+  if(id==='terms' && concepts?.resume()) return;
   if(id==='terms') dictionary();
   $(id).showModal();
   $(id).querySelector('input[type=search]')?.select();

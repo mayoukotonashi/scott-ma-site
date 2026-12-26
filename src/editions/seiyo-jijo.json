@@ -19,9 +19,9 @@
     "rail_note": "Each part is a volume of the printed work. Passage numbers restart in each volume.",
     "search_hint": "Search all ten volumes. Try “liberty”, “自由”, or “jiyū”.",
     "reading_label": "Show readings",
-    "intro": "How do governments earn trust? Who pays for schools? Fukuzawa draws on his travels and his reading to explain the West to readers in Japan. This working edition pairs an edited Japanese transcription with a draft English translation. Hover over a phrase or tap it to compare. Dotted names open notes.",
+    "intro": "How do governments earn trust? Who pays for schools? Fukuzawa draws on his travels and his reading to explain the West to readers in Japan. This working edition pairs an edited Japanese transcription with a draft English translation. Hover over a phrase or tap it to compare. Teal terms open the glossary. Dotted names open notes.",
     "shortcuts": "<nav class=\"paths\" aria-label=\"Jump to a text\"><a href=\"#part-1\">First series</a><a href=\"#part-4\">Supplement</a><a href=\"#part-7\">Second series</a></nav>",
-    "notes": "<h3>The ten volumes</h3>\n<p>Fukuzawa Yukichi (1835–1901), <i>Seiyō jijō</i> 西洋事情. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/164\">first series</a> (初編, three volumes) opens with notes based in part on Fukuzawa’s travels. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/225\">supplement</a> (外編, three volumes) draws on Chambers and other works. In the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/286\">second series</a> (二編, four volumes), Fukuzawa explains his renderings of “liberty” and “right.” He dates his preface to 1869. A <a href=\"https://dl.ndl.go.jp/pid/1912490/1/289\">note after the contents</a> explains the extra volume on France. See also the <a href=\"https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a02/3\">Keio University collection</a> for publication dates.</p>\n<h3>Japanese text</h3>\n<p>The source is <i>Fukuzawa zenshū</i> 福澤全集, vol. 1 (1926), <a href=\"https://dl.ndl.go.jp/pid/1912490/1/164\">images 164–361</a> at the National Diet Library. This is an edited OCR transcription based on <a href=\"https://lab.ndl.go.jp/dl/book/1912490\">NDL Lab’s Next Digital Library</a>, with selected readings checked against the page images and <a href=\"https://dl.ndl.go.jp/pid/979051/1/160\">another digitized copy</a>. The text keeps historical spellings. Some characters and punctuation have been regularized. The reader omits repeated titles, contents lists and most small reading glosses. Notes and tables run in line with the text. Passage divisions and English headings are editorial.</p>\n<h3>Working translation</h3>\n<p>The English covers the main text of all ten volumes. This is an AI working translation from the Japanese. HY-MT1.5 was used for a preliminary machine draft. Each passage was then rendered afresh from the Japanese for this edition. The translation still needs independent scholarly review. OCR errors, misplaced notes, mistranslations and omissions remain possible, especially in names, figures and tables. Use <b>View scan</b> to check the print before quoting. A passage can run over to the next image.</p>\n<p>Fukuzawa quotes, condenses and interprets the works he reads. For example, the Declaration of Independence here comes through his Japanese version. Expressions like “our Britain” in the supplement and “our United States” in the second series’ discussion of taxation carry over the voices of his British and American sources. The English retains the period’s vocabulary, judgments and some apparent errors in the print. For instance, the account of the US presidents <a href=\"https://dl.ndl.go.jp/pid/1912490/1/190\">reports Fillmore’s death in 1853</a>. He left office that year and died in 1874. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/332\">table of French rulers</a> lists Charles VII for 1422, while the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/334\">account of Joan of Arc</a> calls the king crowned at Reims in 1429 Charles VI. It was Charles VII. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/344\">storming of the Bastille</a> took place on July 14, 1789. The print gives July 4. Figures in the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/357\">school statistics</a> repeat and do not all add up. The reader keeps them as printed.</p><p>Choose <b>View scan</b> to open the National Diet Library image where the selected or first visible passage begins.</p><h3>Phrase links and names</h3><p>The alignments and name notes are editorial aids. Short phrases are grouped where the languages differ in word order or the correspondence is uncertain. Dotted names in either language open a note. Use <b>Find in text</b> for related occurrences or turn the notes off under <b>Aa</b>.</p>"
+    "notes": "<h3>The ten volumes</h3>\n<p>Fukuzawa Yukichi (1835–1901), <i>Seiyō jijō</i> 西洋事情. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/164\">first series</a> (初編, three volumes) opens with notes based in part on Fukuzawa’s travels. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/225\">supplement</a> (外編, three volumes) draws on Chambers and other works. In the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/286\">second series</a> (二編, four volumes), Fukuzawa explains his renderings of “liberty” and “right.” He dates his preface to 1869. A <a href=\"https://dl.ndl.go.jp/pid/1912490/1/289\">note after the contents</a> explains the extra volume on France. See also the <a href=\"https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a02/3\">Keio University collection</a> for publication dates.</p>\n<h3>Japanese text</h3>\n<p>The source is <i>Fukuzawa zenshū</i> 福澤全集, vol. 1 (1926), <a href=\"https://dl.ndl.go.jp/pid/1912490/1/164\">images 164–361</a> at the National Diet Library. This is an edited OCR transcription based on <a href=\"https://lab.ndl.go.jp/dl/book/1912490\">NDL Lab’s Next Digital Library</a>, with selected readings checked against the page images and <a href=\"https://dl.ndl.go.jp/pid/979051/1/160\">another digitized copy</a>. The text keeps historical spellings. Some characters and punctuation have been regularized. The reader omits repeated titles, contents lists and most small reading glosses. Notes and tables run in line with the text. Passage divisions and English headings are editorial.</p>\n<h3>Working translation</h3>\n<p>The English covers the main text of all ten volumes. This is an AI working translation from the Japanese. HY-MT1.5 was used for a preliminary machine draft. Each passage was then rendered afresh from the Japanese for this edition. The translation still needs independent scholarly review. OCR errors, misplaced notes, mistranslations and omissions remain possible, especially in names, figures and tables. Use <b>View scan</b> to check the print before quoting. A passage can run over to the next image.</p>\n<p>Fukuzawa quotes, condenses and interprets the works he reads. For example, the Declaration of Independence here comes through his Japanese version. Expressions like “our Britain” in the supplement and “our United States” in the second series’ discussion of taxation carry over the voices of his British and American sources. The English retains the period’s vocabulary, judgments and some apparent errors in the print. For instance, the account of the US presidents <a href=\"https://dl.ndl.go.jp/pid/1912490/1/190\">reports Fillmore’s death in 1853</a>. He left office that year and died in 1874. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/332\">table of French rulers</a> lists Charles VII for 1422, while the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/334\">account of Joan of Arc</a> calls the king crowned at Reims in 1429 Charles VI. It was Charles VII. The <a href=\"https://dl.ndl.go.jp/pid/1912490/1/344\">storming of the Bastille</a> took place on July 14, 1789. The print gives July 4. Figures in the <a href=\"https://dl.ndl.go.jp/pid/1912490/1/357\">school statistics</a> repeat and do not all add up. The reader keeps them as printed.</p><p>Choose <b>View scan</b> to open the National Diet Library image where the selected or first visible passage begins.</p><h3>Glossary</h3><p>Choose a teal term or open <b>Glossary</b> to compare passages. Each count covers distinct aligned phrases containing the written form in the original, including older and newer character forms. A character can occur in compounds with different meanings. English links mark selected renderings. Use <b>Aa</b> to hide the links.</p><h3>Phrase links and names</h3><p>The alignments and name notes are editorial aids. Short phrases are grouped where the languages differ in word order or the correspondence is uncertain. Dotted names in either language open a note. Use <b>Find in text</b> for related occurrences or turn the notes off under <b>Aa</b>.</p>"
   },
   "glossary": {
     "備考": {
@@ -30,159 +30,270 @@
     },
     "窮理": {
       "reading": "kyūri",
-      "definition": "Investigation of natural principles. Often physics or natural philosophy here."
+      "definition": "Investigation of natural principles. Often physics or natural philosophy here.",
+      "cue": "physics|natural philosophy"
     },
     "政治": {
       "reading": "seiji",
-      "definition": "Government, the act of governing or the constitution of a state."
+      "definition": "Government, the act of governing or the constitution of a state.",
+      "kana": "せいじ",
+      "cue": "government|politics"
     },
     "立君": {
       "reading": "rikkun",
-      "definition": "Monarchy, literally setting up a sovereign."
+      "definition": "Monarchy, literally setting up a sovereign.",
+      "cue": "monarch(?:y|ies)"
     },
     "立君獨裁": {
       "reading": "rikkun dokusai",
-      "definition": "Absolute monarchy, in which the sovereign alone decides."
+      "definition": "Absolute monarchy, in which the sovereign alone decides.",
+      "cue": "absolute monarchy"
     },
     "立君定律": {
       "reading": "rikkun teiritsu",
-      "definition": "Constitutional monarchy, in which established laws limit the sovereign’s power."
+      "definition": "Constitutional monarchy, in which established laws limit the sovereign’s power.",
+      "cue": "constitutional monarchy"
     },
     "共和政治": {
       "reading": "kyōwa seiji",
-      "definition": "Republican government, discussed alongside monarchy and rule by the nobility."
+      "definition": "Republican government, discussed alongside monarchy and rule by the nobility.",
+      "cue": "republican government|republic"
     },
     "自由": {
       "reading": "jiyū",
-      "definition": "Liberty. Fukuzawa distinguishes it from acting at other people’s expense."
+      "definition": "Liberty. Fukuzawa distinguishes it from acting at other people’s expense.",
+      "kana": "じゆう",
+      "cue": "freedom|liberty|jiyū"
     },
     "自主": {
       "reading": "jishu",
-      "definition": "Self-direction. One of several words Fukuzawa considers for liberty."
+      "definition": "Self-direction. One of several words Fukuzawa considers for liberty.",
+      "cue": "self-direction|jishu"
     },
     "任意": {
       "reading": "nin’i",
-      "definition": "Acting according to one’s own choice."
+      "definition": "Acting according to one’s own choice.",
+      "cue": "nin’i"
     },
     "通義": {
       "reading": "tsūgi",
-      "definition": "A right or legitimate claim. See the introductory notes to the second series for Fukuzawa’s explanation."
+      "definition": "A right or legitimate claim. See the introductory notes to the second series for Fukuzawa’s explanation.",
+      "cue": "rights?"
     },
     "職分": {
       "reading": "shokubun",
-      "definition": "One’s duty or the function belonging to a particular office or position."
+      "definition": "One’s duty or the function belonging to a particular office or position.",
+      "cue": "dut(?:y|ies)"
     },
     "文明開化": {
       "reading": "bunmei kaika",
-      "definition": "Civilization and enlightenment, a historical expression for changes in learning, institutions and ways of life."
+      "definition": "Civilization and enlightenment, a historical expression for changes in learning, institutions and ways of life.",
+      "cue": "civilization and enlightenment"
     },
     "經濟": {
       "reading": "keizai",
-      "definition": "Economy. The older sense of ordering the state for the people’s welfare is also present."
+      "definition": "Economy. The older sense of ordering the state for the people’s welfare is also present.",
+      "cue": "political economy|economy"
     },
     "私有": {
       "reading": "shiyū",
-      "definition": "Private ownership. Fukuzawa discusses the grounds for ownership and what it entitles a person to receive."
+      "definition": "Private ownership. Fukuzawa discusses the grounds for ownership and what it entitles a person to receive.",
+      "cue": "private (?:ownership|property)"
     },
     "收稅": {
       "reading": "shūzei",
-      "definition": "The raising or collection of taxes."
+      "definition": "The raising or collection of taxes.",
+      "cue": "collection of taxes|tax collection|taxation"
     },
     "運上": {
       "reading": "unjō",
-      "definition": "Duties or levies on goods or trades. The term was familiar in Japan under Tokugawa rule."
+      "definition": "Duties or levies on goods or trades. The term was familiar in Japan under Tokugawa rule.",
+      "cue": "customs duties|import duties"
     },
     "國債": {
       "reading": "kokusai",
-      "definition": "Public debt, or securities representing a government loan."
+      "definition": "Public debt, or securities representing a government loan.",
+      "cue": "public debt|government bonds|national debt"
     },
     "紙幣": {
       "reading": "shihei",
-      "definition": "Paper money, including banknotes."
+      "definition": "Paper money, including banknotes.",
+      "cue": "paper money|banknotes?"
     },
     "商人會社": {
       "reading": "shōnin kaisha",
-      "definition": "A commercial company formed by merchants pooling capital."
+      "definition": "A commercial company formed by merchants pooling capital.",
+      "cue": "commercial compan(?:y|ies)"
     },
     "議事院": {
       "reading": "gijiin",
-      "definition": "A legislative body. Depending on the country, Congress or Parliament."
+      "definition": "A legislative body. Depending on the country, Congress or Parliament.",
+      "cue": "legislature|parliament|congress"
     },
     "統領": {
       "reading": "tōryō",
-      "definition": "A chief or president, especially the president of the United States."
+      "definition": "A chief or president, especially the president of the United States.",
+      "cue": "president"
     },
     "蒸氣機關": {
       "reading": "jōki kikan",
-      "definition": "Steam engine."
+      "definition": "Steam engine.",
+      "cue": "steam engines?"
     },
     "傳信機": {
       "reading": "denshinki",
-      "definition": "A telegraph, literally a device to transmit messages."
+      "definition": "A telegraph, literally a device to transmit messages.",
+      "cue": "telegraph"
     },
     "新聞紙": {
       "reading": "shinbunshi",
-      "definition": "A newspaper. In the preface Fukuzawa likens his book to a temporary substitute for one."
+      "definition": "A newspaper. In the preface Fukuzawa likens his book to a temporary substitute for one.",
+      "cue": "newspapers?"
     },
     "文庫": {
       "reading": "bunko",
-      "definition": "A library or collection of books."
+      "definition": "A library or collection of books.",
+      "cue": "librar(?:y|ies)"
     },
     "貧院": {
       "reading": "hin’in",
-      "definition": "An institution providing relief for the poor."
+      "definition": "An institution providing relief for the poor.",
+      "cue": "poorhouses?|workhouses?"
     },
     "博覽會": {
       "reading": "hakurankai",
-      "definition": "An exhibition or international exposition."
+      "definition": "An exhibition or international exposition.",
+      "cue": "exhibition|exposition"
     },
     "上院": {
       "reading": "jōin",
-      "definition": "Upper chamber of a legislature."
+      "definition": "Upper chamber of a legislature.",
+      "cue": "upper (?:house|chamber)|senate"
     },
     "下院": {
       "reading": "kain",
-      "definition": "Lower chamber of a legislature."
+      "definition": "Lower chamber of a legislature.",
+      "cue": "lower (?:house|chamber)|house of representatives"
     },
     "亞米利加": {
       "reading": "Amerika",
-      "definition": "America. The characters give the sound of the name."
+      "definition": "America. The characters give the sound of the name.",
+      "name": true
     },
     "歐羅巴": {
       "reading": "Yōroppa",
-      "definition": "Europe."
+      "definition": "Europe.",
+      "name": true
     },
     "英國": {
       "reading": "Eikoku",
-      "definition": "Britain. In the earlier historical narrative it can refer to England."
+      "definition": "Britain. In the earlier historical narrative it can refer to England.",
+      "name": true
     },
     "荷蘭": {
       "reading": "Oranda",
-      "definition": "Holland or the Netherlands."
+      "definition": "Holland or the Netherlands.",
+      "name": true
     },
     "魯西亞": {
       "reading": "Roshia",
-      "definition": "Russia."
+      "definition": "Russia.",
+      "name": true
     },
     "佛蘭西": {
       "reading": "Furansu",
-      "definition": "France."
+      "definition": "France.",
+      "name": true
     },
     "龍動": {
       "reading": "Rondon",
-      "definition": "London."
+      "definition": "London.",
+      "name": true
     },
     "華盛頓": {
       "reading": "Washinton",
-      "definition": "Washington, the person or the city."
+      "definition": "Washington, the person or the city.",
+      "name": true
     },
     "天主敎": {
       "reading": "Tenshukyō",
-      "definition": "Roman Catholicism."
+      "definition": "Roman Catholicism.",
+      "cue": "Roman Catholicism|Catholicism"
     },
     "議事官": {
       "reading": "gijikan",
-      "definition": "A member of the legislature."
+      "definition": "A member of the legislature.",
+      "cue": "legislators?|members? of parliament"
+    },
+    "政府": {
+      "reading": "seifu",
+      "definition": "Government, especially the authorities who administer public affairs.",
+      "cue": "government"
+    },
+    "人民": {
+      "reading": "jinmin",
+      "definition": "The people under a government, often discussed in relation to their rights and duties.",
+      "cue": "people"
+    },
+    "國民": {
+      "reading": "kokumin",
+      "definition": "The people of a country considered as members of a political community.",
+      "cue": "citizens?|people of the country"
+    },
+    "學校": {
+      "reading": "gakkō",
+      "definition": "Schools. Fukuzawa gives particular attention to who establishes them and pays for instruction.",
+      "cue": "schools?"
+    },
+    "文明": {
+      "reading": "bunmei",
+      "definition": "Civilization, often a measure of the development of a society.",
+      "cue": "civilization"
+    },
+    "敎育": {
+      "reading": "kyōiku",
+      "definition": "Education or instruction, in the home as well as in schools.",
+      "cue": "education"
+    },
+    "貿易": {
+      "reading": "bōeki",
+      "definition": "Trade, particularly the exchange of goods between countries.",
+      "cue": "trade"
+    },
+    "法律": {
+      "reading": "hōritsu",
+      "definition": "Laws or a body of law governing public and private conduct.",
+      "cue": "laws?"
+    },
+    "政體": {
+      "reading": "seitai",
+      "definition": "Form of government, distinguished by the distribution of political authority.",
+      "cue": "form of government"
+    },
+    "貨幣": {
+      "reading": "kahei",
+      "definition": "Money or currency as a medium of exchange.",
+      "cue": "money|currency"
+    },
+    "租稅": {
+      "reading": "sozei",
+      "definition": "Taxes paid to support public expenditure.",
+      "cue": "tax(?:es|ation)"
+    },
+    "會社": {
+      "reading": "kaisha",
+      "definition": "An association or company, often an enterprise financed by several investors.",
+      "cue": "compan(?:y|ies)"
+    },
+    "交際": {
+      "reading": "kōsai",
+      "definition": "Relations or dealings among people or between countries.",
+      "cue": "relations|dealings"
+    },
+    "商賣": {
+      "reading": "shōbai",
+      "definition": "Trade or the business of buying and selling goods.",
+      "cue": "trade|business"
     }
   },
   "parts": [

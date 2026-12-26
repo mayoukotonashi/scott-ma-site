@@ -1,0 +1,228 @@
+// The tally is by aligned phrase in the source. English cues only supply links.
+'use strict';
+function createConcepts() {
+  const entries=Object.entries(glossary).map(([key,g])=>{
+    const forms=[key,...(g.forms || [])].map(fold);
+    const readings=[...g.reading.split(' · '),g.kana].filter(Boolean).map(fold);
+    return {...g,key,forms,refs:[],readings,
+      cue:g.cue && new RegExp('\\b(?:'+g.cue+')\\b','iu'),
+      search:[...forms,...readings,fold(g.definition)],
+      group:g.name?'Names':key.length===1?'Characters':'Concepts'};
+  });
+  // Prefer a specific expression to a shorter term within it, e.g. 共和政治 over 政治.
+  entries.sort((a,b)=>b.key.length-a.key.length);
+  const byKey=new Map(entries.map(t=>[t.key,t]));
+
+  // Name annotations use code point offsets. Map folded offsets back to the
+  // printed characters, keeping any trailing return marks with their base.
+  const glyphs=new Map();
+  function source(text) {
+    const chars=Array.from(text),starts=[],ends=[];
+    let normalized='';
+    for(const [i,c] of chars.entries()) {
+      if(/[㆐-㆟]/.test(c)) {
+        ends[normalized.length]=i+1;
+        continue;
+      }
+      if(!glyphs.has(c)) glyphs.set(c,fold(c));
+      const value=glyphs.get(c);
+      if(!value) continue;
+      starts[normalized.length]=i;
+      normalized+=value;
+      ends[normalized.length]=i+1;
+    }
+    return {normalized,chars,starts,ends};
+  }
+  function ranges({normalized,starts,ends},t) {
+    const spans=[];
+    for(const form of t.forms) {
+      for(let i=normalized.indexOf(form); i!==-1; i=normalized.indexOf(form,i+form.length)) {
+        spans.push([starts[i],ends[i+form.length],t.key]);
+      }
+    }
+    return spans.sort((a,b)=>a[0]-b[0]);
+  }
+  function add(spans,[start,end,key]) {
+    if(spans.some(([a,b])=>a<end && b>start)) return;
+    spans.push([start,end,key]);
+  }
+  let lastCharacterRow;
+  function index(ref,en,ja,enNames=[],jaNames=[]) {
+    const original=source(ja);
+    const left=[...enNames],right=[...jaNames],keywords=[];
+    for(const t of entries) {
+      if(!t.forms.some(form=>original.normalized.includes(form))) continue;
+      t.refs.push(ref);
+      // Avoid flooding full-text search with short syllables such as ri or gi.
+      if(t.group!=='Characters' || t.reading.length>4) keywords.push(...t.readings);
+      if(t.group==='Names') continue;
+      const m=t.cue?.exec(en);
+      const spans=ranges(original,t);
+      if(t.group==='Characters') {
+        // Single characters include many unrelated senses. Link at most one
+        // per paragraph, with a matching translation and no competing term.
+        const row=ref.slice(0,ref.lastIndexOf('-'));
+        if(!m || spans.length!==1 || right.length || left.length || row===lastCharacterRow) continue;
+        lastCharacterRow=row;
+      }
+      for(const span of spans) add(right,span);
+      if(m) {
+        const i=Array.from(en.slice(0,m.index)).length;
+        add(left,[i,i+Array.from(m[0]).length,t.key]);
+      }
+    }
+    const order=(a,b)=>a[0]-b[0];
+    return {en:left.sort(order),ja:right.sort(order),keywords};
+  }
+  function highlightedEnglish(text,t) {
+    const m=t.cue?.exec(text);
+    if(!m || t.group==='Characters') return escapeText(text);
+    return escapeText(text.slice(0,m.index))+'<mark>'+escapeText(m[0])+'</mark>'+
+      escapeText(text.slice(m.index+m[0].length));
+  }
+  function highlighted(text,t) {
+    const original=source(text);
+    const slice=(a,b)=>escapeText(original.chars.slice(a,b).join(''));
+    let last=0,html='';
+    for(const [a,b] of ranges(original,t)) {
+      html+=slice(last,a)+'<mark>'+slice(a,b)+'</mark>';
+      last=b;
+    }
+    return html+slice(last);
+  }
+
+  const dialog=$('terms'),query=$('term-query'),total=$('term-total'),dictionary=$('dictionary');
+  dialog.classList.add('indexed');
+  query.placeholder='Word, kanji or reading';
+  dictionary.insertAdjacentHTML('afterend',`
+    <div id="appearances" hidden>
+      <div class="term-tools">
+        <button id="all-terms">${icon('left')}Glossary</button>
+        <select id="term-scope" aria-label="Limit passages to a text or volume"></select>
+      </div>
+      <div class="results" id="term-passages"></div>
+    </div>`);
+  const detail=$('appearances'),scope=$('term-scope'),passages=$('term-passages');
+  let selected,returnTo,enabled=true;
+  const count=n=>n+(n===1?' passage':' passages');
+  function showIndex() {
+    detail.hidden=true;
+    dictionary.hidden=query.hidden=total.hidden=false;
+    $('terms-title').textContent='Glossary';
+  }
+  function list() {
+    showIndex();
+    const q=fold(query.value);
+    function rank(t) {
+      if(!q) return {Concepts:0,Characters:1,Names:2}[t.group];
+      return t.forms.includes(q) || t.readings.includes(q) ? 0 : 1;
+    }
+    const matches=entries.filter(t=>t.refs.length && t.search.some(s=>s.includes(q)))
+      .sort((a,b)=>rank(a)-rank(b) || b.refs.length-a.refs.length);
+    total.textContent=q ? matchCount(matches.length,'term') :
+      'Choose a term to see its passages.';
+    let group;
+    dictionary.innerHTML=matches.map(t=>{
+      const heading=!q && group!==t.group ? `<h3>${t.group}</h3>` : '';
+      group=t.group;
+      return `<div class="result">${heading}
+        <button data-term="${t.key}">
+          <span class="term-line"><strong lang="ja">${t.key}</strong><i>${escapeText(t.reading)}</i>
+            <b>${count(t.refs.length)} ${icon('right')}</b></span>
+          ${escapeText(t.definition)}
+        </button></div>`;
+    }).join('');
+    dictionary.scrollTop=0;
+  }
+  function renderPassages() {
+    const t=selected;
+    const items=t.refs.map(ref=>pairs.get(ref)).filter(p=>!scope.value || textOf(p)===scope.value);
+    const variants=t.forms.length>1 ? ' · Includes '+glossary[t.key].forms.join(', ') : '';
+    const note=t.group==='Characters' ? ' · Includes compounds and other senses' : '';
+    passages.innerHTML=`<div class="term-note"><i>${escapeText(t.reading)}</i>
+      <p>${escapeText(t.definition)}</p><div role="status">${count(items.length)}${variants}${note}</div></div>`+
+      items.map(p=>`<div class="result">
+        <a href="#${p.ref}"><small>${escapeText(textOf(p))} · ${escapeText(p.section.title)}</small>
+        ${highlightedEnglish(p.en,t)}<span lang="ja">${highlighted(p.ja,t)}</span></a>
+        ${copyLink(p.ref,p.label+' · passage '+p.ref.split('-').at(-1))}</div>`).join('');
+    passages.scrollTop=0;
+  }
+  const textOf=p=>p.section.collectionName || p.section.name;
+  function showTerm(t) {
+    selected=t;
+    dictionary.hidden=query.hidden=total.hidden=true;
+    detail.hidden=false;
+    $('terms-title').innerHTML=`<span lang="ja">${t.key}</span>`;
+    const counts=new Map();
+    for(const ref of t.refs) {
+      const name=textOf(pairs.get(ref));
+      counts.set(name,(counts.get(name)||0)+1);
+    }
+    scope.replaceChildren(new Option((library?'All texts':'All volumes')+' · '+t.refs.length,''));
+    for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));
+    scope.hidden=counts.size<2;
+    renderPassages();
+    if(!dialog.open) dialog.showModal();
+    $('all-terms').focus({preventScroll:true});
+  }
+  scope.onchange=renderPassages;
+  dictionary.addEventListener('click',e=>{
+    const button=e.target.closest('[data-term]');
+    if(!button) return;
+    returnTo=button;
+    showTerm(byKey.get(button.dataset.term));
+  });
+  $('all-terms').onclick=()=>{
+    if(returnTo) {
+      showIndex();
+      returnTo.focus({preventScroll:true});
+    } else {
+      query.value='';
+      list();
+      query.focus();
+    }
+  };
+  // After following a passage, the toolbar can reopen the same filtered list.
+  let destination;
+  passages.addEventListener('click',e=>{
+    if(!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) destination=e.target.closest('a:not(.copy)');
+  });
+  function resume() {
+    if(!destination) return false;
+    dialog.showModal();
+    destination.focus({preventScroll:true});
+    destination=null;
+    return true;
+  }
+  const article=$('book');
+  article.addEventListener('click',e=>{
+    const link=e.target.closest('[data-concept]');
+    if(!enabled || !link || !getSelection().isCollapsed) return;
+    destination=returnTo=null;
+    showTerm(byKey.get(link.dataset.concept));
+  });
+  article.addEventListener('keydown',e=>{
+    if(enabled && e.target.matches('[data-concept]') && ['Enter',' '].includes(e.key)) {
+      e.preventDefault();
+      if(!e.repeat) e.target.click();
+    }
+  });
+  function setLinks(on) {
+    if(on===enabled) return;
+    enabled=on;
+    for(const link of article.querySelectorAll('[data-concept]')) {
+      if(on) {
+        link.setAttribute('role','button');
+        link.setAttribute('aria-haspopup','dialog');
+        link.setAttribute('aria-controls','terms');
+        link.tabIndex=0;
+      } else {
+        link.removeAttribute('role');
+        link.removeAttribute('aria-haspopup');
+        link.removeAttribute('aria-controls');
+        link.removeAttribute('tabindex');
+      }
+    }
+  }
+  return {index,list,setLinks,resume};
+}
