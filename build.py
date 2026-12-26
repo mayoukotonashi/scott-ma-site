@@ -33,7 +33,7 @@ AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (
     "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
     *(f"reference/{slug}" for slug in MEIJI_READERS),
-    *(f"reference/{slug}" for slug in AGRICULTURAL_READERS),
+    "reference/agriculture",
 )
 NAVIGATION = {"": "Home", "#research": "Research", "publications": "Publications", "cv": "CV", "resources": "Resources"}
 
@@ -779,12 +779,16 @@ def write_agricultural_readers():
     layout = Template((SOURCE / "templates/agriculture.html").read_text(encoding="utf-8"))
     editions = {slug: json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
                 for slug in AGRICULTURAL_READERS}
+    route = "reference/agriculture"
+    destination = OUTPUT / route
+    tabs = []
+    books = {}
     for slug, edition in editions.items():
-        links = []
-        for key, book in editions.items():
-            current = ' aria-current="page"' if key == slug else ""
-            links.append(f'<a href="../{key}/"{current}>{escape(book["meta"]["series"])}'
-                         f'<span lang="ja">{escape(book["meta"]["japanese"])}</span></a>')
+        meta = edition["meta"]
+        selected = not tabs
+        tabs.append(f'<a href="#{slug}" id="tab-{slug}" role="tab" aria-controls="work-panel" '
+                    f'aria-selected="{str(selected).lower()}" tabindex="{0 if selected else -1}">'
+                    f'{escape(meta["series"])}<span lang="ja">{escape(meta["japanese"])}</span></a>')
         entries = edition["names"]
         names = edition_names.patterns(entries)
         used_names = set()
@@ -818,17 +822,31 @@ def write_agricultural_readers():
             missing = set(range(start, end + 1)) - pages
             if missing:
                 raise ValueError(f"Unrepresented pages in {slug}: {sorted(missing)}")
-        route = f"reference/{slug}"
-        destination = OUTPUT / route
-        destination.mkdir()
-        html = layout.substitute(slug=slug, tabs="".join(links), canonical=escape(origin_url(route)), **edition["meta"])
-        (destination / "index.html").write_text(html, encoding="utf-8")
-        (destination / "text.js").write_text(
-            f"const installments = {json.dumps(edition['parts'], ensure_ascii=False)};\n"
-            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
-            f"const nameNotes = {json.dumps(cards, ensure_ascii=False)};\n",
-            encoding="utf-8",
-        )
+        books[slug] = {"meta": meta, "parts": edition["parts"],
+                       "glossary": edition["glossary"], "nameNotes": cards}
+
+        # Old shared links identify the work by pathname and the passage by hash.
+        legacy = OUTPUT / "reference" / slug
+        legacy.mkdir()
+        (legacy / "index.html").write_text(
+            f'''<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<link rel="canonical" href="{escape(origin_url(route))}">
+<title>{escape(meta["series"])} | {escape(SITE["name"])}</title>
+<script>location.replace("../agriculture/" + location.search + "#{slug}" + (location.hash ? "/" + location.hash.slice(1) : ""));</script>
+<noscript><meta http-equiv="refresh" content="0;url=../agriculture/#{slug}"></noscript>
+</head><body><a href="../agriculture/#{slug}">{escape(meta["series"])}</a></body></html>
+''', encoding="utf-8")
+
+    first = AGRICULTURAL_READERS[0]
+    html = layout.substitute(slug=first, tabs="".join(tabs), canonical=escape(origin_url(route)),
+                             **books[first]["meta"])
+    (destination / "index.html").write_text(html, encoding="utf-8")
+    (destination / "texts.js").write_text(
+        f"const agriculturalBooks = {json.dumps(books, ensure_ascii=False, separators=(',', ':'))};\n",
+        encoding="utf-8",
+    )
 
 
 def build():

@@ -2,8 +2,11 @@
 
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
+import build
 from edition_names import annotate, patterns
 
 
@@ -15,6 +18,33 @@ class AgricultureTest(unittest.TestCase):
             slug: json.loads((directory / f"{slug}.json").read_text(encoding="utf-8"))
             for slug in ("nogyo-zensho", "nosei-honron", "nogyo-honron")
         }
+
+    def test_single_reader_and_legacy_links(self):
+        self.assertIn("reference/agriculture", build.PUBLIC_REFERENCE_ROUTES)
+        resources = (build.SOURCE / "pages/resources.html").read_text(encoding="utf-8")
+        with TemporaryDirectory() as tmp, patch.object(build, "OUTPUT", Path(tmp)):
+            reference = build.OUTPUT / "reference"
+            reader = reference / "agriculture"
+            reader.mkdir(parents=True)
+            build.write_agricultural_readers()
+            html = (reader / "index.html").read_text(encoding="utf-8")
+            self.assertEqual(html.count('role="tabpanel"'), 1)
+            self.assertEqual(html.count('role="tab"'), len(self.books))
+            self.assertEqual(html.count('aria-selected="true"'), 1)
+            script = (reader / "texts.js").read_text(encoding="utf-8")
+            books = json.loads(script.removeprefix("const agriculturalBooks = ").rstrip(";\n"))
+            self.assertEqual(books.keys(), self.books.keys())
+            for slug, original in self.books.items():
+                with self.subTest(slug=slug):
+                    self.assertIn(f'href="#{slug}"', html)
+                    self.assertIn(f'../reference/agriculture/#{slug}', resources)
+                    self.assertNotIn(f"reference/{slug}", build.PUBLIC_REFERENCE_ROUTES)
+                    self.assertEqual(books[slug]["meta"], original["meta"])
+                    self.assertEqual(len(books[slug]["parts"]), len(original["parts"]))
+                    redirect = (reference / slug / "index.html").read_text(encoding="utf-8")
+                    self.assertIn(f"../agriculture/#{slug}", redirect)
+                    self.assertIn("location.replace(", redirect)
+                    self.assertIn("location.hash", redirect)
 
     def test_glossary_and_popup_keys_are_unique(self):
         for slug, book in self.books.items():
@@ -36,7 +66,7 @@ class AgricultureTest(unittest.TestCase):
         row = book["parts"][0]["sections"][0]["paragraphs"][0]
         self.assertEqual(row[0][2][1], ["“Small as our domain is,", "弊藩土地雖㆑小、"])
         self.assertEqual(row[0][2][3], ["it would measure nearly fifty ri on a side.", "將方五十里"])
-        # The next passage remains at #p1-01-2 regardless of the clause count.
+        # The next passage remains at p1-01-2 regardless of the clause count.
         self.assertTrue(row[1][2][0][0].startswith("“The difficulty"))
 
     def test_both_agricultural_reformers_get_their_own_note(self):
