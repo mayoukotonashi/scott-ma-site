@@ -1,5 +1,5 @@
 @font-face{font-family:GuideMincho;src:url(serif-jp.woff2?v=2) format("woff2");font-display:swap}
-@font-face{font-family:EditionMincho;src:url(edition-jp.woff2) format("woff2");font-display:swap}
+@font-face{font-family:EditionMincho;src:url(edition-jp.woff2?v=2) format("woff2");font-display:swap}
 :root{--jp:GuideMincho,EditionMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 .brand a{font-size:24px;letter-spacing:-.8px;white-space:nowrap}
 #rail select{font:14px var(--sans);color:var(--teal);background:var(--paper);padding:7px 10px;border:1px solid var(--line);border-radius:4px;width:calc(100% - 20px);margin:0 10px 14px}
@@ -114,3 +114,21 @@ body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
   .paths{gap:8px 15px;font-size:13px}
   .related{font-size:12px}
 }
+
+/* Context notes follow the dotted names in the Spring and Autumn reader. */
+.entity{cursor:help;text-decoration:underline dotted #577976a8 1px;text-underline-offset:.2em}
+.entity:is(:hover,:focus-visible,[aria-expanded=true]){color:var(--teal);text-decoration-color:currentColor;background:#d8e4db91}
+.no-names .entity{pointer-events:none;color:inherit;text-decoration:none;background:none}
+#contextBox{
+  position:fixed;z-index:40;width:min(355px,calc(100vw - 20px));max-height:calc(100dvh - 20px);
+  overflow:auto;overscroll-behavior:contain;padding:20px 22px 17px;border:1px solid #cfc9ba;
+  border-radius:7px;background:#fffdf8;box-shadow:0 10px 34px #2c281722,0 2px 6px #2c28170b
+}
+#contextBox .dismiss{position:absolute;right:6px;top:6px;color:var(--light)}
+#contextBox h3{margin:0;padding-right:18px;font:24px/1.15 var(--serif);letter-spacing:-.025em}
+#contextBox [lang=ja]{font-size:16px;color:var(--red);margin-top:4px}
+#contextBox .dates{font-size:13px;font-weight:600;color:var(--teal);margin:5px 0 9px}
+#contextBox p{font:17px/1.44 var(--serif);text-wrap:pretty}
+#contextBox .find-name{margin-top:12px;font-size:13px;font-weight:600;color:var(--teal);gap:4px}
+#contextBox .find-name svg{width:15px}
+@media print{#contextBox{display:none}.entity{text-decoration:none}}
