@@ -48,12 +48,26 @@
     close();
     source=el;
     pinned=pin;
-    const [title,native,period,note]=term ? concepts.preview(term) : nameNotes[el.dataset.name];
+    const [title,native,period,note,link]=term ? concepts.preview(term) : nameNotes[el.dataset.name];
     find.firstChild.textContent=term?'See passages ':'Find in text ';
     $('contextTitle').textContent=title;
     card.querySelector('[lang=ja]').textContent=native;
     card.querySelector('.dates').textContent=period;
-    card.querySelector('p').textContent=note;
+    const body=card.querySelector('p');
+    body.textContent=note;
+    if(link) {
+      const [label,href]=link;
+      const citation=document.createElement('a');
+      citation.href=href;
+      citation.textContent=label;
+      if(href.startsWith('https://')) {
+        citation.target='_blank';
+        citation.rel='noopener';
+        citation.textContent+=' ↗';
+      }
+      citation.onclick=()=>close();
+      body.append(' ',citation);
+    }
     if(!term) el.setAttribute('aria-expanded','true');
     card.hidden=false;
     card.scrollTop=0;

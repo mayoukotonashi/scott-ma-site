@@ -111,6 +111,62 @@ class AgricultureTest(unittest.TestCase):
             spans = annotate(en, ja, None, regexes)
             self.assertIn(title, [notes[i]["name"] for _, _, i in spans[3]])
 
+    def test_nitobe_rural_customs_references(self):
+        book = self.books["nogyo-honron"]
+        cards = book["names"]
+        regexes = patterns(cards)
+        chapter = book["parts"][7]
+        rows = [row for section in chapter["sections"] for row in section["paragraphs"]]
+
+        def clauses(number):
+            return [clause for passage in rows[number - 1] for clause in passage[2]]
+
+        for number, source, reading, title in [
+            (113, "志賀理齋", "Shiga Risai", "Shiga Risai"),
+            (113, "三省錄", "Sanseiroku", "Sanseiroku"),
+            (118, "分度法", "bundō method", "Bundō method"),
+            (123, "農家訓", "Nōkakun", "Nōkakun"),
+            (125, "愛爾蘭", "Ireland", "Ireland"),
+            (135, "Gangs", "gangs", "Agricultural gangs"),
+            (143, "第四章參觀", "consult Chapter IV", "Chapter IV"),
+            (145, "徂徠", "Ogyū Sorai", "Ogyū Sorai"),
+            (148, "ゴツス", "Goths", "Goths"),
+            (150, "メヌ", "Laws of Manu", "Laws of Manu"),
+            (151, "玄同陳人", "Gendō Chinjin", "Kyokutei Bakin"),
+            (151, "靑砥藤綱模稜案", "Aoto Fujitsuna moryōan", "Aoto Fujitsuna moryōan"),
+        ]:
+            with self.subTest(paragraph=number, name=title):
+                en, ja = next(pair for pair in clauses(number) if source in pair[1])
+                spans = annotate(en, ja, None, regexes)
+                for text, side, phrase in [(en, 3, reading), (ja, 4, source)]:
+                    self.assertIn((title, phrase), [(cards[i]["name"], text[a:b])
+                                                   for a, b, i in spans[side]])
+        for number, original, english in [
+            (111, "木綿蝙蝠傘", "Western-style umbrellas"),
+            (118, "學者の口に說かれ、書に著はされて", "in speech and in writing"),
+            (127, "牛酪", "butter"),
+            (135, "隊の義", "troops"),
+            (151, "卷三、四", "vols. 3 and 4"),
+        ]:
+            self.assertIn(english, next(en for en, ja in clauses(number) if original in ja))
+        self.assertEqual(rows[117][0][:2], [271, 272])
+        self.assertEqual(next(c["link"][1] for c in cards if c["native"] == "第四章參觀"), "#part-5")
+
+    def test_nitobe_irish_place_names_and_dairy_terms(self):
+        book = self.books["nogyo-honron"]
+        for part in book["parts"]:
+            for section in part["sections"]:
+                for row in section["paragraphs"]:
+                    for passage in row:
+                        for en, ja in passage[2]:
+                            if "愛爾蘭" in ja or "愛蘭" in ja:
+                                self.assertRegex(en, r"\b(Ireland|Irish)\b", ja)
+                            self.assertNotIn("牛路", ja)
+                            if "牛酪" in ja:
+                                self.assertIn("butter", en)
+                            if "乾酪" in ja:
+                                self.assertIn("cheese", en)
+
 
 if __name__ == "__main__":
     unittest.main()
