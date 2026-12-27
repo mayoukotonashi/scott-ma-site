@@ -11,6 +11,7 @@ const byPage = work === 'hyakugaku-renkan';
 const schoolTexts = ['jukusei', 'kaibo-hassaku', 'seikenroku', 'kaikoroku', 'komo-yowa', 'ryukonroku', 'yushuroku'].includes(work) || typeof movedWork!=='undefined' || typeof formerReader!=='undefined';
 const byBook = work === 'seidan' || work === 'keizairoku';
 const installmentsView = work === 'gakumon-no-susume' || !isEdition;
+const sentenceFlow = work === 'nogyoshi' || work === 'gakumon-no-susume';
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
@@ -188,10 +189,16 @@ function aligned(group,sides) {
     const length=Math.max(clean(ja).length,en.length/3);
     let block=blocks.at(-1);
     const prev=group[j-1]?.[1] || '';
-    const boundary=/[.!?][”’)]*$/.test(group[j-1]?.[0] || '') || /[。！？][」』）]*$/.test(prev);
-    if(!block || separate || j<=headings || marginal!==block.marginal ||
-       (boundary && block.length+length>110) ||
-       (block.length+length>175) || (page && block.length>=180 && prev.endsWith('、'))) {
+    // In continuous prose a length limit or a stop in the original can
+    // otherwise leave an English clause stranded above the next block.
+    const enStop=/[.!?][”’)\]]*$/.test(group[j-1]?.[0] || '');
+    const jaStop=/[。！？][」』）]*$/.test(prev);
+    const size=(block?.length || 0)+length;
+    // Prefer a stop on both sides. Satō can run a whole page with only commas.
+    const wrap=sentenceFlow ? enStop && size>(jaStop ? 90 : 155) :
+      ((enStop || jaStop) && size>110) || size>175;
+    if(!block || separate || j<=headings || marginal!==block.marginal || wrap ||
+       (page && block.length>=180 && prev.endsWith('、'))) {
       block={marginal,length:0,en:[],ja:[]};
       blocks.push(block);
     }
@@ -252,7 +259,7 @@ function renderPart(part,i,text) {
     $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   }
   let count = 0, links = '';
-  const content = part.sections.map(({title,heading,group,paragraphs:groups,related,sourceAnchor,diagram,mencius},k) => {
+  const content = part.sections.map(({title,heading,group,paragraphs:groups,joinAfter,related,sourceAnchor,diagram,mencius},k) => {
     const sectionId = partId+'-'+(k+1);
     const section={sectionId,partId,name,text,title,heading,collection,collectionName,sourceAnchor,source:part.source,anchor:k ? sectionId : partId};
     sections.push(section);
@@ -265,11 +272,23 @@ function renderPart(part,i,text) {
       terms.set(heading,{reading:glossary[heading].reading,ref:sectionId,label:name,section});
     }
     const rows = groups.map((passages,row) => {
-      const slots=passages.map(p=>illustrated ? p[2] : Array.isArray(p[0]) ? p : [p]);
+      // Satō's source rows follow printed pages. Read and search across a
+      // marked turn as one paragraph, keeping both sets of citation numbers.
+      if(joinAfter===row) return '';
+      const next=joinAfter===row+1 ? groups[row+1] : null;
+      const slots=(next ? passages.concat(next) : passages).map(p=>illustrated ? p[2] : Array.isArray(p[0]) ? p : [p]);
       const group=slots.flat();
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
       const id = byPage ? 'page-'+num : 'p'+number+'-'+num;
       let folio = part.pageLabel ? part.pageLabel+group[0][2] : '';
+      let alias='', range=num;
+      if(next) {
+        const end=String(++count).padStart(2,'0');
+        alias='p'+number+'-'+end;
+        range+='–'+end;
+        folio='pp. '+group[0][2]+'–'+group.at(-1)[2];
+        if(saved.delete(alias)) saved.add(id);
+      }
       if(illustrated && passages[0][0]) {
         const first=passages[0][0], last=passages.at(-1)[1];
         folio=first===last ? 'p. '+first : 'pp. '+first+'–'+last;
@@ -277,22 +296,25 @@ function renderPart(part,i,text) {
           for(let n=start; n<=end; n++) if(!pageRefs.has(n)) pageRefs.set(n,id);
         }
       }
-      const label = name+(byPage?' · p. ':' · ¶')+num+(folio?' · '+folio:'');
+      const label = name+(byPage?' · p. ':' · ¶')+range+(folio?' · '+folio:'');
       // The first clause keeps the original passage link. Subdivisions get
       // a suffix so existing links to later passages keep their destinations.
-      const refs=slots.flatMap((clauses,j)=>
-        clauses.map((_,c)=>id+'-'+(j+1)+(c ? '.'+(c+1) : '')));
+      const refs=slots.flatMap((clauses,j)=>{
+        const ref=j<passages.length ? id+'-'+(j+1) : alias+'-'+(j+1-passages.length);
+        return clauses.map((_,c)=>ref+(c ? '.'+(c+1) : ''));
+      });
       const sides=group.map((p,j)=>renderPair(p,refs[j],label,part.ndl,section,
         illustrated && !row && !j ? heading : undefined));
       const excerpt=clean(group.map(p=>p[0]).join(' '));
       paragraphs.set(id,{label,excerpt});
       const run=refs.map(ref=>pairs.get(ref));
       searchRows.push({run,en:searchFold(excerpt),ja:searchFold(run.map(p=>p.ja).join(''))});
-      const see = related?.[row+1]?.map(([p,s,text,other]) =>
+      const comparisons=related?.[row+1] || [];
+      const see = comparisons.concat(next && related?.[row+2] || []).map(([p,s,text,other]) =>
         `<a href="${other ? '../'+other+'/' : ''}#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
       return `<div class="row" id="${id}">
-        <div class="actions">
-          <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${num}</span>${icon('save')}</button>
+        <div class="actions"${alias?' id="'+alias+'"':''}>
+          <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${range}</span>${icon('save')}</button>
           ${copyLink(id,label)}
         </div>
         ${aligned(group,sides)}
@@ -579,6 +601,7 @@ function jump(id,scroll=true) {
   const anchor=sections.find(s=>s.sectionId===id)?.anchor || id;
   if(scroll) {
     let target = held ? $(id).closest('.aligned') : $(anchor);
+    if(target.classList.contains('actions')) target=target.closest('.row');
     if(held) {
       target=target.querySelector(`.${prefs.glosses?'english':'original'} [data-ref="${id}"]`);
     }

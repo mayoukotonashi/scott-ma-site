@@ -50,8 +50,10 @@ section h3>span[lang=ja]{display:block;font:17px/1.6 var(--jp);color:var(--light
 .part-nav{margin-bottom:1px}
 .results .result>a:first-child{min-width:0;overflow-wrap:anywhere}
 .results .result a span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.row:target .mark{background:var(--rose);border-radius:4px}
-#book .row:target .original{border-inline-end:2px solid var(--red);padding-right:6px}
+.row:target .mark,.actions:target .mark{background:var(--rose);border-radius:4px;color:var(--red);font-weight:bold}
+#book .row:target .original,#book .actions:target~.aligned .original{border-inline-end:2px solid var(--red);padding-right:6px}
+.actions[id]{scroll-margin-top:var(--offset)}
+.actions[id] .mark{font-size:10px;white-space:nowrap}
 .no-glosses .english,.no-glosses .compare .columns>div:first-child,.no-glosses .row:before{display:none}
 :root.no-glosses .aligned.columns,:root.no-glosses .compare .columns{display:block}
 :root.no-glosses .row .original{margin-top:0}
