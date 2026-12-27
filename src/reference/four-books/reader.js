@@ -94,7 +94,10 @@ const book = $('book');
 let current, chapter, held, hover, focusRef, lit;
 const escapeText = s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function fold(s) {
-  return Array.from(s.normalize('NFKD').toLowerCase().replace(/[\p{M}\p{P}\p{Z}\s]/gu,''),c=>searchForms[c]||c).join('');
+  return Array.from(s.normalize('NFKD').toLowerCase().replace(/[\p{M}\p{P}\p{Z}\s]/gu,''),c=>{
+    const form=readerForms[c]||c;
+    return searchForms[form]||form;
+  }).join('');
 }
 const equivalent = {誠意:'誠其意',正心:'正其心',齊家:'齊其家',慎獨:'慎其獨',井田:'方里而井',修身:'修其身',治國:'治其國'};
 const dictionary = vocabulary.map(([term,py,jp,note,cues],i)=>({
@@ -377,6 +380,10 @@ function resultText(p,q){
     (p.normalized.includes(q)||p.english.includes(q)?[p.zh,p.en]:p.lines[0]);
 }
 
+function resultWithLink(p,html){
+  const label=p.row.label+(p.file?' · '+p.author:'');
+  return '<div class="hit-row">'+html+noteLink(p.ref,escapeText(label))+'</div>';
+}
 function searchResult(p,q){
   if(p.file){
     const [zh,en]=resultText(p,q);
@@ -594,6 +601,11 @@ book.onclick=async e=>{
   if(ref)comment(pairs.get(ref));
 };
 function jump(id,fromResults=false) {
+  if(id.startsWith('search=')) {
+    if(!current)jump('analects');
+    $('query').value=new URLSearchParams(id).get('search');
+    return openDialog('find');
+  }
   closeIdentity();
   $('back-mentions')?.remove();
   for(const el of book.querySelectorAll('.mention-hit'))el.classList.remove('mention-hit');
@@ -791,7 +803,7 @@ function moreResults(){
   $('more-hits')?.remove();
   const showing=matches.slice(shown,shown+40);
   shown+=showing.length;
-  $('found').insertAdjacentHTML('beforeend',showing.map(p=>searchResult(p,q)).join(''));
+  $('found').insertAdjacentHTML('beforeend',showing.map(p=>resultWithLink(p,searchResult(p,q))).join(''));
   if(shown<matches.length){
     $('found').insertAdjacentHTML('beforeend','<button id="more-hits">Show more results</button>');
     $('more-hits').onclick=moreResults;
@@ -813,6 +825,7 @@ function search() {
   $('hits').textContent=!searchLayers.size||!searchBooks.size?'Select at least one book and one source.':q?
     (matches.length-n)+' text · '+n+' commentary · '+(translation.value==='modern'?'Modern English':'Legge'):
     'Try “格物”, “Analects 1.1” or “2A.6”. Traditional, simplified and Japanese forms are matched together.';
+  if(matches.length)$('hits').textContent+=' · Enter cycles, Ctrl/⌘ + Enter opens.';
   $('found').replaceChildren();
   shown=0;moreResults();
   $('found').scrollTop=0;
@@ -820,8 +833,8 @@ function search() {
 
 $('query').oninput=search;
 $('term-query').oninput=listTerms;
-$('query').onkeydown=e=>{if(e.key==='Enter')$('found').querySelector('a')?.click();};
-$('term-query').onkeydown=e=>{if(e.key==='Enter')$('dictionary').querySelector('button')?.click();};
+cycleResults($('query'),$('found'),'.hit-row>a:first-child','#more-hits');
+cycleResults($('term-query'),$('dictionary'),'[data-index],[data-mentions]');
 function inView() {
   if(held){
     const r=$(held)?.getBoundingClientRect();
@@ -894,14 +907,3 @@ document.fonts.ready.then(()=>{
   if(initialHash && initialHash===location.hash && scrollY>0)jump(initialHash.slice(1));
   else position();
 });
-
-// Browsers may clear a search field on Escape. Close in one keystroke and retain the last query.
-for(const input of [$('query'),$('term-query')]){
-  input.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&!e.isComposing){
-      e.preventDefault();
-      e.stopPropagation();
-      input.closest('dialog').close();
-    }
-  });
-}

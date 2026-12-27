@@ -614,3 +614,9 @@ a.copy:focus-visible{opacity:1}
   #mentions .search-options{gap:5px}
 }
 @media print{#back-mentions{display:none}}
+
+/* Keep each citation action outside its passage link. */
+.results .hit-row{display:grid;grid-template-columns:minmax(0,1fr) 36px;border-top:1px solid var(--line)}
+.results .hit-row>a{border:0;overflow-wrap:anywhere}
+.results .hit-row>.cite-link{display:flex;align-self:start;padding:10px 0;width:36px}
+.results .hit-row:has([aria-current=true]),#dictionary :is(.entry,.profile):has([aria-current=true]){background:var(--wash);box-shadow:inset 3px 0 var(--teal)}

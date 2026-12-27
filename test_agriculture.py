@@ -47,7 +47,16 @@ class AgricultureTest(unittest.TestCase):
                     self.assertIn('src="text.js?', html)
                     script = (reader / "text.js").read_text(encoding="utf-8")
                     data = script.split(";\n", 1)[0].removeprefix("const installments = ")
-                    self.assertEqual([p["name"] for p in json.loads(data)],
+                    parts = json.loads(data)
+                    self.assertIn(f'data-ndl="{original["meta"]["ndl"]}"', html)
+                    self.assertIn('id="show-scan"', html)
+                    images = [clause[2] for p in parts for s in p["sections"]
+                              for row in s["paragraphs"] for passage in row for clause in passage[2]]
+                    # Nitobe's last passage starts on p. 453 and continues on p. 454.
+                    expected = {"nogyo-zensho": (2, 202), "nogyo-honron": (3, 241),
+                                "nosei-honron": (11, 105)}
+                    self.assertEqual((min(images), max(images)), expected[slug])
+                    self.assertEqual([p["name"] for p in parts],
                                      [p["name"] for p in original["parts"]])
 
     def test_glossary_and_popup_keys_are_unique(self):

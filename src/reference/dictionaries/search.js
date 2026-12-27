@@ -1,13 +1,13 @@
 // Local full text search. Each page holds the checked readings, archive OCR,
 // then any extra character recognition, with line boxes in thousandths.
-const forms = Object.fromEntries(('櫻桜 貓猫 亞亜 惡悪 壓圧 圍囲 爲為 醫医 壹壱 稻稲 飮飲 隱隠 營営 榮栄 衞衛 驛駅 圓円 緣縁 應応 歐欧 毆殴 奧奥 橫横 溫温 假仮 價価 畫画 會会 壞壊 懷懐 繪絵 开開 覺覚 學学 樂楽 氣気 歸帰 龜亀 舊旧 擧挙 虛虚 廣広 區区 經経 變変 藝芸 擊撃 缺欠 縣県 劍剣 險険 權権 见見 硏研 顯顕 驗験 嚴厳 效効 國国 黑黒 濟済 齊斉 雜雑 參参 蠶蚕 贊賛 殘残 絲糸 兒児 辭辞 實実 寫写 釋釈 壽寿 收収 從従 澁渋 獸獣 縱縦 處処 敍叙 將将 燒焼 稱称 證証 剩剰 條条 淨浄 疊畳 乘乗 眞真 盡尽 圖図 髓髄 數数 樞枢 聲声 靜静 齒歯 戰戦 專専 錢銭 组組 雙双 壯壮 搜捜 總総 續続 體体 對対 臺台 瀧滝 單単 團団 斷断 蟲虫 點点 傳伝 黨党 當当 燈灯 讀読 獨独 內内 貳弐 腦脳 廢廃 發発 髮髪 賣売 麥麦 祕秘 佛仏 竝並 辯弁 辨弁 瓣弁 寶宝 萬万 滿満 彌弥 藥薬 譯訳 與与 豫予 來来 亂乱 龍竜 兩両 禮礼 戀恋 爐炉 勞労 學学 门門 从従 义義 乐楽 东東 书書 语語 电電 发発 气気 车車 业業 实実 说説 读読 爱愛 译訳').split(' ').map(s=>[s[0],s[1]]));
+importScripts('../characters.js?v=1');
 const jpChar=/[\u3041-\u30ff\u3400-\u9fff々]/;
 const latin=/[a-z0-9]/;
 const word=/[a-z0-9\u3041-\u30ff\u3400-\u9fff々]/;
 function basic(s) {
   return s.normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
     .normalize('NFC').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
-    .replace(/[㐀-鿿]/g,c=>forms[c]||c).replace(/ß/g,'ss').replace(/œ/g,'oe')
+    .replace(/[㐀-鿿]/g,c=>readerForms[c]||c).replace(/ß/g,'ss').replace(/œ/g,'oe')
     .replace(/[ゅゃょっ]/g,c=>String.fromCharCode(c.charCodeAt(0)+1));
 }
 function fold(s){

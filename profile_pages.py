@@ -54,6 +54,11 @@ def page_metadata(site, route, title, description):
             "author": {"@type": "Person", "name": site.SITE["name"]},
             "mainEntity": {"@type": "CreativeWork", "name": site.SITE["dissertationTitle"]},
         })
+    if route == "resources":
+        base = f"{site.local_url(route)}reference/"
+        files = ("characters", "result-keys", "glossaries", "lookup")
+        return (f'<link rel="stylesheet" href="{base}lookup.css?v=1">' +
+                "".join(f'<script defer src="{base}{file}.js?v=1"></script>' for file in files))
     if route == "publications":
         return f'<script src="{site.local_url(route)}assets/publications.js" defer></script>'
     return ""

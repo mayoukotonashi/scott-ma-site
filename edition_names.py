@@ -12,10 +12,18 @@ def patterns(entries):
     ]
 
 
+def reading_text(value):
+    """Offsets for annotated editions refer to visible base text, as in reader.js."""
+    value = re.sub(r"\[([^|\]]+)\|[^\]]+\]", r"\1", value)
+    return re.sub("《(.*?)》", r"\1", value.replace("|", ""))
+
+
 def annotate(en, ja, page, names):
     phrase = [en, ja, page]
     if not names:
         return phrase
+    if "|" in en or "|" in ja or "《" in en or "《" in ja:
+        en, ja = reading_text(en), reading_text(ja)
     # Match continuous words across kaeriten. Store code-point offsets in the
     # unmodified string, including any attached marks in the highlighted span.
     starts = [i for i, c in enumerate(ja) if not 0x3190 <= ord(c) <= 0x319F]

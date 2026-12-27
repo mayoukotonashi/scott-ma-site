@@ -13,13 +13,15 @@ function createConcepts() {
   entries.sort((a,b)=>b.key.length-a.key.length);
   // Indexed names share the glossary but use the bilingual identifications
   // made at build time. A lone 菅 or 江 in another context is not a family.
-  const names=indexedNames ? nameNotes.map(([title,native,period,note])=>({
+  const names=nameNotes.map(([title,native,period,note])=>({
     key:native,reading:title,definition:period+' · '+note,group:'Names',
     forms:[fold(native)],readings:[fold(title)],refs:[],occurrences:new Map(),
     search:[native,title,period,note].map(fold)
-  })) : [];
+  }));
   const terms=[...entries,...names];
-  const byKey=new Map(terms.map(t=>[t.key,t]));
+  // A name card can have the same headword as a written-form entry (六經).
+  const byKey=new Map(entries.map(t=>[t.key,t]));
+  const cards=new Map(names.map(t=>[t.key,t]));
 
   // Name annotations use code point offsets. Map folded offsets back to the
   // printed characters, keeping any trailing return marks with their base.
@@ -76,7 +78,7 @@ function createConcepts() {
           }
           // The glossary excerpts omit return marks. Keep the original
           // offsets for the reader and use plain-text offsets in this list.
-          if(clauseLinks && clean(text)!==text) {
+          if(clean(text)!==text) {
             const offset=i=>Array.from(clean(chars.slice(0,i).join(''))).length;
             hits[side]=hits[side].map(([a,b])=>[offset(a),offset(b)]);
           }
@@ -173,7 +175,7 @@ function createConcepts() {
       const heading=!q && group!==t.group ? `<h3>${t.group}</h3>` : '';
       group=t.group;
       return `<div class="result">${heading}
-        <button data-term="${t.key}">
+        <button data-term="${escapeText(t.key)}"${t.occurrences?' data-card':''}>
           <span class="term-line"><strong lang="ja">${t.key}</strong><i>${escapeText(t.reading)}</i>
             <b>${count(t.refs.length)} ${icon('right')}</b></span>
           ${escapeText(t.definition)}
@@ -183,11 +185,15 @@ function createConcepts() {
   }
   function renderPassages() {
     const t=selected;
+    const ref=(t.occurrences?'name=':'term=')+encodeURIComponent(t.key)+
+      (scope.value?'&scope='+encodeURIComponent(scope.value):'');
+    $('terms-title').innerHTML=`<span lang="ja">${escapeText(t.key)}</span>${copyLink(ref,'passages for '+t.key)}`;
     const items=t.refs.map(ref=>pairs.get(ref)).filter(p=>!scope.value || textOf(p)===scope.value);
     const variants=t.forms.length>1 ? ' · Includes '+glossary[t.key].forms.join(', ') : '';
     const note=t.group==='Characters' || (t.crop && t.key.length===1) ? ' · Includes compounds and other senses' : '';
     passages.innerHTML=`<div class="term-note"><i>${escapeText(t.reading)}</i>
-      <p>${escapeText(t.definition)}</p><div role="status">${count(items.length)}${variants}${note}</div></div>`+
+      <p>${escapeText(t.definition)}</p><div role="status">${count(items.length)}${variants}${note}</div>
+      <a class="compare-term" href="/resources/?q=${encodeURIComponent(t.key)}#lookup">Compare across editions ${icon('right')}</a></div>`+
       items.map(p=>{
         const hits=t.occurrences?.get(p.ref);
         const label=textOf(p)+(byPage?' · p. '+p.page:'')+' · '+p.section.title;
@@ -199,23 +205,21 @@ function createConcepts() {
       }).join('');
     passages.scrollTop=0;
   }
-  const textOf=p=>byPage ? (p.section.text==='notes'?'Nishi’s notes':'Lecture record') :
-    p.section.collectionName || p.section.name;
-  function showTerm(t) {
+  const textOf=p=>scopeLabel(p.section);
+  function showTerm(t,initialScope='') {
     selected=t;
     dictionary.hidden=query.hidden=total.hidden=true;
     detail.hidden=false;
-    $('terms-title').innerHTML=`<span lang="ja">${t.key}</span>`;
     const counts=new Map();
     for(const ref of t.refs) {
       const name=textOf(pairs.get(ref));
       counts.set(name,(counts.get(name)||0)+1);
     }
-    const all=schoolTexts ? 'All parts' : library || byPage ? 'All texts' : byBook ? 'All books' :
-      work==='nogyo-honron' ? 'All chapters' : work==='nosei-honron' ? 'All scrolls' : 'All volumes';
+    const all=scopeTitle;
     scope.replaceChildren(new Option(all+' · '+t.refs.length,''));
     for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));
     scope.hidden=counts.size<2;
+    if(counts.has(initialScope)) scope.value=initialScope;
     renderPassages();
     if(!dialog.open) dialog.showModal();
     $('all-terms').focus({preventScroll:true});
@@ -225,7 +229,7 @@ function createConcepts() {
     const button=e.target.closest('[data-term]');
     if(!button) return;
     returnTo=button;
-    showTerm(byKey.get(button.dataset.term));
+    showTerm((button.hasAttribute('data-card') ? cards : byKey).get(button.dataset.term));
   });
   $('all-terms').onclick=()=>{
     if(returnTo) {
@@ -283,5 +287,12 @@ function createConcepts() {
     const t=byKey.get(key);
     return [t.reading,key,count(t.refs.length),t.definition];
   }
-  return {index,list,setLinks,resume,preview};
+  function openLink(hash) {
+    const params=new URLSearchParams(hash);
+    const t=params.has('name') ? cards.get(params.get('name')) : byKey.get(params.get('term'));
+    if(!t?.refs.length) return;
+    destination=returnTo=null;
+    showTerm(t,params.get('scope'));
+  }
+  return {index,list,setLinks,resume,preview,openLink};
 }

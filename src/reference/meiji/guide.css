@@ -21,7 +21,7 @@
 [data-work=hyakugaku-renkan]{--offset:calc(var(--top) + 120px)}
 [role=tabpanel],.aligned{scroll-margin-top:var(--offset)}
 /* Hanging full-width spaces in the notebook lists can exceed the phone gutter. */
-#notes .original{overflow-x:clip;overflow-clip-margin:6px}
+#notes .original,.marginal .original{overflow-x:clip;overflow-clip-margin:6px}
 .attribution{font:15px/1.55 var(--sans);color:var(--light);padding-top:18px}
 .aligned{align-items:start}
 .aligned+.aligned{margin-top:15px}
@@ -101,7 +101,6 @@ section h3>span[lang=ja]{display:block;font:17px/1.6 var(--jp);color:var(--light
 @media(max-width:370px){.brand img{display:none}}
 @media print{[role=tablist]{position:static}.row{break-inside:auto}.aligned{break-inside:avoid}}
 /* Aligned translations and return marks */
-body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
 .no-source-text .original,.no-source-text .compare .columns>div+div,.no-source-text .row:before{display:none}
 :root.no-source-text .aligned.columns,:root.no-source-text .compare .columns{display:block}
 .no-source-text .wrap{max-width:800px}
@@ -223,3 +222,22 @@ body[data-ndl]:not([data-ndl=""]) .english{overflow-wrap:anywhere}
   #term-scope{font-size:14px;padding:7px 4px}
 }
 @media print{.concept{color:inherit;text-decoration:none}}
+
+.query-tools{display:flex;align-items:stretch;gap:8px}
+.query-tools input{flex:1;min-width:0}
+#search-scope{width:auto;max-width:42%;padding:7px 8px;font-size:15px;background:var(--paper)}
+#terms-title{display:flex;align-items:center;gap:10px;min-width:0;overflow-wrap:anywhere}
+#terms-title .copy{flex:none}
+.indexed #dictionary button,.term-note,#term-passages .result{overflow-wrap:anywhere}
+#terms .cap .square{flex:none}
+.no-inline-glosses .term{display:none}
+body[data-work=chisetsu]{--jp:Mincho,GuideMincho,EditionMincho,"Yu Mincho",serif}
+@media(max-width:520px){
+  .query-tools{flex-direction:column;gap:6px}
+  .query-tools input{flex:auto}
+  #search-scope{max-width:100%;width:100%}
+  #terms-title [lang=ja]{font-size:20px}
+  #terms .cap{height:auto;min-height:52px}
+}
+.term-note .compare-term{display:inline-flex;align-items:center;color:var(--teal);font:600 14px/1.6 var(--sans);margin-top:4px}
+.compare-term svg{width:16px;height:16px}

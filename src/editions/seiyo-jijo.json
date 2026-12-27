@@ -864,7 +864,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Government and commerce"
         },
         {
           "title": "Taxation",
@@ -2077,7 +2078,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Learning and the press"
         },
         {
           "title": "Schools",
@@ -2595,7 +2597,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Public institutions"
         },
         {
           "title": "Poorhouses",
@@ -3330,7 +3333,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Technology and time"
         },
         {
           "title": "Steamships",
@@ -4003,7 +4007,8 @@
           ]
         }
       ],
-      "title": "First series · I"
+      "title": "First series · I",
+      "navTitle": "Government, schools and inventions"
     },
     {
       "name": "First series · II",
@@ -4259,7 +4264,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "United States"
         },
         {
           "title": "The Declaration of Independence",
@@ -6577,7 +6583,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Netherlands"
         },
         {
           "title": "Dutch government",
@@ -6916,7 +6923,8 @@
           ]
         }
       ],
-      "title": "First series · II"
+      "title": "First series · II",
+      "navTitle": "The United States and the Netherlands"
     },
     {
       "name": "First series · III",
@@ -10051,7 +10059,8 @@
           ]
         }
       ],
-      "title": "First series · III"
+      "title": "First series · III",
+      "navTitle": "Britain and its colonies"
     },
     {
       "name": "Supplement · I",
@@ -10322,7 +10331,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Society and rank"
         },
         {
           "title": "The family",
@@ -11996,7 +12006,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Inventors"
         },
         {
           "title": "George Stephenson",
@@ -12787,7 +12798,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Nations"
         },
         {
           "title": "Relations between nations",
@@ -13594,7 +13606,8 @@
           ]
         }
       ],
-      "title": "Supplement · I"
+      "title": "Supplement · I",
+      "navTitle": "Society, work and government"
     },
     {
       "name": "Supplement · II",
@@ -17027,7 +17040,8 @@
           ]
         }
       ],
-      "title": "Supplement · II"
+      "title": "Supplement · II",
+      "navTitle": "Laws and public duties"
     },
     {
       "name": "Supplement · III",
@@ -18931,7 +18945,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "group": "Labor and property"
         },
         {
           "title": "Forms of labor and their effects",
@@ -20349,7 +20364,8 @@
           ]
         }
       ],
-      "title": "Supplement · III"
+      "title": "Supplement · III",
+      "navTitle": "Education and political economy"
     },
     {
       "name": "Second series · I",
@@ -24062,7 +24078,8 @@
           ]
         }
       ],
-      "title": "Second series · I"
+      "title": "Second series · I",
+      "navTitle": "Rights and taxation"
     },
     {
       "name": "Second series · II",
@@ -27753,7 +27770,8 @@
           ]
         }
       ],
-      "title": "Second series · II"
+      "title": "Second series · II",
+      "navTitle": "Russia"
     },
     {
       "name": "Second series · III",
@@ -31525,7 +31543,8 @@
           ]
         }
       ],
-      "title": "Second series · III"
+      "title": "Second series · III",
+      "navTitle": "France to 1804"
     },
     {
       "name": "Second series · IV",
@@ -34121,7 +34140,8 @@
           ]
         }
       ],
-      "title": "Second series · IV"
+      "title": "Second series · IV",
+      "navTitle": "France from 1805"
     }
   ],
   "names": [

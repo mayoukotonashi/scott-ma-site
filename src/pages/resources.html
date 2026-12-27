@@ -2,6 +2,23 @@
   <article class="brief reference-links">
     <h1>Resources</h1>
     <p class="standfirst">Recent advances in programming, optical character recognition (OCR), and translation have made AI a formidable tool for historical research. I’ve used it to help prepare these digital editions of historical works. I’m sharing them here in case they’re useful to others.</p>
+    <div id="lookup" role="search" aria-label="Reference works" hidden>
+      <div class="filters">
+        <label>Search the Japanese glossaries
+          <input id="lookup-query" type="search" placeholder="Term, name, reading or meaning" maxlength="100" autocomplete="off">
+        </label>
+        <label>Search the full text
+          <select id="lookup-work" disabled>
+            <option value="">Choose a work…</option>
+            <option value="dictionaries">Dictionaries</option>
+            <option value="four-books">Four Books</option>
+          </select>
+        </label>
+      </div>
+      <div id="lookup-hint">Try <button lang="ja">專門</button> <button lang="ja">學問</button> <button lang="ja">孔子</button> <button>political economy</button></div>
+      <div id="lookup-count" role="status"></div>
+      <div id="lookup-results"></div>
+    </div>
     <section>
       <h2><a href="../reference/dictionaries/">Japanese–European Language Dictionaries, 1857–1892</a></h2>
       <p>Search historical dictionaries pairing Japanese with English, French, German, Italian, and Dutch. Compare how a word was translated across editions and find it on the source page.</p>
@@ -64,11 +81,11 @@
     </section>
     <section>
       <h2><a href="../reference/gakumon-no-susume/">Fukuzawa Yukichi’s <i>Gakumon no susume</i> <span lang="ja">学問のすすめ</span> (<i>An Encouragement of Learning</i>, 1872–1876)</a></h2>
-      <p>Read all seventeen installments with a working English translation and a glossary. Select a phrase to highlight its counterpart in Japanese or English.</p>
+      <p>Read all seventeen installments with a working English translation. Compare individual phrases, trace terms and names across installments, or open the corresponding section in Aozora Bunko.</p>
     </section>
     <section>
       <h2><a href="../reference/chisetsu/">Nishi Amane’s <i>Chisetsu</i> <span lang="ja">知説</span> (<i>On Knowledge</i>, 1874)</a></h2>
-      <p>Read all five installments alongside a working English translation, with a glossary and links to the corresponding pages of <i>Meiroku zasshi</i>.</p>
+      <p>Read all five installments alongside a working English translation. Follow Nishi’s use of a term across the series, look up people and places, or compare a passage with the printed page in <i>Meiroku zasshi</i>.</p>
     </section>
   </article>
 </div>
