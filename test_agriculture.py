@@ -94,6 +94,23 @@ class AgricultureTest(unittest.TestCase):
         self.assertEqual(matched["Arthur Young"], "Arthur Young")
         self.assertEqual(matched["Sir John Sinclair"], "Sir John Sinclair")
 
+    def test_nitobe_peerage_appendix(self):
+        book = self.books["nogyo-honron"]
+        notes = book["names"]
+        regexes = patterns(notes)
+        appendix = book["parts"][8]["sections"][-1]
+        clauses = [pair for row in appendix["paragraphs"] for passage in row for pair in passage[2]]
+        for source, reading in [("米人某氏", "an American"), ("百七男爵", "107"),
+                                ("四五十年前", "forty or fifty years")]:
+            self.assertIn(reading, next(en for en, ja in clauses if source in ja))
+        for source, title in [("カブール伯", "Camillo Benso, Count of Cavour"),
+                              ("Turnip Townshend", "Charles Townshend"),
+                              ("佛相Richelieu", "Cardinal Richelieu"),
+                              ("Tocqueville", "Alexis de Tocqueville")]:
+            en, ja = next(pair for pair in clauses if source in pair[1])
+            spans = annotate(en, ja, None, regexes)
+            self.assertIn(title, [notes[i]["name"] for _, _, i in spans[3]])
+
 
 if __name__ == "__main__":
     unittest.main()

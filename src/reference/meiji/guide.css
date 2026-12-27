@@ -249,3 +249,8 @@ body[data-work=chisetsu]{--jp:Mincho,GuideMincho,EditionMincho,"Yu Mincho",serif
 
 .cell-plan {max-width:32rem;margin:1.6rem auto}
 .cell-plan img {display:block;width:100%;height:auto}
+
+#book h3:has(+ .parallel) {margin-bottom:.35rem}
+.parallel {margin:0 0 1.4rem;color:var(--light);font:14px/1.6 var(--sans)}
+.parallel a {color:var(--teal);white-space:nowrap}
+[data-work=komo-yowa] .ordinal{flex:0 0 22px;white-space:nowrap}
