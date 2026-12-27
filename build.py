@@ -757,6 +757,12 @@ def write_meiji_readers():
                     rows = section.pop("rows")
                 if not rows:
                     raise ValueError(f"Empty section in {slug}, {section['title']}")
+                if "joinAfter" in section:
+                    # A join spans two consecutive printed pages in one section.
+                    n = section["joinAfter"]
+                    if (part.get("pageLabel") != "p. " or not 1 <= n < len(rows)
+                            or rows[n][0] != rows[n - 1][0] + 1):
+                        raise ValueError(f"Invalid page turn in {slug}, {section['title']}")
                 for row, links in section.get("related", {}).items():
                     if not 1 <= int(row) <= len(rows):
                         raise ValueError(f"Missing cross-reference origin in {slug}")

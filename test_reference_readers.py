@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 import build
-from edition_names import annotate, patterns
+from edition_names import annotate, patterns, reading_text
 
 
 def edition(slug):
@@ -81,6 +81,39 @@ class ReferenceReadersTest(unittest.TestCase):
         self.assertIn("Kira", slots["p6-07-1"][0][0])
         self.assertIn("Shinran", slots["p15-12-3"][0][0])
         self.assertIn("親鸞", slots["p15-12-3"][0][1])
+
+        # The two corrected readings follow the early print held at Keiō.
+        self.assertIn("その子の不孝", slots["p8-15-3"][0][1])
+        self.assertIn("近日中津", slots["p10-12-1"][0][1])
+        self.assertIn("may not so much as lay a finger", slots["p6-05-3"][0][0])
+        self.assertIn("ten mon a head", slots["p7-06-7"][0][0])
+        self.assertIn("14,100", slots["p11-12-10"][0][0])
+        self.assertIn("cannot escape the charge", slots["p15-13-1"][0][0])
+        self.assertEqual(slots["p15-13-4"][0], ["Are they not to be pitied?", "憐れむべきにあらずや"])
+        comparison, original = slots["p15-14-2"][1]
+        self.assertIn("信ぜざるの優に若かず", reading_text(original))
+        self.assertIn("far better to withhold our trust than to trust it lightly", comparison)
+
+    def test_nogyoshi_page_turns(self):
+        book = edition("nogyoshi")
+        turns = []
+        for part in book["parts"]:
+            for section in part["sections"]:
+                rows = section["rows"]
+                join = section.get("joinAfter")
+                for index, (page, phrases) in enumerate(rows, 1):
+                    if index == join:
+                        self.assertEqual(rows[index][0], page + 1)
+                        turns.append(page)
+                    else:
+                        self.assertRegex(phrases[-1][0], r'[.?!][”)]*$', section["title"])
+        self.assertEqual(turns, [14, 16, 17, 18, 19, 20, 22, 23, 26, 27, 28, 29])
+        public = book["parts"][1]["sections"]
+        pairs = [pair for section in public for _, row in section["rows"] for pair in row]
+        for ja, en in (("一億二千五百萬", "125 million francs"),
+                       ("新なる政府を建て", "establish a new government"),
+                       ("地代を政府に拂ふ", "price to the government")):
+            self.assertTrue(any(ja in source and en in translation for translation, source in pairs), ja)
 
     @unittest.skipUnless(shutil.which("node"), "Node.js required to run reader JavaScript")
     def test_search_equivalences(self):
