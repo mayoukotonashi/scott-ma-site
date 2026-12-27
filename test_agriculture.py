@@ -152,6 +152,33 @@ class AgricultureTest(unittest.TestCase):
         self.assertEqual(rows[117][0][:2], [271, 272])
         self.assertEqual(next(c["link"][1] for c in cards if c["native"] == "第四章參觀"), "#part-5")
 
+    def test_nitobe_citations_in_both_columns(self):
+        book = self.books["nogyo-honron"]
+        notes = book["names"]
+        regexes = patterns(notes)
+        for part, number, name, source, reading in [
+            (8, 187, "王禎", "王禎", "Wang Zhen"),
+            (8, 187, "文帝", "文帝", "Emperor Wen of Han"),
+            (8, 187, "賈誼", "賈誼", "Jia Yi"),
+            (8, 187, "謁者", "謁者㆒", "court envoys"),
+            (9, 2, "呂覽", "呂覽", "Ryoran"),
+            (9, 2, "上農篇", "上農篇", "Giving Farming First Place"),
+            (10, 142, "蘇格蘭", "蘇格蘭", "Scottish"),
+            (11, 21, "蘇格蘭", "蘇格蘭", "Scotland"),
+            (11, 21, "ラムーゼー", "ラムゼー", "Allan Ramsay"),
+            (11, 21, "バルンス", "ブルンス", "Robert Burns"),
+            (11, 22, "バルンス", "ブルレス", "Burns"),
+        ]:
+            with self.subTest(part=part, paragraph=number, source=source):
+                rows = [r for s in book["parts"][part - 1]["sections"] for r in s["paragraphs"]]
+                en, ja = next(pair for passage in rows[number - 1] for pair in passage[2]
+                              if source in pair[1])
+                spans = annotate(en, ja, None, regexes)
+                index = next(i for i, card in enumerate(notes) if card["native"] == name)
+                self.assertIn(reading, [en[a:b] for a, b, i in spans[3] if i == index])
+                self.assertIn(source, [ja[a:b] for a, b, i in spans[4] if i == index])
+                self.assertTrue(notes[index]["link"][1].startswith("https://"))
+
     def test_nitobe_irish_place_names_and_dairy_terms(self):
         book = self.books["nogyo-honron"]
         for part in book["parts"]:
