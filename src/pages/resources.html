@@ -1,7 +1,10 @@
 <div class="wrap">
   <article class="catalog">
-    <div class="catalog-head">
-      <h1>Resources</h1>
+    <header class="catalog-head">
+      <div>
+        <h1>Resources</h1>
+        <p class="catalog-note">These annotated bilingual editions of historical texts use AI-assisted transcription and translation. Errors remain, so please use them with caution.</p>
+      </div>
       <details id="lookup" hidden>
         <summary>Search glossaries and full texts</summary>
         <div role="search" aria-label="Reference works">
@@ -22,12 +25,8 @@
           <div id="lookup-results"></div>
         </div>
       </details>
-    </div>
-    <div class="catalog-tabs" role="tablist" aria-label="Browse resources" hidden>
-      <button type="button" role="tab" id="works-tab" aria-controls="works" aria-selected="true">Japanese works</button>
-      <button type="button" role="tab" id="classics-tab" aria-controls="classics" aria-selected="false" tabindex="-1">Confucian classics</button>
-    </div>
-    <div id="works">
+    </header>
+    <section id="works">
       <div class="catalog-heading">
         <h2>Japanese works by author</h2>
         <input type="search" id="by-title" aria-label="Filter Japanese works by author or title" placeholder="Filter by author or title" hidden>
@@ -98,20 +97,19 @@
         </section>
       </div>
       <p id="no-titles" role="status" hidden>No matching works. <button type="button">Clear filter</button></p>
-    </div>
-    <div id="classics">
+    </section>
+    <section id="classics">
       <h2>Confucian classics</h2>
       <nav class="collections" aria-label="Confucian classics">
         <a href="../reference/four-books/">Four Books <span lang="zh">四書</span></a>
         <a href="../reference/chunqiu/">Spring and Autumn Annals <span lang="zh">春秋</span></a>
       </nav>
-    </div>
-    <section class="catalog-other">
-      <h2>Other</h2>
-      <div class="collections">
-        <a href="../reference/dictionaries/">Japanese–European dictionaries <small>1857–1892</small></a>
-      </div>
     </section>
-    <p class="catalog-note">I used AI to help prepare these working editions and translations. Each reader includes sources and editorial notes.</p>
+    <section>
+      <h2>Other</h2>
+      <nav class="collections" aria-label="Other">
+        <a href="../reference/dictionaries/">Japanese–European dictionaries <small>1857–1892</small></a>
+      </nav>
+    </section>
   </article>
 </div>
