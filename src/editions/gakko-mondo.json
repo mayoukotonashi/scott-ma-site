@@ -1,0 +1,2110 @@
+{
+  "meta": {
+    "title": "Schools, Letters and Arms",
+    "short": "Gakkō mondō",
+    "japanese": "學校問答・文武一途の說",
+    "series": "Gakkō mondō · Bunbu ichizu no setsu",
+    "author": "Yokoi Shōnan",
+    "author_ja": "横井小楠",
+    "dates": "1852–1853",
+    "image": "agriculture-and-sericulture.webp",
+    "image_alt": "Hand-colored Chinese woodblock illustration of agricultural work with a poem above the scene",
+    "image_credit": "<a href=\"https://viewer.cbl.ie/viewer/image/C_1717_1/6/LOG_0002/\">Agricultural work illustrated in the Imperially Commissioned Illustrations of Agriculture and Sericulture 御製耕織圖, 1696.</a> Cut by Zhu Gui 朱圭 after designs by Jiao Bingzhen 焦秉貞. Chester Beatty, Dublin, C 1717.1. <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> Detail.",
+    "ndl": "993507",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Yokoi Shōnan’s Gakkō mondō · Bunbu ichizu no setsu (1852–1853) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "Eight thousand students and not one man of talent. What went wrong? Shōnan asks who should run a school, then considers how Zhu Xi might have fared in command of an army. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “學校”, “学校” or “gakkō”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1-4\">The race to be useful</a><a href=\"#part-1-10\">Choosing a teacher</a><a href=\"#part-2\">Letters and arms</a><a href=\"#part-2-7\">Zhu Xi in command</a></nav>",
+    "notes": "<h3>Two separate works</h3>\n<p>In the <a href=\"#part-1\">school dialogue</a> of 1852, Yokoi Shōnan (1809–1869) answers an inquiry from Echizen. In the <a href=\"#part-2\">essay on letters and arms</a> of 1853, he addresses fellow students. Each has its own date and signature, 橫井時存. The brief introductions in katakana belong to the collected edition. They appear here under the label [Editor]. The labels Question and Answer in the dialogue are supplied where the print changes speakers without identifying them.</p>\n<p>The reader follows the first two works in 雜著 in <i>Shōnan ikō</i> 小楠遺稿, edited by 横井時雄 (民友社, second edition, 1899), National Diet Library <a href=\"https://dl.ndl.go.jp/pid/993507/1/35\">images 35</a>–<a href=\"https://dl.ndl.go.jp/pid/993507/1/42\">42</a>. <i>Gakkō mondō</i> 學校問答 occupies pp. 1–10. <i>Bunbu ichizu no setsu</i> 文武一途の說 begins on <a href=\"https://dl.ndl.go.jp/pid/993507/1/40\">the same p. 10</a> and ends on p. 14. The following work, 夷虜應接大意, begins on p. 15. These are the complete texts of the two pieces, with the small double-column notes on staffing and buildings set off by 〔 〕 in Japanese.</p>\n<h3>How far should duties be divided?</h3>\n<p>Shōnan would have <a href=\"#part-1-11\">one man fill three offices</a> and still make room for <a href=\"#part-1-12\">separate instructors in each martial art</a>. Compare <a href=\"/reference/gakusei-ikensho/#part-2-5\">Shōzan’s timetable</a>, <a href=\"/reference/seidan/#part-4-66\">Sorai’s proposed fields</a> and <a href=\"/reference/keizairoku/#part-7-18\">Shundai on transmitting a specialty</a>. The second essay asks what every Confucian must be able to do, even in peacetime.</p>\n<h3>Voices and examples</h3>\n<p>The claim about eight thousand students is Shōnan’s. His imagined appointment of Zhu Xi to command an army is a counterfactual. The short reference 韓兵 near the end on <a href=\"https://dl.ndl.go.jp/pid/993507/1/42\">image 42</a> is left as “Han’s troops” because the intended comparison is uncertain. The opening quotation on civil and military preparedness recalls the meeting at Jiagu in the account of Confucius in the <i>Records of the Historian</i>.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/993507\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+  },
+  "glossary": {
+    "學校": {
+      "reading": "gakkō",
+      "kana": "がっこう",
+      "definition": "A school. Its buildings, staff and connection with the governing household are all at issue.",
+      "cue": "school[s]?"
+    },
+    "風俗": {
+      "reading": "fūzoku",
+      "kana": "ふうぞく",
+      "definition": "The prevailing customs and habits of a community. Rulers hope to improve them by educating people.",
+      "cue": "customs|public morals"
+    },
+    "人才": {
+      "reading": "jinzai",
+      "kana": "じんざい",
+      "definition": "People of ability, the object of rival proposals for education and recruitment.",
+      "cue": "talent(?:ed)?|able men",
+      "forms": [
+        "人材"
+      ]
+    },
+    "文武": {
+      "reading": "bunbu",
+      "kana": "ぶんぶ",
+      "definition": "Letters and arms. The pairing covers civil learning and military training as well as the conduct of public affairs. The same graphs also stand for Kings Wen and Wu in one passage of the second essay.",
+      "cue": "letters and arms|civil and (?:martial|military)|arms|letters"
+    },
+    "經濟": {
+      "reading": "keizai",
+      "kana": "けいざい",
+      "definition": "Statecraft. Here it means managing the affairs of a polity and its people, a wider sense than modern economics.",
+      "cue": "statecraft|statesman|govern"
+    },
+    "人情": {
+      "reading": "ninjō",
+      "kana": "にんじょう",
+      "definition": "Human feelings and motives as a field of knowledge essential to public service.",
+      "cue": "human feelings|affection|feelings"
+    },
+    "學問": {
+      "reading": "gakumon",
+      "kana": "がくもん",
+      "definition": "Learning as a discipline of conduct and judgment as well as the study of texts.",
+      "cue": "learning|study"
+    },
+    "心術": {
+      "reading": "shinjutsu",
+      "kana": "しんじゅつ",
+      "definition": "The orientation and habits of the heart, revealed in the use one makes of learning.",
+      "cue": "heart|mind[s]?"
+    },
+    "諸生": {
+      "reading": "shosei",
+      "kana": "しょせい",
+      "definition": "The students collectively, usually young men training for service.",
+      "cue": "students|pupils"
+    },
+    "學政一致": {
+      "reading": "gakusei itchi",
+      "kana": "がくせいいっち",
+      "definition": "The unity of learning and government. The dialogue asks whether training men for office can ever achieve it.",
+      "cue": "unity|unit(?:e|ing) learning|learning and government"
+    },
+    "學政": {
+      "reading": "gakusei",
+      "kana": "がくせい",
+      "definition": "Usually the pair learning and government in this dialogue, including where Shōnan speaks of their separation.",
+      "cue": "learning and government|learning"
+    },
+    "政事": {
+      "reading": "seiji",
+      "kana": "せいじ",
+      "definition": "The actual business of government, down to decisions about individual measures.",
+      "cue": "government|administration|policies"
+    },
+    "講學": {
+      "reading": "kōgaku",
+      "kana": "こうがく",
+      "definition": "Study through explanation and discussion with others, at home and at court as well as in school.",
+      "cue": "study(?:ing)?|learning|lecture"
+    },
+    "明君": {
+      "reading": "meikun",
+      "kana": "めいくん",
+      "definition": "An enlightened ruler. Even good rulers share the temptation to seek quick results.",
+      "cue": "enlightened (?:lord|ruler)s?"
+    },
+    "有用": {
+      "reading": "yūyō",
+      "kana": "ゆうよう",
+      "definition": "Usefulness. The desire to be put to use can divert students from the work of learning.",
+      "cue": "use(?:ful)?|activities"
+    },
+    "無用": {
+      "reading": "muyō",
+      "kana": "むよう",
+      "definition": "Uselessness, a charge made against book learning, pedants and even Zhu Xi.",
+      "cue": "useless|empty"
+    },
+    "利政": {
+      "reading": "risei",
+      "kana": "りせい",
+      "definition": "Government directed at gain. Here even the search for talented officers can become a pursuit of profit.",
+      "cue": "profit|profit-seeking"
+    },
+    "功利": {
+      "reading": "kōri",
+      "kana": "こうり",
+      "definition": "Achievement and gain treated as ends of policy, especially in the government of a hegemon.",
+      "cue": "gain|profit|self-interest"
+    },
+    "修己": {
+      "reading": "shūko",
+      "kana": "しゅうこ",
+      "definition": "Cultivating oneself. Shōnan argues that it extends immediately into the government of others.",
+      "cue": "cultivat(?:e|ing|ion)|self-cultivation"
+    },
+    "本末": {
+      "reading": "honmatsu",
+      "kana": "ほんまつ",
+      "definition": "Root and branch. A distinction of priority within a connected whole.",
+      "cue": "root and branch"
+    },
+    "躰用": {
+      "reading": "taiyō",
+      "kana": "たいよう",
+      "definition": "Substance and function. A distinction applied to the relation between inward formation and practical ability.",
+      "cue": "substance|function",
+      "forms": [
+        "體用"
+      ]
+    },
+    "君臣": {
+      "reading": "kunshin",
+      "kana": "くんしん",
+      "definition": "Ruler and ministers, obliged here to correct each other’s failings.",
+      "cue": "ruler|minister[s]?"
+    },
+    "儆戒": {
+      "reading": "keikai",
+      "kana": "けいかい",
+      "definition": "Admonition or warning directed at another’s faults.",
+      "cue": "admoni(?:tion|sh)"
+    },
+    "朝廷": {
+      "reading": "chōtei",
+      "kana": "ちょうてい",
+      "definition": "The ruler’s court. In the proposed domain school this is the seat of the lord and his officials.",
+      "cue": "court",
+      "forms": [
+        "朝庭"
+      ]
+    },
+    "聖賢": {
+      "reading": "seiken",
+      "kana": "せいけん",
+      "definition": "Sages and worthies, whose capacity to act is as important to Shōnan as their moral insight.",
+      "cue": "sages?|worthies"
+    },
+    "儒者": {
+      "reading": "jusha",
+      "kana": "じゅしゃ",
+      "definition": "A Confucian scholar. The second essay contests the idea that such a person can neglect military matters.",
+      "cue": "Confucians?"
+    },
+    "學者": {
+      "reading": "gakusha",
+      "kana": "がくしゃ",
+      "definition": "A scholar or student. The word often designates a social type that Shōnan criticizes.",
+      "cue": "scholars?|student"
+    },
+    "智識": {
+      "reading": "chishiki",
+      "kana": "ちしき",
+      "definition": "Understanding and discernment, a qualification Shōnan puts above literary technique.",
+      "cue": "understanding",
+      "forms": [
+        "知識"
+      ]
+    },
+    "教官": {
+      "reading": "kyōkan",
+      "kana": "きょうかん",
+      "definition": "Teaching officer. The choice of instructors determines the customs of a school.",
+      "cue": "instructors?|teaching staff"
+    },
+    "教授": {
+      "reading": "kyōju",
+      "kana": "きょうじゅ",
+      "definition": "Professor, an office Shōnan would combine with high administrative duties.",
+      "cue": "professor"
+    },
+    "側用人": {
+      "reading": "soba yōnin",
+      "kana": "そばようにん",
+      "definition": "A senior attendant with direct access to the lord and influence over decisions.",
+      "cue": "personal adviser"
+    },
+    "奉行": {
+      "reading": "bugyō",
+      "kana": "ぶぎょう",
+      "definition": "Magistrate or commissioner entrusted with a branch of administration.",
+      "cue": "magistrate"
+    },
+    "一途": {
+      "reading": "ichizu",
+      "kana": "いちず",
+      "definition": "A single course. It can mean an exclusive pursuit of arms or the joint path of letters and arms.",
+      "cue": "single|alone|way|path"
+    },
+    "武事": {
+      "reading": "buji",
+      "kana": "ぶじ",
+      "definition": "Military affairs, including the work required to preserve peace.",
+      "cue": "military"
+    },
+    "士氣": {
+      "reading": "shiki",
+      "kana": "しき",
+      "definition": "The morale or fighting spirit of the warrior class.",
+      "cue": "morale|warriors’ spirit[s]?"
+    },
+    "英雄": {
+      "reading": "eiyū",
+      "kana": "えいゆう",
+      "definition": "A hero. Shōnan tests the category against the deeds of sages.",
+      "cue": "hero(?:es|ic)?"
+    },
+    "豪傑": {
+      "reading": "gōketsu",
+      "kana": "ごうけつ",
+      "definition": "A person of exceptional mettle. A sage must have this quality, though the converse need not follow.",
+      "cue": "mettle|hero(?:es|ic)?"
+    },
+    "治亂": {
+      "reading": "chiran",
+      "kana": "ちらん",
+      "definition": "Order and disorder as contrasting conditions that a single discipline must address.",
+      "cue": "peace|disorder"
+    },
+    "一心": {
+      "reading": "isshin",
+      "kana": "いっしん",
+      "definition": "The single heart or mind of the ruler, on which the condition of the school ultimately depends.",
+      "cue": "heart"
+    }
+  },
+  "parts": [
+    {
+      "name": "School dialogue",
+      "title": "Questions and answers on schools",
+      "info": "Kaei 5 (1852) · Who should teach?",
+      "jpTitle": "學校問答",
+      "sections": [
+        {
+          "title": "An inquiry from Echizen",
+          "heading": "嘉永五年著",
+          "rows": [
+            [
+              35,
+              [
+                [
+                  "[Editor] In recent years most domain lords known for enlightened rule have made schools their first act of government.",
+                  "近世各藩明君ノ聞ヘアル者先ツ施政ノ第一着ハ多ク學校ニ在リ。"
+                ],
+                [
+                  "Lord Matsudaira Shungaku of Echizen, too, was then intent on making his school flourish.",
+                  "時ニ越前松平春岳公モ亦學校ヲ盛大ナラシメントスルノ志趣有リテ"
+                ],
+                [
+                  "He had someone ask the master how to organize it.",
+                  "人ヲシテ先生ニ其制ヲ問ハシム。"
+                ],
+                [
+                  "The master drafted this in reply.",
+                  "依テ起草シテ應セシモノナリ。"
+                ]
+              ]
+            ]
+          ],
+          "group": "The failures of schooling"
+        },
+        {
+          "title": "Eight thousand students and no talent",
+          "heading": "",
+          "rows": [
+            [
+              35,
+              [
+                [
+                  "Question. Since the foundation of government lies in nurturing talent and deepening good customs,",
+                  "問云、政事の根本は人才を生育し風俗を敦するに有之候得者、"
+                ],
+                [
+                  "is founding a school the first task of government?",
+                  "學校を興し候は第一の政にて候や。"
+                ]
+              ]
+            ],
+            [
+              35,
+              [
+                [
+                  "Answer. In Japan and China alike, in every age, whenever an enlightened lord has appeared, he has invariably begun by founding a school.",
+                  "答云、和漢古今明君出給ひては必先學校を興し給ふ事にて候。"
+                ],
+                [
+                  "Yet if we look at the record, we find no instance of a school producing a person of outstanding talent.",
+                  "然るに其跡に就て見候に學校にて出類の人才出候ためし無之。"
+                ],
+                [
+                  "Still less do we see moral instruction spreading from there and strengthening public morals.",
+                  "况是より教化行はれ風俗敦く相成候事見へ不申。"
+                ]
+              ]
+            ],
+            [
+              35,
+              [
+                [
+                  "Take China first.",
+                  "先漢土にて見候に"
+                ],
+                [
+                  "Of the men acclaimed as worthies and gentlemen under the Han, Tang, Song and Ming, none emerged from the ranks of the Imperial Academy.",
+                  "漢唐宋明の賢人君子と被稱候人大學生より被出候は無之候。"
+                ],
+                [
+                  "Emperor Taizong of Tang established the Academy and assembled the astonishing number of eight thousand students.",
+                  "唐太宗大學を興し生徒八千人の夥敷を被集候得共"
+                ],
+                [
+                  "Yet those eight thousand yielded not a single man of talent.",
+                  "此八千人の中より壹人の人才出不申。"
+                ],
+                [
+                  "All that came of it was an empty name for splendor.",
+                  "徒に盛なる虛名に歸し申候。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "And today there is hardly a domain under heaven without a school.",
+                  "且當今天下列藩何方も學校無之所は無之候。"
+                ],
+                [
+                  "Yet their schools go no further than to prize the parsing of passages and the written word.",
+                  "然に章句文字をもてはやし候迄の學校にて"
+                ],
+                [
+                  "Here too there is no sign whatever of talent emerging.",
+                  "是又一向人才の出候勢無之候。"
+                ],
+                [
+                  "That is what we can see of the results.",
+                  "是其跡形を以て見る事にて"
+                ],
+                [
+                  "There is a very definite reason why. We must think deeply about it.",
+                  "其然るゆゑんは嚴乎有之事にて深く考へすんはあるへからす候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Can a ruler join learning to government?",
+          "heading": "",
+          "rows": [
+            [
+              36,
+              [
+                [
+                  "Question. Such indeed is the record of schools in both countries down the ages.",
+                  "和漢古今學校の跡形は然る事に候。"
+                ],
+                [
+                  "But surely it was the separation of learning and government",
+                  "然るに是は學問と政事と二つに離れ候より"
+                ],
+                [
+                  "that turned schools into reading rooms and reduced study to useless convention.",
+                  "學校は讀書所に相成無用の俗學に歸し候。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "Suppose an enlightened ruler today recognized this entrenched abuse",
+                  "今明君出給ひて此弊習を深くしろしめし"
+                ],
+                [
+                  "and took to heart the principle that learning and government are one.",
+                  "學政一致の道に心を置給ひて"
+                ],
+                [
+                  "Would it not be proper for him to found a school with a view to nurturing talent and improving customs?",
+                  "學校を興し人才を生育し風俗を敦ふせんと志し給はゝ然るへき事には無之候哉。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "Answer. At first hearing this sounds very fine, but I think you have missed the root of the matter.",
+                  "此了簡一通り聞へ候得共深く其本を考へさる事に存候。"
+                ],
+                [
+                  "Consider for a moment. In Japan and in China, past and present,",
+                  "先考へて御覽候得。大和にても漢土にても古も今も"
+                ],
+                [
+                  "is it not precisely under enlightened rulers of a domain or the realm that schools have been founded?",
+                  "學校を興し給ふは其國其天下の明君の時にては無之候や。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "Since such rulers founded them, from the outset they must have dreaded and guarded against an empty study of words and phrases.",
+                  "此明君の興し給ふ學校にて候得は初より章句文字無用の學問に成行候は深く恐れ戒められ"
+                ],
+                [
+                  "They must have aimed to unite learning and government and set their hearts on nurturing talent.",
+                  "必學政一致に志し人才生育に心を留め給ふ事に候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The race to be useful",
+          "heading": "",
+          "rows": [
+            [
+              36,
+              [
+                [
+                  "Yet what they mean by uniting learning and government",
+                  "然るに其學政一致と申す心は"
+                ],
+                [
+                  "is that they intend to raise talented men and put them to use in government.",
+                  "人才を生育し政事の有用に用ひんとの心にて候。"
+                ],
+                [
+                  "That intention to put people to use in government passes straight into everyone’s mind.",
+                  "此政事の有用に用んとの心直樣一統の心にとをり候て"
+                ],
+                [
+                  "All the students race to become men of use.",
+                  "諸生孰れも有用の人才に成らんと競立"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "They forget the foundation, the steady work of learning for their own sake,",
+                  "着實爲己の本を忘れ"
+                ],
+                [
+                  "and rush to the very tips of the branches, the conduct of government business.",
+                  "政事運用の末に馳込み"
+                ],
+                [
+                  "The result is mutual suspicion and jealousy.",
+                  "其弊互に忌諱媢疾を生し"
+                ],
+                [
+                  "At worst the school becomes a place for brawling.",
+                  "甚敷は學校は喧嘩塲所に相成候。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "This is what I call a politics of profit in men of talent.",
+                  "是則人才の利政と申者にて"
+                ],
+                [
+                  "In trying to nurture talent it actually damages it.",
+                  "人才を生育せんとして却て人材を害ひ"
+                ],
+                [
+                  "In trying to deepen the influence of good customs it destroys that influence.",
+                  "風化を敦せんとして却て風化を壞り"
+                ],
+                [
+                  "In the end, like a man scalded by broth, the ruler grows sick of talent itself.",
+                  "其末あつものにこり人才をいやかり候心に相成果は"
+                ],
+                [
+                  "The inevitable end is a school for pedants who parse texts.",
+                  "章句文字の俗儒の學校に成行候は勢の止むへからさる所にて候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The scholar and the efficient clerk",
+          "heading": "",
+          "rows": [
+            [
+              36,
+              [
+                [
+                  "Question. Then is it wrong to wish to unite learning and government?",
+                  "然は學政一致の心は非なる事に候哉。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "Answer. Since the Qin and Han, this principle has been anything but clear.",
+                  "秦漢以來此道明かなり不申。"
+                ],
+                [
+                  "All over the world, now as then, wise men and fools alike take learning to mean the cultivation of oneself alone.",
+                  "天下古今賢知も愚夫も押ならし心得候は學問と申は修己の事のみにて"
+                ],
+                [
+                  "They call a man a true Confucian if he reads books, expounds their meaning, is sincere and careful of his conduct,",
+                  "書を讀み其義を講し篤實謹行にして"
+                ],
+                [
+                  "and cultivates himself in solitude without a thought for government.",
+                  "心を政事に留めす獨自ら修養するを以て眞の儒者と稱し"
+                ],
+                [
+                  "They call a man who lectures on the classics, talks poetry and excels in verse and prose a scholar.",
+                  "經を講し詩を談し文詩に達する人を學者と唱へ申候。"
+                ]
+              ]
+            ],
+            [
+              36,
+              [
+                [
+                  "Then a man of discernment and capacity who understands human feelings and the business of the world",
+                  "扨又才識器量有て人情に達し世務に通し候人を"
+                ],
+                [
+                  "is called a talent useful in statecraft.",
+                  "經濟有用の人才と云ひ"
+                ],
+                [
+                  "They take a man versed in accounts and documents, familiar with money and goods, deft and fluent with the brush, for a good official.",
+                  "簿書に習熟し貨財に通し巧者にて文筆達者なるを能き役人と心得候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "The scholar thus fails to grasp the practical uses of statecraft,",
+                  "是學者は經濟の用に達せす"
+                ],
+                [
+                  "and the statesman loses his foundation in self-cultivation.",
+                  "經濟者は修身の本を失ひ"
+                ],
+                [
+                  "Neither can unite root and branch, substance and function.",
+                  "本末躰用相兼る事不能候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Consider Emperor Xuan of Han’s saying that the house of Han had its own practice of combining kingship and hegemony.",
+                  "漢の宣帝の漢家自ら王覇を雜へ用るの說も"
+                ],
+                [
+                  "The Confucians of his day possessed substance without function,",
+                  "其世の儒者躰有て用無きより"
+                ],
+                [
+                  "so he entrusted government to men who pursued power, achievement and profit.",
+                  "政事は覇者功利の人被用候。"
+                ],
+                [
+                  "Ask anyone today and you will find just this understanding.",
+                  "今日の人心誰に承り候ても此心得にて"
+                ],
+                [
+                  "Learning and government have plainly split in two.",
+                  "分明に學政二ッに離れ申候。"
+                ]
+              ]
+            ]
+          ],
+          "group": "What unity means"
+        },
+        {
+          "title": "One root and ten thousand differences",
+          "heading": "",
+          "rows": [
+            [
+              37,
+              [
+                [
+                  "To want to reunite the two sounds perfectly reasonable at first.",
+                  "此二ツに離れ候學政を一致にせんと欲し候は一通尤に聞へ候へ共"
+                ],
+                [
+                  "But without any foundation to begin with, men are impatient to secure good order.",
+                  "元來其元なくして治を求るの心急に有之"
+                ],
+                [
+                  "As I said, the desire to raise talented people and put them to use takes command.",
+                  "前に申通り人才を生育し有用に立んと欲する心主に成り候て"
+                ],
+                [
+                  "In reality they never achieve unity.",
+                  "其實は一致にて無之候。"
+                ],
+                [
+                  "That is the profit-seeking politics of talent I spoke of, a failing common to enlightened rulers throughout history.",
+                  "是即人才の利政に相成候所以にして古今明君の通病にて有之候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Question. I take your point about the trouble that comes of disunion.",
+                  "學政一致ならさるのくるひ承り候。"
+                ],
+                [
+                  "But how does unity work?",
+                  "然は其一致なる所以の筋は如何に候哉。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Answer. This may sound like stating the obvious, but throughout heaven and earth there is just one principle.",
+                  "事新敷き申事なから天地の間唯是一理にて候得は"
+                ],
+                [
+                  "People’s activities vary without end, a thousand differences and ten thousand changes,",
+                  "人間の有用千差萬變無限候得共"
+                ],
+                [
+                  "yet all come home to this one heart.",
+                  "其歸宿は心の一ツにて候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Take this heart as the root and extend its workings to others.",
+                  "去れは此心を本として推て人に及し"
+                ],
+                [
+                  "From this comes the government of all affairs.",
+                  "萬事の政に相成"
+                ],
+                [
+                  "We may distinguish root and branch, substance and function, this and that,",
+                  "本末躰用彼是のかわりは候得共"
+                ],
+                [
+                  "but there is no ground for splitting them in two.",
+                  "二ツに離れ候筋にては無之候。"
+                ],
+                [
+                  "Their inseparability is the principle by which one root extends into ten thousand differences and ten thousand differences return to one root.",
+                  "此二ツに離れさるが一本より萬殊に涉り萬殊より一本に歸し候道理にて候得は"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Speak of government and you come straight back to cultivating oneself.",
+                  "政事と申せは直に修己に歸し"
+                ],
+                [
+                  "Cultivate yourself and the work extends straight into government.",
+                  "修己は即政事に推し及し"
+                ],
+                [
+                  "Where self-cultivation and the governing of others proceed together, that very activity is learning.",
+                  "修己治人の一治に行われ候處は唯是學問にて有之候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The ruler and his ministers as friends",
+          "heading": "",
+          "rows": [
+            [
+              37,
+              [
+                [
+                  "Thus in the days of the Three Dynasties, when the Way prevailed,",
+                  "其故に三代の際道行われ候時は"
+                ],
+                [
+                  "ruler admonished minister and minister warned ruler.",
+                  "君よりは臣を戒め臣よりは君を儆め"
+                ],
+                [
+                  "Each corrected the wrong impulses of the other’s heart.",
+                  "君臣互に其非心を正し"
+                ],
+                [
+                  "From there they carried the practice into the government of all affairs.",
+                  "夫より萬事の政に推し及し"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "At court one heard only “Be reverent!” “Be on guard!” “Think on it!” “Strive!”",
+                  "朝庭の間欽哉戒哉念哉懋哉"
+                ],
+                [
+                  "and the cries of approval or dissent, “Fine!” “Yes!” “Ah!” “No!”",
+                  "都兪吁咈の聲のみ有之候。"
+                ],
+                [
+                  "Nor was this confined to court.",
+                  "是唯朝庭の間のみにて無之"
+                ],
+                [
+                  "Fathers and sons, brothers and spouses encouraged good in one another and corrected each other’s faults.",
+                  "父子兄弟夫婦の間互に善を勸め過を救ひ"
+                ],
+                [
+                  "It reached even the smallest gains and losses in governing the realm.",
+                  "天下政事の得失にも及ひ候は"
+                ],
+                [
+                  "This too was the way of learning together.",
+                  "是又講學の道。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Learning practiced within the gates of one household spread downward by its own force.",
+                  "一家閨門の內に行れ候上如此講學行れ其勢ひ下に移り"
+                ],
+                [
+                  "Throughout the land every person in every house took up the practice.",
+                  "國天下を擧て人々家々に講學行はれ其至りは"
+                ],
+                [
+                  "The result, one might say, would be a world where every house was fit for honors.",
+                  "比屋可封に相成候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "By station these were lords and ministers, fathers and sons, husbands and wives.",
+                  "是其分を申せは君臣父子夫婦にて候へ共"
+                ],
+                [
+                  "In practicing the Way they were friends bound by the affection of studying together.",
+                  "道の行われ候所は朋友講習の情誼にて"
+                ],
+                [
+                  "This is what I mean by learning and government being one, with no second root.",
+                  "所謂學政一致二本なきと申は此にて有之候。"
+                ]
+              ]
+            ],
+            [
+              37,
+              [
+                [
+                  "Even men acclaimed in later ages as enlightened rulers have sown all manner of disorder in the relations between parents and children, brothers and married couples.",
+                  "後世に明君と被稱候人も父子兄弟夫婦の間種々彝倫の亂を生し候のみならす"
+                ],
+                [
+                  "Ruler and ministers no longer admonish one another,",
+                  "君臣儆戒之道行われず"
+                ],
+                [
+                  "and court has become merely a place to debate the merits of policies.",
+                  "朝庭は唯政事の得失を議する所に相成候。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "To seek to govern domain and realm by the outer branches of administration without its root",
+                  "是即其本なくして政事の末を以て國天下を治んとする"
+                ],
+                [
+                  "is government by the devices of hegemony, achievement and gain.",
+                  "霸術功利の政にて候。"
+                ],
+                [
+                  "Found a school in that spirit and the evils described above follow inevitably. There is no mystery in it.",
+                  "此心にて學校を興し候故前條の通に弊害を生し候は必然の勢にて怪むに足らす候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Why have schools at all?",
+          "heading": "",
+          "rows": [
+            [
+              38,
+              [
+                [
+                  "Question. In that case could we do without founding schools?",
+                  "然は學校は興さゞれ共宜敷事に候哉。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "Answer. Schools are the foundation of government. Of course we must establish them.",
+                  "學校は政事の根本にて候得は元より起さゞれは叶わさる事に候。"
+                ],
+                [
+                  "Without schools in domain and realm, how could we establish the enduring bonds of human relations?",
+                  "國天下に學校無之時は彝倫綱常何を以て立可申哉。"
+                ],
+                [
+                  "How could we nurture talent and aspiration?",
+                  "人才志氣何を以て養ひ可申哉。"
+                ],
+                [
+                  "How could the transforming influence of example and government make itself felt?",
+                  "風教治化何を以て行れ可申哉。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "If each man takes his own view for the right one, it is no longer just a contest between gentlemen and petty men.",
+                  "人々各見る所を是とし候得は君子小人の爭のみならす"
+                ],
+                [
+                  "Even gentlemen cannot tolerate one another.",
+                  "君子の人にして互に相容れす"
+                ],
+                [
+                  "They form factions and break into schools, bringing great trouble on domain and realm.",
+                  "朋黨を立流派を分ち終には國天下の大患と相成候"
+                ],
+                [
+                  "History in Japan and China offers many clear examples.",
+                  "ためし和漢古今歷々として不少候。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "In later ages, moreover, heterodox and pernicious doctrines abound.",
+                  "况や後世は種々の異端邪說有之"
+                ],
+                [
+                  "Even among people of great natural gifts, many have fallen under their influence, gone astray in body and mind, and injured the human Way.",
+                  "天資の高き人といへ共其習に惑わされ身心を誤り人道を害ひ候もの不少。"
+                ],
+                [
+                  "All this comes of having no school where learning rests on the single, natural order of Heaven’s principle.",
+                  "是皆天理自然學術一定の學校無之故に候。"
+                ]
+              ]
+            ]
+          ],
+          "group": "The school in practice"
+        },
+        {
+          "title": "No one is too senior to attend",
+          "heading": "",
+          "rows": [
+            [
+              38,
+              [
+                [
+                  "When an enlightened lord who knows the Way appears, the practice of learning together must start in his own household.",
+                  "然れは道を知り給ふ明君出給ひては必先一家閨門の內より講學行われ"
+                ],
+                [
+                  "At court, ruler and ministers establish the practice of mutual admonition, and government proceeds from it.",
+                  "朝廷の間君臣儆戒の道相立政事是より出て、"
+                ],
+                [
+                  "Once the foundation of what we call the unity of learning and government is secure,",
+                  "所謂學政一致の根本既に相立候上は"
+                ],
+                [
+                  "a school must be founded for ruler and ministers to study together.",
+                  "必す學校を興し君臣是にて講學致すへき事に候。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "The school makes plain the permanent bonds of human relations.",
+                  "抑此學校と申は彝倫綱常を明にし"
+                ],
+                [
+                  "Here the cultivation of oneself and the governing of others form one discipline in accordance with the natural principle of Heaven.",
+                  "修己治人天理自然學術一定の學校にて候得は"
+                ],
+                [
+                  "No one who comes here to learn may plead the dignity of a senior councilor,",
+                  "此に出て學ふ者は重き太夫の身を云へからす"
+                ],
+                [
+                  "the infirmity of age, the press of official business,",
+                  "年老ひ身の衰へたるを云ふへからす、有司職務の繁多を云ふへからす、"
+                ],
+                [
+                  "or a fighting man’s ignorance of letters.",
+                  "武人不文の暗きを云ふへからす。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "From the lord himself down to the sons of councilors and warriors,",
+                  "上は君公を初として太夫士の子弟に至る迄"
+                ],
+                [
+                  "whenever they have time they should mingle freely and study together.",
+                  "暇まあれば打ましはりて學を講し"
+                ],
+                [
+                  "Sometimes they admonish one another about ailments of mind and body.",
+                  "或は人々心身の病痛を儆戒し"
+                ],
+                [
+                  "Sometimes they debate the feelings of people today and the merits of current policies.",
+                  "或は當時の人情政事の得失を討論し"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "At times they expose the errors of heterodoxy and of mere composition and memorization.",
+                  "或は異端邪說詞章記誦の非を辨明し"
+                ],
+                [
+                  "At others they meet to read and work together on the meaning of the classics and histories.",
+                  "或は讀書會業經史の義を講習し"
+                ],
+                [
+                  "Their aim is to nurture virtue and right conduct and to clarify understanding.",
+                  "德義を養ひ知識を明かにするを本意と致し"
+                ],
+                [
+                  "Study at court has always had this same purpose.",
+                  "朝廷の講學と本より二途にて無之候。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "Only, the court admits officeholders alone, whereas in school young and old, high and low, study without distinction.",
+                  "唯朝廷は職掌ある人にかきり學校は貴賤老少を分たす學を講する所にて候得は"
+                ],
+                [
+                  "Think of the school as a place where the court comes out to meet people.",
+                  "學校は朝廷の出會所と申心にて"
+                ],
+                [
+                  "That is how learning and government become one.",
+                  "是則學政一致成る所以にて有之候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Two candidates for teacher",
+          "heading": "",
+          "rows": [
+            [
+              38,
+              [
+                [
+                  "Question. What sort of men should we choose as instructors?",
+                  "教官の撰如何なる人にて可然候哉。"
+                ]
+              ]
+            ],
+            [
+              38,
+              [
+                [
+                  "Answer. For good or ill, the habits of the school depend on the instructors themselves.",
+                  "學校の風習善となるも惡くなるも教官の身に有之候得は"
+                ],
+                [
+                  "Choosing the right man is therefore of the utmost importance.",
+                  "其人の撰み尤以大切に候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "Imagine two men.",
+                  "此に二りの人有之候。"
+                ],
+                [
+                  "One has clear understanding and an upright heart but little skill in classical studies, poetry or prose.",
+                  "一人は智識明かに心術正しく候へ共經學詩文の藝に達不申候。"
+                ],
+                [
+                  "The other is sincere and circumspect, yet lacks clear understanding.",
+                  "一人は篤實謹行に候へ共智識明かならす"
+                ],
+                [
+                  "His skill in the classics and literary arts is, however, exceptional.",
+                  "乍然經學詩文の藝は格別に有之候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "Most people would consider the first for an appointment as the lord’s personal adviser or a magistrate,",
+                  "大凡の心にては前の人に側用人奉行等の役人の撰ひに入り"
+                ],
+                [
+                  "and call the second an excellent professor.",
+                  "後の人を能き教授先生と申候。"
+                ],
+                [
+                  "Here is the distortion of later ages that takes substance without function for the mark of a Confucian.",
+                  "是即躰有て用なきを儒者と心得候後世人心のくるひにて"
+                ],
+                [
+                  "The inevitable outcome is a school of memorization and literary composition.",
+                  "其勢記誦詞章の學校に成らさる事不能候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "If the man called professor to a whole domain lacks clear understanding and an upright heart,",
+                  "一藩教授先生と被仰候人智識明に心術正しく無之候て"
+                ],
+                [
+                  "how can he awaken insight in others, polish their moral sense and enable them to set customs right?",
+                  "何を以て人の神知を開き人の德義を磨き風俗の正しきを得せしめ可申哉。"
+                ],
+                [
+                  "Even without literary accomplishments, surely the first man is the only possible choice.",
+                  "譬へ文藝は無之候共前の人にて無之候ては教養の道は行れ不申候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "And a man of clear understanding and upright heart who has grasped the great purport of the Way",
+                  "况や智識明かに心術正しく此道の大旨を會得致し候人"
+                ],
+                [
+                  "can surely read his way through the books of the sages and worthies.",
+                  "聖賢の書一通讀得さるは有之間敷候。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "6": [
+              [
+                2,
+                1,
+                "The division of scholars and warriors"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Three offices in one man",
+          "heading": "",
+          "rows": [
+            [
+              39,
+              [
+                [
+                  "Question. But such a man is of the very first rank in the domain.",
+                  "然るにこの人物は一國第一等の人にて"
+                ],
+                [
+                  "There can hardly be more than one or two.",
+                  "一兩人の外は有之間敷。"
+                ],
+                [
+                  "If we put him in a teaching post, we risk leaving the key positions of personal adviser and magistrate unfilled.",
+                  "學職に用ひ候得は側用人奉行の要路に人を欠の憂ひ有之候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "Answer. The three offices of personal adviser, magistrate and professor are originally one.",
+                  "夫側用人奉行教授の三職は元來一躰にて"
+                ],
+                [
+                  "Give them to different people and the natural tendency is for them to pull apart.",
+                  "人々をして司らしむれば自然に一致ならさる勢ありて"
+                ],
+                [
+                  "Trouble must follow in the end.",
+                  "其末必す弊害を生する道理にて候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "Put all three in the hands of a single man, as you must,",
+                  "故に此三職は必一人をして惣へ司らしむれば"
+                ],
+                [
+                  "and the palace and the offices, learning and government, will form a unity.",
+                  "宮中府中學政一致に相成"
+                ],
+                [
+                  "Sentiments and intentions will pass freely between them without fear of estrangement,",
+                  "情義能通し隔絕の憂無之のみならす"
+                ],
+                [
+                  "and the school will naturally gain in authority.",
+                  "學校の勢ひ自然に重相成可申候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A school next to the court",
+          "heading": "",
+          "rows": [
+            [
+              39,
+              [
+                [
+                  "Question. How should the school be laid out?",
+                  "學校の設は如何にして可宜哉。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "Answer. The school should have a hall for the sage, a lecture hall",
+                  "學校の設、聖堂あり講堂あり"
+                ],
+                [
+                  "and a place for discussion and study [for everyone from the lord down to the students].",
+                  "〔君公以下諸生に至迄〕講學所あり。"
+                ],
+                [
+                  "Provide residential quarters [select promising students to live and train here day and night].",
+                  "居寮あり〔俊秀を撰ひ此に詰て晝夜修行せしむ〕。"
+                ],
+                [
+                  "There should be rooms for reading texts aloud and penmanship, premises for mathematics and astronomy, and a place for the martial arts.",
+                  "句讀所習書所あり、算學天文所有り、武藝所あり。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "[Give each instructor in sword, spear, archery, horsemanship, gunnery and the like a practice ground",
+                  "〔劍鎗弓馬炮術等の師範一人に各稽古所を與へ"
+                ],
+                [
+                  "and have him come out to train there daily.]",
+                  "日々此に出て稽古せしむ〕"
+                ],
+                [
+                  "Let the warriors of the domain gather at this school from morning till evening to study the civil and martial ways.",
+                  "國中の士人朝より暮に至り此學校に集り文武の道を講せしむ。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "For the teaching staff there should be a superintendent.",
+                  "教官の設は總教あり。"
+                ],
+                [
+                  "[Choose a suitable man from among high retainers such as elders or members of the lord’s house and put him in charge of school administration.]",
+                  "〔家老或は一門等の大身の內其人を撰て學校の政を司とらしむ〕"
+                ],
+                [
+                  "There is a professor [the man described above, in charge of both civil and martial studies together],",
+                  "教授有り〔是則前條の人物にて文武を分たす惣へ司らしむ〕"
+                ],
+                [
+                  "instructors [who help the professor educate the students],",
+                  "訓導有り〔教授を助て諸生を教養す〕"
+                ],
+                [
+                  "a dormitory head [the senior resident], and teachers of penmanship and reading.",
+                  "寮長あり〔居寮生の長也〕習書師句讀師有り。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "So much for the broad arrangement. Settle the details by weighing the systems of the various domain schools.",
+                  "大抵此等の設にて委しき事は列藩學校の制度を斟酌して行ふ可き事に候。"
+                ],
+                [
+                  "[In the west, Chōshū has the most suitable system.]",
+                  "〔關西には長州の制度尤宜しきを得候〕"
+                ],
+                [
+                  "As for the site, it will be inconvenient unless the school stands immediately adjoining the court.",
+                  "唯塲所の撰は朝廷に引續設けされは便利ならす候。"
+                ]
+              ]
+            ],
+            [
+              39,
+              [
+                [
+                  "The lord himself should come daily, bringing even his personal attendants.",
+                  "君公も左右の人迄被召具て日々に出給ひ"
+                ],
+                [
+                  "From the councilors down, everyone should attend and study even in the briefest spare moment.",
+                  "太夫以下の人も暫の暇にも出席し講學致し候が"
+                ],
+                [
+                  "That above all is the purpose of a school.",
+                  "尤學校の本意にて有之候。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "6": [
+              [
+                2,
+                6,
+                "Military training"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "The lord must be a teacher",
+          "heading": "",
+          "rows": [
+            [
+              40,
+              [
+                [
+                  "In the end all that I have meant to say in this exchange hangs on the heart of the ruler alone.",
+                  "右問答の本意歸宿は人君の一心に關係致し"
+                ],
+                [
+                  "Unless he himself acts as both ruler and teacher,",
+                  "君となり師となり給ふの御身にて無之候ては"
+                ],
+                [
+                  "however excellent the arrangements, the school will at once become one of those latter-day schools and do no good.",
+                  "如何に制度の宜きを得候共忽ち後世の學校に相成其益無御座候。"
+                ],
+                [
+                  "The rise and decline of the school thus lie in the heart of the lord alone.",
+                  "然れは學校の盛衰は君上の一心に有之"
+                ],
+                [
+                  "The rest hardly needs discussing.",
+                  "其他は論に不及候。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "Third month, Kaei 5 [1852].",
+                  "嘉永五年三月"
+                ],
+                [
+                  "Written by Yokoi Shōnan.",
+                  "橫井時存書。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Civil and martial arts",
+      "title": "One path for letters and arms",
+      "info": "Kaei 6 (1853) · What makes a hero?",
+      "jpTitle": "文武一途の說",
+      "sections": [
+        {
+          "title": "The division of scholars and warriors",
+          "heading": "嘉永六年著",
+          "rows": [
+            [
+              40,
+              [
+                [
+                  "[Editor] In Japan and China alike, past and present, Confucian scholars and warriors have drawn a sharp boundary between their domains,",
+                  "和漢古今儒者ト武人ト全ク區域ヲ別ニシ"
+                ],
+                [
+                  "putting limits on the intelligence of the human mind. This essay calls attention to that common ailment.",
+                  "人心ノ聰明ヲ畫ギルノ通病ヲ醒悟シタル書ナリ。"
+                ],
+                [
+                  "Read it alongside the letter to Murata Ujihisa of Echizen.",
+                  "越藩村田氏壽氏ニ贈ルノ書翰參看スヘシ。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What the sages could do",
+          "heading": "",
+          "rows": [
+            [
+              40,
+              [
+                [
+                  "“Whoever makes civil preparations must also make military preparations,” goes the saying.",
+                  "有文備者必有武備と申して"
+                ],
+                [
+                  "The sages and worthies of old were great heroes, men of extraordinary mettle.",
+                  "古の聖賢は大英雄大豪傑にて在ましけり。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "When Yu brought the flood under control, he labored so hard his hands and feet grew calluses.",
+                  "禹の洪水を治め玉ふに手足たこを生する程に自ら働き"
+                ],
+                [
+                  "Tang, Yi Yin, Kings Wen and Wu and the Duke of Zhou bathed in the rain and combed their hair in the wind,",
+                  "成湯伊尹文武周公は雨に浴し風に櫛り"
+                ],
+                [
+                  "taking up shield and spear themselves to put down disorder under heaven.",
+                  "自干戈を執天下の亂を鎭玉ひしは"
+                ],
+                [
+                  "What heroic exploits these were!",
+                  "如何なる英雄豪傑の業なるそや。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "Had Confucius and Mencius found employment in their day,",
+                  "孔子孟子の時に用られ玉はゝ"
+                ],
+                [
+                  "what awe-inspiring deeds we can imagine, punishing rebellious ministers and traitorous sons and pacifying revolt within the four seas.",
+                  "天下の亂臣賊子を誅し四海の叛亂を平けいかめしき業思やられ侍る。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "Zhu Xi said, “There are men of extraordinary mettle who are no sages or worthies.",
+                  "朱子曰、有豪傑而不聖賢者、"
+                ],
+                [
+                  "There has never been a sage or worthy who lacked extraordinary mettle.”",
+                  "未有聖賢而不豪傑也。"
+                ],
+                [
+                  "These words say everything about the cast of the sages’ minds.",
+                  "此言聖賢の心術を盡し"
+                ],
+                [
+                  "What boundless feeling lies in them too!",
+                  "又限りなき感慨の心を寓しぬ。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Two mistakes about military skill",
+          "heading": "",
+          "rows": [
+            [
+              40,
+              [
+                [
+                  "In later ages letters and arms split in two.",
+                  "抑後の世に成りては文武兩端に分れ"
+                ],
+                [
+                  "Even men known as true Confucians and gentlemen have so little acquaintance with military affairs",
+                  "眞儒君子と稱せらるゝ人も武事に疎く"
+                ],
+                [
+                  "that they cannot perform the great task of putting down disorder and restoring what is right.",
+                  "撥亂反正の大事を成すこと能はす。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "So when the four seas rise in turmoil, it falls to a different set of men to take up arms, command the armies and quell disorder.",
+                  "去れは四海波立ぬる時そ干戈を執り三軍を指揮し天下の亂を鎭は別に其人ありて"
+                ],
+                [
+                  "That becomes the business of heroes.",
+                  "英雄豪傑のなす業となりて"
+                ],
+                [
+                  "The Way of the Confucians of our day can scarcely be called a Way useful to the world in peace and turmoil, in ordinary times and in emergencies alike.",
+                  "世の儒者の道は治亂常變に通し天下有用の道とは云ふ可からす。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "Besides, even in a well-ordered world, if military skill weakens and morale declines, how can order last?",
+                  "其上治れる世なれとも武事弱り士氣衰て何を以て其治を保んや。"
+                ],
+                [
+                  "The drift toward disorder is certain.",
+                  "是必亂に趣く勢にて"
+                ],
+                [
+                  "The fall of states in Japan and China throughout history makes this plain.",
+                  "和漢古今亡國のためし歷々として明白なれは"
+                ],
+                [
+                  "Is it not very foolish to think arms serve only to quell disorder?",
+                  "武は唯亂を鎭の道と思ふは甚た愚かなる事ならすや。"
+                ]
+              ]
+            ],
+            [
+              40,
+              [
+                [
+                  "Yet take the military path alone for the human Way and try to govern a country by it in peace and turmoil alike,",
+                  "しかはあれ共武の一途を以て人の道と心得治にも亂にも是を以て國を治めんと欲するは"
+                ],
+                [
+                  "and the evils will be worse still. Calamities beyond words must surely follow.",
+                  "其弊更に甚しく云ふ可からさるの禍を生する事必定なり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Zhu Xi’s needle to the crown of the head",
+          "heading": "",
+          "rows": [
+            [
+              40,
+              [
+                [
+                  "Zhu Xi told Chen Longchuan,",
+                  "朱子陳龍川に告る言に云、"
+                ],
+                [
+                  "“A truly great hero emerges precisely from trembling and taking care, as if standing over an abyss or treading on thin ice.",
+                  "眞正大英雄人却從戰々兢々臨深履薄處做將出來。"
+                ],
+                [
+                  "The rough daring of hot blood is of no use whatever.”",
+                  "若是氣血麁豪却一點使不著也。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Longchuan had seen the weakness of his age and the ingrained inability of scholars to get anything done.",
+                  "是は龍川が其世の衰弱學者の事を成に足らさる弊習を見て"
+                ],
+                [
+                  "He took it on himself to emulate the great heroes of the Han, Tang and later days,",
+                  "漢唐以來の英雄豪傑を以て自ら任し"
+                ],
+                [
+                  "and wrote off Zhu Xi’s learning as impractical and useless.",
+                  "却て朱子の學を迂濶無用に付しより"
+                ],
+                [
+                  "Hence this warning, like a needle driven straight into the crown of his head.",
+                  "角く頂門の一鍼を下し戒られたる言なり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A dangerous remedy for low morale",
+          "heading": "",
+          "rows": [
+            [
+              41,
+              [
+                [
+                  "Look closely at the state of the realm today.",
+                  "熟々當今天下の勢を見るに"
+                ],
+                [
+                  "Peace has lasted nearly three hundred years.",
+                  "太平殆んと三百年に垂として"
+                ],
+                [
+                  "It hardly needs saying that discipline has slackened and popular customs have decayed.",
+                  "綱紀の陵夷民俗の傾廢は申も愚かなれ"
+                ],
+                [
+                  "As for the collapse of the warriors’ spirit, our country has never seen its like.",
+                  "士氣の衰弊に至りては我邦往古以來今日より甚しきは無之。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "We might pity the enfeebled Southern Song as fellow sufferers.",
+                  "彼南宋の衰弱は同病相憐とも云ふへけれ。"
+                ],
+                [
+                  "And the threat pressing on us from the unfathomable malice of the Western barbarians",
+                  "况又洋夷の惡氣計り難きの憂ひ迫りたるは"
+                ],
+                [
+                  "is much like the formidable power of the Jin invaders then.",
+                  "又彼の金虜の勢强大なると同し。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Yet scholars have no ambition to follow a single Way of letters and arms.",
+                  "然るに學者たる者文武一途の道に志さす"
+                ],
+                [
+                  "They lack the discernment and ability to take a hard look at the times and come to the rescue.",
+                  "熟々時勢の有樣をなかめやりて是を救ふの見識力量なし。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "When an outstanding man concerned for the world then appears,",
+                  "是に於て世を憂るの人傑出る時は"
+                ],
+                [
+                  "he dismisses all scholars as impractical and useless and wants to raise the country up by arms alone.",
+                  "一切學者を以て迂濶無用と押片付專ら武の一途を以て國を起さんと欲するは"
+                ],
+                [
+                  "His view fits Longchuan’s as neatly as the two halves of a tally, without anyone putting them together.",
+                  "龍川か見と符節を合せすして同し。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Put this doctrine into practice and it is like attacking the poison of a disease with a violent drug.",
+                  "此說行はるゝ時は譬は激劑を以て病毒を討つか如し。"
+                ],
+                [
+                  "It is bound to rouse the warriors’ spirits for a time and even win a spectacular success.",
+                  "一旦に士氣を張り一旦に奇功奏るの勢あるは必定なれ共"
+                ],
+                [
+                  "But unless it springs from cultivating humanity, righteousness, loyalty and good faith,",
+                  "元來仁義忠誠の心術を磨く"
+                ],
+                [
+                  "from rectifying the heart and making the will sincere,",
+                  "正心誠意の上より推し本き來らされは"
+                ],
+                [
+                  "the evils will appear at once.",
+                  "其弊忽ちに生し"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "It will turn either into a brutal fashion for bluster and violence",
+                  "或は客氣麁暴の手荒き風とも成り"
+                ],
+                [
+                  "or into crude tricks of expediency and self-interest.",
+                  "或は權變功利の拙き術とも流れて"
+                ],
+                [
+                  "That it will finally leave us in a situation beyond remedy is as plain as a reflection in a mirror.",
+                  "其末終に如何とも成し難き勢に落入るは鏡に懸て見るか如し。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "From the bow to Western weapons",
+          "heading": "",
+          "rows": [
+            [
+              41,
+              [
+                [
+                  "Hence we cannot call it the true Way unless substance and function, root and branch, letters and arms all proceed along a single path.",
+                  "去れは道は體用本末文武一途に行るゝに非れは眞の道とは云ふ可からす。"
+                ],
+                [
+                  "One who truly studies the Way and carries in his breast the great cares of the realm and the state",
+                  "苟も眞正の道を學ひ天下國家の大憂を抱くものは"
+                ],
+                [
+                  "must cultivate a mind of humanity, righteousness, loyalty and good faith.",
+                  "仁義忠誠の心術を磨き"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "He must never let hot blood drive him to violence,",
+                  "一點氣血の麁暴に馳せす"
+                ],
+                [
+                  "but with care and reverence think matters through and seek the principle that is balanced, right and exactly fitting.",
+                  "小心謹畏深く事を慮り必ず中正至當の理を得んと欲するは"
+                ],
+                [
+                  "That goes without saying.",
+                  "固より申にも不及。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "The sword, spear, gun and horse are the proper business of a warrior like me. Train with all your might.",
+                  "釼鎗炮馬の業は此の武士の身の職分なれは力を極て習鍊し"
+                ],
+                [
+                  "Hunt in the hills and fields, fish in rivers and at sea.",
+                  "或は山野に狩りし或は川海に漁り"
+                ],
+                [
+                  "Bathe in the rain and comb your hair in the wind. Build up bone and muscle and make body and mind sound.",
+                  "雨に浴し風に櫛り筋骨を逞ふし心體を健になす業は"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Let no day pass in neglect of this, no month in forgetfulness.",
+                  "日として怠らす月として忘れす"
+                ],
+                [
+                  "Let your single-minded resolve, straight as an arrow shaft and strong enough to crush a demon, match the warriors of old.",
+                  "鬼取り拉く武夫の矢竹心の一筋なるは古の武士にも劣らす。"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Master the art of commanding armies and grinding foreign marauders to powder,",
+                  "又彼三軍を指揮し夷賊を韲粉にする兵の法を究て"
+                ],
+                [
+                  "find the way to victory in a hundred battles, quell disorder and bring about peace.",
+                  "百勝の道を得て亂を鎭め治を致す"
+                ],
+                [
+                  "These heroic undertakings are a matter of the first importance in our studies.",
+                  "英雄豪傑の事業は尤我か學術の一大事なれは"
+                ]
+              ]
+            ],
+            [
+              41,
+              [
+                [
+                  "Take as your foundation the way of the bow and arrow in the Genki and Tenshō eras.",
+                  "元龜天正の弓矢の道を本にして"
+                ],
+                [
+                  "Investigate the principles in detail, right down to the weapons and formations prized by those marauders from the West.",
+                  "彼の西洋の夷賊等かもてはやす兵器陣法に至るまて具に其理を究"
+                ],
+                [
+                  "Discard the weaknesses, adopt the strengths, practice until you understand.",
+                  "短を捨て長を取り習熟心得するに非されは"
+                ],
+                [
+                  "Only then can you call yourself a Confucian who studies the Way of the sages and worthies.",
+                  "聖賢の道を學ふの儒者とは云ふ可からす。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Who understands the times?",
+          "heading": "",
+          "rows": [
+            [
+              42,
+              [
+                [
+                  "Sima Decao said, “What do bookish Confucians and ordinary men know of the needs of the hour?",
+                  "司馬德操の云、儒生俗士何識時務、"
+                ],
+                [
+                  "It takes an exceptional man to know the needs of the hour.”",
+                  "識時務在俊傑と。"
+                ],
+                [
+                  "It is precisely because scholars past and present have treated such men as outsiders",
+                  "此の俊傑なるものを古今學者か外樣に見なせはこそ"
+                ],
+                [
+                  "that people lump them together with ordinary fellows as impractical and useless.",
+                  "儒生俗士と並へ稱して迂濶無用とは識らるゝなれ。"
+                ]
+              ]
+            ],
+            [
+              42,
+              [
+                [
+                  "In his thatched cottage Zhuge Liang, Marquis of Wu, laid out the great plan for dividing the realm in three.",
+                  "諸葛武侯は草廬の中に在りて天下三分の大略を定て"
+                ],
+                [
+                  "When he entered service, his deeds bore out his words.",
+                  "用ひらるゝに及て果して其言に背かす。"
+                ]
+              ]
+            ],
+            [
+              42,
+              [
+                [
+                  "The righteous spirit of Zhu Xi’s whole life moved hearts throughout the realm.",
+                  "朱子平生の義氣天下の人心を感動し"
+                ],
+                [
+                  "His writings show how very clear his understanding of military affairs was.",
+                  "尤も兵事に分曉なるは其書を見て明かなり。"
+                ],
+                [
+                  "Had he been raised to command the armies, who could doubt his generalship would have rivaled that of Yue Yi and Zhuge Liang?",
+                  "擧て三軍の司命たらは樂毅諸葛の兵たるもの誰か疑を容る可けんや。"
+                ]
+              ]
+            ],
+            [
+              42,
+              [
+                [
+                  "How much less need be said of Han’s troops!",
+                  "况や韓兵は申にや及はん。"
+                ],
+                [
+                  "That he would have accomplished the great work of reviving the dynasty and recovering lost territory is clearer than a reflection in a mirror.",
+                  "中興恢復の大業鏡に懸て見よりも明かなり。"
+                ],
+                [
+                  "Such is the power of a lifetime of study and practice.",
+                  "是其平生習學の力にして"
+                ],
+                [
+                  "Who besides the Marquis of Wu and Zhu Xi could deserve the name of truly great hero?",
+                  "所謂眞正の大英雄人とは武侯朱子の外に又誰ありてそ稱す可きや。"
+                ]
+              ]
+            ],
+            [
+              42,
+              [
+                [
+                  "If a student of Zhu Xi is ignorant of military affairs and unable to meet the needs of peace and disorder, ordinary times and emergencies,",
+                  "然れは朱子を學ふものゝ武事に疎く治亂常變に通せさるは"
+                ],
+                [
+                  "he is a musty Confucian, a commonplace man, an impractical and useless scholar.",
+                  "腐儒なれ俗士なれ迂濶無用の學者にて"
+                ],
+                [
+                  "To make himself the laughingstock of a Decao of our day, is that not a terrible disgrace to this learning?",
+                  "今の德操たらん人の笑ひを取るは此學の大なる恥ならすや。"
+                ]
+              ]
+            ],
+            [
+              42,
+              [
+                [
+                  "I set this down simply to put it to my fellow students.",
+                  "記して同學の諸君子に告くと云爾。"
+                ],
+                [
+                  "First month, Kaei 6 [1853].",
+                  "嘉永六年正月"
+                ],
+                [
+                  "Respectfully, Yokoi Shōnan.",
+                  "橫井時存拜。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Three Dynasties",
+      "native": "三代",
+      "period": "Ancient models",
+      "note": "Xia, Shang and Zhou. Their institutions provide an ideal against which both writers judge domain schools."
+    },
+    {
+      "name": "Matsudaira Shungaku",
+      "native": "松平春岳",
+      "period": "1828–1890",
+      "note": "Matsudaira Yoshinaga, lord of Fukui in Echizen. The headnote attributes the inquiry about organizing a school to him."
+    },
+    {
+      "name": "Echizen",
+      "native": "越前",
+      "period": "Hokuriku",
+      "note": "Province on the Sea of Japan including Fukui, the domain ruled by Matsudaira Shungaku.",
+      "en": "Echizen",
+      "ja": "越前|越藩"
+    },
+    {
+      "name": "Emperor Taizong",
+      "native": "唐太宗",
+      "period": "Reigned 626–649",
+      "note": "Li Shimin, second emperor of the Tang. The figure of eight thousand is part of Shōnan’s argument about the limits of schooling.",
+      "en": "Emperor Taizong of Tang"
+    },
+    {
+      "name": "Imperial Academy",
+      "native": "大學",
+      "period": "China",
+      "note": "The Taixue, an institution for training students in the classics under imperial auspices.",
+      "en": "(?:Imperial )?Academy"
+    },
+    {
+      "name": "Emperor Xuan",
+      "native": "宣帝",
+      "period": "Reigned 74–49 BCE",
+      "note": "Western Han emperor. His remark on combining the ways of kings and hegemons appears in the History of the Han, chapter 9.",
+      "en": "Emperor Xuan of Han",
+      "ja": "漢の宣帝"
+    },
+    {
+      "name": "Chōshū",
+      "native": "長州",
+      "period": "Western Honshu",
+      "note": "Domain governed by the Mōri house from Hagi. The school Shōnan has in mind is the Meirinkan."
+    },
+    {
+      "name": "Yokoi Shōnan",
+      "native": "橫井時存",
+      "period": "1809–1869",
+      "note": "Confucian scholar from Kumamoto, later an adviser in Fukui. Both texts bear his personal name 時存."
+    },
+    {
+      "name": "Murata Ujihisa",
+      "native": "村田氏壽",
+      "period": "1821–1899",
+      "note": "Fukui retainer also known as Murata Hikotarō. The collected edition directs readers to Shōnan’s letter to him."
+    },
+    {
+      "name": "Yu",
+      "native": "禹",
+      "period": "Sage kings",
+      "note": "Remembered for bringing the great flood under control through years of physical labor and for founding the Xia dynasty."
+    },
+    {
+      "name": "Tang",
+      "native": "成湯",
+      "period": "Early Shang",
+      "note": "The conqueror of Xia and founding king of Shang. Distinct from the much later Tang dynasty."
+    },
+    {
+      "name": "Yi Yin",
+      "native": "伊尹",
+      "period": "Early Shang",
+      "note": "Minister who helped Tang establish the Shang dynasty and instructed his successors."
+    },
+    {
+      "name": "Kings Wen and Wu",
+      "native": "文王・武王",
+      "period": "Founders of Zhou",
+      "note": "Father and son credited with founding the Zhou order. Here 文武 names two kings. Elsewhere in the essay it usually means letters and arms.",
+      "en": "Kings Wen and Wu",
+      "ja": "文武(?=周公)"
+    },
+    {
+      "name": "Duke of Zhou",
+      "native": "周公",
+      "period": "Early Zhou",
+      "note": "Brother of King Wu, remembered as regent and architect of Zhou institutions."
+    },
+    {
+      "name": "Confucius",
+      "native": "孔子",
+      "period": "551–479 BCE",
+      "note": "Teacher from Lu. Shōnan asks what political and military deeds he might have performed if given the opportunity."
+    },
+    {
+      "name": "Mencius",
+      "native": "孟子",
+      "period": "Fourth century BCE",
+      "note": "Itinerant teacher of rulers, paired here with Confucius as a man capable of restoring political order."
+    },
+    {
+      "name": "Zhu Xi",
+      "native": "朱子",
+      "period": "1130–1200",
+      "note": "Southern Song scholar known for his commentaries on the Four Books. Shōnan imagines him commanding armies against the Jin."
+    },
+    {
+      "name": "Chen Longchuan",
+      "native": "陳龍川",
+      "period": "1143–1194",
+      "note": "Chen Liang, a Southern Song writer and advocate of recovering the north. He debated Zhu Xi on moral cultivation and political achievement.",
+      "en": "(?:Chen )?Longchuan",
+      "ja": "(?:陳)?龍川"
+    },
+    {
+      "name": "Southern Song",
+      "native": "南宋",
+      "period": "1127–1279",
+      "note": "The Song court south of the Yangzi after the loss of the northern capital to the Jin."
+    },
+    {
+      "name": "Jin",
+      "native": "金虜",
+      "period": "1115–1234",
+      "note": "The Jurchen dynasty that conquered northern China. The second character in Shōnan’s term is derogatory.",
+      "en": "Jin invaders"
+    },
+    {
+      "name": "Genki and Tenshō",
+      "native": "元龜天正",
+      "period": "1570–1592",
+      "note": "Successive Japanese eras associated with the campaigns of Oda Nobunaga and Toyotomi Hideyoshi."
+    },
+    {
+      "name": "Sima Decao",
+      "native": "司馬德操",
+      "period": "Late Eastern Han",
+      "note": "Sima Hui, courtesy name Decao, a scholar known for identifying talent. Tradition credits him with recommending Zhuge Liang to Liu Bei.",
+      "en": "(?:Sima )?Decao",
+      "ja": "(?:司馬)?德操"
+    },
+    {
+      "name": "Zhuge Liang",
+      "native": "諸葛武侯",
+      "period": "181–234",
+      "note": "Strategist and chief minister of Shu Han. Wuhou, Marquis of Wu, is a shortened form of his posthumous title.",
+      "en": "Zhuge Liang(?:, Marquis of Wu)?|Marquis of Wu",
+      "ja": "諸葛武侯|諸葛|武侯"
+    },
+    {
+      "name": "Yue Yi",
+      "native": "樂毅",
+      "period": "Third century BCE",
+      "note": "General of Yan who led a coalition against Qi. Zhuge Liang was said to have compared himself with him."
+    }
+  ]
+}

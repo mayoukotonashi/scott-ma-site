@@ -211,7 +211,7 @@ function createConcepts() {
       const name=textOf(pairs.get(ref));
       counts.set(name,(counts.get(name)||0)+1);
     }
-    const all=library || byPage ? 'All texts' : byBook ? 'All books' :
+    const all=schoolTexts ? 'All parts' : library || byPage ? 'All texts' : byBook ? 'All books' :
       work==='nogyo-honron' ? 'All chapters' : work==='nosei-honron' ? 'All scrolls' : 'All volumes';
     scope.replaceChildren(new Option(all+' · '+t.refs.length,''));
     for(const [name,n] of counts) scope.add(new Option(name+' · '+n,name));

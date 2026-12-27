@@ -1,0 +1,1967 @@
+{
+  "meta": {
+    "title": "A Proposal for Education",
+    "short": "Gakusei ikensho",
+    "japanese": "學政意見書",
+    "series": "Gakusei ikensho",
+    "author": "Sakuma Shōzan",
+    "author_ja": "佐久間象山",
+    "dates": "1837",
+    "image": "flora-japonica-hydrangea.webp",
+    "image_alt": "Blue hydrangea with green leaves",
+    "image_credit": "Philipp Franz von Siebold and Joseph Gerhard Zuccarini, <a href=\"https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_SZ52.png\"><i>Hydrangea otaksa</i></a>, plate 52 of <i>Flora Japonica</i> (Leiden, 1835–1870). Public domain. Detail.",
+    "ndl": "949396",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Sakuma Shōzan’s Gakusei ikensho (1837) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "Shōzan wants Matsushiro to open a school today. The buildings can wait. His proposal sets the hours, assigns the seats and asks how a poor student can afford to turn down a side job. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “素讀”, “素読” or “sodoku”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1-5\">Rewards and penalties</a><a href=\"#part-2-5\">Algebra and medicine</a><a href=\"#part-3\">Conduct</a><a href=\"#part-4\">Letter to Yazawa</a></nav>",
+    "notes": "<h3>One submission and its accompanying letter</h3>\n<p>Sakuma Shōzan (1811–1864) was twenty-seven by Japanese reckoning when he made this proposal for Matsushiro. He signs as Keinosuke (啓之助). His <a href=\"#part-1\">opening case</a> leads to ten articles of <a href=\"#part-2\">educational policy</a> and a separate set of ten <a href=\"#part-3\">rules for pupils</a>. In the <a href=\"#part-4\">letter to Yazawa Kenmotsu</a>, he explains what teaching costs him personally.</p>\n<p>The four divisions here follow the complete entry 學政意見書並に藩老矢澤監物に呈する書, dated Tenpō 8, fifth month, twenty-seventh day (1837). The source is <i>Shōzan zenshū</i> 象山全集, upper volume, edited by 信濃教育會 (尚文館, 1913), pp. 67–79, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/949396/1/126\">images 126</a>–<a href=\"https://dl.ndl.go.jp/pid/949396/1/132\">132</a>. The next proposal, on the duties of magistrates, starts on the same final page. The letter abbreviates the addressee’s surname to 矢.</p>\n<h3>What counts as progress?</h3>\n<p>Shōzan moves from <a href=\"#part-1-7\">the supposed impracticality of readers</a> to a precise administrative question. How many months does a pupil need for <a href=\"#p2-17-4\">the celestial element method</a> in algebra? The timetable should be set after consulting each field, with an average pupil in view. Compare <a href=\"/reference/gakko-mondo/#part-1-12\">Shōnan’s rooms for mathematics and astronomy</a> and <a href=\"/reference/jukusei/#part-1-5\">Baien on a junior who surpasses a senior</a>.</p>\n<h3>Numbers and readings</h3>\n<p>The overlapping ages of fifteen and twenty-five and the estimates of years spent in study follow the print. Bells count down from morning six through five and four to nine at noon. Two of these intervals span roughly four modern hours at the equinox. <i>Koku</i> is a measure of volume used to reckon a domain’s assessed yield in rice.</p>\n<p>On <a href=\"https://dl.ndl.go.jp/pid/949396/1/131\">image 131</a> the fourth rule prints 學業不成就. The English takes the negative to be intrusive in the parallel phrase about completing one’s studies and perfecting one’s conduct. The transcription expands the ligature ゟ to より in 出精候より on <a href=\"https://dl.ndl.go.jp/pid/949396/1/128\">image 128</a> and 三代之昔より on <a href=\"https://dl.ndl.go.jp/pid/949396/1/129\">image 129</a>. The translation of 相塲割 on <a href=\"https://dl.ndl.go.jp/pid/949396/1/129\">image 129</a> as proportional division is tentative. Brackets 〔 〕 set off smaller type in the source.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/949396\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+  },
+  "glossary": {
+    "文學": {
+      "reading": "bungaku",
+      "kana": "ぶんがく",
+      "definition": "Learning through books and letters, including classical study.",
+      "cue": "letters|literary"
+    },
+    "子弟": {
+      "reading": "shitei",
+      "kana": "してい",
+      "definition": "The younger generation of a household, especially its sons and younger brothers.",
+      "cue": "boys|sons|youth"
+    },
+    "學校": {
+      "reading": "gakkō",
+      "kana": "がっこう",
+      "definition": "A school. Its buildings, staff and connection with the governing household are all at issue.",
+      "cue": "school[s]?"
+    },
+    "風俗": {
+      "reading": "fūzoku",
+      "kana": "ふうぞく",
+      "definition": "The prevailing customs and habits of a community. Rulers hope to improve them by educating people.",
+      "cue": "customs|public morals"
+    },
+    "人才": {
+      "reading": "jinzai",
+      "kana": "じんざい",
+      "definition": "People of ability, the object of rival proposals for education and recruitment.",
+      "cue": "talent(?:ed)?|able men",
+      "forms": [
+        "人材"
+      ]
+    },
+    "文武": {
+      "reading": "bunbu",
+      "kana": "ぶんぶ",
+      "definition": "Letters and arms. The pairing covers civil learning and military training as well as the conduct of public affairs.",
+      "cue": "letters and arms|civil and (?:martial|military)|arms|letters"
+    },
+    "經濟": {
+      "reading": "keizai",
+      "kana": "けいざい",
+      "definition": "Statecraft. Here it means managing the affairs of a polity and its people, a wider sense than modern economics.",
+      "cue": "statecraft|statesman|govern"
+    },
+    "人情": {
+      "reading": "ninjō",
+      "kana": "にんじょう",
+      "definition": "Human feelings and motives as a field of knowledge essential to public service.",
+      "cue": "human feelings|affection|feelings"
+    },
+    "學問": {
+      "reading": "gakumon",
+      "kana": "がくもん",
+      "definition": "Learning as a discipline of conduct and judgment as well as the study of texts.",
+      "cue": "learning|study"
+    },
+    "心術": {
+      "reading": "shinjutsu",
+      "kana": "しんじゅつ",
+      "definition": "The orientation and habits of the heart, revealed in the use one makes of learning.",
+      "cue": "heart|mind[s]?"
+    },
+    "諸生": {
+      "reading": "shosei",
+      "kana": "しょせい",
+      "definition": "The students collectively, usually young men training for service.",
+      "cue": "students|pupils"
+    },
+    "學政": {
+      "reading": "gakusei",
+      "kana": "がくせい",
+      "definition": "The governance of education. Shōzan includes rules, appointments, incentives and the organization of time.",
+      "cue": "education(?:al policy)?|policy"
+    },
+    "御家中": {
+      "reading": "go-kachū",
+      "kana": "ごかちゅう",
+      "definition": "The body of retainers serving the lord of the domain, including their households.",
+      "cue": "retainers?|retainer houses"
+    },
+    "御上": {
+      "reading": "o-kami",
+      "kana": "おかみ",
+      "definition": "The authority above the petitioner, especially the domain lord.",
+      "cue": "lord|those above"
+    },
+    "賢才": {
+      "reading": "kensai",
+      "kana": "けんさい",
+      "definition": "Ability joined to worth, or those who possess both.",
+      "cue": "worthy|talent|able men"
+    },
+    "學堂": {
+      "reading": "gakudō",
+      "kana": "がくどう",
+      "definition": "The hall where students assemble and where even the last seat has disciplinary force.",
+      "cue": "hall|school"
+    },
+    "正學": {
+      "reading": "seigaku",
+      "kana": "せいがく",
+      "definition": "Orthodox learning, here identified with the teaching of the Cheng brothers and Zhu Xi.",
+      "cue": "orthodox learning"
+    },
+    "修行": {
+      "reading": "shugyō",
+      "kana": "しゅぎょう",
+      "definition": "Sustained personal training. The word covers the teacher’s own unfinished education.",
+      "cue": "training|studies|study"
+    },
+    "修業": {
+      "reading": "shūgyō",
+      "kana": "しゅうぎょう",
+      "definition": "Following a course of study through practice under instruction.",
+      "cue": "training|study|practice"
+    },
+    "素讀": {
+      "reading": "sodoku",
+      "kana": "そどく",
+      "definition": "Learning to read a classical text aloud before undertaking full interpretation.",
+      "cue": "recit(?:ation|e|ing)"
+    },
+    "質問": {
+      "reading": "shitsumon",
+      "kana": "しつもん",
+      "definition": "Questions addressed to a teacher, assigned their own time alongside recitation.",
+      "cue": "questions"
+    },
+    "會讀": {
+      "reading": "kaidoku",
+      "kana": "かいどく",
+      "definition": "A meeting for reading and discussing a text in company.",
+      "cue": "group readings|reading meetings"
+    },
+    "小學": {
+      "reading": "shōgaku",
+      "kana": "しょうがく",
+      "definition": "Elementary learning. Habits of conduct belong to this stage alongside basic textual skills.",
+      "cue": "elementary"
+    },
+    "大學": {
+      "reading": "daigaku",
+      "kana": "だいがく",
+      "definition": "Higher learning, the study of principles building on elementary formation.",
+      "cue": "higher"
+    },
+    "勸懲": {
+      "reading": "kanchō",
+      "kana": "かんちょう",
+      "definition": "Paired incentives and penalties, pictured as treasure ahead and a snake in pursuit.",
+      "cue": "incentives|penalties"
+    },
+    "頭取": {
+      "reading": "tōdori",
+      "kana": "とうどり",
+      "definition": "Director of the study hall, ultimately responsible for instruction and discipline.",
+      "cue": "director"
+    },
+    "世話役": {
+      "reading": "sewayaku",
+      "kana": "せわやく",
+      "definition": "Tutor responsible for reading, questions and records. A successful student can replace one.",
+      "cue": "tutors?"
+    },
+    "筆頭": {
+      "reading": "hittō",
+      "kana": "ひっとう",
+      "definition": "Head of a local group of ten, responsible for reporting absences.",
+      "cue": "head"
+    },
+    "內職": {
+      "reading": "naishoku",
+      "kana": "ないしょく",
+      "definition": "Supplementary paid work to make ends meet on a retainer’s income.",
+      "cue": "side jobs|work on the side"
+    },
+    "怠惰": {
+      "reading": "taida",
+      "kana": "たいだ",
+      "definition": "Failure to apply oneself. Shōzan distinguishes it from absences due to family obligations.",
+      "cue": "lapses|slacken|idleness|laziness"
+    },
+    "世故": {
+      "reading": "seko",
+      "kana": "せこ",
+      "definition": "Knowledge of worldly affairs, especially how to deal with other people.",
+      "cue": "worldly affairs"
+    },
+    "規則": {
+      "reading": "kisoku",
+      "kana": "きそく",
+      "definition": "Formal rules, including a code of conduct for the study hall.",
+      "cue": "rules"
+    },
+    "末席": {
+      "reading": "masseki",
+      "kana": "まっせき",
+      "definition": "Lowest place in the seating order, used as a sanction for laziness or insubordination.",
+      "cue": "last seat"
+    },
+    "放逐": {
+      "reading": "hōchiku",
+      "kana": "ほうちく",
+      "definition": "Expulsion from the hall. Pardon followed by a family petition can open the way back.",
+      "cue": "expel(?:led)?"
+    },
+    "白文": {
+      "reading": "hakubun",
+      "kana": "はくぶん",
+      "definition": "A classical text without reading aids. Independent reading of such texts is an early goal.",
+      "cue": "unmarked text"
+    },
+    "天元術": {
+      "reading": "tengenjutsu",
+      "kana": "てんげんじゅつ",
+      "definition": "A method in East Asian algebra of setting up polynomial equations in one unknown, called the celestial element.",
+      "cue": "celestial element method"
+    }
+  },
+  "parts": [
+    {
+      "name": "Memorial",
+      "title": "A school before there is a building",
+      "info": "Tenpō 8 (1837) · A proposal for Matsushiro",
+      "jpTitle": "學政意見書",
+      "sections": [
+        {
+          "title": "What punishment cannot do",
+          "heading": "天保八年五月廿七日",
+          "rows": [
+            [
+              126,
+              [
+                [
+                  "I submit these thoughts in confidence on the conduct of education.",
+                  "御學政之義に付御內々申上候。"
+                ],
+                [
+                  "The great guiding principle of the sages is that in governing a state",
+                  "凡國家を治め候には"
+                ],
+                [
+                  "one must take as one’s foundation the correction of customs and the fostering of worthy talent.",
+                  "必らず風俗を正し賢才を養ふを以て本と致候事聖人の大經に御座候。"
+                ]
+              ]
+            ],
+            [
+              126,
+              [
+                [
+                  "When customs are awry, no frequency of punishment will put an end to wrongdoing.",
+                  "風俗不正候得ば刑罰しげしと云とも奸邪絕ず、"
+                ],
+                [
+                  "When able men are scarce, however numerous the offices, I think business will go unsettled.",
+                  "賢才少分に御座候得ば官職多しと雖も事務調はざる事奉存候。"
+                ]
+              ]
+            ],
+            [
+              126,
+              [
+                [
+                  "To put those customs right and bring up worthy men",
+                  "其風俗を正し賢才を生育仕候には"
+                ],
+                [
+                  "we must put education on a firm footing, study the Confucian arts,",
+                  "學政を張り儒術を學び"
+                ],
+                [
+                  "elucidate the Way and the arts and make the principles of right conduct second nature.",
+                  "道藝を講明し義理を致習熟の外有御座間敷候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Why wait for a grand building?",
+          "heading": "",
+          "rows": [
+            [
+              126,
+              [
+                [
+                  "It is our good fortune that from the first days of his rule our lord has intended to establish a school.",
+                  "幸に當御上御初政より學校御取立の思召被爲在"
+                ],
+                [
+                  "I am deeply grateful for the successive steps taken toward it.",
+                  "段々其御催有之誠に難有御事に御座候。"
+                ],
+                [
+                  "Yet work has still not begun. No doubt there are many considerations of weight.",
+                  "然る處今以右御手初無御座候事定而種々御深慮も可被爲在候得ども"
+                ]
+              ]
+            ],
+            [
+              126,
+              [
+                [
+                  "The conduct of education is the very foundation of good government.",
+                  "御學政之儀は御治道の御根本に候得ば"
+                ],
+                [
+                  "I submit that the domain cannot afford to neglect it for a single day.",
+                  "於御國家之上一日も廢せられ間敷御義と奉存候。"
+                ]
+              ]
+            ],
+            [
+              126,
+              [
+                [
+                  "As I try to understand why the matter rests at the stage of instructions alone,",
+                  "右を唯御注文のみにて御手始無御座候事奉察候所"
+                ],
+                [
+                  "I wonder whether the wish to examine the site with the utmost care,",
+                  "學校の塲所柄も能々御吟味有之"
+                ],
+                [
+                  "to erect magnificent halls and make ample provision for stipends",
+                  "堂宇も壯大に御構被成餼廩之御入料も充分に御定め被遊度等之義にて"
+                ],
+                [
+                  "has made it hard to take decisive action.",
+                  "御果敢々々敷も難被爲成儀にも御座候哉。"
+                ]
+              ]
+            ],
+            [
+              126,
+              [
+                [
+                  "In my humble opinion, even if every one of these arrangements were complete and without defect,",
+                  "乍然愚意奉存候には右等之儀假令一々御全備にて御缺目無御座候共"
+                ],
+                [
+                  "they would hardly be the essentials of educational policy.",
+                  "是は御學政之上にて御簡要之義には無之。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Why do I say this? Suppose those above have little real desire to correct customs and foster talent,",
+                  "其義如何と御座候に自然御上にて風俗を御正し賢才を御生育被遊度御誠意薄く"
+                ],
+                [
+                  "have missed the true intent of the schools of the Three Dynasties",
+                  "三代學校之眞意を御汲取も無御座"
+                ],
+                [
+                  "and build a school merely for appearances and reputation.",
+                  "唯外見外聞のみに學校御建立と申ものに御座候はゞ"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Even a project as grand as the Confucian Hall in Edo, at enormous annual expense,",
+                  "假令江戶聖堂之如き大御普請有之年々之御物入多分御費御座候共"
+                ],
+                [
+                  "would bring the domain little substantial benefit.",
+                  "御國家之上に於而其御大益有御座間敷候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "But if our lord sincerely intends to lay the foundation of good government",
+                  "若又御上にて御治道の御根本を御建被遊候御誠意にて"
+                ],
+                [
+                  "and faithfully reproduces the intent of the schools of the Three Dynasties,",
+                  "三代學校之眞意を能御寫取被遊候はゞ"
+                ],
+                [
+                  "he need only lay down a simple set of rules with things as they stand.",
+                  "只今の儘にて唯一通之御規則被爲定候のみ"
+                ],
+                [
+                  "Without immediately constructing an academy or incurring great expense,",
+                  "早速學舘之御造營にも不及多分之御入料も掛らず候て"
+                ],
+                [
+                  "we could have a school of the Three Dynasties this very day.",
+                  "今日より直に三代之學校に相成可申候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What fifteen years of study can do",
+          "heading": "",
+          "rows": [
+            [
+              127,
+              [
+                [
+                  "In fifteen years the shallow, frivolous habits of our warriors would be utterly transformed.",
+                  "左候者十五年にして偷薄浮靡之士風一變仕"
+                ],
+                [
+                  "Let everyone grasp that letters without arms are no true letters,",
+                  "文のみにて武なく候ては眞文にあらず"
+                ],
+                [
+                  "nor arms without letters true arms.",
+                  "武のみにて無文候得ば眞武に非ざる事を銘々可致會得候得者"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "The sons of the retainer houses will naturally grow into true warriors,",
+                  "御家中之子弟自ら誠之士らしく相成可申"
+                ],
+                [
+                  "and one outstanding talent after another will arise among them.",
+                  "其間には追々拔群の人材も奮起可仕候。"
+                ],
+                [
+                  "In thirty years every retainer will be capable in letters and arms.",
+                  "三十年に相成候はば御家中盡く文武の良材と相成り"
+                ],
+                [
+                  "The domain will lack for nothing in any branch of service.",
+                  "何事に不因御國家之御間缺無御座候樣相成可申候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "In antiquity a boy entered school at eight and first took office at forty.",
+                  "古代八歲にて學校に入り四十歲にして始て仕ると申せば"
+                ],
+                [
+                  "That meant thirty-one or thirty-two years of training.",
+                  "其間三十一二年の修業を加へ候儀に御座候。"
+                ],
+                [
+                  "That is why talent flourished then to a degree later ages can scarcely match.",
+                  "是古代人材の盛にして後世の難及譯合に御座候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Even now, in fifteen years a child of eight will be twenty-two or twenty-three, a youth of sixteen thirty.",
+                  "只今にても十五年相立候得ば八歲之者は廿二三に相成十六歲の者は三十に相成申候。"
+                ],
+                [
+                  "With steady effort until then, he should amount to something whatever the undertaking.",
+                  "夫迄不斷出精仕候はゞ何事に不因一廉出來可申候。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "4": [
+              [
+                4,
+                3,
+                "Five or seven more years"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Shōzan measures his own progress",
+          "heading": "",
+          "rows": [
+            [
+              127,
+              [
+                [
+                  "For all the meagerness of my natural gifts, thanks to the great kindness shown me",
+                  "私底不才之生質に御座候得共以御厚恩"
+                ],
+                [
+                  "I have applied myself to letters since about fourteen, with no great lapses up to my present age of twenty-seven.",
+                  "十四歲頃より文事心掛當年二十七歲まで甚の怠惰不仕候得ば"
+                ],
+                [
+                  "Though I only recently set my sights on the orthodox learning of the Cheng brothers and Zhu Xi,",
+                  "近來迄程朱之正學に不志罷在候ても"
+                ],
+                [
+                  "I can manage the ordinary business of letters after a fashion.",
+                  "文事一通りの事は先何とか出來仕候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Judging from this, imagine a man of ability and moral stature",
+                  "是に因て見候得ば才氣德量御座候人"
+                ],
+                [
+                  "who follows orthodox learning from the outset under regulations laid down by our lord and trains for fifteen years.",
+                  "始より御上之御法制に因て正學に從ひ十五年の間其修行を重ね候はゞ"
+                ],
+                [
+                  "I could hardly put myself in the same class.",
+                  "實私輩の比には有御座間敷奉存候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Yet even I, granted another fifteen years of such favor,",
+                  "併私迚も此上以御厚恩今十五年"
+                ],
+                [
+                  "now elucidating matters in books, now honing my skills in affairs,",
+                  "或は書上に講明仕或は事上に練磨仕候はゞ"
+                ],
+                [
+                  "might reach a point where I could face the world without shame.",
+                  "天下に對し恥かしからぬ程には相成可申候。"
+                ],
+                [
+                  "If so, even a man without talent can make a fair showing with thirty years of study.",
+                  "左樣に御座候得ば不才の人にても三十年學び候得ば大抵には出來上り可申候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Treasure ahead, a snake behind",
+          "heading": "",
+          "rows": [
+            [
+              127,
+              [
+                [
+                  "People blame the recent decline of letters and arms among the retainers on the shallowness of their moral habits.",
+                  "近來御家中文武致衰廢候事風義の偷薄より起ると申ものゝ"
+                ],
+                [
+                  "With all respect, I think the ultimate cause is the want of an established educational policy and of any system of incentives and penalties.",
+                  "乍恐畢竟は御學政不立御勸懲之御法無御座候故と奉存候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "Every year books are bestowed on boys who finish reciting the Four Books and Five Classics at an early age.",
+                  "幼年にて四書五經素讀相濟候者へ年々御書物被下置候之類"
+                ],
+                [
+                  "There are one or two such gestures of encouragement.",
+                  "一二御勸の姿に御座候得共"
+                ],
+                [
+                  "Yet a boy who grows up without so much as reciting the Four Books incurs no penalty whatever.",
+                  "年丈け候て四書之素讀も不仕者へ一向何の御懲も無御座候得者"
+                ],
+                [
+                  "So even the incentives naturally cease to have effect.",
+                  "御勸の方も自然と不被行樣相成行き候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "In government generally incentives and penalties are essential. Neither can be dispensed with.",
+                  "一體御政務之上には御勸懲之義至て簡要にて偏廢難相成事と奉存候。"
+                ],
+                [
+                  "Without them most laws and orders turn into empty gestures.",
+                  "御勸懲無御座候得ば御法令も多くは徒事と相成候。"
+                ]
+              ]
+            ],
+            [
+              127,
+              [
+                [
+                  "When incentives and penalties are real, it is as if you had treasure before you and a snake pursuing you from behind.",
+                  "眞の御勸懲御座候節は譬ば前に寳物御座候て跡より虵に被追候樣なるものに御座候。"
+                ],
+                [
+                  "Everyone wants the treasure, and there is the snake at your heels.",
+                  "寳物は誰々も欲しき物に候處跡よりは虵追懸來候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "Go forward gathering up the treasure and you both escape the bite and make a profit.",
+                  "寳物を取る〳〵前へ進候得ば虵に不被咬のみならず己れ利德を得候事に御座候。"
+                ],
+                [
+                  "Sit still or turn back and you miss the treasure and get bitten.",
+                  "若其塲に居すはり又は跡戾りを致候得ば寳物をも不取して虵に被咬候。"
+                ],
+                [
+                  "Everyone dislikes that prospect, so people are quick to see the good and turn to what is right.",
+                  "此樣の事は誰もいやに候故善を見義に遷候事速に御座候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Why the poor take side jobs",
+          "heading": "",
+          "rows": [
+            [
+              128,
+              [
+                [
+                  "Hitherto we have had no genuine system of incentives and penalties.",
+                  "只今迄眞の御勸懲無御座候故"
+                ],
+                [
+                  "Those who like letters and arms apply themselves. Those who dislike them can leave them alone and still get by.",
+                  "文武をも好候者は心掛候得共嫌の者は不心掛夫にても事濟候得ば"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "Why wear out one’s powers of concentration and toil bodily at letters and arms",
+                  "根氣を費し筋骨を勞し文武を致出精候より"
+                ],
+                [
+                  "when a poor man comes out better taking even a little work on the side?",
+                  "貧窮の者は少々宛も內職等致し候方割合宜敷候と"
+                ],
+                [
+                  "That is how over half the retainers see it.",
+                  "心得候者御家中過半に御座候。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                2,
+                8,
+                "Allowances for poor students"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Does reading make people impractical?",
+          "heading": "",
+          "rows": [
+            [
+              128,
+              [
+                [
+                  "In such a climate, the rare person who prefers books to chasing money is most often an eccentric by nature.",
+                  "右樣之人氣之中稀に財利に不走書籍等好候者先は偏氣に生付候者多分に御座候。"
+                ],
+                [
+                  "With that native bias, he may read the classics and histories eagerly,",
+                  "其偏氣之生付に御座候故經史等好み讀候ても"
+                ],
+                [
+                  "yet fail to accumulate enough real experience of investigating things and probing principle to transform his temperament.",
+                  "格物窮理の眞を積み氣質を變化致候迄に至らざる者は"
+                ],
+                [
+                  "Then he will inevitably be ignorant of human feelings and unfamiliar with worldly affairs.",
+                  "必人情に不通世故に疎き者に御座候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "Ordinary people never ask why. They see such men and conclude that reading books makes one ignorant of human feelings and worldly affairs.",
+                  "俗人其本を不尋唯右等の人を見て書物を讀候者は人情世故に疎く相成候と心得"
+                ],
+                [
+                  "To despise the study of letters on those grounds strikes me as outrageous.",
+                  "文學を忌嫌ひ候事以の外の義と奉存候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "The very purpose of learning is to clarify the way of the five relationships and the five constant virtues,",
+                  "本學問者五倫五常之道を明にし"
+                ],
+                [
+                  "become thoroughly conversant with human feelings and worldly affairs, and govern the realm and its states.",
+                  "人情世故に致通達天下國家を經濟いたし候外無御座候。"
+                ],
+                [
+                  "Yet that prejudice is so deeply ingrained that even the highly gifted forgo study and let the years pass in vain. It is deplorable.",
+                  "然るを右樣の習氣人心に染込罷在候故高才の人迄も學問は不致事に相成徒に歲月を送候は歎敷事に御座候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Try the plan while building proceeds",
+          "heading": "",
+          "rows": [
+            [
+              128,
+              [
+                [
+                  "Looking about me now, I see many retainers of considerable talent and fine disposition.",
+                  "當節御家中を見渡し候所餘程の高才美質も數多御座候得共"
+                ],
+                [
+                  "Yet these gifts have gone unnourished by the orthodox learning of the sages and worthies,",
+                  "聖賢之正學を以て其才質を養立ず候故"
+                ],
+                [
+                  "so very few grasp the broad principles of statecraft.",
+                  "經濟之大體を會得仕候者甚寡。"
+                ],
+                [
+                  "Hence, I believe, there are places our lord’s beneficent influence fails to reach.",
+                  "是に因て御上の御德澤も不行渡所御座候樣に奉存候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "How much precious talent have we wasted for want of a policy of education?",
+                  "畢竟只今迄御學政無御座候故可惜人材幾計廢し候や"
+                ],
+                [
+                  "It passes all reckoning. I cannot suppress a sigh.",
+                  "數へ計りがたく誠に不堪歎息義に御座候。"
+                ],
+                [
+                  "Fortunately our enlightened lord has resolved to act. If I may say so, this is indeed a great service to the domain.",
+                  "幸に御上御英明に被爲在此に思召被爲立候御事誠に御國家に於而乍憚御大功と奉存候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "Eager to see results as soon as possible,",
+                  "何卒少しも早く其驗し顯候樣仕度"
+                ],
+                [
+                  "I ventured a plan to recover the intent of the Three Dynasties and apply it today.",
+                  "三代之遺意を寫し當今に施し候愚策申上候所"
+                ],
+                [
+                  "Asked to put it in writing, I submit an outline for your inspection.",
+                  "書取申上候樣御座候に付大略認取奉入御覽候。"
+                ],
+                [
+                  "If you try this plan while the school buildings are being completed, the advantages should be apparent at once.",
+                  "學校御普請等御出來迄此策御試被成下候はゞ其御利益御座候處忽相顯可申候。"
+                ],
+                [
+                  "Here is the plan in brief.",
+                  "策略左に申上候。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Policy",
+      "title": "Ten articles for a domain school",
+      "info": "Admission, examinations and appointments",
+      "jpTitle": "學政策",
+      "sections": [
+        {
+          "title": "1. All sons of retainer families",
+          "heading": "",
+          "rows": [
+            [
+              128,
+              [
+                [
+                  "Make no distinction among the retainers by appointment, stipend or right of audience.",
+                  "一、御家中指立給人御目見格之無差別、"
+                ],
+                [
+                  "From eight through twenty-five, assemble in one place for training every house head without office, heir, second son and third son, without exception.",
+                  "八歲以上廿五歲以下家督無役嫡子次男三男不殘一所に集め修業爲仕、"
+                ],
+                [
+                  "Even those twenty-five and older who ask to enter should, I think, be admitted.",
+                  "廿五歲以上にても學に入度願之者御座候はゞ御許容可然奉存候。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "Within that one place I would distinguish those aged eight to fifteen from those fifteen and above,",
+                  "八歲より十五歲迄と十五歲以上の處は一所之內に於て"
+                ],
+                [
+                  "following the paths of elementary and higher learning.",
+                  "小學大學之道を以て別を附度候得共"
+                ],
+                [
+                  "But until now we have lacked elementary instruction bearing directly on the pupil’s own conduct.",
+                  "只今迄小學身に切なるの教無御座候得ば"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "So even those over fifteen, while being taught the method of investigating things and extending knowledge in higher learning,",
+                  "十五以上之者にも大學格致之法を乍授"
+                ],
+                [
+                  "should also practice what elementary learning teaches.",
+                  "小學之教を兼修業爲仕度候事。"
+                ]
+              ]
+            ],
+            [
+              128,
+              [
+                [
+                  "If we do not assemble the students in one place, some will follow unsound teachings",
+                  "諸生之義一所に不集候ては學術之不正も有之"
+                ],
+                [
+                  "and moral principles will vary accordingly.",
+                  "就ては道德も不一"
+                ],
+                [
+                  "Besides, it will be impossible to keep proper track of diligence and idleness, an inconvenience in every respect.",
+                  "其上勤惰之吟味等も不行屆就萬端不辨に御座候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "That, I believe, is why, as far back as the Three Dynasties, they established schools for both higher and elementary learning",
+                  "右故に三代之昔より大小學を構へ"
+                ],
+                [
+                  "and gathered the sons of everyone from kings and princes down to commoners for training together.",
+                  "王公より庶人迄の子弟を一同に被集修業被爲致候事と奉存候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "As for a meeting place, the study hall at Kiyosu-machi is much too cramped.",
+                  "子弟を集候塲所清洲町學問所餘り手狹に付"
+                ],
+                [
+                  "The official guest house might do.",
+                  "御使者屋杯可然哉。"
+                ],
+                [
+                  "There are Song precedents for holding lectures and study meetings in Buddhist temples.",
+                  "宋朝頃佛寺にて致講習候例も有之候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "Temples have great rooms that ordinarily stand empty, so one could select a convenient one nearby and put it to use.",
+                  "寺には平日不用之廣間も御座候故最寄宜敷塲所御見立御用に相成候ても可然候得共"
+                ],
+                [
+                  "Given present circumstances, however, I think this would be unwise.",
+                  "當時之勢には不穩當方と奉存候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "2. Groups of ten by neighborhood",
+          "heading": "",
+          "rows": [
+            [
+              129,
+              [
+                [
+                  "Organize the school roughly by neighborhood in groups of ten.",
+                  "一、學政大抵町割に致し十人宛組合せ"
+                ],
+                [
+                  "Let the members spur one another on when they slacken,",
+                  "相互に怠惰を勵し候樣致し"
+                ],
+                [
+                  "and designate the eldest in each group as its head.",
+                  "其內年長しものを筆頭に定め置"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "In case of illness, the care of the sick or some other unavoidable engagement,",
+                  "病氣看病其外無據差合之節は"
+                ],
+                [
+                  "the student must explain the circumstances to his group head, who will notify the recorder.",
+                  "必其次第を筆頭へ申筆頭より記錄へ斷可申候。"
+                ],
+                [
+                  "If the head himself is detained, he must ask a member of his group to do this.",
+                  "筆頭差合之節は其組內之者へ賴可申候事。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "After the decline we have suffered, we shall hardly stir people’s spirits without this degree of strictness.",
+                  "只今衰廢之餘に御座候得ば箇樣嚴敷無之候ては人氣難振"
+                ],
+                [
+                  "They will gradually slip into idleness.",
+                  "漸怠惰に流れ可申候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "3. A morning in the lecture hall",
+          "heading": "",
+          "rows": [
+            [
+              129,
+              [
+                [
+                  "Students should arrive at the morning bell of five and leave at the noon bell of nine.",
+                  "一、學生朝五時に致出席晝九時に退出爲致度。"
+                ],
+                [
+                  "In between, when four sounds, strike the board and give them a short rest.",
+                  "其間四時打候はゞ板を相鳴し少々休息爲致度事。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "Today those learning to recite go straight home as soon as they have more or less memorized a passage.",
+                  "當節致素讀候者一通り記臆候得ば直に引取"
+                ],
+                [
+                  "Few go over it carefully again at home.",
+                  "且宅へ歸り念入復讀仕候者寡候故"
+                ],
+                [
+                  "Consequently it is very rare to find a really fluent reader.",
+                  "讀力精熟之者甚稀に御座候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "If they stay in the hall for two double hours,",
+                  "右に付二時學堂に居候得ば"
+                ],
+                [
+                  "they can learn thoroughly under instruction how seniors and juniors take precedence and how to move and sit.",
+                  "長幼之次第行座之作法教導を受候て能熟候のみならず"
+                ],
+                [
+                  "They can attend carefully to everything from recitation to asking questions.",
+                  "素讀幷に質問迄も萬端念入可申候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "Recitation is a branch of elementary learning.",
+                  "一體素讀は小學之一端に候得ば"
+                ],
+                [
+                  "Between eight and fifteen a boy must virtually complete it and be able to read a fair amount of unmarked text on his own.",
+                  "必らず八歲より十五歲迄に大抵出來上り白文も大略自由に讀み得候樣不仕候ては叶申間敷候。"
+                ],
+                [
+                  "That boys now recite in their youth without acquiring any facility is due, I think, to the lack of an established system.",
+                  "當節若年之間致素讀候ても一向働不付候事畢竟御制度不立故と奉存候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Deadlines for the classics",
+          "heading": "",
+          "rows": [
+            [
+              129,
+              [
+                [
+                  "Set roughly how many years to finish the Four Books, how many for the Five Classics,",
+                  "大抵四書は何年に讀上げ五經は何年"
+                ],
+                [
+                  "and how many months and days for the other books.",
+                  "其他の書も幾月幾日と御定め御座候はゞ"
+                ],
+                [
+                  "They will surely manage it.",
+                  "屹と出來可申候。"
+                ],
+                [
+                  "Apply the same rule to work with questions.",
+                  "質問も是法に準じ可申候。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "Make exceptions for illness, nursing, mourning and the like,",
+                  "若病氣看病忌中等之外"
+                ],
+                [
+                  "but any student who falls behind the prescribed schedule through laziness must take the last seat in the hall.",
+                  "怠惰に因て此法定に外れ候者は於學堂中可爲末席候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How long for algebra and medicine?",
+          "heading": "",
+          "rows": [
+            [
+              129,
+              [
+                [
+                  "While I am on the subject, let me raise a side issue.",
+                  "是は餘事に御座候得ども序に申上候。"
+                ],
+                [
+                  "Apply the same method to mathematics, medicine and the like.",
+                  "算學醫學等も此法に從ひ"
+                ],
+                [
+                  "How many months for proportional division, how many days for simultaneous equations,",
+                  "相塲割は幾月方程は幾日"
+                ],
+                [
+                  "how many months for the celestial element method?",
+                  "天元術は幾月。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "How many months for the Inner Canon, and how many for the Treatise on Cold Damage and the Essentials of the Golden Coffer?",
+                  "內經は幾月、傷寒論金匱要略は幾月と申樣"
+                ],
+                [
+                  "Consult the people in each field and then establish a schedule.",
+                  "其向々へ御尋之上御定め相立候はゞ"
+                ],
+                [
+                  "You will see great benefits in a short time.",
+                  "暫時に其大益可有御座候。"
+                ],
+                [
+                  "Of course I would take a person of average ability as the standard and grade the requirements by age.",
+                  "尤右之御定中才の人を以て定度を立て年齡に因て其等差を附申度候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "4–5. Teaching posts and days of worship",
+          "heading": "",
+          "rows": [
+            [
+              129,
+              [
+                [
+                  "Please appoint one director and five tutors.",
+                  "一、頭取一人世話役五人御立被成下度候事。"
+                ],
+                [
+                  "The director is to be in full charge of instruction and supervision within the hall.",
+                  "頭取は學堂中教導督責之事總て掌之。"
+                ],
+                [
+                  "The tutors will supervise recitation and questions and also keep the records.",
+                  "世話役は素讀質問之世話いたし且記錄を兼可申事。"
+                ]
+              ]
+            ],
+            [
+              129,
+              [
+                [
+                  "On the first and fifteenth of every month I would have a ceremony of homage to the sage our teacher.",
+                  "一、每月朔日十五日師聖參拜之禮を行ひ申度。"
+                ],
+                [
+                  "Set these days aside as holidays from lectures and reading.",
+                  "此日を以て講讀之休日と相定め申度事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "6–7. Examinations and the nine-year limit",
+          "heading": "",
+          "rows": [
+            [
+              130,
+              [
+                [
+                  "Hold a detailed examination once every three years and reward those who meet the requirements accordingly.",
+                  "一、三年一度明細御吟味有之科に當り候者へは夫々御褒美被下置"
+                ],
+                [
+                  "Select the most promising among them for appointment as tutors.",
+                  "其內俊秀御座候はゞ御拔擢有之世話役被仰付"
+                ],
+                [
+                  "As they gain mastery in their studies, employ men of exceptional ability in the appropriate branches of service.",
+                  "追々學業致習熟才氣特達之者は又夫々御用に御使被成下度候事。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "Remove from the rolls those who fail to qualify within nine years of admission.",
+                  "一、學に入九年迄科に不當候者は學籍解退可致事。"
+                ],
+                [
+                  "[An earnest request to continue training may, however, be granted.]",
+                  "〔但し情を以て尙修業仕度願候者は御許容可被成下候〕"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "8. Replacing tutors and supporting poor students",
+          "heading": "",
+          "rows": [
+            [
+              130,
+              [
+                [
+                  "For each appointed tutor who applies himself throughout the year, I propose a year-end award of five pieces of silver.",
+                  "一、世話役被仰付候者年中出精仕候はゞ歲末銀五枚宛も被下置度候。"
+                ],
+                [
+                  "[If a student progresses so far as to surpass a serving tutor, appoint him in the tutor’s place.",
+                  "〔諸生中追々學業致上達現在之世話役に勝れ候者御座候節は御引替被成下度。"
+                ],
+                [
+                  "I would limit such replacements to early spring.]",
+                  "尤御引替は早春に限り申度候〕"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "Among the outstanding students who qualify, some have long been so hard up they cannot live without taking side jobs.",
+                  "就中科に當り候俊秀之從來勝手向不如意にて內職不致候ては暮し兼候者へは"
+                ],
+                [
+                  "Please give them an allowance, even privately, so they can devote themselves all the more steadily to perfecting their studies.",
+                  "御內々にても御手當被成下益無懈怠學業精鍊爲仕度候事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "9–10. Discipline and readmission",
+          "heading": "",
+          "rows": [
+            [
+              130,
+              [
+                [
+                  "I submit rules for the study hall separately.",
+                  "一、學堂規則之事、別に記し申上候。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "If any student is too arrogant to obey school rules, his tutor must reason with him repeatedly.",
+                  "一、諸生之內傲慢にて學規に不從者有之候はゞ世話役より再三相諭し可申候。"
+                ],
+                [
+                  "If that fails, let the director give him a thorough warning.",
+                  "右にても不相用候はゞ頭取より能々誡可申候。"
+                ],
+                [
+                  "If he still refuses, send him down to the last seat in the hall.",
+                  "夫にても不相用候者堂中末席に逐下し可申候。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "Should he mend his ways, restore him to his former seat at once.",
+                  "右にて改候はゞ早速本席に可復候。"
+                ],
+                [
+                  "If months go by without improvement, report him to the official in charge and expel him from the hall.",
+                  "若又月を重ね不相改候はゞ御掛へ申屆學堂致放逐。"
+                ],
+                [
+                  "I would have anyone expelled receive an official reprimand immediately.",
+                  "放逐之者は直に表向御咎御座候樣仕度候事。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "If an arrogant young man like this grows up outside the school with no restraint on his whims,",
+                  "右樣傲慢之人物學堂にも不入氣隨に致成長候はゞ"
+                ],
+                [
+                  "there is no telling what a scoundrel he may become.",
+                  "往末如何樣之惡者に相成候やも難計候に付"
+                ],
+                [
+                  "So once pardoned, let him make a fresh start.",
+                  "右樣之者は御咎御免之後致更始"
+                ],
+                [
+                  "Upon approval of a petition from his father, elder brother or other relatives, I would admit him to the hall again.",
+                  "父兄親類之者より願立御聞濟之上再び學堂に入候樣仕度奉存候。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "These ten articles give only the first outlines.",
+                  "右十條先其端緒のみに御座候。"
+                ],
+                [
+                  "I leave the provisions and exact figures to your good judgment. Respectfully submitted.",
+                  "其綱條度數は宜敷御裁擇可被成下候。以上。"
+                ],
+                [
+                  "Sakuma Keinosuke, fifth month, twenty-seventh day.",
+                  "佐久間啓之助　五月二十七日"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "5": [
+              [
+                3,
+                1,
+                "The separate rules"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rules",
+      "title": "Ten rules for the study hall",
+      "info": "Conduct at home and in the hall",
+      "jpTitle": "學堂規則",
+      "sections": [
+        {
+          "title": "1–2. Advising parents and serving the domain",
+          "heading": "",
+          "rows": [
+            [
+              130,
+              [
+                [
+                  "At home students must observe their parents’ instructions with care.",
+                  "一、諸生家に在候節は能々父母の教訓を相守可申候。"
+                ],
+                [
+                  "Should their parents ever fall short in some matter,",
+                  "萬一父母不行屆之事有之候はゞ"
+                ],
+                [
+                  "having read books and made the principles clear to themselves,",
+                  "己れ旣に書を讀理を明め候上は"
+                ],
+                [
+                  "students must offer earnest remonstrance time and again and take care that their parents do not fall into wrongdoing.",
+                  "再三懇々諫を進め父母を非義に陷入れざる樣心掛可申事。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "From admission students must set their purpose and work toward becoming loyal retainers and incorruptible officials.",
+                  "一、諸生入學より志を立て追々忠臣淸官となり候樣勵可申候。"
+                ],
+                [
+                  "Study regularly the deeds of loyal and upright men recorded in books and histories,",
+                  "書史に載る所忠淸の事蹟平日講究を加へ"
+                ],
+                [
+                  "and take to heart everything that benefits the domain and shows love for the people.",
+                  "凡國を利し民を愛するの事一々心を留め可申事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "3–4. Honesty and patronage",
+          "heading": "",
+          "rows": [
+            [
+              130,
+              [
+                [
+                  "It is essential that students make loyalty, trustworthiness and honesty their foundation.",
+                  "一、諸生忠信正直を本と致し候事簡要也。"
+                ],
+                [
+                  "With these qualities reading will naturally prove of practical use,",
+                  "忠信正直に候得ば書を讀候ておのづから實用有之"
+                ],
+                [
+                  "and later, on taking office, they will surely win a good name.",
+                  "後日役席に入候ても必可有名譽候。"
+                ]
+              ]
+            ],
+            [
+              130,
+              [
+                [
+                  "If the heart is crooked, reading will be of no benefit in the end,",
+                  "若又心術不正候得ば讀書も畢竟無益に相成"
+                ],
+                [
+                  "and in carrying out official duties one will do harm at every turn.",
+                  "役義等勤候節も必於諸事害を生じ可申候。"
+                ],
+                [
+                  "Keep this constantly in mind.",
+                  "能々平時心得可罷在事。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Students must never approach powerful houses to solicit favors.",
+                  "一、諸生權門に立入惣て望事等致申間敷候。"
+                ],
+                [
+                  "If you truly bring your studies to completion and perfect your conduct, Heaven above will surely grant its blessings.",
+                  "己れ果して學業不成就德行致全備候はゞ上天より必其福を被與可申事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "5–7. Asking questions without picking fights",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "Students must respect their teachers.",
+                  "一、諸生師匠を尊敬可致候。"
+                ],
+                [
+                  "At lectures listen with an open mind. If anything remains unclear, ask about it quietly.",
+                  "講義之節は心を虛にして聽受致し若いまだ不明事有之候はゞもの靜に可問尋候。"
+                ],
+                [
+                  "There is no call for indiscriminate objections.",
+                  "妄に致辯難候事可爲無用。"
+                ],
+                [
+                  "Teachers for their part must give their whole heart to teaching well.",
+                  "尤師たる者宜敷心を盡し致教導可申事。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Students must under no circumstances form private factions.",
+                  "一、諸生私に黨を立候樣之事一切有之間敷事。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Students should guard against anything resembling a quarrel or dispute.",
+                  "一、諸生喧嘩口論ケ間敷事惣而愼可申候。"
+                ],
+                [
+                  "Even in a scholarly debate, put aside the desire to win and all hotheadedness.",
+                  "假令學業討論之事と雖も勝心客氣を挾不申し"
+                ],
+                [
+                  "Quietly polish one another’s understanding.",
+                  "しとやかに切磋可致事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "8–9. Conversation and deportment",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "In the study hall students must not lounge about cross-legged, neglecting their work in idle talk.",
+                  "一、諸生於學堂中猥に膝を組空談に業を廢し申間敷候。"
+                ],
+                [
+                  "Criticism of government policy and talk of food, drink and women are strictly forbidden.",
+                  "且御政道誹判飮食婦女之談話固く停止之事。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Students should come and go and move about calmly, maintaining their dignity and taking particular care to observe the proprieties.",
+                  "一、諸生出入動作平穩に威儀を整へ禮法に違はざる樣心掛專一候。"
+                ],
+                [
+                  "Courtesy in dealing with others goes without saying.",
+                  "人と應對之節失禮無之樣勿論候得ども"
+                ],
+                [
+                  "Avoid also the obsequiousness that comes of too much self-abasement.",
+                  "又卑下過ぎ足恭に陷り申間敷事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "10. Conduct outranks skill",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "When students show filial and brotherly devotion, integrity and deference, keep the rules",
+                  "一、諸生孝弟廉讓にして規則を守り"
+                ],
+                [
+                  "and earn everyone’s respect by conspicuously good conduct,",
+                  "行誼表著して衆人致敬服候者は"
+                ],
+                [
+                  "the director shall report them to our lord and arrange for a reward.",
+                  "頭取より致言上御上より御褒賞被成下候樣取計ひ可申候。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "If any habitually disobey the rules and ignore admonitions,",
+                  "若平日規則に不從教誡を不用者於有之は"
+                ],
+                [
+                  "report them to the proper authorities and expel them from the hall regardless of their proficiency in the arts.",
+                  "必しも藝術上高下を論せず其向へ申屆學堂放逐可致候。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "The director and tutors are themselves models for the students.",
+                  "尤も頭取世話役は諸生の表準にも有之候。"
+                ],
+                [
+                  "They must be especially careful to keep the proprieties at all times and avoid any fault in their conduct.",
+                  "尤平生禮法謹守し行履無過樣心掛可申事。"
+                ],
+                [
+                  "Take these ten articles firmly to heart and let none slip from memory.",
+                  "右十條急度服膺不可有遺忘者也。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Letter",
+      "title": "A teacher asks for time to study",
+      "info": "To Yazawa Kenmotsu, domain elder",
+      "jpTitle": "矢澤監物に呈す",
+      "sections": [
+        {
+          "title": "No time left after teaching",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "I write in confidence.",
+                  "御內々申上候。"
+                ],
+                [
+                  "With your kind permission I had gone up to Edo in the winter of the Snake year to pursue literary studies.",
+                  "私義難有以御厚恩蒙御許容巳の冬より爲文學修行出府仕罷在候所"
+                ],
+                [
+                  "Appointed to assist with the monthly lectures at the castle, I returned here in the second month of the past Monkey year.",
+                  "御城月次講釋助被仰付去申二月中此表へ罷歸候。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Being by nature a slow learner, even after two or three years of single-minded training",
+                  "然る處私義從來性質駑才に御座候故兩三年之間專一に修行仕候得共"
+                ],
+                [
+                  "I had made little progress. I was mortified to find myself still far from being of service.",
+                  "學業果敢々々敷も不相進中々御用立所へも難參恐入候義故"
+                ],
+                [
+                  "Even after my return I resolved to leave no opportunity unused to advance my studies.",
+                  "歸着後も無油斷自己の學業上達仕候樣心掛候得ども"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "But my pupils have gradually grown so numerous that there is no hope of finishing their instruction before the morning bell of five.",
+                  "次第に門人相增し朝五時前杯には兎ても教授濟兼候に付"
+                ],
+                [
+                  "So every morning I have them recite until noon.",
+                  "日々晝前之內素讀爲仕"
+                ],
+                [
+                  "I have set afternoons for questions and arranged group readings too.",
+                  "晝後にも質問日を定め又會讀等立置"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "On top of that I attend reading meetings at three or four other places.",
+                  "其上他にも三四ヶ所會讀に出席仕候所御座候仕合故"
+                ],
+                [
+                  "To my distress, much as I wish to pursue my own training I have no time for it.",
+                  "自己の修行は乍存其暇無御座迷惑仕候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What one teacher can achieve",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "If this arrangement were of great benefit to the domain and the retainers,",
+                  "併右にて御國家之御利益御家中の爲にも多分相成筋に御座候者"
+                ],
+                [
+                  "I would have no complaint about wearing myself out as I am. I would devote my last ounce of strength to it.",
+                  "只今之儘にて朽果候共少も怨無御座如何樣にも死力を盡し可申候得共"
+                ],
+                [
+                  "But in the present absence of an educational policy, even a Confucian of world renown",
+                  "只今之御學政無御座候處にては假令名世の大儒御座候共"
+                ],
+                [
+                  "could do only what lay within one man’s power and could hardly accomplish anything very great.",
+                  "唯々一己之力及候所のみ左迄大功は有御座間敷。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "How much less could my shallow learning possibly benefit the very foundations of government in this domain?",
+                  "又況私輩之淺學にて中々御國家御治本之御利益に相成候事存じも不寄義と奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Yet if our lord would only establish a policy and we could act under its regulations,",
+                  "乍去御上之御學政さへ相立候て其御法制に因て事を計ひ候はゞ"
+                ],
+                [
+                  "even with my meager learning I would have the precedents of earlier worthies to follow.",
+                  "私之淺陋にても先賢の成規も御座候義"
+                ],
+                [
+                  "With our lord’s authority and virtue and the energy of the officials in charge, within a few years",
+                  "御上之御威德御掛り等之御精力を以數年を不出"
+                ],
+                [
+                  "every son of a retainer could grasp at least the broad meaning of the Four Books and Five Classics.",
+                  "御家中子弟銘々四書五經之大意位は致會得"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I would see to it that they really looked the part of retainers of a domain of a hundred thousand koku.",
+                  "成程十萬石御家來らしく相成候樣仕"
+                ],
+                [
+                  "I would show definite results.",
+                  "屹と其効驗を顯し可申候。"
+                ],
+                [
+                  "That is why I have just put my humble plan for educational policy in writing.",
+                  "右に付此度御學政之義愚計書取申上候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Five or seven more years in Edo",
+          "heading": "",
+          "rows": [
+            [
+              132,
+              [
+                [
+                  "Still, given my scant virtue and learning and my lack of public standing,",
+                  "併私之菲德淺學衆人之信仰を得ざる所にては"
+                ],
+                [
+                  "it would be entirely understandable if you thought it difficult to adopt my plan at once and proceed with the work.",
+                  "容易に御取用御學政之義御取計難被成被思召候半も御尤至極之義奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "If for that reason there is no prospect of an early start,",
+                  "右之思召にて早速御學政之御手始も無御座御樣子に御座候はゞ"
+                ],
+                [
+                  "then, as I said, exerting my slight powers to the utmost here will do little particular good.",
+                  "前條申上候通り當節之場私之微力を極め候迚格別之益も無御座"
+                ],
+                [
+                  "Nor will my withdrawal cost much. Anyone can manage monthly lectures and lessons in recitation.",
+                  "又私の退き候とて左のみ損も無御座月次講義並に素讀指南等は誰にても事濟候義にも可有御座候得ば"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I therefore ask permission to go up to Edo again and give myself wholly to my own training for another five or seven years.",
+                  "又々出府仕今五七年自己の修行專一に仕候義を御許容被成下候樣奉願候。"
+                ],
+                [
+                  "Even a man of my natural endowments should acquire a reasonable command of learning after five or seven more years of undivided study.",
+                  "私之生質に御座候ても今五七年も專一に修行を加へ候はゞ如何さま學術も大抵には相成可申候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "By then I shall also be a little older and may have won people’s confidence.",
+                  "年齡も稍長じ候得ば人之信向も付き可申候。"
+                ],
+                [
+                  "If you would employ me then I would count myself most fortunate.",
+                  "其上にて御用に御使ひ被成下候はゞ難有仕合奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Having happened to be born a human being between heaven and earth,",
+                  "天地間たま〳〵人と乍生出"
+                ],
+                [
+                  "what a bitter disappointment to rot away like a stick or stone without accomplishing anything in the world.",
+                  "世に功も無之木石と同じく朽果候半も餘りに殘念に奉存候得ば"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I beg your kindness that I may come to count for something in the eyes of the world,",
+                  "迚もの事御情を以て天下の人にも數まへられ候樣罷成"
+                ],
+                [
+                  "be of service and repay one ten-thousandth of the great favors I have received.",
+                  "御用にも相立御厚恩之萬一を奉報度奉願候間"
+                ],
+                [
+                  "I privately entreat you to intercede for me so that I may be granted leave to study. Respectfully submitted.",
+                  "何分も修行御暇被下置候樣可然御執成之程御內々奉願候。以上。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Sakuma Keinosuke, fifth month, twenty-seventh day.",
+                  "佐久間啓之助　五月廿七日"
+                ],
+                [
+                  "To Lord Ya[zawa] Kenmotsu.",
+                  "矢　監物樣"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Four Books",
+      "native": "四書",
+      "period": "Confucian curriculum",
+      "note": "The Great Learning, Analects, Mencius and Doctrine of the Mean, studied together with Zhu Xi’s commentaries."
+    },
+    {
+      "name": "Five Classics",
+      "native": "五經",
+      "period": "Confucian curriculum",
+      "note": "The Changes, Documents, Odes, Rites and Spring and Autumn Annals."
+    },
+    {
+      "name": "Three Dynasties",
+      "native": "三代",
+      "period": "Ancient models",
+      "note": "Xia, Shang and Zhou. Their institutions provide an ideal against which both writers judge domain schools."
+    },
+    {
+      "name": "Sakuma Shōzan",
+      "native": "佐久間啓之助",
+      "period": "1811–1864",
+      "note": "Matsushiro retainer, Confucian teacher and later student of Western science. Here he signs as Keinosuke.",
+      "en": "Sakuma Keinosuke"
+    },
+    {
+      "name": "Yazawa Kenmotsu",
+      "native": "矢澤監物",
+      "period": "Matsushiro",
+      "note": "Senior retainer to whom Shōzan appeals for leave to resume his studies. The address abbreviates the surname to its first character.",
+      "en": "Ya\\[zawa\\] Kenmotsu",
+      "ja": "矢(?:澤|　)監物"
+    },
+    {
+      "name": "Confucian Hall in Edo",
+      "native": "江戶聖堂",
+      "period": "Yushima",
+      "note": "The sanctuary of Confucius in Edo, associated with the Hayashi school and the shogunate’s academy. Its scale makes it a tempting model for a domain."
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Musashi",
+      "note": "Seat of the shogunate, now Tokyo. Shōzan wants leave from his teaching duties to return there.",
+      "en": "Edo",
+      "ja": "江戶|出府"
+    },
+    {
+      "name": "Cheng brothers",
+      "native": "程",
+      "period": "Northern Song",
+      "note": "Cheng Hao (1032–1085) and Cheng Yi (1033–1107). The shorthand 程朱 pairs the brothers with Zhu Xi.",
+      "en": "Cheng brothers",
+      "ja": "程(?=朱)"
+    },
+    {
+      "name": "Zhu Xi",
+      "native": "朱",
+      "period": "1130–1200",
+      "note": "Song scholar and commentator. Shōzan credits the tradition of the Cheng brothers and Zhu Xi with showing him the proper direction of study.",
+      "en": "Zhu Xi",
+      "ja": "(?<=程)朱"
+    },
+    {
+      "name": "Kiyosu-machi",
+      "native": "清洲町",
+      "period": "Matsushiro",
+      "note": "The printed note locates this neighborhood within the castle town of Matsushiro. The reading of the street name is tentative."
+    },
+    {
+      "name": "Inner Canon",
+      "native": "內經",
+      "period": "Chinese medicine",
+      "note": "The Yellow Emperor’s Inner Canon, a foundational collection on the body, disease and treatment."
+    },
+    {
+      "name": "Treatise on Cold Damage",
+      "native": "傷寒論",
+      "period": "Chinese medicine",
+      "note": "The Shanghan lun, associated with Zhang Zhongjing. Its accounts of patterns of illness and prescriptions circulated widely in Japan."
+    },
+    {
+      "name": "Essentials of the Golden Coffer",
+      "native": "金匱要略",
+      "period": "Chinese medicine",
+      "note": "The Jingui yaolüe, a collection on miscellaneous diseases associated with Zhang Zhongjing and traditionally paired with the Treatise on Cold Damage."
+    }
+  ]
+}
