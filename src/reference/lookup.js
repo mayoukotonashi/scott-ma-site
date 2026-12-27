@@ -113,7 +113,7 @@
     for(const group of groups) {
       const author=group.querySelector('h3').textContent;
       for(const link of group.querySelectorAll('a')) {
-        const title=normalize(author+link.textContent);
+        const title=normalize(author+link.textContent+(link.dataset.aliases || ''));
         link.hidden=!words.every(word=>title.includes(word));
       }
       group.hidden=!group.querySelector('a:not([hidden])');
