@@ -8,7 +8,7 @@ const isEdition = work !== 'chisetsu';
 const illustrated = document.body.dataset.edition === 'agriculture';
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
-const schoolTexts = work==='jukusei' || typeof movedWork!=='undefined' || typeof formerReader!=='undefined';
+const schoolTexts = ['jukusei', 'kaibo-hassaku', 'seikenroku', 'kaikoroku', 'ryukonroku', 'yushuroku'].includes(work) || typeof movedWork!=='undefined' || typeof formerReader!=='undefined';
 const byBook = work === 'seidan' || work === 'keizairoku';
 const installmentsView = work === 'gakumon-no-susume' || !isEdition;
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -252,7 +252,7 @@ function renderPart(part,i,text) {
     $('issues').insertAdjacentHTML('beforeend',`<a href="https://dglb01.ninjal.ac.jp/ninjaldl/meirokuzassi/${issue}/PDF/mrzs-${issue}.pdf">No. ${part.issue} ↗</a>`);
   }
   let count = 0, links = '';
-  const content = part.sections.map(({title,heading,group,paragraphs:groups,related,sourceAnchor},k) => {
+  const content = part.sections.map(({title,heading,group,paragraphs:groups,related,sourceAnchor,diagram},k) => {
     const sectionId = partId+'-'+(k+1);
     const section={sectionId,partId,name,text,title,heading,collection,collectionName,sourceAnchor,source:part.source,anchor:k ? sectionId : partId};
     sections.push(section);
@@ -306,7 +306,8 @@ function renderPart(part,i,text) {
     const subtitle = heading ? `<span lang="ja">${withReturnMarks(titleJa)}</span>` : '';
     const header = sameTitle ? (!byPage && heading ? `<h3>${subtitle}</h3>` : '') :
       `<h3>${topic}${copyLink(sectionId,title)}${subtitle}</h3>`;
-    return `<section id="${sectionId}" aria-label="${topic}">${header}${rows}</section>`;
+    const plan = diagram ? `<figure class="cell-plan"><img loading="lazy" src="../meiji/${encodeURIComponent(diagram.file)}" alt="${escapeText(diagram.alt)}" width="620" height="706"></figure>` : "";
+    return `<section id="${sectionId}" aria-label="${topic}">${header}${plan}${rows}</section>`;
   }).join('');
   const ordinal=part.ordinal || part.division || String(i+1).padStart(2,'0');
   const navTitle = !illustrated ? `<span class="ordinal">${ordinal}</span>${part.navTitle || part.title}`

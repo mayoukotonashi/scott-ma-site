@@ -23,75 +23,94 @@
         </div>
       </details>
     </div>
-    <nav class="collections" aria-label="Dictionaries and classics">
-      <a href="../reference/dictionaries/">Japanese–European dictionaries <small>1857–1892</small></a>
-      <a href="../reference/four-books/">Four Books <span lang="zh">四書</span></a>
-      <a href="../reference/chunqiu/">Spring and Autumn Annals <span lang="zh">春秋</span></a>
-    </nav>
-    <div class="catalog-heading">
-      <h2>Japanese works by author</h2>
-      <input type="search" id="by-title" aria-label="Filter Japanese works by author or title" placeholder="Filter by author or title" hidden>
+    <div class="catalog-tabs" role="tablist" aria-label="Browse resources" hidden>
+      <button type="button" role="tab" id="works-tab" aria-controls="works" aria-selected="true">Japanese works</button>
+      <button type="button" role="tab" id="classics-tab" aria-controls="classics" aria-selected="false" tabindex="-1">Confucian classics</button>
     </div>
-    <div class="catalog-list">
-      <section>
-        <h3>Dazai Shundai <span lang="ja">太宰春臺</span></h3>
-        <a href="../reference/keizairoku/"><i>Keizairoku</i> <span lang="ja">經濟錄</span> <small>Record of Statecraft</small></a>
-      </section>
-      <section>
-        <h3>Fukuzawa Yukichi <span lang="ja">福沢諭吉</span></h3>
-        <a href="../reference/gakumon-no-susume/"><i>Gakumon no susume</i> <span lang="ja">学問のすすめ</span> <small>An Encouragement of Learning</small></a>
-        <a href="../reference/seiyo-jijo/"><i>Seiyō jijō</i> <span lang="ja">西洋事情</span> <small>Conditions in the West</small></a>
-      </section>
-      <section>
-        <h3>Hirose Tansō <span lang="ja">廣瀨淡窓</span></h3>
-        <a href="../reference/yakugen-wakumon/"><i>Yakugen &amp; Yakugen wakumon</i> <span lang="ja">約言・約言補・約言或問</span> <small>Words in Brief and Questions on Words in Brief</small></a>
-      </section>
-      <section>
-        <h3>Miura Baien <span lang="ja">三浦梅園</span></h3>
-        <a href="../reference/jukusei/"><i>Jukusei</i> <span lang="ja">塾制</span> <small>School Rules</small></a>
-      </section>
-      <section>
-        <h3>Miyazaki Yasusada <span lang="ja">宮崎安貞</span></h3>
-        <a href="../reference/nogyo-zensho/"><i>Nōgyō zensho</i> <span lang="ja">農業全書</span> <small>The Complete Book of Agriculture</small></a>
-      </section>
-      <section>
-        <h3>Nishi Amane <span lang="ja">西周</span></h3>
-        <a href="../reference/chisetsu/"><i>Chisetsu</i> <span lang="ja">知説</span> <small>On Knowledge</small></a>
-        <a href="../reference/hyakugaku-renkan/"><i>Hyakugaku renkan</i> <span lang="ja">百学連環</span> <small>The Circle of Learning and notebooks</small></a>
-      </section>
-      <section>
-        <h3>Nitobe Inazō <span lang="ja">新渡戸稲造</span></h3>
-        <a href="../reference/nogyo-honron/"><i>Nōgyō honron</i> <span lang="ja">農業本論</span> <small>Principles of Agriculture</small></a>
-      </section>
-      <section>
-        <h3>Ogyū Sorai <span lang="ja">荻生徂徠</span></h3>
-        <a href="../reference/seidan/"><i>Seidan</i> <span lang="ja">政談</span> <small>Discourses on Government</small></a>
-      </section>
-      <section>
-        <h3>Sakuma Shōzan <span lang="ja">佐久間象山</span></h3>
-        <a href="../reference/gakusei-ikensho/"><i>Gakusei ikensho</i> <span lang="ja">學政意見書</span> <small>A Proposal for Education</small></a>
-        <a href="../reference/yazawa-kenmotsu/"><i>Yazawa Kenmotsu ni teisuru sho</i> <span lang="ja">藩老矢澤監物に呈する書</span> <small>Letter to Yazawa Kenmotsu</small></a>
-      </section>
-      <section>
-        <h3>Satō Nobuhiro <span lang="ja">佐藤信淵</span></h3>
-        <a href="../reference/nosei-honron/"><i>Nōsei honron</i> <span lang="ja">農政本論</span> <small>Principles of Agricultural Government</small></a>
-      </section>
-      <section>
-        <h3>Satō Shōsuke <span lang="ja">佐藤昌介</span></h3>
-        <a href="../reference/nogyoshi/"><i>Nōgyōshi</i> <span lang="ja">農業史</span> <small>History of Agriculture · Selections</small></a>
-      </section>
-      <section>
-        <h3>Yokoi Shōnan <span lang="ja">横井小楠</span></h3>
-        <a href="../reference/bunbu-ichizu-no-setsu/"><i>Bunbu ichizu no setsu</i> <span lang="ja">文武一途の說</span> <small>One Path for Letters and Arms</small></a>
-        <a href="../reference/gakko-mondo/"><i>Gakkō mondō</i> <span lang="ja">學校問答</span> <small>Questions and Answers on Schools</small></a>
-      </section>
-      <section>
-        <h3>Yoshida Shōin <span lang="ja">吉田松陰</span></h3>
-        <a href="../reference/shiki-shichisoku/"><i>Shiki shichisoku</i> <span lang="ja">士規七則</span> <small>Seven Rules for Warriors</small></a>
-        <a href="../reference/shoka-sonjuku/"><i>Shōka Sonjuku ki</i> <span lang="ja">松下村塾記</span> <small>A Record of the Shōka Sonjuku</small></a>
-      </section>
+    <div id="works">
+      <div class="catalog-heading">
+        <h2>Japanese works by author</h2>
+        <input type="search" id="by-title" aria-label="Filter Japanese works by author or title" placeholder="Filter by author or title" hidden>
+      </div>
+      <div class="catalog-list">
+        <section>
+          <h3>Dazai Shundai <span lang="ja">太宰春臺</span></h3>
+          <a href="../reference/keizairoku/"><i>Keizairoku</i> <span lang="ja">經濟錄</span> <small>Record of Statecraft</small></a>
+        </section>
+        <section>
+          <h3>Fukuzawa Yukichi <span lang="ja">福沢諭吉</span></h3>
+          <a href="../reference/gakumon-no-susume/"><i>Gakumon no susume</i> <span lang="ja">学問のすすめ</span> <small>An Encouragement of Learning</small></a>
+          <a href="../reference/seiyo-jijo/"><i>Seiyō jijō</i> <span lang="ja">西洋事情</span> <small>Conditions in the West</small></a>
+        </section>
+        <section>
+          <h3>Hirose Tansō <span lang="ja">廣瀨淡窓</span></h3>
+          <a href="../reference/yakugen-wakumon/"><i>Yakugen &amp; Yakugen wakumon</i> <span lang="ja">約言・約言補・約言或問</span> <small>Words in Brief and Questions on Words in Brief</small></a>
+        </section>
+        <section>
+          <h3>Miura Baien <span lang="ja">三浦梅園</span></h3>
+          <a href="../reference/jukusei/"><i>Jukusei</i> <span lang="ja">塾制</span> <small>School Rules</small></a>
+        </section>
+        <section>
+          <h3>Miyazaki Yasusada <span lang="ja">宮崎安貞</span></h3>
+          <a href="../reference/nogyo-zensho/"><i>Nōgyō zensho</i> <span lang="ja">農業全書</span> <small>The Complete Book of Agriculture</small></a>
+        </section>
+        <section>
+          <h3>Nishi Amane <span lang="ja">西周</span></h3>
+          <a href="../reference/chisetsu/"><i>Chisetsu</i> <span lang="ja">知説</span> <small>On Knowledge</small></a>
+          <a href="../reference/hyakugaku-renkan/"><i>Hyakugaku renkan</i> <span lang="ja">百学連環</span> <small>The Circle of Learning and notebooks</small></a>
+        </section>
+        <section>
+          <h3>Nitobe Inazō <span lang="ja">新渡戸稲造</span></h3>
+          <a href="../reference/nogyo-honron/"><i>Nōgyō honron</i> <span lang="ja">農業本論</span> <small>Principles of Agriculture</small></a>
+        </section>
+        <section>
+          <h3>Ogyū Sorai <span lang="ja">荻生徂徠</span></h3>
+          <a href="../reference/seidan/"><i>Seidan</i> <span lang="ja">政談</span> <small>Discourses on Government</small></a>
+        </section>
+        <section>
+          <h3>Sakuma Shōzan <span lang="ja">佐久間象山</span></h3>
+          <a href="../reference/gakusei-ikensho/"><i>Gakusei ikensho</i> <span lang="ja">學政意見書</span> <small>A Proposal for Education</small></a>
+          <a href="../reference/kaibo-hassaku/"><i>Kaibō hassaku</i> <span lang="ja">海防八策</span> <small>Eight Policies for the Defense of the Sea</small></a>
+          <a href="../reference/seikenroku/"><i>Seikenroku</i> <span lang="ja">省諐錄</span> <small>Reflections on My Errors</small></a>
+          <a href="../reference/yazawa-kenmotsu/"><i>Yazawa Kenmotsu ni teisuru sho</i> <span lang="ja">藩老矢澤監物に呈する書</span> <small>Letter to Yazawa Kenmotsu</small></a>
+        </section>
+        <section>
+          <h3>Satō Nobuhiro <span lang="ja">佐藤信淵</span></h3>
+          <a href="../reference/nosei-honron/"><i>Nōsei honron</i> <span lang="ja">農政本論</span> <small>Principles of Agricultural Government</small></a>
+        </section>
+        <section>
+          <h3>Satō Shōsuke <span lang="ja">佐藤昌介</span></h3>
+          <a href="../reference/nogyoshi/"><i>Nōgyōshi</i> <span lang="ja">農業史</span> <small>History of Agriculture · Selections</small></a>
+        </section>
+        <section>
+          <h3>Yokoi Shōnan <span lang="ja">横井小楠</span></h3>
+          <a href="../reference/bunbu-ichizu-no-setsu/"><i>Bunbu ichizu no setsu</i> <span lang="ja">文武一途の說</span> <small>One Path for Letters and Arms</small></a>
+          <a href="../reference/gakko-mondo/"><i>Gakkō mondō</i> <span lang="ja">學校問答</span> <small>Questions and Answers on Schools</small></a>
+        </section>
+        <section>
+          <h3>Yoshida Shōin <span lang="ja">吉田松陰</span></h3>
+          <a href="../reference/kaikoroku/"><i>Kaikoroku</i> <span lang="ja">回顧錄</span> <small>Record of Retrospection</small></a>
+          <a href="../reference/ryukonroku/"><i>Ryūkonroku</i> <span lang="ja">留魂錄</span> <small>Record of an Everlasting Spirit</small></a>
+          <a href="../reference/shiki-shichisoku/"><i>Shiki shichisoku</i> <span lang="ja">士規七則</span> <small>Seven Rules for Warriors</small></a>
+          <a href="../reference/shoka-sonjuku/"><i>Shōka Sonjuku ki</i> <span lang="ja">松下村塾記</span> <small>A Record of the Shōka Sonjuku</small></a>
+          <a href="../reference/yushuroku/"><i>Yūshūroku</i> <span lang="ja">幽囚錄</span> <small>Record of Imprisonment</small></a>
+        </section>
+      </div>
+      <p id="no-titles" role="status" hidden>No matching works. <button type="button">Clear filter</button></p>
     </div>
-    <p id="no-titles" role="status" hidden>No matching works. <button type="button">Clear filter</button></p>
+    <div id="classics">
+      <h2>Confucian classics</h2>
+      <nav class="collections" aria-label="Confucian classics">
+        <a href="../reference/four-books/">Four Books <span lang="zh">四書</span></a>
+        <a href="../reference/chunqiu/">Spring and Autumn Annals <span lang="zh">春秋</span></a>
+      </nav>
+    </div>
+    <section class="catalog-other">
+      <h2>Other</h2>
+      <div class="collections">
+        <a href="../reference/dictionaries/">Japanese–European dictionaries <small>1857–1892</small></a>
+      </div>
+    </section>
     <p class="catalog-note">I used AI to help prepare these working editions and translations. Each reader includes sources and editorial notes.</p>
   </article>
 </div>

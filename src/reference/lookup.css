@@ -6,7 +6,15 @@
 #lookup summary{cursor:pointer;color:var(--teal);font-weight:600;font-size:1rem}
 #lookup summary:hover{text-decoration:underline;text-underline-offset:.2em}
 #lookup .filters{padding-top:.8rem}
-.collections{border-block:1px solid var(--rule);margin:1.2rem 0 1.5rem;padding:.8rem 0}
+.catalog-tabs{display:flex;gap:clamp(.8rem,3vw,2rem);margin:1.25rem 0;border-bottom:1px solid var(--rule)}
+.catalog-tabs button{border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;color:var(--muted);padding:.55rem 0;font:600 clamp(.9rem,2.8vw,1.08rem)/1.35 var(--sans);cursor:pointer}
+.catalog-tabs button:hover,.catalog-tabs [aria-selected=true]{color:var(--teal);border-color:currentColor}
+.catalog-other{margin-top:1.65rem}
+.collections{display:grid;grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--rule);margin:.6rem 0 1.5rem}
+.collections a{padding:.65rem .5rem;border-top:1px solid var(--rule)}
+.collections a:is(:hover,:focus-visible){background:var(--pale)}
+@media screen{.catalog [hidden]{display:none}}
+@media print{.catalog-tabs{display:none}.catalog [role=tabpanel]{display:block!important}}
 .collections a,.catalog-list a{text-decoration:none}
 .collections a{color:var(--teal);white-space:normal;font:1.26rem/1.4 var(--serif)}
 .collections :is(small,span){margin-left:.3rem;color:var(--muted);font-size:1rem}
@@ -51,7 +59,7 @@
   .catalog-list a span{text-align:right}
   .catalog-list a+a{border-top:1px dotted var(--rule)}
 }
-@media(max-width:390px){.collections small{display:none}}
+
 @media print{#by-title,#no-titles{display:none}.catalog-list section{break-inside:avoid}}
 
 #lookup .filters{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1rem}

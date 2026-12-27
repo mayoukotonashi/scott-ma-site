@@ -1,0 +1,1355 @@
+{
+  "meta": {
+    "title": "Record of an Everlasting Spirit",
+    "short": "Ryūkonroku",
+    "japanese": "留魂錄",
+    "series": "Ryūkonroku",
+    "author": "Yoshida Shōin",
+    "author_ja": "吉田松陰",
+    "dates": "1859",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "754748",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Yoshida Shōin’s Ryūkonroku (留魂錄) in Japanese and English, with an aligned translation, name notes, a glossary and links to the printed source.",
+    "intro": "At dusk on the eve of his execution, Shōin added five poems to a letter for his friends. Before he signed it he had given them names, books to deliver, a school to found and a reason to think of a life of thirty years as a full harvest. Tap or hover to follow a phrase across the columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “誠” or “makoto”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-1-2\">Sincerity</a><a href=\"#part-2-2\">The harvest at thirty</a><a href=\"#part-3-9\">Last poems</a><a href=\"../kaikoroku/\">Voyage to Shimoda →</a></nav>",
+    "notes": "<h3>Two days in the prison at Edo</h3>\n<p>Shōin dates the opening poem to the twenty-fifth day of the tenth month of Ansei 6 and signs at dusk on the twenty-sixth. He was executed the following day, 21 November 1859. The age of thirty in the text follows Japanese reckoning.</p>\n<p>This reader follows the complete text in Yoshida Kurazō, ed., <i>Shōin sensei icho</i>, vol. 1 (Min’yūsha), from <a href=\"https://dl.ndl.go.jp/pid/754748/1/566\" target=\"_blank\" rel=\"noopener\">the first poem</a> to <a href=\"https://dl.ndl.go.jp/pid/754748/1/571\" target=\"_blank\" rel=\"noopener\">the final poem and signature</a>. The <a href=\"https://dl.ndl.go.jp/pid/754748/1/565\" target=\"_blank\" rel=\"noopener\">editor’s note</a> identifies the source as an autograph. The facing leaf after the signature begins a separate appendix.</p>\n<h3>Copies and names</h3>\n<p>Compare the <a href=\"https://dl.ndl.go.jp/pid/1155540/1/267\" target=\"_blank\" rel=\"noopener\">discussion of the copies</a> and <a href=\"https://dl.ndl.go.jp/pid/1155540/1/274\" target=\"_blank\" rel=\"noopener\">variant ending and account of transmission</a> in <i>Yoshida Shōin zenshū</i>, vol. 4. The list of friends differs between witnesses. I have kept the wording of the Min’yūsha text here. The biographical entries in <a href=\"https://dl.ndl.go.jp/pid/1155664/1/59\" target=\"_blank\" rel=\"noopener\">volume 10</a> help identify the friends. Many are known by several names.</p>\n<p>The quotation on sincerity is from <i>Mencius</i> 4A.12. Shōin’s wish to leave his spirit behind and his hopes for the expulsion of foreigners run through the closing poems. The words “our comrades” refer to people who share his political aims.</p><h3>Reading this edition</h3>\n<p>The transcription was prepared with the help of National Diet Library text data and checked against the printed pages. Punctuation, voicing marks and some character forms have been regularized. The sequence of the source text is retained. Running heads, line breaks and small editorial variants are omitted. Dates follow the Japanese calendar of the text. </p>\n<p>The English is a working translation. The headings in English are editorial. Use the scan links to check individual passages and the glossary to trace a term through the work.</p>"
+  },
+  "glossary": {
+    "誠": {
+      "reading": "makoto",
+      "kana": "まこと",
+      "cue": "sincerity|sincere",
+      "definition": "Sincerity as a force that can move another person. Shōin sewed a sentence about it from Mencius onto a handkerchief."
+    },
+    "志": {
+      "reading": "kokorozashi",
+      "kana": "こころざし",
+      "cue": "aim|purpose|resolve",
+      "definition": "The direction a person gives to a life. In this letter the test is whether the purpose survives its bearer."
+    },
+    "同志": {
+      "reading": "dōshi",
+      "kana": "どうし",
+      "cue": "comrades|friends",
+      "definition": "People committed to a shared purpose. The letter asks its readers to seek out prisoners and their families."
+    },
+    "口書": {
+      "reading": "kuchigaki",
+      "kana": "くちがき",
+      "cue": "deposition|statement",
+      "definition": "Written record of an examination read back to a prisoner for signature. Its wording is one of the central disputes here."
+    },
+    "要諫": {
+      "reading": "yōkan",
+      "kana": "ようかん",
+      "cue": "remonstrate|remonstrating",
+      "definition": "To intercept a superior in order to remonstrate. Shōin insists on the distinction between this intention and a plan to kill."
+    },
+    "天命": {
+      "reading": "tenmei",
+      "kana": "てんめい",
+      "cue": "Heaven|decree",
+      "definition": "What Heaven allots. Shōin relates the reception of his words and the length of his life to it."
+    },
+    "四時": {
+      "reading": "shiji",
+      "kana": "しじ",
+      "cue": "seasons",
+      "definition": "The four seasons. Their cycle supplies the measure for a life of any length."
+    },
+    "繼紹": {
+      "reading": "keishō",
+      "kana": "けいしょう",
+      "cue": "carry|pick|inherit",
+      "definition": "Taking up what another person has begun. The seed left at harvest becomes the work entrusted to friends."
+    },
+    "尊攘": {
+      "reading": "sonjō",
+      "kana": "そんじょう",
+      "cue": "emperor|expelling|Sonjō",
+      "definition": "An abbreviation of sonnō jōi, honoring the emperor and expelling foreigners. It also names a proposed hall of learning.",
+      "forms": [
+        "尊皇攘夷"
+      ]
+    },
+    "幕府": {
+      "reading": "bakufu",
+      "kana": "ばくふ",
+      "cue": "shogunate",
+      "definition": "The Tokugawa government in Edo, which conducted the examinations recounted here."
+    }
+  },
+  "parts": [
+    {
+      "name": "The hearings",
+      "jpTitle": "評議所",
+      "title": "What I told the magistrates",
+      "info": "Tenth month, 1859",
+      "sections": [
+        {
+          "title": "The poem on the first leaf",
+          "heading": "大和魂",
+          "rows": [
+            [
+              566,
+              [
+                [
+                  "Record of an Everlasting Spirit",
+                  "留魂錄"
+                ],
+                [
+                  "Though my body rot in the fields of Musashi,",
+                  "身はたとひ武藏の野邊に朽ぬとも"
+                ],
+                [
+                  "I would leave behind the spirit of Yamato.",
+                  "留置まし大和魂"
+                ],
+                [
+                  "Tenth month, twenty-fifth day. The Man of Valor of Twenty-One Returns.",
+                  "十月念五日　二十一回猛士"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The word I took to Edo",
+          "heading": "一字の誠",
+          "rows": [
+            [
+              566,
+              [
+                [
+                  "Since last year my mind has gone through more turns than I can count.",
+                  "一　余去年已來心蹟百變、擧て數へ難し。"
+                ],
+                [
+                  "My friends know that above all I aspired to be like Guan Gao of Zhao and looked up to Qu Ping of Chu.",
+                  "就中趙の貫高を希ひ、楚の屈平を仰ぐ、諸知友の知る所なり。"
+                ],
+                [
+                  "That is what Shien meant in his farewell verses,",
+                  "故に子遠が送別の句に"
+                ],
+                [
+                  "“Among all the men of Yan and Zhao, one Guan Gao. In the deep anguish of Jing and Chu, only Qu Ping.”",
+                  "燕趙多士一貫高、荊楚深憂只屈平と云も此の事也。"
+                ]
+              ]
+            ],
+            [
+              566,
+              [
+                [
+                  "But on the eleventh day of the fifth month, when I heard I was to be sent east, I began working on a single word, sincerity.",
+                  "然るに五月十一日關東の行を聞しよりは又一の誠字に工夫を付たり。"
+                ],
+                [
+                  "Shien gave me the word “death.” I did not use it.",
+                  "時に子遠死字を贈る。余是を用ひず。"
+                ],
+                [
+                  "I got a piece of white cotton and wrote on it a line from Mencius, “Never has utter sincerity failed to move another.”",
+                  "一白綿布を求て孟子至誠而不動者未之有也の一句を書し、"
+                ],
+                [
+                  "I sewed it to my handkerchief, carried it to Edo and left it at the tribunal to show what I had set my heart on.",
+                  "手巾へ縫付、携て江戶に來り、是を評議所に留め置しも吾志を表する也。"
+                ]
+              ]
+            ],
+            [
+              566,
+              [
+                [
+                  "In the affairs of this past year, I say it with trepidation, sincerity has failed to inspire mutual trust between the imperial court and the shogunate.",
+                  "去年來の事恐多くも天朝幕府の間誠意相孚せざる所あり。"
+                ],
+                [
+                  "I was resolved that if Heaven would acknowledge my own small measure of sincerity, the shogunate’s officials would surely accept what I said.",
+                  "天苟も吾が區々の個誠を諒し給はば、幕吏必吾說を是とせんと志を立たれども、"
+                ],
+                [
+                  "But like the gnat trying to carry a mountain, I have come to this day without achieving my end.",
+                  "蚊虻負山の喩、終に事をなすこと不能今日に至る。"
+                ],
+                [
+                  "This too comes of the poverty of my virtue. Whom, then, could I blame or resent?",
+                  "亦吾德の菲薄なるによれば、今將誰をか尤め且怨んや。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Two questions and a confession",
+          "heading": "七月九日",
+          "rows": [
+            [
+              566,
+              [
+                [
+                  "On the ninth day of the seventh month I was summoned to the tribunal for the first time. The three magistrates sat to put two questions to me.",
+                  "一　七月九日初て評議所呼出あり。三奉行出座、尋鞠の件兩條あり。"
+                ],
+                [
+                  "First, “We hear you met Umeda Genjirō when he came down to Nagato. What did you plot together?”",
+                  "一曰、梅田源次郞長門下向の節面會したる由、何の密議をなせしや。"
+                ],
+                [
+                  "Second, “An anonymous letter was found inside the palace. Genjirō and others say the hand resembles yours. Do you know anything about it?” Those were the only questions.",
+                  "二曰、御所內に落文あり、其手跡汝に似たりと源次郞其外申立る者あり、覺ありや。此二條のみ。"
+                ]
+              ]
+            ],
+            [
+              566,
+              [
+                [
+                  "Umeda had always had a devious streak. I had no wish to confide my aspirations to him. What plot could we have hatched?",
+                  "夫梅田は素より奸骨あれば、余與に志を語ることを欲せざる所なり。何の密議をなさんや。"
+                ],
+                [
+                  "I like to act openly and fairly. Why would I do anything as underhanded as leaving an unsigned letter?",
+                  "吾性公明正大なることを好む。豈落文なんどの隱昧の事をなさんや。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "At that point I laid before them the matters that had cost me so much thought in six years of confinement.",
+                  "余是に於て六年間幽囚中の苦心する所を陳し、"
+                ],
+                [
+                  "I finally confessed on my own initiative that I had asked Lord Ōhara to go west and planned to intercept the lord of Sabae, among other things.",
+                  "終に大原公の西下を請ひ、鯖江侯を要する等の事を自首す。"
+                ],
+                [
+                  "It was the affair of the lord of Sabae that landed me in prison.",
+                  "鯖江侯の事に因て終に下獄とはなれり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A commoner’s right to worry",
+          "heading": "布衣國を憂る",
+          "rows": [
+            [
+              567,
+              [
+                [
+                  "I have little talent for railing at people in a fury. I make a point of taking the times and people’s feelings into account.",
+                  "吾性激烈怒罵に短し。務て時勢に從ひ人情に適するを主とす。"
+                ],
+                [
+                  "I therefore explained to the officials how the shogunate had had no choice but to disobey the imperial command.",
+                  "是を以て吏に對して幕府違勅の已むを得ざるを陳し、"
+                ],
+                [
+                  "Only then did I come to what ought to be done now. I had long studied these questions. My written answers set out my views in detail.",
+                  "然る後當今的當の處置に及ぶ。其說常に講究する所にして具に對策に載するが如し。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "Even the shogunate’s men could hardly give me much of a scolding. They simply said,",
+                  "是を以て幕吏と雖甚怒罵すること不能。直に曰く、"
+                ],
+                [
+                  "“We cannot endorse everything you have said. Besides, it is outrageous for a man of your low station to discuss great affairs of state.”",
+                  "汝陳白する所悉く的當とも思はれず、且卑賤の身にして國家の大事を議すること不屆なり。"
+                ],
+                [
+                  "I did not press the point. “If that is what I am to be punished for, I offer no defense whatever.” I left it there.",
+                  "余亦深く抗せず、是を以て罪を獲るは萬々辯せざる所なりと云て已みぬ。"
+                ],
+                [
+                  "The shogunate’s law allows no commoner to concern himself with his country. I have never argued the merits of that law.",
+                  "幕府の三尺、布衣國を憂ることを許さず。其是非吾曾て辯爭せざるなり。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "I hear that when Kusakabe Isaji of Satsuma faced his interrogators he denounced the faults of the present government one by one.",
+                  "聞く薩の日下部伊三次は對吏の日當今政治の缺失を歷詆して、"
+                ],
+                [
+                  "“At this rate we shall be hard put to keep the peace even three or five more years,” he said, enraging them.",
+                  "如是にては往先三五年の無事も保し難と云て鞠吏を激怒せしめ、"
+                ],
+                [
+                  "Then he told them, “Even if that costs me my life, I shall have no regrets.”",
+                  "乃曰是を以死罪を得ると雖とも悔ざるなりと。"
+                ],
+                [
+                  "That is beyond me. I suppose this too is what Shien meant when he challenged me with the word “death.”",
+                  "是吾の及ざる所なり。子遠の死を以て吾に責むるも亦此意なるべし。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "Think how earnestly Duan Xiushi of the Tang dealt with Guo Xi and how fiercely he turned on Zhu Ci.",
+                  "唐の段秀實、郭曦に於ては彼が如くの誠懇、朱泚に於ては彼が如くの激烈。"
+                ],
+                [
+                  "A hero finds the action that suits the moment. The essential thing is to look within and have nothing to reproach oneself for.",
+                  "然らば則英雄自ら時措の宜しきあり。要內省不疚にあり。"
+                ],
+                [
+                  "It matters too that he understand men and see events in their first stirrings. Wait until my coffin is closed to debate where I went right and wrong.",
+                  "抑亦人を知り幾を見ることを尊ぶ。吾の得失當さに蓋棺の後を待て議すべきのみ。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The words they put in my mouth",
+          "heading": "口書",
+          "rows": [
+            [
+              567,
+              [
+                [
+                  "This time the written deposition was exceedingly sketchy.",
+                  "一　此回の口書甚草なり。"
+                ],
+                [
+                  "After my general statement on the ninth of the seventh month, they recalled me on the fifth of both the ninth and tenth months and asked very little.",
+                  "七月九日一通り申立たる後、九月五日、十月五日兩度の呼出も差たる鞠問もなくして、"
+                ],
+                [
+                  "On the sixteenth of the tenth month they read me the deposition and told me to sign it on the spot.",
+                  "十月十六日に至り口書讀聞せありて直に書判せよとの事なり。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "Of all the thought I had given to receiving the American envoy and to a bold maritime policy, they recorded not a word.",
+                  "余が苦心せし墨使應接、航海雄略等の論一も書載せず、"
+                ],
+                [
+                  "They wrote only that we ought to put off the opening of several ports until our strength was sufficient, then drive the foreigners off.",
+                  "唯數ヶ所開港の事を程克申延て國力充實の後御打拂可然など、"
+                ],
+                [
+                  "They passed off these musty ideas, quite foreign to my thinking, as my statement.",
+                  "吾心にも非ざる迂腐の論を書付て口書とす。"
+                ],
+                [
+                  "I kept quiet because I knew it was no use speaking. I was bitterly dissatisfied.",
+                  "吾言て益なきを知る故に敢て云はず。不滿の甚しき也。"
+                ],
+                [
+                  "Between this and the deposition on my attempted voyage in 1854 the difference was as great as between clouds and mud.",
+                  "甲寅の歲航海一條の口書に比する時は雲泥の違と云ふべし。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                6,
+                16,
+                "Signing the deposition in 1854",
+                "kaikoroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "The names I withheld",
+          "heading": "後起人の爲め",
+          "rows": [
+            [
+              567,
+              [
+                [
+                  "On the ninth of the seventh month I gave a general account of Lord Ōhara and the plan to stop the lord of Sabae’s procession.",
+                  "一　七月九日一通り大原公の事、鯖江要駕の事等申立たり。"
+                ],
+                [
+                  "At first I thought the shogunate must already have wind of these affairs, so I might as well speak plainly.",
+                  "初意らく、是等の事幕にも已に謀知すべければ明白に申立たる方却て宜しきなりと。"
+                ],
+                [
+                  "Once I began to tell the story point by point, it appeared they knew nothing at all.",
+                  "已にして逐一口を開きしに幕にて一圓知らざるに似たり。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "It occurred to me that if I insisted on telling them things they did not know, suspicion might spread to a great many people.",
+                  "因て意らく、幕にて知らぬ所を强て申立て多人數に株連蔓延せば、"
+                ],
+                [
+                  "I would harm any number of good men. It would be like blowing the hair apart to hunt for a sore.",
+                  "善類を傷ふこと少なからず、毛を吹て瘡を求むるに齊しと。"
+                ],
+                [
+                  "I changed my description of stopping Sabae’s procession to “intercepting him to remonstrate.”",
+                  "是に於て鯖江要駕の事も要諫とは云替たり。"
+                ],
+                [
+                  "I concealed as many names as I could, both of friends traveling to and from Kyoto and of men who had signed jointly.",
+                  "又京師往來諸友の姓名、連判諸士の姓名等可成丈は隱して具白せず。"
+                ]
+              ]
+            ],
+            [
+              567,
+              [
+                [
+                  "That was my small, grandmotherly act of solicitude for those who would come after me.",
+                  "是吾後起人の爲めにする區々の婆心なり。"
+                ],
+                [
+                  "What a blessing that the shogunate’s judgment did indeed punish me alone, without implicating a single other man.",
+                  "而して幕裁果して吾一人を罰して一人も他に連及なきは實に大慶と云ふべし。"
+                ],
+                [
+                  "Friends who share my purpose, think hard about this.",
+                  "同志の諸友深く考思せよ。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What I refused to sign",
+          "heading": "要諫",
+          "rows": [
+            [
+              568,
+              [
+                [
+                  "As for stopping him to remonstrate, I never said I would die trading thrusts with the lord of Sabae if I failed, or cut my way through his guards if they blocked me.",
+                  "一　要諫一條に付、事不遂時は鯖侯と刺違て死し、警衛の者要蔽する時は切拂へきとの事、實に吾が云はざる所なり。"
+                ],
+                [
+                  "The three magistrates insisted on putting it in writing and tried to force a false confession out of me. How could I agree to that?",
+                  "然るに三奉行强て書載して誣服せしめんと欲す。誣服は吾肯て受んや。"
+                ],
+                [
+                  "So when I came to sign on the sixteenth I had a tremendous argument with the magistrates Ishitani and Ikeda.",
+                  "是を以て十六日書判の席に臨て石谷池田の兩奉行と大に爭辯す。"
+                ],
+                [
+                  "Would I begrudge them my life? I refused to submit to their trickery.",
+                  "吾肯て一死を惜まんや。兩奉行の權詐に伏せざるなり。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "On both earlier occasions, the fifth of the ninth and of the tenth month, I had explained to the examining officers in detail,",
+                  "是より先九月五日十月五日兩度の吟味に吟味役まで具に申立たるは、"
+                ],
+                [
+                  "“I was prepared to die in trying to remonstrate. It does not follow that I meant to exchange sword thrusts or cut down guards.”",
+                  "死を決して要諫す、必しも刺違切拂等の策あるに非ずと。"
+                ],
+                [
+                  "The examiners accepted every word. Was it not deceit to put those things in the deposition all the same?",
+                  "吟味役具に是を諾して而も且口書に書載するは權詐に非ずや。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "Yet, things having come this far, my friends may regret that I showed so little fire as to deny these two charges.",
+                  "然ども事已に爰に至りて刺違切拂の兩事を受けざるは却て激烈を欠き、同志の諸友亦惜むなるべし。"
+                ],
+                [
+                  "I have my own regrets. But I have turned it over and over in my mind.",
+                  "吾と云とも亦惜まざるに非ず。然ども反復是を思へば、"
+                ],
+                [
+                  "Whether in dying one fulfills humanity can hardly turn on the merits of one little phrase.",
+                  "成仁の一死區々一言の得失に非ず。"
+                ],
+                [
+                  "Today I, Gikei, die through the treachery of those in power. Heaven and earth and the gods see it plainly from above. What is there to regret?",
+                  "今日義卿奸權の爲めに死す。天地神明照鑑上にあり。何惜むとかあらん。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Life and death",
+      "jpTitle": "四時",
+      "title": "The seasons of a life",
+      "info": "Written in prison",
+      "sections": [
+        {
+          "title": "When I hoped to live",
+          "heading": "天命の自然",
+          "rows": [
+            [
+              568,
+              [
+                [
+                  "From the beginning I neither schemed to save my life nor insisted that I must die.",
+                  "一　吾此回初め素より生を謀らず、又死を必せず。"
+                ],
+                [
+                  "I left it to Heaven’s decree, letting things take their course according to whether my sincerity got through.",
+                  "唯誠の通塞を以て天命の自然に委したるなり。"
+                ],
+                [
+                  "By the ninth of the seventh month I was all but certain I would die. Hence the lines of my poem,",
+                  "七月九日に至ては略一死を期す。故に其詩に云、"
+                ],
+                [
+                  "“Jisheng was ever willing to face death in the marketplace. Could the Granary Master still hope to come home alive?”",
+                  "繼盛唯常甘市戮、倉公寧復望生還。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "Then the leniency of the two examinations on the fifth of the ninth and tenth months misled me. Once more I felt sure I would live, and I was very glad of it.",
+                  "其後九月五日十月五日吟味の寬容なるに欺かれ、又必生を期す。亦頗る慶幸の心あり。"
+                ],
+                [
+                  "That feeling did not spring from any attachment to my own skin. There was a reason.",
+                  "此心吾此身を惜しむ爲めに發するに非ず。抑故あり。"
+                ],
+                [
+                  "On the last day of last year the court had already yielded to the shogunate. This spring on the fifth day of the third month my lord’s carriage left Hagi.",
+                  "去臘大晦、朝議已に幕府に貸す。今春三月五日吾公の駕已に萩府を發す。"
+                ],
+                [
+                  "That put an end to all my plans. I was in a great hurry to die.",
+                  "吾策是に於て盡果たれば、死を求むること極て急なり。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "But when I arrived in Edo at the end of the sixth month, I saw and heard something of the foreigners and their circumstances.",
+                  "六月の末江戶に來るに及んで夷人の情態を見聞し、"
+                ],
+                [
+                  "On coming to prison on the ninth of the seventh month I took stock of affairs in the realm. I realized there was still work to do for this land of the gods.",
+                  "七月九日獄に來り天下の形勢を考察し、神國の事猶なすべきものあるを悟り、"
+                ],
+                [
+                  "For the first time the joy of living surged up in me. Had I lived, that surge of feeling would never have subsided.",
+                  "初て生を幸とするの念勃々たり。吾若し死せずんば勃々たるもの決して汨沒せざるなり。"
+                ],
+                [
+                  "Then came the deposition of the sixteenth. Once I saw how the three magistrates meant to trick me into a death sentence, the hope of being spared lost all its sweetness.",
+                  "然ども十六日の口書三奉行の權詐吾を死地に措んとするを知りてより、更に生を幸の心なし。"
+                ],
+                [
+                  "Here too my years of study gave me strength.",
+                  "是亦平生學問の得力然るなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The harvest at thirty",
+          "heading": "四時の順環",
+          "rows": [
+            [
+              568,
+              [
+                [
+                  "The peace of mind with which I face death today owes something to the round of the four seasons.",
+                  "一　今日死を決するの安心は四時の順環に於て得る所あり。"
+                ],
+                [
+                  "Look at the grain. We sow in spring, tend the seedlings in summer, reap in autumn and store it away in winter.",
+                  "蓋し彼禾稼を見るに、春種し夏苗し秋苅冬藏す。"
+                ],
+                [
+                  "In autumn and winter everyone rejoices at the year’s work accomplished. They brew sake and sweet wine. The countryside rings with happy voices.",
+                  "秋冬に至れば人皆其歲功の成るを悅び、酒を造り醴を爲り、村野歡聲あり。"
+                ],
+                [
+                  "I have yet to hear of anyone at harvest time mourning that the year’s work is over.",
+                  "未だ曾て西成に臨て歲功の終るを哀しむものを聞かず。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "I am thirty. To die without having accomplished a single thing, like grain that has neither come into ear nor ripened, might seem a pity.",
+                  "吾行年三十、一事成ることなくして死して、禾稼の未だ秀でず實らざるに似たるは惜しむべきに似たり。"
+                ],
+                [
+                  "Yet for me, Gikei, this too is the season to come into ear and ripen. Why need we grieve?",
+                  "然ども義卿の身を以て云へば是亦秀實の時なり。何ぞ必しも哀まん。"
+                ],
+                [
+                  "A human lifespan has no fixed measure. Grain must pass through four seasons on a set schedule.",
+                  "何となれば人壽は定りなし。禾稼の必ず四時を經る如きに非ず。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "Someone who dies at ten has all four seasons in those ten years.",
+                  "十歲にして死する者は十歲中自ら四時あり。"
+                ],
+                [
+                  "Twenty years have their own four seasons. Thirty have theirs.",
+                  "二十は自ら二十の四時あり。三十は自ら三十の四時あり。"
+                ],
+                [
+                  "So too do fifty years or a hundred.",
+                  "五十百は自ら五十百の四時あり。"
+                ],
+                [
+                  "To call ten years short is to wish the summer cicada were the long-lived chun tree.",
+                  "十歲を以て短とするは蟪蛄をして靈椿たらしめんと欲するなり。"
+                ],
+                [
+                  "To call a hundred years long is to wish the chun tree were a cicada.",
+                  "百歲を以て長しとするは靈椿をして蟪蛄たらしめんと欲するなり。"
+                ],
+                [
+                  "Both judgments betray the same failure to understand our allotted span.",
+                  "齊しく命に達せずとす。"
+                ]
+              ]
+            ],
+            [
+              568,
+              [
+                [
+                  "At thirty I, Gikei, have had all four seasons. I have come into ear and borne fruit.",
+                  "義卿三十、四時已備、亦秀亦實。"
+                ],
+                [
+                  "Whether it is empty husk or good grain I cannot tell.",
+                  "其秕たると其粟たると吾が知る所に非ず。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "If among those who share my purpose there is someone who takes pity on my small endeavor and carries it forward, the seed of years to come will survive.",
+                  "若し同志の士其微衷を憐み、繼紹の人あらば、乃ち後來の種子未だ絕えず、"
+                ],
+                [
+                  "Then I need feel no shame beside a bountiful harvest. Friends, think about this.",
+                  "自ら禾稼の有年に恥ざるなり。同志其是を考思せよ。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Friends and books",
+      "jpTitle": "同志",
+      "title": "Those who will carry on",
+      "info": "Messages from the cells",
+      "sections": [
+        {
+          "title": "My friends in the east ward",
+          "heading": "堀江と鮎澤",
+          "rows": [
+            [
+              569,
+              [
+                [
+                  "I have never set eyes on Horie Katsunosuke, a country samurai from Mito in the east prison ward. Yet here is someone who truly knows me, a friend who really does me good.",
+                  "一　東口揚屋に居る水戶の鄕士堀江克之助、余未だ一面なしと雖ども眞に知己なり、眞に益友なり。"
+                ],
+                [
+                  "He sent me this message. “Yabe, governor of Suruga, refused food from the day he was put in the custody of the lord of Kuwana. He died cursing his enemies, and sure enough he brought them down.",
+                  "余に謂て曰、昔し矢部駿州は桑名侯へ御預けの日より絕食して敵讎を詛て死し、果して敵讎を退けたり。"
+                ],
+                [
+                  "Now that you too expect to die, put all your strength into a prayer to sweep away the enemies within and without. Leave that one resolve behind.” How earnestly he urged it on me.",
+                  "今足下も自ら一死を期するからは祈念を籠て內外の敵を拂はれよ、一心を殘置て給はれよと丁寧に告戒せり。"
+                ],
+                [
+                  "His words moved me deeply.",
+                  "吾誠に此言に感服す。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "Aizawa Idayū, another man of Mito, shares Horie’s quarters. He sent word,",
+                  "又鮎澤伊太夫は水藩の士にして堀江と同居す。余に告て曰、"
+                ],
+                [
+                  "“We still cannot tell what judgment awaits you. Once I am sent across the sea I can only leave all the affairs of the realm to Heaven.",
+                  "今足下の御沙汰も未だ測られず、小子は海外に赴けば天下の事總て天命に付せんのみ。"
+                ],
+                [
+                  "But anything that might serve the country I want to entrust to our comrades and leave to those who follow.”",
+                  "但し天下の益となるべき事は同志に託し後輩に殘し度ことなりと。"
+                ],
+                [
+                  "He put my own intention into words.",
+                  "此言大に吾志を得たり。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "My fervent prayer is that my comrades carry on my purpose with vigor and accomplish our great aim of honoring the emperor and expelling the foreigners.",
+                  "吾の祈念を籠る所は同志の士甲斐々々しく吾志を繼紹して尊攘の大功を建てよかしなり。"
+                ],
+                [
+                  "When I am dead, I hope all who would follow me will make friends with these two men, Horie and Aizawa, whether they are in exile across the sea or still in prison.",
+                  "吾死すとも堀鮎二子の如きは海外に在とも獄中に在とも吾が同志たらん者願くは交を結べかし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A physician who can get word through",
+          "heading": "山口三輪",
+          "rows": [
+            [
+              569,
+              [
+                [
+                  "There is also a physician named Yamaguchi Miwa in Kamezawachō in Honjo.",
+                  "又本所龜澤町に山口三輪と云醫者あり。"
+                ],
+                [
+                  "He seems devoted to what is right. From outside the prison he has done a great deal for Horie and Aizawa.",
+                  "義を好む人と見へて堀鮎二子の事など外間に在て大に周旋せり。"
+                ],
+                [
+                  "What I admire most is that when the two wrote to him about Kobayashi Minbu, whom he had never met, he went to just as much trouble for Kobayashi.",
+                  "尤も及ぶべからざるは未だ一面もなき小林民部の事二子より申遣たれば小林の爲めにも亦大に周旋せり。"
+                ],
+                [
+                  "I think he must be quite exceptional. Trust old Miwa to keep a channel open to all three.",
+                  "此人想ふに不凡ならん。且三子への通路は此三輪老に託すべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A great school in Kyoto",
+          "heading": "尊攘堂",
+          "rows": [
+            [
+              569,
+              [
+                [
+                  "Horie reveres the way of the gods and honors the emperor. He wants the great Way made clear throughout the realm and false teachings driven out.",
+                  "堀江常に神道を崇め天皇を尊び、大道を天下に明白にし異端邪說を排せんと欲す。"
+                ],
+                [
+                  "He says the best thing would be for the court to print books of instruction and distribute them throughout the country.",
+                  "謂らく天朝より敎書を開版して天下に頒示するに如かずと。"
+                ],
+                [
+                  "I say there must be a plan behind the publication of such books.",
+                  "余謂らく敎書を開版するに一策なかるべからず。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "Found a great school in Kyoto. Let the whole country see how the court pursues learning, and bring people of remarkable gifts from all over the country to the capital.",
+                  "京師に於て大學校を興し、上天朝の御學風を天下に示し、又天下の奇材異能を京師に貢し、"
+                ],
+                [
+                  "Then gather sound arguments and well-founded judgments from every age and place into a book.",
+                  "然る後天下古今の正論確議を輯集して書となし、"
+                ],
+                [
+                  "When the benefits of the court’s own instruction reach the rest of the country, people’s minds will settle of their own accord.",
+                  "天朝御敎習の餘を天下に分つときは天下の人心自ら一定すべしと。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "I combined this idea with the plan for a Sonjō Hall that Shien and I had often discussed in private. I consulted Horie, and we decided to entrust it to Shien.",
+                  "因て平生子遠と密議する所の尊攘堂の議と合せ堀江に謀り、是を子遠に任することに決す。"
+                ],
+                [
+                  "If Shien can consult our comrades, unite those inside and out and make even a small beginning, my own hopes will not have gone to waste.",
+                  "子遠若し能く同志と謀り內外志を協へ此事をして少しく端緒あらしめば吾の志とする所も亦荒せずと云ふべし。"
+                ],
+                [
+                  "Last year we stumbled in the affair of the imperial orders and rescripts.",
+                  "去年勅諚綸旨等の事一跌すと雖ども、"
+                ],
+                [
+                  "But if we cannot abandon the cause of honoring the emperor and expelling the foreigners, we must devise some good means of picking up the thread.",
+                  "尊皇攘夷苟も已むべきに非れば又善術を設け前緖を繼紹せずんばあるべからず。"
+                ],
+                [
+                  "Is there not something quite remarkable in this plan for a school in Kyoto?",
+                  "京師學校の論亦奇ならずや。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                2,
+                1,
+                "Shōin’s village school",
+                "shoka-sonjuku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Kobayashi and the court academy",
+          "heading": "學習院と懷德堂",
+          "rows": [
+            [
+              569,
+              [
+                [
+                  "Kobayashi Minbu says that on certain days even farmers and townspeople may attend lectures at the Gakushūin in Kyoto.",
+                  "一　小林民部云、京師の學習院は定日ありて百姓町人に至るまで出席して講釋を聽聞することを許さる。"
+                ],
+                [
+                  "On lecture days court nobles are present. The lecturers include members of the Sugawara and Kiyohara houses and Confucian scholars of lower court rank.",
+                  "講日には公卿方出座にて講師菅家淸家及び地下の儒者相混するなり。"
+                ],
+                [
+                  "With this foundation, he says, a little further thought could produce any number of excellent schemes.",
+                  "然らば此基に因て更に斟酌を加へば幾等も妙策あるべし。"
+                ],
+                [
+                  "The Kaitokudō also has a plaque written by the retired emperor Reigen himself. How fine it would be to use that precedent to establish another hall.",
+                  "又懷德堂には靈元上皇宸筆勅額あり。此基に因り更に一堂を興すも亦妙なりと。"
+                ]
+              ]
+            ],
+            [
+              569,
+              [
+                [
+                  "Kobayashi served as an officer of the Takatsukasa house. He has now been sentenced to banishment to a distant island, among the heaviest penalties imposed on the men from Kyoto.",
+                  "小林は鷹司家の諸大夫にて此度遠島の罪科に處せらる。京師諸人中罪責極て重し。"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "He is a man of many gifts and accomplishments. Though his book learning does not run deep, he seems to have a talent for getting things done.",
+                  "其人多材多藝、唯文學に深からず、處事の才ある人と見ゆ。"
+                ],
+                [
+                  "He shared my quarters in the inner west ward and was later moved to the east.",
+                  "西奧揚屋にて余と同居す。後東口に移る。"
+                ],
+                [
+                  "I understand he was particularly close to the two Suzuka of Yoshida in Kyoto, the governors of Iwami and Chikuzen. Yamaguchi Miwa has also done much for him.",
+                  "京師にて吉田の鈴鹿石州同筑州別て知己の由、亦山口三輪も小林の爲めに大に周旋したれば、"
+                ],
+                [
+                  "Through the Suzuka or Yamaguchi our comrades should keep in touch with him even across the sea.",
+                  "鈴鹿か山口かの手を以て海外までも吾同志の士通信をなすべし。"
+                ],
+                [
+                  "On matters in Kyoto he will surely prove a great help one day.",
+                  "京師の事に就ては後來必ず力を得る所あらん。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Jade and roof tile",
+          "heading": "長谷川父子",
+          "rows": [
+            [
+              570,
+              [
+                [
+                  "Hasegawa Sōemon, a retainer of Takamatsu in Sanuki, spent years remonstrating with his lord and striving for better relations with the parent house in Mito.",
+                  "一　讃の高松の藩士長谷川宗右衞門、年來主君を諫め宗藩水家と親睦の事に付て苦心せし人なり。"
+                ],
+                [
+                  "He is in the inner east ward. His son Hayami shares my quarters in the inner west.",
+                  "東奧揚屋にあり。其子速水余と西奧に同居す。"
+                ],
+                [
+                  "We cannot yet know the fate of father and son. Friends, I beg you to remember them.",
+                  "此父子の罪科何如未だ知るべからず。同志の諸友切に記念せよ。"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "When I first caught sight of old Hasegawa, jailers stood thick on either side. The rules forbade us to exchange a single word.",
+                  "余初て長谷川翁を一見せしとき獄吏左右に林立す。法、隻語を交ることを得ず。"
+                ],
+                [
+                  "As if talking to himself, the old man said, “Better to be jade and shatter than a roof tile and stay whole.”",
+                  "翁獨語するものゝ如くして曰、寧爲玉碎、勿爲瓦全と。"
+                ],
+                [
+                  "What he meant touched me deeply. My comrades, take it to heart.",
+                  "吾甚だ其意に感ず。同志其之を察せよ。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "After a defeat",
+          "heading": "志を通ず",
+          "rows": [
+            [
+              570,
+              [
+                [
+                  "I have a purpose in writing these last few entries. To accomplish anything for the realm we must make common cause with men of purpose throughout it.",
+                  "右數條余徒に書するに非ず。天下の事を成すは天下有志の士と志を通するに非れば得ず。"
+                ],
+                [
+                  "These are men I have come to know on this occasion, so I pass their names to my comrades.",
+                  "而して右數人余此回新に得る所の人なるを以て是を同志に告示すなり。"
+                ],
+                [
+                  "Katsuno Yasuzaburō is already out of prison. Go to him for the particulars.",
+                  "又勝野保三郞早已に出牢す。就て其詳を問知すべし。"
+                ],
+                [
+                  "His father Toyosaku, now in hiding, is also a man of purpose, I hear. Look him up when things quiet down.",
+                  "勝野の父豐作今潛伏すと雖ども有志の士と聞けり。他日事平くを待て物色すべし。"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "In the present circumstances let each of you look in on your comrades as you would on the wounded survivors of a lost battle.",
+                  "今日の事同志の諸士戰敗の餘、傷殘の同志を問訊する如くすべし。"
+                ],
+                [
+                  "Does a brave man let one defeat break him? I ask this of you with all my heart. With all my heart.",
+                  "一敗乃挫折する豈勇士の事ならんや。切に囑す、切に囑す。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The man I never met",
+          "heading": "橋本左內",
+          "rows": [
+            [
+              570,
+              [
+                [
+                  "Hashimoto Sanai of Echizen was put to death at twenty-six, on the seventh day of this very month.",
+                  "越前の橋本左內二十六歲にして誅せらる。實に十月七日なり。"
+                ],
+                [
+                  "Sanai spent only five or six days in the inner east ward. Katsuno shared his quarters, then came west and shared mine.",
+                  "左內東奧に坐すること五六日のみ、勝保同居せり。後勝保西奧に來り予と同居す。"
+                ],
+                [
+                  "What Katsuno told me made me regret all the more that I had never so much as seen Sanai’s face.",
+                  "予勝保の談を聞て益々左內と半面なきを嘆ず。"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "Confined to his residence, Sanai read the Comprehensive Mirror for Aid in Government and wrote notes through the end of the Han annals.",
+                  "左內幽囚邸居中資治通鑑を讀み註を作り漢紀を終る。"
+                ],
+                [
+                  "In prison he discussed education, practical work and other matters. Katsuno told me about it. Sanai’s ideas about prison were very much my own.",
+                  "又獄中敎學工作等の事を論ぜし由、勝保予が爲めに是を語る。獄の論大に吾意を得たり。"
+                ],
+                [
+                  "How I wish I could bring Sanai back and have it out with him in discussion, just once. Alas!",
+                  "予益々左內を起して一議を發せんことを思ふ。嗟夫。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Books promised and introductions made",
+          "heading": "同志諸友",
+          "rows": [
+            [
+              570,
+              [
+                [
+                  "I want Seikyō’s Defense of the Country and the drafts of his verses, together with Kuchiba’s poems, sent around for comrades throughout the realm to read.",
+                  "淸狂の護國論及び吟稿、口羽の詩稿、天下同志の士に寄示したし。"
+                ],
+                [
+                  "I have therefore promised them to Aizawa Idayū of Mito. I would be most grateful if my comrades made good on my word.",
+                  "故に余是を水人鮎澤伊太夫に贈ることを許す。同志其吾に代て此言を踐まば幸甚なり。"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "Of our circle, I have told Aizawa, Horie, Hasegawa, Kobayashi, Katsuno and the others about Odamura, Nakatani, Kubo, Kusaka, Shien and his brother.",
+                  "一　同志諸友の內、小田村、中谷、久保、久坂、子遠兄弟等の事、鮎澤、堀江、長谷川、小林、勝野等へ告知し置く。"
+                ],
+                [
+                  "I have also told them of our village school and of Susa and Azuki.",
+                  "又村塾の事、須佐、阿月等の事も告置けり。"
+                ],
+                [
+                  "I have spoken to them all about Iida, Odera, Takasugi and Risuke as well.",
+                  "飯田、尾寺、高杉及び利輔の事も諸人に告置しなり。"
+                ],
+                [
+                  "I did none of this casually.",
+                  "是皆吾が苟も是をなすに非ず。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Five poems at dusk",
+          "heading": "かきつけ終りて後",
+          "rows": [
+            [
+              570,
+              [
+                [
+                  "After I had finished writing",
+                  "かきつけ終りて後"
+                ],
+                [
+                  "All manner of things in my heart I have written down.",
+                  "心なることの種々かき置ぬ"
+                ],
+                [
+                  "There is nothing left weighing on my mind.",
+                  "思のこせることなかりけり"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "Apart from waiting for the voice that calls me out,",
+                  "呼たしの聲まつ外に今の世に"
+                ],
+                [
+                  "what is there left in this world for me to await?",
+                  "待べき事のなかりける哉"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "Whoever looks with pity on me struck down,",
+                  "討れたる吾をあはれと見む人は"
+                ],
+                [
+                  "honor your sovereign and drive the foreigners out.",
+                  "君をあがめて夷拂へよ"
+                ]
+              ]
+            ],
+            [
+              570,
+              [
+                [
+                  "You who cherish even a fool like me as a friend,",
+                  "愚なるわれをも友とめづ人は"
+                ],
+                [
+                  "each of you, cherish my friends as your own.",
+                  "わがとも友とめでよ人々"
+                ]
+              ]
+            ],
+            [
+              571,
+              [
+                [
+                  "Though seven times I come to life again,",
+                  "七たびも生かへりつゝ夷をぞ"
+                ],
+                [
+                  "how could I forget my resolve to drive the foreigners out?",
+                  "攘はむこゝろ吾忘れめや"
+                ],
+                [
+                  "Written at dusk on the twenty-sixth day of the tenth month. The Man of Valor of Twenty-One Returns.",
+                  "十月廿六日黃昏書　二十一回猛士"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Musashi",
+      "native": "武藏",
+      "period": "Eastern Japan",
+      "note": "The province that included Edo, where Shōin was imprisoned and executed."
+    },
+    {
+      "name": "Spirit of Yamato",
+      "native": "大和魂",
+      "period": "Yamato-damashii",
+      "note": "The poem makes this the part of himself he wishes to leave behind. Yamato stands for Japan.",
+      "en": "spirit of Yamato"
+    },
+    {
+      "name": "Twenty-One Returns",
+      "native": "二十一回猛士",
+      "period": "Shōin’s signature",
+      "note": "A name Shōin devised by playing with the written shapes of characters in his family names. It also appears at the end of his Mencius lectures.",
+      "en": "Man of Valor of Twenty-One Returns"
+    },
+    {
+      "name": "Guan Gao",
+      "native": "貫高",
+      "period": "Early Han",
+      "note": "A minister of Zhao who endured torture and shielded his lord from implication in a plot against the emperor."
+    },
+    {
+      "name": "Qu Ping",
+      "native": "屈平",
+      "period": "Warring States China",
+      "note": "The poet and minister better known as Qu Yuan. Shōin evokes the anguish of a loyal servant of Chu."
+    },
+    {
+      "name": "Irie Kuichi",
+      "native": "子遠",
+      "period": "1837–1864",
+      "note": "Shien was the courtesy name of Irie Kuichi, a pupil of Shōin and elder brother of Nomura Yasushi. The two brothers reappear on the last leaf.",
+      "en": "Shien"
+    },
+    {
+      "name": "Mencius",
+      "native": "孟子",
+      "period": "4A.12",
+      "note": "The passage in Li Lou I connects sincerity with the capacity to move others. Shōin quotes its conclusion on his handkerchief."
+    },
+    {
+      "name": "Umeda Genjirō",
+      "native": "梅田源次郞",
+      "period": "1815–1859",
+      "note": "Umeda Unpin, a scholar from the Obama domain arrested in the Ansei purge. The magistrates ask about a meeting in Nagato.",
+      "en": "Umeda(?: Genjirō)?",
+      "ja": "梅田(?:源次郞)?"
+    },
+    {
+      "name": "Ōhara Shigetomi",
+      "native": "大原公",
+      "period": "1801–1879",
+      "note": "Court noble whom Shōin hoped to bring west as an imperial emissary.",
+      "en": "Lord Ōhara"
+    },
+    {
+      "name": "Manabe Akikatsu",
+      "native": "鯖江侯",
+      "period": "1804–1884",
+      "note": "Lord of Sabae and a senior shogunal councillor. Shōin’s admission of a plan to intercept him changed the course of the hearing.",
+      "en": "(?:lord of )?Sabae",
+      "ja": "鯖江侯?"
+    },
+    {
+      "name": "Kusakabe Isaji",
+      "native": "日下部伊三次",
+      "period": "Satsuma",
+      "note": "A prisoner in the Ansei purge. Shōin contrasts his defiance before the officials with his own efforts to persuade them.",
+      "en": "Kusakabe Isaji"
+    },
+    {
+      "name": "Duan Xiushi",
+      "native": "段秀實",
+      "period": "719–783",
+      "note": "Tang official celebrated for confronting Guo Xi over his soldiers’ misconduct and later resisting Zhu Ci’s rebellion."
+    },
+    {
+      "name": "Zhu Ci",
+      "native": "朱泚",
+      "period": "742–784",
+      "note": "Tang general who seized the capital. Duan Xiushi attacked him at a meeting and was killed."
+    },
+    {
+      "name": "Gikei",
+      "native": "義卿",
+      "period": "Yoshida Shōin",
+      "note": "A courtesy name of Shōin. These passages turn to his own fate."
+    },
+    {
+      "name": "Yang Jisheng",
+      "native": "繼盛",
+      "period": "1516–1555",
+      "note": "Ming official executed after he denounced the powerful Yan Song. Shōin pairs him with a man who escaped a sentence.",
+      "en": "Jisheng"
+    },
+    {
+      "name": "Chunyu Yi",
+      "native": "倉公",
+      "period": "Western Han",
+      "note": "The physician known as Canggong. When he faced punishment his daughter Tiying petitioned the emperor to save him.",
+      "en": "Granary Master"
+    },
+    {
+      "name": "Cicada and chun tree",
+      "native": "蟪蛄",
+      "period": "Zhuangzi, chapter 1",
+      "note": "In Free and Easy Wandering the short-lived cicada cannot know spring and autumn. The great chun tree counts millennia as a single season.",
+      "en": "(?:summer )?cicada"
+    },
+    {
+      "name": "Horie Katsunosuke",
+      "native": "堀江克之助",
+      "period": "Mito",
+      "note": "A fellow prisoner whose messages reached Shōin across the wards. Shōin entrusted the plan for a school to him and Shien.",
+      "en": "Horie(?: Katsunosuke)?",
+      "ja": "堀江(?:克之助)?"
+    },
+    {
+      "name": "Yabe Sadakane",
+      "native": "矢部駿州",
+      "period": "1789–1842",
+      "note": "Former Edo magistrate Yabe Suruga-no-kami. Horie retells the story of his death in the custody of the Kuwana domain.",
+      "en": "Yabe"
+    },
+    {
+      "name": "Aizawa Idayū",
+      "native": "鮎澤伊太夫",
+      "period": "Mito",
+      "note": "A fellow prisoner to whom Shōin promised writings by Seikyō and Kuchiba.",
+      "en": "Aizawa(?: Idayū)?",
+      "ja": "鮎澤(?:伊太夫)?"
+    },
+    {
+      "name": "Kobayashi Minbu",
+      "native": "小林民部",
+      "period": "Kyoto",
+      "note": "An officer of the aristocratic Takatsukasa household. He describes lectures open to townspeople and farmers.",
+      "en": "Kobayashi(?: Minbu)?",
+      "ja": "小林(?:民部)?"
+    },
+    {
+      "name": "Gakushūin",
+      "native": "學習院",
+      "period": "Kyoto",
+      "note": "The court academy founded in the late Tokugawa period. Kobayashi proposes building on its existing lectures."
+    },
+    {
+      "name": "Kaitokudō",
+      "native": "懷德堂",
+      "period": "Osaka",
+      "note": "Academy founded by Osaka merchants in 1724. Its imperial plaque serves here as a precedent for patronage."
+    },
+    {
+      "name": "Hashimoto Sanai",
+      "native": "橋本左內",
+      "period": "1834–1859",
+      "note": "Physician and political adviser from Fukui in Echizen. Shōin learned of his prison conversations from another inmate.",
+      "en": "(?:Hashimoto )?Sanai",
+      "ja": "(?:橋本)?左內"
+    },
+    {
+      "name": "Comprehensive Mirror for Aid in Government",
+      "native": "資治通鑑",
+      "period": "Completed 1084",
+      "note": "The chronological history compiled under Sima Guang. Sanai had annotated it as far as the end of the Han."
+    },
+    {
+      "name": "Gesshō",
+      "native": "淸狂",
+      "period": "1817–1858",
+      "note": "Seikyō was a name of the Chōshū Buddhist priest Gesshō, author of Gokokuron. Shōin asks for copies to circulate.",
+      "en": "Seikyō"
+    },
+    {
+      "name": "Itō Hirobumi",
+      "native": "利輔",
+      "period": "1841–1909",
+      "note": "The future prime minister appears under his early name Risuke, among the young men Shōin recommended to friends in prison.",
+      "en": "Risuke"
+    }
+  ]
+}

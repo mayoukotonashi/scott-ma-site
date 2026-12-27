@@ -1,0 +1,2523 @@
+{
+  "meta": {
+    "title": "Eight Policies for the Defense of the Sea",
+    "short": "Kaibō hassaku",
+    "japanese": "海防八策",
+    "series": "Kaibō hassaku",
+    "author": "Sakuma Shōzan",
+    "author_ja": "佐久間象山",
+    "dates": "1842 · 1850",
+    "image": "flora-japonica-hydrangea.webp",
+    "image_alt": "Blue hydrangea with green leaves",
+    "image_credit": "Philipp Franz von Siebold and Joseph Gerhard Zuccarini, <a href=\"https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_SZ52.png\"><i>Hydrangea otaksa</i></a>, plate 52 of <i>Flora Japonica</i> (Leiden, 1835–1870). Public domain. Detail.",
+    "ndl": "949396",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Sakuma Shōzan’s Kaibō hassaku (海防八策) in Japanese and English, with an aligned translation, name notes, a glossary and links to the printed source.",
+    "intro": "What would happen if a handful of ships blocked the rice route to Edo? Shōzan puts the question to his lord, Sanada Yukitsura. The eight proposals appear midway through the memorial. Tap or hover to follow a phrase across the columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “海運” or “kaiun”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-2-1\">The eight proposals</a><a href=\"#part-3-1\">Filial duty</a><a href=\"#part-6-1\">1850 corrections</a><a href=\"../seikenroku/#part-5-1\">Shōzan looks back →</a></nav>",
+    "notes": "<h3>A memorial to the lord of Matsushiro</h3>\n<p>Shinano Education Association, <i lang=\"ja\">象山全集</i>, first volume (1913). The work commonly called <i>Kaibō hassaku</i> appears under <a href=\"https://dl.ndl.go.jp/pid/949396/1/136\" target=\"_blank\" rel=\"noopener\">感應公に上りて天下當今の要務を陳す</a>. It is dated to the eleventh month of Tenpō 13 (1842). Shuri is Shōzan’s name in the signature. The eight points are set in small type across <a href=\"https://dl.ndl.go.jp/pid/949396/1/141\" target=\"_blank\" rel=\"noopener\">p. 97</a> and <a href=\"https://dl.ndl.go.jp/pid/949396/1/142\" target=\"_blank\" rel=\"noopener\">p. 98</a>. The <a href=\"https://dl.ndl.go.jp/pid/949396/1/150\" target=\"_blank\" rel=\"noopener\">additional note</a> revising his estimates for artillery dates from 1850.</p>\n<h3>Reading a report of foreign affairs</h3>\n<p>Shōzan was working from reports of the First Opium War. The English retains his attributions, including his identification of the ship off Sagami as English. The <i>Morrison</i> that attempted to return seven castaways in 1837 was an American merchant ship. His claims about foreign intentions are arguments for action.</p>\n<h3>Reading this edition</h3>\n<p>The transcription was prepared with the help of National Diet Library text data and checked against the printed pages. Punctuation, voicing marks and some character forms have been regularized. The sequence of the source text is retained. Running heads, line breaks and small editorial variants are omitted. Dates follow the Japanese calendar of the text. Small-type explanations within the memorial appear in parentheses.</p>\n<p>The English is a working translation. The headings in English are editorial. Use the scan links to check individual passages and the glossary to trace a term through the work.</p>"
+  },
+  "glossary": {
+    "海運": {
+      "reading": "kaiun",
+      "kana": "かいうん",
+      "cue": "shipping|sea routes",
+      "definition": "Transport by sea. The rice supply of Edo makes commercial shipping a question of military security."
+    },
+    "武備": {
+      "reading": "bubi",
+      "kana": "ぶび",
+      "cue": "defense|arm|preparation",
+      "definition": "Military readiness, including ships, personnel, training and reserves."
+    },
+    "交易": {
+      "reading": "kōeki",
+      "kana": "こうえき",
+      "cue": "trad|commerce",
+      "definition": "Trade. Shōzan distinguishes existing arrangements at Nagasaki from commerce forced on Japan by a fleet."
+    },
+    "外寇": {
+      "reading": "gaikō",
+      "kana": "がいこう",
+      "cue": "inva|foreign",
+      "definition": "Attack or an invader from overseas."
+    },
+    "水軍": {
+      "reading": "suigun",
+      "kana": "すいぐん",
+      "cue": "naval|navy",
+      "definition": "Forces trained to maneuver and fight afloat. Shōzan would also employ them on the rice route."
+    },
+    "火器": {
+      "reading": "kaki",
+      "kana": "かき",
+      "cue": "guns|firearms",
+      "definition": "Weapons using gunpowder, from small arms to artillery."
+    },
+    "戰艦": {
+      "reading": "senkan",
+      "kana": "せんかん",
+      "cue": "warship|fleet",
+      "definition": "An armed fighting vessel. The term predates the modern category of battleship."
+    },
+    "難破船": {
+      "reading": "nanpasen",
+      "kana": "なんぱせん",
+      "cue": "wreck|loss|lost",
+      "definition": "A ship lost or reported lost. Shōzan suspects some losses conceal private trade."
+    },
+    "廻米": {
+      "reading": "kaimai",
+      "kana": "かいまい",
+      "cue": "rice",
+      "definition": "Rice shipped to another port, particularly the supplies brought into Edo."
+    },
+    "兵法": {
+      "reading": "heihō",
+      "kana": "へいほう",
+      "cue": "military",
+      "definition": "Military theory and strategy. Several formulations in the memorial come from the Sunzi."
+    },
+    "公儀": {
+      "reading": "kōgi",
+      "kana": "こうぎ",
+      "cue": "government|shogun",
+      "definition": "The Tokugawa shogunate as the public authority."
+    },
+    "御廟堂": {
+      "reading": "go-byōdō",
+      "kana": "ごびょうどう",
+      "cue": "council",
+      "definition": "The deliberating authorities at the center of the shogunate."
+    },
+    "機會": {
+      "reading": "kikai",
+      "kana": "きかい",
+      "cue": "moment|timing|opportunity",
+      "definition": "The occasion for action, in particular the interval in which preparation can still deter a war."
+    }
+  },
+  "parts": [
+    {
+      "name": "An approaching fleet",
+      "jpTitle": "上書",
+      "title": "The danger after the war in China",
+      "info": "1842",
+      "sections": [
+        {
+          "title": "A precedent in the Nara period",
+          "heading": "乍恐謹而申上候",
+          "rows": [
+            [
+              136,
+              [
+                [
+                  "With all deference I make this submission.",
+                  "乍恐謹而申上候"
+                ],
+                [
+                  "The shogunate has lately given close attention to the defense of our frontiers, and Your Lordship too has been charged with coastal defense.",
+                  "近來公儀にて邊防の御武備に厚く被用御心御上にも海防御掛り被蒙仰候御事は"
+                ],
+                [
+                  "I take it that reports of the fighting between the English barbarians and China since the year of the Boar",
+                  "定めて去る亥年以來イギリス夷唐山と亂を構へ頻に及戰爭候趣風聞も仕候義に付"
+                ],
+                [
+                  "have led you to look well ahead and make arrangements against confusion in the provinces should anything happen.",
+                  "遠く被運御思慮萬一の義御座候節諸方狼狽無之樣御手配御座候義と奉存候"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "The old histories tell us that even at the time of An Lushan’s rebellion in China in the Tenpyō Shōhō era, our court strengthened the western garrisons.",
+                  "昔天平勝寳年間唐山にて安祿山の變御座候時すら皇朝にて西海に戍備を被增候事舊史に見え申候"
+                ],
+                [
+                  "The rebellion was entirely internal to China and did not concern any other country.",
+                  "祿山の變は唯唐山域內のみの事にて聊か他に預り候義に無之候得共"
+                ],
+                [
+                  "I deeply admire the foresight of those rulers and ministers of old in making provision even then.",
+                  "斯く其備を被設候義は全く古代君相の御遠圖と深く嘆服仕候義に御座候"
+                ],
+                [
+                  "How much more so today, when the English are fiercer and more violent by far than An Lushan.",
+                  "まして此節のイギリス夷に於てはその猖獗兇悍祿山の比に無御座候"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "The war in China alone shows how freely they prey upon countries across the seas.",
+                  "虐を隔海の諸國に逞く仕候事此度唐山と戰爭に及ひ候一事を以ても相分り候事に候得は"
+                ],
+                [
+                  "We must examine their strength and ours very closely and be exceptionally vigilant.",
+                  "能々彼我の勢を審にし、格別に御心備無御座候ては難叶義と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What the Dutch and the castaways report",
+          "heading": "阿蘭陀人より書付",
+          "rows": [
+            [
+              137,
+              [
+                [
+                  "I have lately heard what the Dutch submitted in writing this second month.",
+                  "當二月阿蘭陀人より書付申上候始末近日傳聞仕候得は"
+                ],
+                [
+                  "China has suffered repeated reverses. Fujian, Ningbo and other places have already fallen to the English.",
+                  "唐山頻に利を失ひ福建寧波等の地方既にイギリスの爲に陷沒仕候よし"
+                ],
+                [
+                  "Some years ago an English ship approached the coast of Sagami to bring back seven Japanese castaways.",
+                  "且又先年イキリス船本邦の漂流人七人を送り戾し候爲め相州海岸に近寄候を"
+                ],
+                [
+                  "Driven off by gunfire, it took them back to Macao in Guangdong.",
+                  "鐵砲を以御打拂に相成候に付右の船漂流人を廣東の阿媽港へ連れ戾し罷在候處"
+                ],
+                [
+                  "Of the seven, one died of illness, two joined the forces now troubling China, and four remained in Macao.",
+                  "右七人の內一人病死仕二人は此頃唐山を騷かし候手勢に相加り其餘四人阿媽港に罷在候所"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "Out of concern for their country these men reportedly sent word to Nagasaki by letter of English affairs.",
+                  "其者共より本國の義を心遣ひ書簡を以イギリスの事情を長崎表迄申送候よし"
+                ],
+                [
+                  "The letter says that as soon as they settle the war in China the English will request trade with us.",
+                  "其書簡に認有之候にはイギリス人此度唐山と戰爭方付次第本邦に交易を願ひ"
+                ],
+                [
+                  "Should we refuse,",
+                  "萬一交易御免無之節は"
+                ],
+                [
+                  "they say they will demand to know why we fired without cause on the vessel that came to return the castaways.",
+                  "先年漂流人送り戾しの爲め海岸に乘寄せ候船へ理不盡に銕砲を被打掛候譯合を御糾し申度よしをイギリス人申居候よし"
+                ],
+                [
+                  "I hear, too, that one of the lower ranks among the Dutch let slip",
+                  "又阿蘭陀下輩の者申洩し候義を承り傳へ候得は"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "that the English speak of sending warships to Nagasaki, Satsuma and Edo as soon as the disturbances in China are settled.",
+                  "唐山の騷亂方付次第長崎、薩摩、江戶之三ケ所へ兵艦を差向け候樣にイギリス人申居候よし"
+                ],
+                [
+                  "There may be many more reports. I have heard no others.",
+                  "如此の類尙樣々可有御座候得共自餘の義は承りも不仕"
+                ],
+                [
+                  "Judging for the present by these three, I have no doubt the English barbarians harbor designs upon our country.",
+                  "暫く傳聞仕候右三事を以て愚考仕候に本邦へ對しイギリス夷の野心を懷き罷在候事は實に相違無之義と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How a military secret gets abroad",
+          "heading": "先聲後實",
+          "rows": [
+            [
+              137,
+              [
+                [
+                  "Some will suppose it was entirely out of solicitude for home that the castaways sought this information out and sent it secretly.",
+                  "人に依り候ては右漂流人共より申送り候義を全く其者共の心より本國の義を厚く心遣ひ右等の事情を探り竊に申送候事とも心得可申候へ共"
+                ],
+                [
+                  "I suspect a stratagem throughout. The foreigners want to intimidate our government by a show of force and obtain the trade they have so long desired.",
+                  "愚意には是は皆夷人の謀計にて兵威を以我朝廷を奉劫久しく望み罷在候交易を成就仕度爲めに"
+                ],
+                [
+                  "They quietly instructed the castaways to write and entrusted the letter to the Dutch for delivery.",
+                  "內々漂流人に申付書簡を認めさせ阿蘭陀人へ託し差送り候義と被存候"
+                ],
+                [
+                  "The disclosure by the Dutch sailor strikes me as another such trick.",
+                  "扨又蘭人下輩の者より洩し候義迚も矢張夷人の奸計にて"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "It is the maneuver the military writers call “noise first, substance afterward.”",
+                  "兵法に所謂先聲後實の手段を用ひ"
+                ],
+                [
+                  "When the Dutch lay at Macao the English had these things loudly proclaimed so they would be blurted out the moment the ship reached Japan.",
+                  "蘭人の阿媽港に舶を繫け候節喧しく右等の義を申觸れさせ本邦へ入津之後早々に口走り候樣相謀り候"
+                ],
+                [
+                  "Thus even the common sailors heard the story and repeated it at Nagasaki.",
+                  "故蘭船下輩の者迄右等の義を聞知り長崎にて說話仕候義と被存候"
+                ],
+                [
+                  "Otherwise why divulge a military secret so recklessly?",
+                  "左も無之候はゝ軍機を猥りに人に洩し候筈も無之"
+                ]
+              ]
+            ],
+            [
+              137,
+              [
+                [
+                  "Least of all would they let the Dutch, who trade with a country they mean to attack shortly, hear exactly where they propose to send their fleet.",
+                  "殊更不遠兵をも差向候はんと企候國へ通商に來り候蘭人に其國の某の地方に軍艦を出し可申抔申方略の聞え申へき義は決して有之間敷被存候"
+                ],
+                [
+                  "The very fact that the story got out convinces me it was a stratagem.",
+                  "然るを却て右等の義御座候は是皆夷人の奸計に相違無之義と奉存候"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "The castaways must originally have asked to come home. That is why they were brought here.",
+                  "且又漂流人も最初本國へ歸り申度段賴み候ひし故先年連れ來り候に有之へく候"
+                ],
+                [
+                  "Their wish to return can hardly have died when the attempt failed and they were taken back to Macao.",
+                  "事調はすして阿媽港へ連れ戾され候迚も漂流人に於ては歸心の斷絕仕候義は有之間敷候得は"
+                ],
+                [
+                  "They must surely have begged repeatedly to be sent home somehow.",
+                  "如何にも致し本國へ返され度と再三も再四も賴み候はぬ義はよも有之間敷候に"
+                ],
+                [
+                  "They might have been sent with Dutch or Chinese help. Why keep them there seven or eight years?",
+                  "阿蘭陀人へ託し候とも唐山人へ托し候とも仕差送るべきを七八年も其儘其國に留置候義は"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "I suspect the intention here too was to hold them as a valuable bargaining counter.",
+                  "是又此者共を以奇貨とも可仕存念と被察候"
+                ],
+                [
+                  "This makes the designs on Japan clearer still.",
+                  "是等を以推量仕り候ても彼れの本邦へ對し野心御座候義は益以顯然たる義と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Trade under threat of force",
+          "heading": "交易",
+          "rows": [
+            [
+              138,
+              [
+                [
+                  "It seems to have been common knowledge in Europe for years that England has long had her eye on Japan. The Dutch have reported it repeatedly.",
+                  "其上イギリスにて久敷本邦をねらひ候と申義は先年より歐羅巴諸州にて致承知居候事と相見え每度蘭人より申上候事共も有之候"
+                ],
+                [
+                  "They told us of the many warships being built in England, the fighting in America and the prospect of imminent war in China.",
+                  "扨其蘭人より申上候イギリス國にて戰艦を數多造り立候と申義も亞米利加州にて軍爭有之と申候事も唐山にて遠からす戰爭の可有之と申義も"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "Every report so far has proved true. We must believe what they say about England’s designs on Japan as well.",
+                  "是迄申上候事共只今と相成總して虛說無之候得は其イギリスにて本邦をねらひ候趣もその申上候通りに相違有之間敷候"
+                ],
+                [
+                  "Once they have settled matters in China they are certain to cross the sea and ask first for trade.",
+                  "左候得は唐山との事方付次第必す渡海仕り最初に交易を相願ひ"
+                ],
+                [
+                  "Refuse, and they will put us on the spot by demanding an explanation of the shots fired at their ship.",
+                  "其段御許容無之節は屹度先年船へ銕砲を被打掛候謂れを承り度と申難題を申出し可申候"
+                ],
+                [
+                  "Those people pursue profit alone. However deep a grudge they bore us,",
+                  "抑彼國は唯利にのみ走り候習俗に有之候得は假令本邦に深き讐怨有之候とも"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "they would never go to the trouble and expense of fitting out and dispatching warships simply to ravage Japan.",
+                  "本邦を亂妨仕候爲のみに態々兵艦をしつらひ數多の入費を掛けて差向ひ候等の事は决して仕る間敷候"
+                ],
+                [
+                  "This time they already have a great fleet in China, troops in plenty and equipment at hand. Only a short crossing separates them from us.",
+                  "然る所此度は旣に唐山迄多くの戰艦差出し有之軍卒も乏しからず器械も備り候て本邦とは僅かの海路を隔て候のみの事に候得は"
+                ],
+                [
+                  "The incident on the Sagami coast gives them just the occasion to rattle their arms and get trade without wetting their hands.",
+                  "先年相州浦の一件御座候を幸に事の序にその兵聲を鳴らし手を濡さず交易を叶へ"
+                ],
+                [
+                  "If their petition fails, the additional expense will be small.",
+                  "若又其願筋御取上無之節は元より事の序にて失費も薄き事に候得は"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "They can turn their arms against us on the spot, harass us into opening trade and sweep up our wealth.",
+                  "其儘兵を構へ本邦を惱まし遂に要して交易を始め本邦の利を網し候べき料見に有之べく候"
+                ],
+                [
+                  "Barbarians who know nothing of the Way and virtue, humanity and right, are clever only in pursuit of gain.",
+                  "元來道德仁義を辨へぬ夷狄の事にて唯利にのみ賢く候得ば"
+                ],
+                [
+                  "Once convinced that war would ultimately pay them, they would commit any outrage even without the least grievance.",
+                  "一旦兵を構へ候方始終己れの利潤に相成可申と見込候はゞ聊か我に怨なくとも如何樣の暴虐をも仕可申候"
+                ],
+                [
+                  "Thus we cannot rely on treating them with due courtesy or on having given them no cause for resentment.",
+                  "左候得ば此方より禮法を以て待候義もその怨のなき所をも恃み候事も出來兼候義と奉存候"
+                ]
+              ]
+            ],
+            [
+              138,
+              [
+                [
+                  "Even war with us would cost them little extra and might bring them considerable gains at sea.",
+                  "又彼れにては假令本邦と兵を結び候とても事の序にて失費の薄きのみならず海上にて又許多の利を獲候義も可有御座被存候"
+                ],
+                [
+                  "They could anchor their warships off our coasts to obstruct shipping and in their spare time hunt whales, a lucrative occupation of theirs of late.",
+                  "其利と申は本邦の近海に戰艦を繫け候て海運の妨げを仕り其暇隙を以て近來彼國にて專ら利を得候鯨獵にても仕"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "If they traded with neighboring islands as well, months and years might pass without any great drain on their war chest at home.",
+                  "其最寄の島々へ交易等仕り候はゞ月を重ね年を積み候とも格別彼れが本國の軍資を費し候事は有御座間敷"
+                ],
+                [
+                  "Japan alone would suffer.",
+                  "只本邦の害のみに相成可申義と奉存候"
+                ],
+                [
+                  "They will surely open hostilities, wear us down and exact enormous concessions in trade, much as the northern peoples exacted annual payments from the Song.",
+                  "左候得ば彼れにては必ず兵端を開き本邦を憊らし遂には北狄より宋家の歲幣を要し候如く要して莫大の交易を求め"
+                ],
+                [
+                  "They will suck the richness out of the country, weaken its strength and finally intend to reduce it to something like a dependency.",
+                  "終に本邦の膏腴を吸取り國力を弱め候て果ては屬國の如きものにも可仕心得に可有之候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A covenant beneath the walls",
+          "heading": "城下の盟",
+          "rows": [
+            [
+              139,
+              [
+                [
+                  "Concern at such prospects might induce us to grant their first request and so settle things quietly.",
+                  "乍然右等の成行を御心遣ひ最初に其願筋御許容御座候はゞ穩便に事靜まりも可仕候得共"
+                ],
+                [
+                  "Yet if our country, majestic in its divine martial power, readily conceded trade to England after so long a refusal out of fear of this show of arms,",
+                  "堂々たる神武の本邦を以て是迄久敷、御拒絕御座候ひしイギリスに此度の兵聲を御懼れ容易に交易の義を御免御座候と申候ては"
+                ],
+                [
+                  "it would be the very “covenant beneath the walls” of the Commentary on the Spring and Autumn Annals. No greater disgrace could befall the shogunate.",
+                  "春秋傳に所謂城下の盟同樣にて、公儀の御耻辱此上あるべからず"
+                ],
+                [
+                  "It would break the nation’s forthright spirit and sap the awe inspired by the martial traditions of this divine land.",
+                  "依之天下の剛大正直の氣も折け神國尙武の御威稜も衰弱仕"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "Foreign contempt would follow, with evils beyond reckoning.",
+                  "始終外夷の輕侮を來し候て其弊擧ていふべからざるに至り可申と奉存候"
+                ],
+                [
+                  "If my conjectures are correct, their very first demands for trade will be more than we can bear.",
+                  "且又前文推度申上候情實に果して相違も無之候はゞ最初願立候交易迚も必らず本邦にて堪へ難き程の義を申出し可申"
+                ],
+                [
+                  "Even on the terms given the Dutch and Chinese, where is the need? We lack nothing for our own use.",
+                  "假令阿蘭陀唐山同樣の義に候とも此の節の塲御國用に事缺候義も無之候得ば"
+                ],
+                [
+                  "Thoughtful men have long worried even about the copper we send the Dutch each year.",
+                  "年々阿蘭陀へ被差遣候銅の義たに識者は昔より憂を抱き候事に御座候"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "Open trade with England as well and we shall exchange still more useful domestic goods for useless foreign ones. That is poor policy for the country.",
+                  "此上に又イギリスと交易相開け候はゞ益々天下有用の品を以外國無用の品と取替候譯にて天下の御大計に有御座間敷奉存候"
+                ],
+                [
+                  "And once we grant England trade, Russia is hardly likely to keep quiet.",
+                  "且一旦イギリスの交易を御免御座候はゞ魯西亞に於ても必らず默し候ては居り申間敷候"
+                ],
+                [
+                  "There is the written reply we gave their envoy Rezanov in the Bunka era.",
+                  "文化の度その國の使節レサノフヘ被仰渡候御書付も有之候へば"
+                ],
+                [
+                  "Angry at our turning our hand over so easily and contemptuous of a power that yielded to England,",
+                  "手の裏を返し候如き御表裏を慍り且イキリスの願筯御許容御座候御國勢を輕んじ"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "they may press us with awkward demands of their own. What answer shall we give? Shall we open trade with Russia too?",
+                  "彼より又難題を申出候義も御座候はゞ其節何と御答可有御座候や左候節は又魯西亞とも交易を御開き被遊候半歟"
+                ],
+                [
+                  "On all these grounds I believe we cannot grant trade to England.",
+                  "右の次第に候得ば旁以イギリスヘ交易御免の義は相成間敷義と奉存候"
+                ],
+                [
+                  "Yet outright refusal is certain to mean war.",
+                  "左ればとて一槪に御拒絕御座候はゝ必定戰爭に及ぶべく"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "War need not terrify us if the odds favor us, but under present conditions I see very little prospect of victory.",
+                  "戰爭に及び候迚も我に勝算たに多く候得ば深く懼れ候には足らす候へ共當今の形勢を以て思量仕候に此儘にては我の勝算至て乏しく候樣奉存候間"
+                ],
+                [
+                  "We must now strain every resource to put our defenses in such order",
+                  "此節如何樣にも被盡御國力候て御武備を御嚴重に被設"
+                ],
+                [
+                  "that these wolves and tigers lose all inclination to peer through our gates and the people are long spared the horrors of devastation.",
+                  "自然と虎狼闖闚の心を消阻し長く生民糜爛の禍を免かれ候樣御計策有御座度奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Responsibility beyond the Tokugawa house",
+          "heading": "皇統の御安危",
+          "rows": [
+            [
+              139,
+              [
+                [
+                  "For one as lowly as I to speak of the great policies of the shogun’s council is truly presumptuous.",
+                  "微賤の私底公儀御廟堂の御大計を彼是と申上候は實以恐入候義に御座候得共"
+                ],
+                [
+                  "Foreign invasion differs from civil strife. Circumstances might place at risk the imperial succession that has run unbroken for a hundred generations, unparalleled anywhere.",
+                  "外寇の義は國內の爭亂とも相違仕事勢に依り候ては世界萬國比類無之百代聯綿とおはしまし候皇統の御安危にも預り候事にて"
+                ],
+                [
+                  "More is at stake than the honor of the Tokugawa house alone.",
+                  "獨り德川家の御榮辱にのみ係り候義に無御座候"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "The fortunes of the whole sacred land are bound together. Everyone born here, of whatever rank, must take this to heart.",
+                  "神州闔國の休戚を共に仕候事に候得は生を此國に受け候ものは貴賤尊卑を限らず如何樣とも憂念仕るべき義と奉存候"
+                ],
+                [
+                  "Last year Your Lordship entered the ranks of the senior councillors, an opportunity that comes once in a thousand years in this flourishing age.",
+                  "其上去年以來御上にも御加判の列被蒙仰千歲の御一遇とも可申上此御盛代に被遊御遭逢"
+                ],
+                [
+                  "You have lately received particular charge of coastal defense.",
+                  "殊に又近頃海岸防禦の御掛被蒙仰候御事に候得ば"
+                ],
+                [
+                  "As your retainer I would devote every power of mind and body to helping you meet the people’s hopes",
+                  "此節御家來の身と仕候ては如何底にも心力を盡し候て衆庶の所望にも被遊御愜"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "and win enduring merit by settling the realm as securely as Mount Tai.",
+                  "天下を泰山の安きに被置候不朽の御大功をも被爲立候樣御補翼申上度御義に御座候"
+                ],
+                [
+                  "I can of course know nothing of the council’s deliberations over the troubles in China.",
+                  "但し此度唐山爭亂に付候ての事迚も御廟堂の御上にて御評議御座候義は固より私底の存じ知るべき樣無御座候得共"
+                ],
+                [
+                  "Yet inferring the hidden from the visible and the great from the small, I am reminded of the story of the man who feared a tiger.",
+                  "顯を以隱を推し小を以大を察し候に彼の虎を怖れ候譬の如く"
+                ],
+                [
+                  "No one seems genuinely afraid that trouble with the foreigners will soon be upon us.",
+                  "遠からずして外夷の事有之へき義を眞に御怖れ候御方無之樣被存候"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "If the fear were real we could hardly rest without defenses adequate to meet it.",
+                  "果して眞に御怖れも御座候はゞ必らず是を防ぐに足るべき程の御備無之候ては難叶義と奉存候"
+                ],
+                [
+                  "The arrangements at the Sagami and Bōsō posts, said to be the first line of defense for Edo, have lately changed and are doubtless much improved.",
+                  "然る所江府近邊第一の御固めと承り候相房御備塲近頃御振合相替り成る程是迄より諸事御行屆も候へく候得共"
+                ],
+                [
+                  "In an emergency, however, will these positions really shield Edo? I venture to doubt it.",
+                  "萬一之義御座候節右の御固めにて果して江府の御藩屏に相成候べきや其段は乍恐無覺束次第と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Soldiers and the firemen of Edo",
+          "heading": "町火消",
+          "rows": [
+            [
+              140,
+              [
+                [
+                  "It is dreadful for a subject even to suppose an inauspicious turn of events. I beg leave to do so, since otherwise I cannot make my point.",
+                  "臣子の身と仕假りにも不祥の義を申上候は甚以恐多き事に候得共言上不仕候ては事分り兼候故姑らく御赦免を蒙り可申上候"
+                ],
+                [
+                  "Were the English so ignorant of strategy as to attempt a mass landing, rush our positions and seek a decision at close quarters,",
+                  "彼イギリス等兵機に暗く一時に上陸を謀り御備の塲所に押寄せ手詰之勝負を決し候事も御座候はゞ"
+                ],
+                [
+                  "hand-to-hand fighting being our particular strength, there would be no doubt of victory with the present defenses.",
+                  "短兵は元より我國の長技にて候得は右の御備にて勝利を得候事疑も有御座間敷候"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "But even among Westerners the English are said to be exceptionally fierce and accomplished in strategy.",
+                  "然る所イギリス夷は西洋諸國の內に於ても氣性剽悍にて飽まで武略に長し候よし"
+                ],
+                [
+                  "This comes down to their distinctive military institutions.",
+                  "夫と申ものも畢竟その國の軍政他國と事替り"
+                ],
+                [
+                  "Those concerned with war live and breathe it, have no other occupation and devote themselves to exploiting opportunities to plunder other countries.",
+                  "凡そ兵事に預り候ものは兵事にのみ寢食仕其餘事に携り候事一切無之專ら便宜を以他國を掠略仕候事等を掌り候よし"
+                ],
+                [
+                  "War anywhere brings them immediate personal profit. Peace everywhere is a loss to them. Hence, I hear, they are always hoping something will happen.",
+                  "右故何方にても戰爭有之節は第一其身の利潤と相成諸方無事にては其身の不利に御座候故何ぞ事の起り候を常に望み罷在候よし"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "By ordinary human standards, however good they are at war, some must die. It seems incredible they should relish it so much.",
+                  "人の常情を以て考へ候ては如何樣彼れが戰爭に長じ候迚も其間には必らず死亡も可有之候半に斯迄戰爭を好み候情合信じ難き樣にも候得共"
+                ],
+                [
+                  "Yet here in Edo the town firemen take little pleasure in quiet times with few accidental fires.",
+                  "當時江戶表にても町火消のもの共は世の中穩にて失火少く候得ば却て喜び不申"
+                ],
+                [
+                  "They secretly wish for commotion and plenty of fires.",
+                  "世上騒々しく火事多分に候を竊に冀ひ申候"
+                ],
+                [
+                  "They too suffer injuries and deaths at fires.",
+                  "彼等迚も火事にて往々怪我人死亡等仕候もの御座候得共"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "They shrug off that danger and positively long for fires because their immediate interests are involved.",
+                  "其義に恐れず只管失火を望み候も全く其身當座の利害に係り候故の事に御座候"
+                ],
+                [
+                  "I suspect much the same explains the English fondness for war.",
+                  "イギリスの戰爭を好み候も多く此類と被察候"
+                ],
+                [
+                  "Under arrangements that make soldiers desire war, training naturally goes very far. I hear they are truly formidable.",
+                  "右之通軍兵の戰爭を望み候樣の手組に候故兵事の鍜鍊自然と行屆き候事實に侮り易からぬ樣子に承り及び候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Cutting off the rice ships",
+          "heading": "江戶海運の要路",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Militarily astute as they are, they will certainly attempt no rash landing.",
+                  "右之通兵事に賢き者共に候得ば必らず無左と上陸仕樣の義は仕るまじく"
+                ],
+                [
+                  "I hear that some of them have surveyed our coastal waters closely and published the results in print.",
+                  "扨又本邦の近海を彼國人に委しく測量仕書に著し印刻仕り候ものも御座候よし"
+                ],
+                [
+                  "Their trading voyages from Macao to Shikotan (where the English live among the Ezo islands) and to Kamchatka must also have made the waters familiar.",
+                  "且常々阿媽港よりシコタン（蝦夷の千島の內イギリス人の居候地）并葛沙都加へ通商に往來仕候船上にても大抵熟知も仕居可申候"
+                ],
+                [
+                  "When the foreign ship bringing the castaways came near Cape Kannon in Sagami and was fired upon from shore,",
+                  "先年相州觀音崎邊へ前文申上候夷船漂流人を連來候節陸より鐵砲を打掛候得共"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "it showed no alarm, maneuvered slowly among rocks close inshore and withdrew without striking a reef.",
+                  "恐れ候氣色もなく岸近き巖間を徐々と乘廻し暗礁へも乘懸ず引返し候"
+                ],
+                [
+                  "Such conduct hardly suggests ignorance of our waters.",
+                  "始末にても本邦の近海不知案內の義とは存じられ不申"
+                ],
+                [
+                  "Our castaways have also lived among them for years.",
+                  "其上本邦の漂流人も其國に數年留り居候得ば"
+                ],
+                [
+                  "From them alone they must know very well that Edo, the densely peopled capital where all the country converges, depends on seaborne grain from the provinces for its daily rice.",
+                  "そのもの共より承り候ても江戶表の天下輻輳の都にて人戶稠密仕其日用の米穀は必らず諸州より海運仕候事委敷承知仕可罷在候得ば"
+                ],
+                [
+                  "Suppose in a crisis they meant to cut the main sea route to Edo. They might first take Ōshima, for instance,",
+                  "萬一事に及び候節江戶海運の要路を斷截り候謀略にて最初に大島にても攻取"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "make it a temporary base and moor several large ships off Izu and near Sagami and Bōsō.",
+                  "右を姑らく巢穴と仕伊豆沖并相房近邊に數艘の大舶を繋け候事も御座候はゞ"
+                ],
+                [
+                  "Rice shipments from the provinces would stop at once.",
+                  "諸州よりの廻米一時に差支"
+                ],
+                [
+                  "Whatever defenses we had on those coasts, we could only sit with our hands tied. Edo would soon be in indescribable distress.",
+                  "如何樣相房の御固御座候とも致し方有之間敷只手を束ね候計りにて日ならずして江戶表の御差支はいふへからさる義と奉存候"
+                ],
+                [
+                  "Even if we then planned to send warships out and drive them off, we have had no naval training.",
+                  "其節軍艦を乘出し打拂候策略御座候とも是迄水軍の御習はせも無之"
+                ],
+                [
+                  "Fighting afloat is our weak point and their greatest strength.",
+                  "固より船軍は本邦の不得手なる事にて彼れの最長じ候所に候得ば"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "In military parlance that is “handing victory to the enemy.” Defeat is certain.",
+                  "兵法に所謂以勝予敵と申すものにて必敗の道に可有之候"
+                ],
+                [
+                  "Even if many men ready to die fought to the last drop of blood, it would merely waste precious lives. Victory would be desperately unlikely.",
+                  "よしや其節敢死の士多分有之候て血戰仕候とも只あたら御人を損じ候迄にて勝利の義は萬々無覺束奉存候"
+                ],
+                [
+                  "Nor would building posts on Ōshima and elsewhere now and stationing many men there achieve anything under our present system except enormous expense.",
+                  "去ればとて此節大島等に御備塲を被建多分の御人を被差置候とも是迄の御趣法にては只多分の御入料の費え候のみにて何の御役にも相立申間敷奉存候"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Even with posts built, arms supplied in good order and ample stores of provisions,",
+                  "萬一彼所に御備塲を被建御武器等も夫々御具へ兵糧にも事缺不申樣御經營御座候とも"
+                ],
+                [
+                  "the enemy could prepare two squadrons, one to block the passage from here and the other to attack the island.",
+                  "夷人の方にて二手の船軍を用意仕り一と手を以"
+                ],
+                [
+                  "Reinforcements sent from here would have little hope of success for the reasons given above.",
+                  "是よりの海路を塞ぎ一と手を以彼の島を襲候はゞ是より援兵を出し候ても前條申上候如く勝利の義は無覺束"
+                ],
+                [
+                  "Without relief the island’s fall would be only a matter of days.",
+                  "又彼地に於ては外より應援の兵無之候得ば日を待ちて潰え候より外有之間敷"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "We should simply have handed provisions and arms to a powerful invader. It is an exceedingly dangerous plan.",
+                  "左候節は空しく兵糧軍器を以て强寇に與へ候譯にて其策最も危き義と奉存候"
+                ],
+                [
+                  "Having weighed the matter carefully, I can see no way around the eight policies I submitted point by point some time ago.",
+                  "右に付熟考仕候に兎にも角にも先達て條陳仕候八策の外有御座間敷奉存候"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The eight policies",
+      "jpTitle": "海防八策",
+      "title": "Eight proposals for the shogunate",
+      "info": "Nos. 1–8",
+      "sections": [
+        {
+          "title": "1. Permanent coastal batteries",
+          "heading": "其一　砲臺",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "First, build strong batteries at strategic points along the coasts of the provinces.",
+                  "其一諸國海岸要害之所嚴重に砲臺を築き"
+                ],
+                [
+                  "Keep heavy guns there at all times, ready for any emergency.",
+                  "平常大砲を備へ置き緩急の事に應じ候樣仕度事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "2. Copper for casting cannon",
+          "heading": "其二　大砲",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Second, suspend for a time the shipment of copper in trade with the Dutch.",
+                  "其二阿蘭陀交易に銅を被差遣候事暫御停止に相成"
+                ],
+                [
+                  "Use it to cast hundreds and thousands of cannon on Western models and distribute them throughout the country.",
+                  "右の銅を以て西洋製に倣ひ數百千門の大砲を鑄立諸方へ御分配有御座度事"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                5,
+                1,
+                "Shōzan reconsiders the copper embargo"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "3. Seaworthy ships for rice",
+          "heading": "其三　廻米",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Third, build stout large ships on Western models",
+                  "其三西洋の製に倣ひ堅固の大船を作り"
+                ],
+                [
+                  "to prevent the loss of vessels carrying rice to Edo.",
+                  "江戶御廻米に難破船無之樣仕度事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "4. Supervision of shipping",
+          "heading": "其四　海運",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Fourth, appoint carefully selected men to supervise shipping.",
+                  "其四海運御取締の義御人選を以被仰付"
+                ],
+                [
+                  "Investigate strictly all illicit dealings at sea, including trade with foreigners.",
+                  "異國人と通商は勿論海路總而の奸謀嚴敷御糺し有御座度事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "5. A trained navy",
+          "heading": "其五　水軍",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Fifth, construct warships on Western models",
+                  "其五洋製に倣ひ船艦を造り"
+                ],
+                [
+                  "and train men in naval maneuvers.",
+                  "水軍の驅引を習はせ申度事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "6. Schools in every village",
+          "heading": "其六　學校",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Sixth, establish schools down to the remotest fishing hamlets and villages and vigorously promote moral instruction",
+                  "其六邊鄙の浦々里々に至り候迄學校を興し敎化を盛に仕"
+                ],
+                [
+                  "so that even the least educated men and women understand loyalty, filial piety, integrity and right.",
+                  "愚夫愚婦迄も忠孝節義を辨へ候樣仕度候事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "7. Rewards and punishments",
+          "heading": "其七　賞罸",
+          "rows": [
+            [
+              142,
+              [
+                [
+                  "Seventh, make rewards and punishments still clearer.",
+                  "其七御賞罸彌明かに"
+                ],
+                [
+                  "Let favor and authority operate together to bind the people’s hearts ever more firmly.",
+                  "御恩威並び行はれ民心愈固結仕候樣仕度候事"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "8. Recommending men of talent",
+          "heading": "其八　貢士",
+          "rows": [
+            [
+              142,
+              [
+                [
+                  "Eighth, institute a system of presenting worthy men for public service.",
+                  "其八貢士の法起し申度事"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ships and instructors",
+      "jpTitle": "船艦と火器",
+      "title": "Changing the law and recruiting abroad",
+      "info": "The two urgent measures",
+      "sections": [
+        {
+          "title": "When filial duty requires a change of law",
+          "heading": "中庸の孝",
+          "rows": [
+            [
+              142,
+              [
+                [
+                  "In light of the recent Dutch report, two of these eight measures are especially urgent.",
+                  "就中近日蘭人より申上候趣承知候ては右八策の內尤御急務と申は"
+                ],
+                [
+                  "Make firearms in quantity on Western patterns, and likewise build warships and train a navy.",
+                  "洋製に倣ひ數多の火器を御造り立候と同じく船艦を御仕立水軍を習はせられ候との二事と奉存候"
+                ],
+                [
+                  "Once these two are undertaken the rest may well follow.",
+                  "先此二事を御起し被遊候節は餘事の分は隨て擧り候義も可有之奉存候"
+                ],
+                [
+                  "I know how difficult it is to build Western-style warships in the face of the shogunate’s solemn regulations.",
+                  "然る所西洋製の船艦御造り立と申義は是迄公儀の重き御規定も御座候得ば尤も容易ならざる義とは奉存候得共"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "But if this is indeed the only way to repel invasion, no rule, however weighty, can be set above the safety of the realm.",
+                  "右の外外寇防禦の策無之に極り候はば假令是迄如何程重き御規定に御座候とも天下の安危には難替義と奉存候"
+                ],
+                [
+                  "Our former rulers laid down these solemn regulations precisely out of deep concern for the country and its future.",
+                  "畢竟御先代樣にて右等重き御規定を被爲立候も天下後世の義を厚く被思召候ての御事に候へば"
+                ],
+                [
+                  "It would be inexcusable for the present ruler to break them on a whim.",
+                  "御當代樣の御物數奇等にて右を破らせられ候半には如何にも濟せられましく候得共"
+                ],
+                [
+                  "But why hesitate to change for the country’s sake a law made for the country’s sake?",
+                  "天下の爲に立させられ候御法を天下の爲に改めさせられ候に何の御憚りか御座候へき"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "Follow ordinary laws in ordinary times and use extraordinary measures in emergencies. That principle holds in Japan and China, past and present.",
+                  "平常の事は平常の法に從ひ非常の際は非常の制を用ひ候事和漢古今の通義と奉存候、"
+                ],
+                [
+                  "There is a world of difference in resources and national strength between the Westerners of today and those of the age when the shipping rules were made.",
+                  "其上船の御制度を御定め被遊候御代の西洋夷と此節の西洋夷とは其用意の大小國力の强弱等總して懸絕仕候事"
+                ],
+                [
+                  "The changes in the countries of the globe show this clearly. Were our predecessors living in our time they would surely refuse to be confined to the old rules.",
+                  "地球內諸州沿革の樣子にても顯然たる事に候得は御先代樣と此御時節と御代を替させられ候はば必す是迄の御法に限らせられ候義は有御座間敷被存候"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "That is the point of the Doctrine of the Mean when it says, “The filial person knows how to carry on another’s purposes and carry forward his undertakings.”",
+                  "左ればこそ中庸の孝者善繼人之志善述人之事者と申候も"
+                ],
+                [
+                  "Blind adherence to the old institutions without understanding circumstances or the demands of the hour will never do.",
+                  "事勢を辨へず時宜に達せずひたすら舊制に拘泥仕候義には無之"
+                ],
+                [
+                  "Adapt to the times and to change. Act as the other would if places were exchanged.",
+                  "時に應じ變に隨ひ所を替へは皆しかあるべき樣に仕候を"
+                ],
+                [
+                  "That, I believe, is true filial duty and accords with the way of the Mean.",
+                  "誠の孝道とも中庸の道にかなひ候とも申候義と奉存候"
+                ],
+                [
+                  "If the council fully understands this principle and our circumstances, I beg it to set to work on warships at once.",
+                  "此義理事勢御廟堂にてよく御了得御座候はゞ何卒早く戰艦の義に御取掛り被爲在候樣仕度奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Buy twenty ships while we learn to build",
+          "heading": "戰艦の御買上",
+          "rows": [
+            [
+              142,
+              [
+                [
+                  "Change that one rule and I have a plan.",
+                  "右たに御制度を改められ候はゞ爰に一策有之候"
+                ],
+                [
+                  "Adopt it and whether England achieves her aims in China or not, her designs on Japan will wither of themselves.",
+                  "此策をたに御取用ひ御座候はヾイギリス唐山に志を得る得さるを論せず本邦を闖闚仕候念は自然と摧縮仕るへく奉存候"
+                ],
+                [
+                  "It is quite simple. Our own shipwrights could probably manage the work, since various books on Western shipbuilding have reportedly reached us.",
+                  "其策と申は別義にも無之右の船艦此方の船大工へ被仰付候ても西洋の船を造り候書類種々渡來も仕居候よしに御座候得ば大抵には出來可仕候得共"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "Yet when Peter of Russia first built seagoing ships in his country he had trouble finding suitable timber,",
+                  "先年魯西亞の主ペートルの始めて其國にて海舶を作り候節も相應の材木に差支へ"
+                ],
+                [
+                  "and the workmen were inexperienced. Even a single vessel apparently cost him a great deal.",
+                  "工匠も事慣す候て一艘にも多分の費かゝり候ひし樣子に候得ば"
+                ],
+                [
+                  "A hurried order for several would be very expensive and could hardly be completed so quickly.",
+                  "數艘を火急に御造立候には餘程の御物入も可有御座候且又其樣早急にも出來仕兼可申候得ば"
+                ],
+                [
+                  "I suggest first commissioning the Dutch to supply about twenty warships by purchase.",
+                  "先蘭人へ被仰付軍艦を貳拾艘程も御買上に被遊可然と奉存候"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "I hear there are yards building many seagoing ships near Batavia in the Dutch possessions. We should have them in service before long.",
+                  "阿蘭陀領ジヤガタラ邊に多く海舶を仕立候塲所御座候よしに承り候へば日ならずして御用に相成可申候"
+                ],
+                [
+                  "Prices will of course depend on size, but translated Western books suggest about five thousand ryō for an ordinary vessel.",
+                  "軍艦の代料迚も尤も大小にも依り可申候得共通用の分は大抵五千兩位のものにも候哉の樣子に翻譯西洋書に見え申候"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "Twenty ships would then cost roughly a hundred thousand ryō.",
+                  "左候得ば貳拾艘御用被仰付候ても大略拾萬兩に可有御座候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A staff of forty from the Netherlands",
+          "heading": "水軍の敎授",
+          "rows": [
+            [
+              143,
+              [
+                [
+                  "Bring from the Netherlands twenty men trained in naval operations, surveying and ship handling,",
+                  "扨又阿蘭陀より水軍に鍛錬仕候もの測量に長し船を扱ひ候もの等貳拾人"
+                ],
+                [
+                  "ten shipwrights, five makers of guns large and small and five men versed in battle formations on land.",
+                  "船大工十人大小の銕砲を造り候職人並に陸戰の陣法に習ひ候もの各五人宛も被召呼候て"
+                ],
+                [
+                  "Select several dozen naval units from the shogun’s bannermen and housemen and have the naval experts teach them.",
+                  "御旗本衆御家人の內を以て水軍數十隊を御揀み水軍に鍜錬仕候ものに敎授を被仰付"
+                ],
+                [
+                  "Require daimyō with ships to send a fixed number of retainers to learn these methods as part of their military service.",
+                  "又船持の御大名方にも軍役の內にて人數を定め家來の者差出し其法を學ばせ候樣被仰渡"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "Have the shogun’s carpenters learn shipbuilding and construct scores or hundreds of big ships and fast boats such as launches.",
+                  "船の製作は御大工の者に稽古被仰付大舶並にバツテーラ等の快船を數十百艘御造立有之"
+                ],
+                [
+                  "Pick men from the provinces to learn to manufacture firearms and produce guns in quantity.",
+                  "火器の造法は諸國より其人を選み其法を習はせ許多の銃砲を作出し"
+                ],
+                [
+                  "As for defense on land, order selected retainers of the daimyō as well as the shogun’s bannermen and housemen to drill.",
+                  "陸戰守禦の法をば御旗本衆御家人は勿論諸御大名の家來にも人を擇て稽古仕候樣被仰渡候樣仕度奉存候"
+                ],
+                [
+                  "Bringing these men from the Netherlands should cost very little.",
+                  "是等の人數阿蘭陀より被召呼候事も格別の御入料には有御座ましく候"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "The Dutch chief factor once offered, I hear, to bring a good craftsman of any kind for two hundred gold pieces a year.",
+                  "先年阿蘭陀甲比丹より申出候にては一ヶ年二百金被下候はゞ何に限らず善き職人を連れ來り可申候段申候由に候得ば"
+                ],
+                [
+                  "Even forty men would come to just eight thousand ryō a year.",
+                  "四十人被召呼候ても一ヶ年僅か八千兩に有之候"
+                ],
+                [
+                  "Small as the expense would be, the news would make a great stir in the West.",
+                  "箇樣にせさせられ候はゞ其御入用は僅かにても西洋諸州の聞えは頗る盛なる義に可有御座候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What the English would hear",
+          "heading": "西洋法",
+          "rows": [
+            [
+              143,
+              [
+                [
+                  "The Netherlands is small, yet its people excel in many arts and are well drilled in arms. Other countries, I hear, take it seriously despite its size.",
+                  "阿蘭陀は小國には候得共その國人諸藝術に長し軍事もよく鍛鍊仕居候故小國ながら諸國にて侮り不申候よし"
+                ],
+                [
+                  "The English dare covet Japan because they count on our lack of naval practice and ignorance of the extraordinary firearms now widely used in the West.",
+                  "畢竟イギリス夷の本邦を闖闚仕候も本邦の水軍に習はず近來西洋にて盛に用ひ候神妙の火器を不心得候を見込候ての事に御座候所"
+                ],
+                [
+                  "Suppose word got around that we had bought warships and built new ones, drilled a navy, made firearms and practiced Western gunnery intensively.",
+                  "右の如く戰艦等御買上に相成又新規にも御造り立水軍をも御調錬有之火器をも御作り西洋方の火術を專ら演習御座候趣承り傳へ候はゞ"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "Japan, renowned for strategy, already excels at close combat.",
+                  "武略に名譽御座候本邦の元來短兵に長し候上に"
+                ],
+                [
+                  "They would admire our judgment and breadth of mind in setting aside our own practices to follow others, adopting Western methods outright for our navy and guns.",
+                  "又己れを舍て人に從ふの量を以て水軍火器は專ら西洋法を被用候知略識量に感服仕、"
+                ],
+                [
+                  "The strength of our preparations would astonish them and dispel their designs. In eight or nine cases out of ten their scheme to coerce us into trade would come to nothing.",
+                  "御武備の嚴重なるに駭き候て自然と闖闚の念を消し要して交易を願ひ候はん等の奸謀十に八九は空しく相成可申候"
+                ],
+                [
+                  "Suppose they were too obstinate and ignorant to fear what they should and still brought troops to compel trade.",
+                  "若又夷人冥頑無知にして畏るべきを畏れず兵を引て交易を要し候等の義御座候共"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "Once our defenses were in order under this plan we should stand, as the military writers say, “on ground where defeat is impossible.”",
+                  "右の策御取用に相成御武備御整ひ候上は兵法に所謂立不敗之地と申ものに御座候得ば"
+                ],
+                [
+                  "Then without the least timidity we should refuse their petition in forthright terms",
+                  "最早少しも臆すべき義無之如何樣とも正辭を以願筋御拒絕有御座度"
+                ],
+                [
+                  "and sternly rebuke the impudence of bringing warships near our waters to force our hand.",
+                  "且兵船を我近海に近づけ要して願筋を遂んとする狀無禮之段嚴しく御叱り御座候はゞ"
+                ],
+                [
+                  "Even the most ignorant barbarians would feel alarm and shame.",
+                  "如何樣無知の夷狄に候とも心に慎然と恐れ忸然と愧入候塲可有御座候"
+                ]
+              ]
+            ],
+            [
+              143,
+              [
+                [
+                  "They might still bring up the firing off Sagami.",
+                  "萬一左樣御座候上も、尙相州浦にて御打拂に相成候事等申出し候事有之ましきにも無之候へとも"
+                ],
+                [
+                  "Once we had arms capable of driving them off, why hesitate to answer in these terms?",
+                  "彼れを追退け候程の武備旣に我に御座候上は"
+                ]
+              ]
+            ],
+            [
+              144,
+              [
+                [
+                  "“The law of Japan forbids foreign ships to approach anywhere except Nagasaki. To drive off those that approach by force has been our custom since the founding of the government.”",
+                  "本邦の國法長崎表の外は總じて異國の船近寄候事を不許近寄候をは手痛く打拂候は國初よりの御作法也と御答御座候半に何の御遠慮も有御座間敷候"
+                ],
+                [
+                  "If they refused to accept this and committed the slightest unlawful act,",
+                  "右にて承服不仕聊たりとも彼れより不法の振舞を仕候はゞ"
+                ],
+                [
+                  "we should be ready. I would have us fight to annihilate them, leaving not a single piece of armor.",
+                  "其節は兼ての御用意も御座候事片甲をも殘さゝる樣鏖戰を遂られ度奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The Cape of Good Hope and the power of guns",
+          "heading": "喜望峰",
+          "rows": [
+            [
+              144,
+              [
+                [
+                  "Given warships and a thoroughly drilled navy,",
+                  "我に船艦御座候て水軍の鍛鍊だに行屆き候へば"
+                ],
+                [
+                  "we should have any number of ways to meet a scheme like anchoring off Sagami to interrupt shipping to Edo.",
+                  "江戶表の海運を妨げ候爲に相州沖等に舶を繫け候類の惡計を成し候とも此方に於て如何樣にも方略可有之候"
+                ],
+                [
+                  "I hear, too, that once Western gunnery is employed the relative advantages of sea and land are such that the force coming by ship must lose and the force ashore is assured of victory.",
+                  "又西洋の火術を用ひ候上にて水陸の利害を論じ候へば舶にて來り候ものは必敗の理有之陸に居候方必勝之算御座候趣に承り及び候"
+                ],
+                [
+                  "At the southern tip of Africa, in English territory, there is a place whose name the Chinese translate as the Cape of Good Hope.",
+                  "既にイギリス夷の所領亞弗利加洲の南端に唐山人の喜望峰と譯し候塲所有之候所"
+                ]
+              ]
+            ],
+            [
+              144,
+              [
+                [
+                  "Ships from the West cannot go to Asia and back without passing this coast.",
+                  "西洋諸州の海舶は必らず此所の海濱を經候はずしては亞細亞洲に往來仕候事不能候"
+                ],
+                [
+                  "I am told that a ship of any nation passing through those waters without permission is detained and questioned and may, depending on the circumstances, be seized.",
+                  "然る所何國の舶にても右の近海を斷りなしに通候節は其舶を引留め其子細を相糾し事議に依り候ては其舶を奪ひ取候よし"
+                ],
+                [
+                  "This is surely because the English have force enough to command obedience.",
+                  "夫と申もの畢竟彼れに人を制服仕候程の武力御座候故と被存候"
+                ],
+                [
+                  "If our navy and gunnery equaled theirs and we followed the rule of driving off every foreign vessel that approached our coasts,",
+                  "本邦に於ても水軍火術だに彼國に不劣候樣相成候はゞ海岸に近寄候異船は盡く御打拂に相成候御作法にて"
+                ]
+              ]
+            ],
+            [
+              144,
+              [
+                [
+                  "every country would tremble at our power. No ship would dare draw close.",
+                  "世界萬國皆膽を破て御武威に恐怖仕决して岸近く舶を寄せ候等の義有御座まじく"
+                ],
+                [
+                  "Still less would men land at will to cut bamboo and timber,",
+                  "况んや猥に上陸致し竹木等を伐り取候"
+                ],
+                [
+                  "as I hear they often do in the Nanbu lands of Ōshū and the Matsumae domain, or commit similar offenses.",
+                  "奥州南部領、松前領等にては往々此義御座候趣に承り及び候等の不法の義は勿論有御座間敷候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The limits of inherited tactics",
+          "heading": "ボンベン、ペキサンス",
+          "rows": [
+            [
+              144,
+              [
+                [
+                  "At present we have no Western warships, no naval practice and only the showy gunnery that gradually grew up in peacetime.",
+                  "然る所此節の通洋製の戰艦も無之水軍にも習はず太平無事の時に至り漸々に開け候花法の火術のみにて"
+                ],
+                [
+                  "No one here understands such ingenious weapons as the bombs and Paixhans guns perfected amid recent Western wars.",
+                  "近年西洋にて戰爭の間に機巧を極めて製し出し候ボンベン、ペキサンス等の利器をば一向心得候ものも無御座候て"
+                ],
+                [
+                  "To expect to overawe a powerful enemy like England on that basis leaves me profoundly uneasy.",
+                  "イギリス等の强寇を畏服せしめんと仕り候は千萬無心許次第に奉存候"
+                ],
+                [
+                  "Neither Japan nor China has ever known anything like these marvelously contrived and devastating bombs and Paixhans guns.",
+                  "右ボンベン、ペキサンス等の奇巧猛烈を極め候火術は和漢共未曾有之事に御座候故"
+                ]
+              ]
+            ],
+            [
+              144,
+              [
+                [
+                  "Our inherited military schools can of course still teach commanders resourcefulness,",
+                  "世に傳へ候諸家の兵法も是に對し候ては其將帥たるものゝ機智上の心得に相成候事は勿論御座候得共"
+                ],
+                [
+                  "yet their systems of fortification and battle formations seem wholly inadequate against such weapons.",
+                  "その城制陣法に至り候ては總て用に充らざる樣奉存候"
+                ],
+                [
+                  "It grieves me that so many military scholars cling stubbornly to old ruts, content with their own little corner.",
+                  "然るを偏固に故轍を守り一隅に自足仕候兵家者流のみ世に多く候は是又嘆息に不堪義に御座候"
+                ],
+                [
+                  "Given our strength today, however firmly we insisted that firing on the foreign vessel accorded with our laws,",
+                  "右樣の御國勢にて先年夷船御打拂に相成候義御國法の旨强く御申張られ候とも"
+                ]
+              ]
+            ],
+            [
+              144,
+              [
+                [
+                  "the English would have nothing to fear. They would make still more insolent demands and readily open hostilities.",
+                  "彼れにて心に怖ろしく存候所無之候へば必ず更に不遜の義を申出し容易に兵端を開き可申候"
+                ],
+                [
+                  "How then do you propose to put down their violence?",
+                  "其節に及び如何なる御計略御座候て其猖獗を御取拉被遊候半と被思召候哉"
+                ]
+              ]
+            ],
+            [
+              145,
+              [
+                [
+                  "I believe that if the council considered the matter thus far it would shudder and devise a sure plan without a moment’s delay.",
+                  "御廟堂の御上にも御念慮此に及ばれ候はゞ如何樣にも御寒心御座候て聊も御猶豫なく萬全の御良圖御座候べき御義と奉存候"
+                ],
+                [
+                  "The only sure plan I can see is the one I venture to set out here.",
+                  "萬全の御良圖と申すは左に奉存候樣申上候儀の外有御座間敷奉存候"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The cost of defense",
+      "jpTitle": "海運と軍費",
+      "title": "Paying for defense through shipping",
+      "info": "Costs, returns and training",
+      "sections": [
+        {
+          "title": "Victory before mobilization",
+          "heading": "不戰而屈人之兵",
+          "rows": [
+            [
+              145,
+              [
+                [
+                  "The military classic says, “A hundred victories in a hundred battles are no summit of excellence. To subdue another’s army without fighting is the summit of excellence.”",
+                  "兵法にも有之百戰百勝非善之善者、不戰而屈人之兵、善之善者也と"
+                ],
+                [
+                  "On this principle, even if we faced an invader after he came, won just as we wished, annihilated his army and seized his equipment and stores,",
+                  "此言に據候節は外寇の既に至り候後に是と戰を决し思ふ圖に打勝候て敵軍を鏖にし其器械資量を奪ひ取候とも"
+                ],
+                [
+                  "that would fall short of the best strategy. How much more so with the issue in doubt, or worse still, with almost no chance of victory!",
+                  "尙其上計とは不仕况んや勝敗互に御座候をや又况んや我の勝算極めて乏しく候をや"
+                ],
+                [
+                  "The finest policy of all would be to inspire such awe in those foreigners that of their own accord they give up all designs on our sacred land.",
+                  "去れば唯彼の夷虜の心をして自然と憚畏を生じ我神州を闖闚仕候念を絕たしめ候樣仕候が眞の太上の策に可有御座候"
+                ]
+              ]
+            ],
+            [
+              145,
+              [
+                [
+                  "The military classic also says, “Only at a daily cost of a thousand pieces of gold can an army of a hundred thousand take the field.”",
+                  "兵法にも日費千金然後十萬之師擧とも有之候"
+                ],
+                [
+                  "Even the skilled commanders of old, who “took equipment from home and provisions from the enemy,”",
+                  "昔の善く兵を用ひ候ものは取用於國因糧於敵、と申候だに"
+                ],
+                [
+                  "spent a thousand gold pieces a day to muster a hundred thousand troops.",
+                  "十萬の兵を興し候には一日の費千金に及ぶと申候"
+                ],
+                [
+                  "China has always been short of gold and silver. They are worth far more there than in Japan.",
+                  "唐山にては古より金銀に乏しく候故本邦に比較仕候ては金銀の位殊の外貴く御座候"
+                ],
+                [
+                  "A thousand gold pieces there might mean ten thousand here.",
+                  "左候得ば千金の費と申は本邦にては大略萬金にも當り可申歟"
+                ],
+                [
+                  "Fighting off invaders today we should have no enemy stores to draw upon.",
+                  "况や只今の時に當り外寇を禦き候には糧の因るべきなきのみならず"
+                ]
+              ]
+            ],
+            [
+              145,
+              [
+                [
+                  "In some places bad roads would make transporting provisions a laborious business.",
+                  "塲所に依り候ては道路不便にて兵粮の轉輸に手數の掛り候所も有之べく"
+                ],
+                [
+                  "Above all, unlike the age of civil war, people have grown accustomed to prolonged peace.",
+                  "第一戰國時分とは相違仕久しく泰平に狎れ候人氣に御座候得ば"
+                ],
+                [
+                  "At the first alarm high and low would be thrown into confusion. Many would lose their livelihoods and the price of daily necessities would soar.",
+                  "すは變事と申候はゞ只上下共騷々とのみ仕天下の人民多く其家業をも失ひ可申是か爲に日用の諸品も遽に高價に相成可申"
+                ],
+                [
+                  "How many times the figure in the military classic would the government have to spend? The sum would be enormous.",
+                  "左候はゝ官家の御費は兵法に申候所より幾倍に相成可申哉莫大の義に可有御座候"
+                ]
+              ]
+            ],
+            [
+              145,
+              [
+                [
+                  "Anyone can see that in the end this would exhaust the country.",
+                  "依之始終天下の御疲弊にも相成可申義は智者を待たすして明白なる義と奉存候"
+                ],
+                [
+                  "All the more reason to spare no small expense now and adopt my first proposal.",
+                  "左候得ば彌以此節僅かの御費を不被爲惜初め申上候一策を御用ひ"
+                ],
+                [
+                  "Break their plot before it matures and halt our great army at the point of mobilization. What a blessing for the country!",
+                  "彼れの奸謀を未た成らさるに破り我の大師をまさに興さんとするに停められ候樣有御座度左候はゝ實に天下幸甚と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shipwreck or clandestine trade?",
+          "heading": "難破船",
+          "rows": [
+            [
+              145,
+              [
+                [
+                  "Once we have large Western-style ships we can, as I said in the eight policies, prevent the loss of ships bringing rice to Edo.",
+                  "扨又西洋製の大船たに御出來御座候はゝ前の八策にも申上候通り江戶御廻米に難破船無之"
+                ],
+                [
+                  "There is also a way to benefit the country enormously and quickly recover the cost of bringing the Dutch over and building warships and guns.",
+                  "且又天下の大利を興し候て蘭人被召呼戰艦火器等御造立御座候御失費をも暫時に取返し候趣法有之候"
+                ],
+                [
+                  "I have long heard of enormous annual shipping losses of late, in some years over eighteen hundred vessels between Shimonoseki and Sendai alone.",
+                  "兼て承り候に近頃年々天下の難破船と申もの莫大に相成候て年により候ては下の關より仙臺迄の間千八百餘艘に及ひ候事も御座候由"
+                ]
+              ]
+            ],
+            [
+              145,
+              [
+                [
+                  "Figures for this year are uncertain, but I hear as many as four or five hundred ships had been wrecked nationwide by early winter.",
+                  "當年抔も聢と仕候義は審ならす候得共冬の初迄に天下の難破船四五百艘も御座候ひし由に承り候"
+                ],
+                [
+                  "Did the cargoes of all those vessels really go to waste on the seabed?",
+                  "右等莫大の難破船その積込候諸品はその時々海底の水屑と相成候か"
+                ],
+                [
+                  "Or, like the crooked merchants punished this year in Kaga, have unscrupulous captains privately traded with foreigners and publicly claimed shipwreck?",
+                  "又或は當年加州にて仕置に行れ候奸商抔の如く其船頭の奸猾にて私に異國人と交易を仕表向をは難破船の趣に取成し候もの歟"
+                ],
+                [
+                  "Once doubt enters the mind much about shipping looks suspicious.",
+                  "疑を著け候へは船方の義に於ては不審の事ども多く有之候"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "Ultimately this is because the shogunate has never exercised proper supervision of shipping.",
+                  "夫と申もの畢竟公儀に海運の御締りと申もの是迄無御座候故と奉存候"
+                ],
+                [
+                  "Were an invasion to find us with such abuses entrenched, the damage would be beyond words.",
+                  "如此弊風にて萬一外寇にても御座候はんには其害擧ていふべからずと奉存候"
+                ],
+                [
+                  "So many ships are lost each year that owners’ returns are poor. They therefore economize wherever possible in construction.",
+                  "扨右之通年々難破船多く御座候て船元を仕候もの利方不宜候に付船を造り候にも成り丈は入料を省き候故"
+                ],
+                [
+                  "That makes ships still more fragile. The greater the losses the smaller the returns. The number of ships in the country steadily declines.",
+                  "彌船も損し易く船多分損し候故益々利方も薄く候に付追々天下の船數减少仕"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "Without reform, shipping men reportedly say, the government itself will soon be in difficulty.",
+                  "此儘にて御改正の御趣法無之候ては遠からすして公儀の御差支にも可相成と船方のものは申居候よし"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shipping offices at seven ports",
+          "heading": "御船役所",
+          "rows": [
+            [
+              146,
+              [
+                [
+                  "The very moment when shipowners throughout the country are making so little strikes me as a rare opportunity.",
+                  "愚意奉存候にはこの天下の船持に利潤薄く候時こそ誠に難得の幸"
+                ],
+                [
+                  "This is the one moment when the shogunate can develop a great source of wealth.",
+                  "公儀にて大利を御興し被遊候御時節唯此時に限り候義と奉存候"
+                ],
+                [
+                  "If the government took all the gains for itself when shipping was profitable, many ordinary people would lose income and feelings would run high.",
+                  "天下船の利潤多く候時に當り公儀にて其利を專らにせさせられ候へは下に利を失ひ候族も不少人情も穩かなるましく候へ共"
+                ],
+                [
+                  "Even that might be unavoidable if the great interests of the country were at stake.",
+                  "夫迚も天下の御大計に預り候義に御座候はゝ御餘議もなき事に候所"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "Fortunately, returns at the ports are now so small that owners neglect to build even the ships they should, and we are told there will soon be shortages.",
+                  "此節幸に諸湊船持のもの利潤薄く候故作るへき船をも造らす罷在追々御差支にも可相成と申す次第に候得は"
+                ],
+                [
+                  "Establish shipping offices now in the seven great ports of the country",
+                  "此御時節天下七ヶ所の大湊"
+                ],
+                [
+                  "(Ishinomaki, Edo, Toba, Osaka, Shimonoseki, Nagasaki and Niigata).",
+                  "（石ノ卷、江戶、鳥羽、大坂、下ノ關、長崎、新潟）に御船役所を被建"
+                ],
+                [
+                  "Choose men of ability, firmness and incorruptible honesty as shipping magistrates to manage all maritime business and enforce strict supervision.",
+                  "嚴正廉直にして才幹御座候人を御選み御船方奉行に被仰付船方の諸務を掌らしめ海運の御取締を嚴重に被仰付候て"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "Use the large Western-style ships we shall have built. Select a fixed complement from the naval forces trained by the Dutch",
+                  "右御出來に相成候西洋製の大舶を以でかねて蘭人に稽古被仰付候水軍之內是又御人選みを以人數を定められ"
+                ],
+                [
+                  "and arm them sufficiently to defend themselves against pirates.",
+                  "賊船に出合候節隨分防禦の差支無之程に武備を設け"
+                ],
+                [
+                  "Develop the profits of shipping in this way and we shall be free of the ruinous annual cost of wrecks.",
+                  "海運の利を御開き御座候はゝ年々夥しき難破船の費も無之"
+                ],
+                [
+                  "No more grain and money will needlessly sink to the seabed or be lost abroad.",
+                  "米穀泉貨の空しく海底に沈み又は異國に散失仕候事永く無之樣相成可申候"
+                ],
+                [
+                  "The wealth saved will not all accumulate in the shogunate’s treasury,",
+                  "左候はゝ右の財貨は殘らす公儀之御府庫に聚り候には無之候へ共"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "but as a certain Aoto argued, the benefits of circulation will reach throughout the realm. No policy today could bring greater public benefit.",
+                  "かの靑砥何某か論し候如く融通の利は天下に洽ねかるへく候へば當今の天下の大利と申ものこの策にしくへからずと奉存候"
+                ],
+                [
+                  "With wrecks eliminated, nothing pays so well as shipping.",
+                  "且又難破船だに無之候得は海運程利の大なるものは無之候得は"
+                ],
+                [
+                  "Use these stout ships and police the seas against fraud and, as I said at the outset, the expense of coastal defense should soon be recovered.",
+                  "右堅固の大船を以て海上にて奸猾無之樣御締り被仰付候はゞ最初申上候通海防御入料程の義は不遠して御取返しに相成可申義と奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Four hundred wrecks or forty-eight ships",
+          "heading": "貳拾四萬兩",
+          "rows": [
+            [
+              146,
+              [
+                [
+                  "We do not see the annual shipwrecks with our own eyes and so scarcely appreciate their scale.",
+                  "扨年々の難破船親しく目に見ぬ事に候得ば左迄の樣には存じられ不申候得共"
+                ],
+                [
+                  "Add up the figures and the country’s irrecoverable loss is staggering.",
+                  "積算仕候得ば實に取戾し難き天下莫大の損材に御座候"
+                ],
+                [
+                  "Take this year as a rough guide. Assume four hundred wrecks.",
+                  "其大略當年之所を以て申上候半に四百艘の破船と仕"
+                ],
+                [
+                  "Some ships will have held three or four hundred koku, others five or six hundred, seven or eight hundred or even a thousand.",
+                  "その船には三四百石積又五六百石積或は七八百石千石積も可有之候"
+                ],
+                [
+                  "At a conservative average of five hundred koku, allow five hundred ryō to build each ship",
+                  "右を內端に積りならし五百石積と仕是を打立候に壹艘に付五百兩と積り候へば"
+                ]
+              ]
+            ],
+            [
+              146,
+              [
+                [
+                  "(I hear construction generally costs a hundred ryō per hundred koku).",
+                  "（船を造り候に大抵百石百兩の積りのものと承り候）"
+                ],
+                [
+                  "Four hundred ships come to two hundred thousand ryō.",
+                  "四百艘にては貳拾萬兩に相當り申候"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "Even valuing each cargo at just a hundred gold pieces gives another forty thousand ryō.",
+                  "積入候荷物假りに百金宛の代物と見倒し候ても四萬兩に有之候"
+                ],
+                [
+                  "Two hundred forty thousand ryō would buy forty-eight Western ships at five thousand each.",
+                  "この貳拾四萬兩御座候へば五千兩の西洋船四拾八艘出來仕候"
+                ],
+                [
+                  "Forty or fifty large Western ships in the country would be an immense advantage.",
+                  "洋製の大舶四五十艘も天下に御座候はゞ洪大の御利益に相成申べく候"
+                ],
+                [
+                  "Even if we cannot manage that at once, once the navy is well drilled on the twenty ships proposed above,",
+                  "先一旦に如此相成らす候とも前條申上候貳拾艘の御買上けにて水軍の御勢鍛鍊行屆き候節"
+                ],
+                [
+                  "put men aboard as guards for military practice and employ the ships to transport rice.",
+                  "武備演習の心得を以て上乘被仰付廻米の御用船と相成可然候"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "This would give us practice against the day foreign ships might block Edo’s sea routes.",
+                  "箇樣御座候節は万一夷船にて江戶の海運を妨け候節の御手ならしにも相成"
+                ],
+                [
+                  "It should also put an end to wrecks in the rice service. That alone is a considerable advantage.",
+                  "且又御廻米に難破船と申義は絕て有御座間敷候へば右にても餘程の御便利に可有御座候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Can pupils surpass their teachers?",
+          "heading": "出藍",
+          "rows": [
+            [
+              147,
+              [
+                [
+                  "Our people surpass all others in dexterity. Given due encouragement they will soon be adept at handling large ships.",
+                  "本邦の人は萬國に勝れ候て器用の性質に御座候へば御世話の屆かれ次第大舶のあつかひ方も暫時に功者つき可申候"
+                ],
+                [
+                  "I believe the proposed system of shipping administration could be working within a few years.",
+                  "前條の船政も年を經ずして行はれ候樣相成可申義と奉存候"
+                ],
+                [
+                  "You may think building great ships and training a navy are such novelties here that a useful standard will be hard to attain.",
+                  "或は大舶の製法并に水軍の鍜鍊等も是迄本邦に無之新規の事にて候得ば用立候程には容易に至り兼可申候"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "In any art pupils easily fall short of their teachers. On both counts you may doubt the practical outcome.",
+                  "且何藝に限らず學び候ものゝ方敎へ候ものより劣り易きものに候へば旁以實用無覺束段御氣遣ひも可有御座候得共"
+                ],
+                [
+                  "Yet there is the old proverb about blue surpassing the indigo plant.",
+                  "古來より出藍の諺も御座候義"
+                ],
+                [
+                  "In recent times Peter of Russia deplored his country’s lack of large ships, naval training and knowledge of navigation.",
+                  "且近くは魯西亞の主ペートル其國の大船に乏しく水軍に不習航海に疎く候を嘆き"
+                ],
+                [
+                  "He hired Dutch experts in many arts to teach his people.",
+                  "阿蘭陀より諸藝に長じ候ものを倩ひ國人に是を習はせ候所"
+                ],
+                [
+                  "Perhaps because he was so thorough in demanding results and encouraging effort, these arts flourished quickly and Russia won renown throughout Europe.",
+                  "尤も督責勸奬の行屆候故か右の諸藝暫時に開け遂に歐羅巴洲中にて名譽の國と相成申候"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "Before Peter, Russia was so poor and backward that other Western countries scarcely ranked it among them.",
+                  "一體魯西亞國は右ペートル以前は西洋諸州の內にも頑愚の貧國とて共に齒ひをも不仕位の國に候だに"
+                ],
+                [
+                  "Yet under the guidance of a heroic ruler even that country became second to none.",
+                  "上に豪傑の主有之是を導き候へば他國下にたゝぬ樣相成申候"
+                ],
+                [
+                  "How much more can Japan achieve, a land of intelligence unmatched on the globe!",
+                  "まして本邦の義は地球中比類無之靈慧の國にて"
+                ],
+                [
+                  "We may yield to China and Russia in extent, but in fertility of soil and ability of the people we surpass the rest.",
+                  "疆域の大なる所こそ唐山魯西亞に讓りも仕り候得共土壤の豐腴と人民の智能に至り候ては實に諸州に勝れ申候"
+                ],
+                [
+                  "Even with our present vessels our men reportedly far outdo the Chinese in ship handling.",
+                  "既に此節の船にても其扱ひは遙に唐山人に優り候由"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "With further support there can be no doubt that even our naval maneuvers will soon be effective.",
+                  "左候得ば此上御世話の屆きたに仕り候はゞ船軍の驅引迚も程不遠して屹度御用立候程に可相成事何の疑も有御座間敷奉存候"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mobilizing resources",
+      "jpTitle": "大銃と國力",
+      "title": "Metal, money and mobile defense",
+      "info": "The appeal to Sanada",
+      "sections": [
+        {
+          "title": "Revising the second policy",
+          "heading": "銅と火器",
+          "rows": [
+            [
+              147,
+              [
+                [
+                  "On casting heavy guns, in the eight policies I asked that copper shipments in the Dutch trade be suspended for a time.",
+                  "扨大銃御鑄立の義前八策には阿蘭陀交易に銅を被遣候を暫らく御停止に相成度段申上候處"
+                ],
+                [
+                  "In light of recent Dutch reports we may bitterly regret missing our moment when it is already too late.",
+                  "近日蘭人より申上候義等を承り候塲にては事機に後れ候ては臍を噬み候とも及び難き義も可有御座候に付"
+                ],
+                [
+                  "The quickest way to advertise our preparations and foresight abroad is through the Dutch. We can hardly do this if we alienate them.",
+                  "手短く蘭人を以本邦の御武備御卓量を外夷に鳴し候はんとには蘭人の氣向きを損し候ては事調ひ兼候間"
+                ],
+                [
+                  "For now let them have their copper as before.",
+                  "蘭人への銅は暫らく是迄の通りにて"
+                ]
+              ]
+            ],
+            [
+              147,
+              [
+                [
+                  "Forbid the manufacture of other implements with the copper that stays in Japan and devote it all to firearms.",
+                  "本邦に相殘り候銅の分を以て天下に他の器財を作り候を被禁盡くに火器を御造立御座候はゞ"
+                ],
+                [
+                  "Even that would give us many effective weapons within a year or two.",
+                  "右にても一兩年の間に多分の利器出來可仕候"
+                ],
+                [
+                  "I hear the annual quota of copper from our provincial mines is about three million kin.",
+                  "本邦諸國にて鑿り出し候銅年々の定數大抵三百萬斤にて"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "Half goes in trade to the Dutch and Chinese and a million and a half remain for domestic use.",
+                  "半ば阿蘭陀唐山の互市に相渡り殘り百五十萬斤本邦にて用ひに相成候由に承り候"
+                ],
+                [
+                  "Add a tenth by weight of tin to a million of that million and a half kin and we have 176,000 kan.",
+                  "右百五十萬斤之內百萬斤を以て錫十分之一を加へ候へば十七萬六千貫目御座候に付"
+                ],
+                [
+                  "That will cast a thousand howitzers weighing just over 120 kan apiece and a thousand mortars of just over fifty kan apiece.",
+                  "右にてホーヰツヱル（筒の目方百二十貫目餘）千門モルチール（筒の目方五十貫目餘）千門を被鑄立申候"
+                ],
+                [
+                  "The remaining half million kin would make several thousand cannon of various sizes.",
+                  "其餘五十萬斤を以ても又大小の石火矢數千門を被造立申候"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "Collecting unneeded copper objects like handbells and gongs from temples and roadside chapels throughout the country would yield still more heavy guns.",
+                  "尙天下の寺院辻堂等より扣き鐘サウバン等無用の銅器を取集め候はゞ又多少之大銃出來可仕候"
+                ],
+                [
+                  "Decisive and prompt action would surely give us formidable defenses within a year.",
+                  "是等御勇斷を以て急々御經營御座候はゞ朞年にして必ず盛大の御武備相立可申候"
+                ],
+                [
+                  "Make all these heavy guns light and portable on Western models.",
+                  "さて又右の大銃も總じて西洋製に御倣ひ輕便に御造立有之"
+                ],
+                [
+                  "Once government needs are met let daimyō and bannermen take the surplus at cost.",
+                  "公儀御用の餘は御大名方御旗本衆にも代價上納の上御引受に相成候樣相成候はゞ"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "No one will then cast unwieldy cannon with barrels of irregular weight.",
+                  "筒の目方法に外れ持運びに不便なる大筒等は自然と鑄立候ものも無之"
+                ],
+                [
+                  "We shall save considerable waste and have an abundance of genuinely serviceable weapons.",
+                  "天下多少の浮費を省き候て世に實用の利器のみ多分に相成可申候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Postpone the pilgrimage to Nikkō",
+          "heading": "日光山御參詣",
+          "rows": [
+            [
+              148,
+              [
+                [
+                  "With invasion so much on our minds, I venture to put the relief of the lords, economy in expenditure and the strengthening of the country first among our urgent tasks.",
+                  "偖かゝる外寇に御心遣ひ御座候御時に候得ば專ら天下諸侯の力を弛められ財用を御節し御國力を强盛にせさせられ候事乍恐當今御急務の最第一と奉存候"
+                ],
+                [
+                  "The lords are steadily growing poorer and the country’s defenses are weakening accordingly. I beg that you give this close attention.",
+                  "近來は諸侯方次第に御疲弊候て天下の武備自然と是に隨ひ漸く衰弱に罷成候時節に候へば深く此所に被用御思慮候樣仕度奉存候"
+                ],
+                [
+                  "I hardly dare mention the pilgrimage to Mount Nikkō announced by the shogunate for next year.",
+                  "就て申上候は誠に恐れ多き御事に候へ共先達て公儀より被仰出候明年日光山御參詣之御義も"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "In a time free of danger from abroad, this great solemnity would of course merit every resource and all possible care.",
+                  "外寇等の虞無之御時節にだに御座候はゞ本より重き御盛典の御事に付天下の御力を盡させられ如何樣にも御經營有御座度御義に御座候へ共"
+                ],
+                [
+                  "Yet in anxious times when invasion might come at any moment, if the great interests of the realm call for easing the burdens on the lords and strengthening the shogunate’s defenses,",
+                  "此外寇の來りも可仕事いつを計られざる御不安心の御時節に當り天下の御大計を被思召諸侯方の力を弛められ公儀にも盛んに御武備を被爲張候はんとには"
+                ],
+                [
+                  "I venture most humbly to ask that next year’s pilgrimage be postponed for a time.",
+                  "誠に以て恐れ多き御事に御座候得共明年の御參詣暫く御延引被仰出"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "Adopt the measures proposed above. When the English, in awe of our preparations, have peacefully withdrawn from China, let the great ceremony be celebrated in joy.",
+                  "前條申上候策御取用ひイギリス夷にも本邦の御武備に畏れ事故なく唐山地方を退き候其後に至り目出度御盛典を被爲行候はゝ"
+                ],
+                [
+                  "How delighted the spirit of our divine founder would be!",
+                  "神祖御神靈にも如何計りか御滿悅に可被思召御義と奉存候"
+                ],
+                [
+                  "If this long-awaited ceremony only deepens the exhaustion of the country and leaves our defenses inadequate,",
+                  "然るを折角の御大禮にても是が爲に天下の疲弊を彌增候て御武備も十分に不被爲屆"
+                ],
+                [
+                  "and invaders seize their chance to come, with what shall we sweep away that baleful cloud?",
+                  "其時に乘じ外寇の至りも仕り候はゞ何を以て其妖氛を御掃淨御座候べきや"
+                ]
+              ]
+            ],
+            [
+              148,
+              [
+                [
+                  "Would it be a case of the saying “Even a wise man could not put things right afterward”? The thought cuts me to the heart.",
+                  "所謂雖有智者、不能善其後と申ものにも御座候半か一念此に及び候節は實に痛心に不堪義に御座候"
+                ],
+                [
+                  "Even if the pilgrimage went ahead in these circumstances, I venture to wonder how the deity would regard it.",
+                  "如此の御時勢にて假令御參詣被爲在候とも乍恐神慮の程如何可有御座哉と奉存上候"
+                ],
+                [
+                  "That one so lowly as I should speak of these great matters of government merits death itself.",
+                  "是等御大政の御義を微賤の私底より申上候は誠に以て死罪の至りに御座候得共"
+                ],
+                [
+                  "Yet I truly believe this is what the great interests of the country now require.",
+                  "當今天下の御大計に於ては實に如此なるべき御義と奉存候に付"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "Even if I incur the gravest punishment by saying it, I dare speak to repay what I owe my country.",
+                  "假令此義を申上候に依り重き罪科を蒙り候迄も何も御國恩を奉報候義と奉存敢言仕候義に御座候"
+                ],
+                [
+                  "This matter is of the utmost gravity. I beg that the council discuss it and announce the postponement promptly.",
+                  "實に容易ならざる御事に御座候間何分にも御廟堂の御評議と相成り速に右御延引之義被仰出候樣仕度奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Eight fronts and a mobile reserve",
+          "heading": "勞逸の說",
+          "rows": [
+            [
+              149,
+              [
+                [
+                  "Once we have a plan to economize and ease the burdens on the lords and have hired Dutchmen and equipped ourselves with warships and guns,",
+                  "さて右御財用を被節諸侯の力を弛められ候御大計も相立蘭人御倩ひ御座候て軍艦火器の御備有之候上にも"
+                ],
+                [
+                  "one point remains. It concerns exhaustion and rest.",
+                  "猶申上度候義は勞逸の說に有之候"
+                ],
+                [
+                  "Japan is surrounded by sea. Though some places are harder of access than others,",
+                  "本邦は四邊皆海水にて尤も塲所に因り險夷は有之候得共"
+                ],
+                [
+                  "the English and others have what they call steamboats, swift vessels said to run by the heat of burning coal.",
+                  "イギリス夷等にはストンボート（石炭の火力を以て走らせ候快船の由）"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "They fly like arrows even against headwinds and raging seas. I hear they have already been taken to China and done damage in many places.",
+                  "抔申逆風狂濤にも不拘矢の飛び候如く迅速に走り候船御座候て旣に此度唐山へは右之船帶來仕り諸方に害を成候由にも承り候へば"
+                ],
+                [
+                  "We must therefore be prepared to guard every part of our coast except the utterly inaccessible.",
+                  "本邦の海岸に險絕之所の外は何方にても警固の心得無之候ては叶ふましく奉存候"
+                ],
+                [
+                  "Of Japan’s sixty-odd provinces set aside the landlocked ones,",
+                  "依之本邦六十餘州の內無海の國"
+                ],
+                [
+                  "Kōzuke, Shimotsuke, Kai, Shinano, Hida, Mino, Ōmi, Yamato, Yamashiro, Kawachi, Tanba and Mimasaka.",
+                  "上野下野甲斐信濃飛彈美濃近江大和山城河內丹波美作"
+                ],
+                [
+                  "With the remaining fifty-six form eight great formations on the general principles of Zhuge Liang’s eight arrays.",
+                  "を除くの外五十六箇國を以て大略諸葛亮が八陣の法に本づき大八陣と仕り"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "Let the twelve inland provinces and the naval forces stationed at the seven great ports serve as mobile troops.",
+                  "無海の國十二と大湊七ヶ所に御備御座候水軍の御勢を以て游兵に象り"
+                ],
+                [
+                  "(Treat places far from the sea even in maritime provinces like inland provinces, and places near the coast even in inland provinces like maritime ones.)",
+                  "（有海の國といへども海に遠き所は無海の國の例に從ひ無海の國も海岸に近きは又有海の國の例に準）"
+                ],
+                [
+                  "Follow throughout the central idea of the eight arrays. Wherever the enemy touches us, that point becomes the head.",
+                  "總て八陣の大意を主とし觸るゝ所首と爲り候樣仕り"
+                ],
+                [
+                  "Spare the whole seaboard the turmoil of constant exertion. Apart from the mobile troops, never wear the north out in the south or send the west to serve in the east.",
+                  "邊海すべて勞擾の患なく游兵の外は北方を以て南方に勞せず西方を以て東方に役せざる樣有御座度奉存候"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "Even if England and Russia joined forces to attack from eight directions,",
+                  "左候はゞ縱令イギリス、ロシヤ等力を合せ八面より兵を向け候義御座候とも"
+                ],
+                [
+                  "with a plan settled in advance we could respond with plenty to spare and never exhaust ourselves racing about the country on orders.",
+                  "兼てより此所に御定策御座候はゞ我の彼に應じ候もの綽々然と餘裕有之候て决して域內奔命に疲れ候の患有御座間敷奉存候"
+                ],
+                [
+                  "But all this presupposes the earlier measures. As things stand it would avail us nothing to organize every coastal province to become the head wherever attacked.",
+                  "乍然此義は前條申上候諸策御取用にも相成候上の事にて中々此節の儘にては如何樣瀕海の國をして觸るゝ所首と爲り候樣御手配御座候とも聊其詮有御座間敷候"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "As I have repeatedly said, we should be helpless if enemy vessels anchored across the main shipping routes.",
+                  "義は既に前條反覆申上候通り海運の要路に賊船を被繋候節如何とも難仕義と奉存候"
+                ],
+                [
+                  "There can be no real defense unless we begin where I proposed at the outset.",
+                  "右に付只兎に角始め申上候義より御手始め無御座候ては眞の御武備には相成申間敷奉存候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The price of waiting",
+          "heading": "機會",
+          "rows": [
+            [
+              149,
+              [
+                [
+                  "Timing matters in everything, particularly in war, where success or failure turns on it.",
+                  "且何事にも寄らず機會と申もの大切にて御座候所殊更兵事に於ては成敗利鈍の係る所に候故"
+                ],
+                [
+                  "From antiquity enlightened rulers and wise commanders have bent their efforts to letting no opportunity slip.",
+                  "古より明君智將は唯此機會を失はざる樣仕候義に御座候"
+                ],
+                [
+                  "Miss the moment and even the best policies and cleverest plans are useless.",
+                  "總ての事其機會に後れ候節は假令良策奇籌にても其甲斐は無御座候"
+                ],
+                [
+                  "For the measures proposed above, the moment is now.",
+                  "已上數件の諸策此節即ち其機會と奉存候"
+                ],
+                [
+                  "According to the Dutch, only after repeated defeats, losing soldiers, civilians and territory,",
+                  "蘭人の申上候如く唐山にて頻に戰に打負け其士民をも損し土地をも失ひ候後に及び"
+                ]
+              ]
+            ],
+            [
+              149,
+              [
+                [
+                  "has China at last swallowed her pride and begun hiring Westerners to teach gunnery.",
+                  "近來漸く我を折り候て始めて西洋人を抱へ火術を學び候等は"
+                ],
+                [
+                  "That is a particularly grave instance of missing the moment. Let it be a warning.",
+                  "尤も事の機會を失ひ候の大なるものにてよき鑒戒と奉存候"
+                ]
+              ]
+            ],
+            [
+              150,
+              [
+                [
+                  "I beg the council to act boldly and seize this opportunity like a round stone rolling downhill or pent-up water breaking loose.",
+                  "何卒御廟堂の御勇斷を以て圓石を轉じ積水を决し候如く此機會に御投し被遊候樣仕度奉存候"
+                ],
+                [
+                  "Your Lordship now has a share in the great affairs of the country and particular charge of coastal defense.",
+                  "御上にも此節天下の御大政に被遊御預其上海防の御掛りに被爲入候得ば"
+                ],
+                [
+                  "I beg you to assume responsibility for the realm and future generations and secure this divine land against foreign peril for all time.",
+                  "何分も天下後世の義被遊御擔當永く神州に戎狄の難無之樣御處置之程奉願候"
+                ],
+                [
+                  "You do not at present hold the finance portfolio. Even coastal defense is a joint appointment with the Lord of Ōi, who moreover ranks above you.",
+                  "此節にてこそ御勝手の御掛りにも不被爲入海防御掛り迚も大炊頭樣御一同被蒙仰殊に大炊頭樣御筆上の御事に候得ば"
+                ]
+              ]
+            ],
+            [
+              150,
+              [
+                [
+                  "I quite understand that things cannot go entirely as you wish.",
+                  "萬端被思召候通りには參りかね候御義は御尤至極に御座候得共"
+                ],
+                [
+                  "Yet if trouble comes, you too will have held office at this very time. I fear you cannot disclaim responsibility before the country and posterity.",
+                  "萬一事の出來仕候義も御座候はゞ同じく此御時に被爲當候御事に候得ば天下後世に其責を被遊御辭候義は乍恐御出來兼候御事と奉存候"
+                ],
+                [
+                  "It is my deep concern as your retainer that has made me set these matters before you despite my fears.",
+                  "右に付私底御家來の身に罷在候ては誠に深く憂懼仕候義に付不顧恐右の次第謹て奉申上候"
+                ],
+                [
+                  "I pray you discern the sincerity of my humble intentions and read this as more than empty words. Respectfully submitted.",
+                  "愚衷之程何分も御明察被成下唯空文と不被成下御覽候樣奉願候以上"
+                ],
+                [
+                  "Eleventh month. Sakuma Shuri.",
+                  "十一月佐久間脩理"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Afterword",
+      "jpTitle": "追記",
+      "title": "Second thoughts on gunnery",
+      "info": "Summer 1850",
+      "sections": [
+        {
+          "title": "What I got wrong about cannon",
+          "heading": "追記",
+          "rows": [
+            [
+              150,
+              [
+                [
+                  "Additional note.",
+                  "追記"
+                ],
+                [
+                  "Adding one part tin to ten parts copper for casting cannon is the old method.",
+                  "大砲鑄造の料に銅十分一の錫を加るは古法也"
+                ],
+                [
+                  "The preferred method in Holland today is to add eleven and a half parts of tin to a hundred parts of copper.",
+                  "當時荷蘭にて良法とする所は銅百分に錫十一分半を加ふる也"
+                ],
+                [
+                  "For proper defense against seaborne invaders, guns outside the range from 150-pound shell guns down to 24-pound cannon are of little use.",
+                  "海寇を十分に防ぐには百五十ポンドのボンカノン以下廿四ポンドのカノン迄にあらざれば其用薄し"
+                ],
+                [
+                  "On land one uses cannon from 24-pounders down to three-pounders.",
+                  "陸戰には廿四ポンドのカノンより以下三ポンド迄を用ふ也"
+                ],
+                [
+                  "Mortars and howitzers come in several sizes, each with uses on land and at sea.",
+                  "モルチール、ホウウヰツツル大小數種ありて海陸ともに各其用あり"
+                ]
+              ]
+            ],
+            [
+              150,
+              [
+                [
+                  "It was very foolish of me here to put howitzers and mortars first and cannon last and to limit barrel weights to just two kinds.",
+                  "こゝにホウウヰツツル、モルチールを主にしてカノンを後にし且筒の目方なと二種に限りたるはいと〳〵拙なかりき"
+                ],
+                [
+                  "At the time I had yet to look into Western learning. I had read just one or two translated books.",
+                  "此頃は予未だ西洋の學を窺はず一二譯書を讀しまでにて"
+                ],
+                [
+                  "As for gunnery I had obtained no translation at all. I had merely heard a little from Egawa and Shimosone. Hence my narrow views.",
+                  "砲術にかかりては其譯したる書も一部を得ず僅かに江川下曾根兩氏に就てその說を聞たるまでなればかゝる固陋の事ありし也"
+                ],
+                [
+                  "Now, in the ninth year, I have reopened the draft. It is the summer of 1850. I write this in deep embarrassment.",
+                  "九年の後庚戌の夏に至て此稿を開き深く愧るの餘りにかくはしるすもの也"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                5,
+                1,
+                "The 1842 memorial in retrospect",
+                "seikenroku"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Sanada Yukitsura",
+      "native": "御上",
+      "period": "1791–1852",
+      "note": "Lord of Matsushiro and senior councillor. Shōzan addresses his own lord as a retainer.",
+      "en": "Your Lordship"
+    },
+    {
+      "name": "An Lushan",
+      "native": "安祿山",
+      "period": "d. 757",
+      "note": "Tang commander whose rebellion began in 755. The Japanese era name in the passage dates the response in Japan."
+    },
+    {
+      "name": "Macao",
+      "native": "阿媽港",
+      "period": "Guangdong",
+      "note": "The Portuguese trading settlement from which the Morrison sailed with Japanese castaways in 1837."
+    },
+    {
+      "name": "Morrison",
+      "native": "イキリス船",
+      "period": "1837",
+      "note": "The American merchant ship that tried to repatriate seven Japanese castaways. Shōzan calls it English in this report.",
+      "en": "English ship"
+    },
+    {
+      "name": "Nikolai Rezanov",
+      "native": "レサノフ",
+      "period": "1764–1807",
+      "note": "Russian envoy to Nagasaki in 1804–05. The refusal of his request for trade is the precedent at stake.",
+      "en": "Rezanov"
+    },
+    {
+      "name": "Commentary on the Spring and Autumn Annals",
+      "native": "春秋傳",
+      "period": "Zuo tradition",
+      "note": "The covenant under the walls recalls the siege of Jiao in Duke Huan’s twelfth year, where an agreement was exacted at the city walls."
+    },
+    {
+      "name": "Ōshima",
+      "native": "大島",
+      "period": "Izu Islands",
+      "note": "The volcanic island lying off the Izu Peninsula, near the approach to Edo Bay."
+    },
+    {
+      "name": "Shikotan",
+      "native": "シコタン",
+      "period": "Northern islands",
+      "note": "The small print describes an English settlement in the islands of Ezo. This is the geographical report as transmitted to Shōzan."
+    },
+    {
+      "name": "Kamchatka",
+      "native": "葛沙都加",
+      "period": "Russian Far East",
+      "note": "Peninsula northeast of the Kuril chain. The transcription preserves the characters used for the name."
+    },
+    {
+      "name": "Doctrine of the Mean",
+      "native": "中庸",
+      "period": "Chapter 19",
+      "note": "Shōzan draws on the account of King Wu and the Duke of Zhou to argue that fidelity to predecessors can require changing their rules."
+    },
+    {
+      "name": "Peter the Great",
+      "native": "ペートル",
+      "period": "1672–1725",
+      "note": "The Russian tsar studied shipbuilding in the Netherlands. His example figures first in the cost of a ship and later in the education of a navy.",
+      "en": "Peter(?: of Russia)?"
+    },
+    {
+      "name": "Batavia",
+      "native": "ジヤガタラ",
+      "period": "Java",
+      "note": "Headquarters of the Dutch East Indies, now Jakarta. Japanese Jagatara derives from Jayakarta."
+    },
+    {
+      "name": "Paixhans",
+      "native": "ペキサンス",
+      "period": "1783–1854",
+      "note": "French artillery officer Henri-Joseph Paixhans developed a gun for firing explosive shells on a flat trajectory."
+    },
+    {
+      "name": "Sunzi",
+      "native": "孫子兵法",
+      "period": "Art of War",
+      "note": "The maxim about subduing an army without fighting is in chapter 3. The expenses of mobilization and drawing provisions from an enemy are discussed in chapter 2.",
+      "en": "military classic",
+      "ja": "兵法"
+    },
+    {
+      "name": "Aoto Fujitsuna",
+      "native": "靑砥何某",
+      "period": "Kamakura period",
+      "note": "In the Taiheiki, Aoto spends much more than a lost sum to retrieve it. The fee will circulate, he explains, while coins left in the river are lost to everyone.",
+      "en": "Aoto"
+    },
+    {
+      "name": "Nikkō",
+      "native": "日光山",
+      "period": "Shimotsuke",
+      "note": "Site of Tōshōgū, the shrine of Tokugawa Ieyasu. The shogun Ieyoshi made the pilgrimage in 1843."
+    },
+    {
+      "name": "Tokugawa Ieyasu",
+      "native": "神祖",
+      "period": "1543–1616",
+      "note": "The deified founder of the Tokugawa shogunate. Shōzan asks what would truly give his spirit pleasure.",
+      "en": "divine founder"
+    },
+    {
+      "name": "Zhuge Liang",
+      "native": "諸葛亮",
+      "period": "181–234",
+      "note": "Strategist of Shu Han, associated with the eight battle arrays. Shōzan adapts the formation to the geography of Japan."
+    },
+    {
+      "name": "Doi Toshitsura",
+      "native": "大炊頭",
+      "period": "1789–1848",
+      "note": "Daimyō of Koga and senior councillor. Ōi-no-kami was his court title.",
+      "en": "Lord of Ōi"
+    },
+    {
+      "name": "Egawa Hidetatsu",
+      "native": "江川",
+      "period": "1801–1855",
+      "note": "Also known as Tarōzaemon. Shogunal intendant at Nirayama who taught Western gunnery.",
+      "en": "Egawa"
+    },
+    {
+      "name": "Shimosone Kinzaburō",
+      "native": "下曾根",
+      "period": "1806–1874",
+      "note": "Shogunal retainer and student of Takashima Shūhan who taught Western artillery in Edo.",
+      "en": "Shimosone"
+    }
+  ]
+}

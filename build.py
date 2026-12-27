@@ -32,6 +32,7 @@ MEIJI_READERS = (
     "hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "seidan", "keizairoku",
     "jukusei", "gakusei-ikensho", "yazawa-kenmotsu", "gakko-mondo", "bunbu-ichizu-no-setsu",
     "shiki-shichisoku", "shoka-sonjuku", "nogyoshi",
+    "kaibo-hassaku", "seikenroku", "kaikoroku", "ryukonroku", "yushuroku",
 )
 AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (

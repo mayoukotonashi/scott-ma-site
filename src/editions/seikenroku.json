@@ -1,0 +1,2934 @@
+{
+  "meta": {
+    "title": "Reflections on My Errors",
+    "short": "Seikenroku",
+    "japanese": "省諐錄",
+    "series": "Seikenroku",
+    "author": "Sakuma Shōzan",
+    "author_ja": "佐久間象山",
+    "dates": "1854",
+    "image": "flora-japonica-hydrangea.webp",
+    "image_alt": "Blue hydrangea with green leaves",
+    "image_credit": "Philipp Franz von Siebold and Joseph Gerhard Zuccarini, <a href=\"https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_SZ52.png\"><i>Hydrangea otaksa</i></a>, plate 52 of <i>Flora Japonica</i> (Leiden, 1835–1870). Public domain. Detail.",
+    "ndl": "1038089",
+    "english_label": "Working translation",
+    "jp_label": "漢文",
+    "text_label": "Kanbun",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Sakuma Shōzan’s Seikenroku (省諐錄) in kanbun and English, with an aligned translation, name notes, a glossary and links to the printed source.",
+    "intro": "Shōzan could take neither books nor writing materials into prison. Once free he wrote down what he remembered. His mother’s worries, the guns at Yokohama and the pleasures of learning all find a place in these fifty-seven reflections. Tap or hover to follow a phrase across the columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “格物” or “kakubutsu”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-2-6\">Five joys</a><a href=\"#part-5-1\">Wei Yuan</a><a href=\"#part-5-5\">Yokohama</a><a href=\"../kaibo-hassaku/\">Eight Policies →</a></nav>",
+    "notes": "<h3>Written after release</h3>\n<p>In 1854 Sakuma Shōzan was arrested in connection with Yoshida Shōin’s attempt to board an American ship. The opening note describes seven months in custody. Shōzan reconstructed these entries from memory.</p>\n<p>The source is the Shinano Education Association’s enlarged <i>Shōzan zenshū</i>, vol. 1, <a href=\"https://dl.ndl.go.jp/pid/1038089/1/102\" target=\"_blank\" rel=\"noopener\">opening leaf</a> through <a href=\"https://dl.ndl.go.jp/pid/1038089/1/112\" target=\"_blank\" rel=\"noopener\">凡五十七條, “fifty-seven entries in all”</a>. That closing count marks the end of the prose work. The volume continues with <a href=\"https://dl.ndl.go.jp/pid/1038089/1/113\" target=\"_blank\" rel=\"noopener\">a separately labeled appendix</a> of verse. Compare the <a href=\"https://dl.ndl.go.jp/pid/949396/1/92\" target=\"_blank\" rel=\"noopener\">1913 printing</a>. The title also circulates as 省愆録.</p>\n<h3>Reading Shōzan’s kanbun</h3>\n<p>The original column keeps the character order of the Japanese author’s kanbun. No continuous set of reading marks has been added. The print often uses a circle where English needs only a pause. In §20 藝術 means practical and technical arts. In the account of the negotiations, 墨 refers to America and 江都 to Edo. Shōzan uses the charged vocabulary of 夷 and 虜 for people he also urges his readers to study.</p><h3>Reading this edition</h3>\n<p>The transcription was prepared with the help of National Diet Library text data and checked against the printed pages. Punctuation, voicing marks and some character forms have been regularized. The sequence of the source text is retained. Running heads, line breaks and small editorial variants are omitted. Dates follow the Japanese calendar of the text. </p>\n<p>The English is a working translation. The headings in English are editorial. Use the scan links to check individual passages and the glossary to trace a term through the work.</p>"
+  },
+  "glossary": {
+    "格物": {
+      "reading": "kakubutsu",
+      "kana": "かくぶつ",
+      "cue": "investigation|investigat",
+      "definition": "Investigating things. In §§11–12 Shōzan finds personal relations harder to investigate than the workings of nature."
+    },
+    "學問": {
+      "reading": "gakumon",
+      "kana": "がくもん",
+      "cue": "study|learning",
+      "definition": "Disciplined inquiry. Knowledge of foreign countries and the practice of coastal defense both require sustained study."
+    },
+    "敏": {
+      "reading": "bin",
+      "kana": "びん",
+      "cue": "quick|alacrity",
+      "definition": "Quickness in seizing an opportunity to learn or act. Shōzan makes it a test of government as well as scholarship."
+    },
+    "海防": {
+      "reading": "kaibō",
+      "kana": "かいぼう",
+      "cue": "coast|maritime",
+      "definition": "Coastal defense, encompassing intelligence, finance and the ability to intercept ships before they reach port."
+    },
+    "武備": {
+      "reading": "bubi",
+      "kana": "ぶび",
+      "cue": "military|defenses",
+      "definition": "The preparations that make effective armed defense possible."
+    },
+    "詳證術": {
+      "reading": "shōshōjutsu",
+      "kana": "しょうしょうじゅつ",
+      "cue": "demonstration",
+      "definition": "The practice of rigorous demonstration, associated with Western mathematics and with the sequence of calculations in Sunzi."
+    },
+    "天下": {
+      "reading": "tenka",
+      "kana": "てんか",
+      "cue": "realm|Heaven|country",
+      "definition": "All under Heaven. The scale shifts from the political realm to a world larger than any one country in the final entry."
+    },
+    "夷": {
+      "reading": "i",
+      "kana": "い",
+      "cue": "foreign|barbarian",
+      "definition": "A charged designation for outsiders. Shōzan joins a language of hostility to a demand to learn their languages and techniques."
+    },
+    "砲臺": {
+      "reading": "hōdai",
+      "kana": "ほうだい",
+      "cue": "batteries|battery",
+      "definition": "A fixed gun emplacement. The last long entry contrasts its field of fire with the mobility of a gunboat."
+    },
+    "砲艘": {
+      "reading": "hōsō",
+      "kana": "ほうそう",
+      "cue": "gunboat",
+      "definition": "A vessel armed with guns, able to leave its position to cover a gap or support a battery."
+    },
+    "人情": {
+      "reading": "ninjō",
+      "kana": "にんじょう",
+      "cue": "feelings|people",
+      "definition": "How people feel and respond. Shōzan makes this a problem for both the student and the commander."
+    }
+  },
+  "parts": [
+    {
+      "name": "In prison",
+      "jpTitle": "在繫",
+      "title": "A reckoning in prison",
+      "info": "Preface and §§1–14",
+      "sections": [
+        {
+          "title": "Preface · Written from memory",
+          "heading": "省諐錄",
+          "rows": [
+            [
+              102,
+              [
+                [
+                  "Reflections on My Errors",
+                  "省諐錄。"
+                ],
+                [
+                  "Shōzan, Taira no Taisei, also named Hiraku, courtesy name Shimei.",
+                  "象山平大星、又名啓、子明氏。"
+                ],
+                [
+                  "In the summer of 1854, the fourth month of the tiger year of Kaei, I was jailed over a certain affair and held for seven months.",
+                  "嘉永甲寅。夏四月。大星以事下獄。在繫七月。"
+                ],
+                [
+                  "As I examined my errors, things came to me to put into words.",
+                  "省愆之餘。弗無所述。"
+                ],
+                [
+                  "But brushes and inkstones were forbidden in prison. I could keep no drafts.",
+                  "然獄中禁筆硏。不能存藁。"
+                ]
+              ]
+            ],
+            [
+              102,
+              [
+                [
+                  "With time I forgot a great deal.",
+                  "故久而多忘。"
+                ],
+                [
+                  "After my release I set down what I could recall and put it away in a box for my descendants.",
+                  "旣出而錄其所臆記。藏諸巾笥。以貽子孫。"
+                ],
+                [
+                  "As to making it public, how would I dare?",
+                  "如其擧以示衆。則吾豈敢。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "1. Where guilt lies",
+          "heading": "第一條",
+          "rows": [
+            [
+              102,
+              [
+                [
+                  "I can rest easy in the path I have followed.",
+                  "所行之道。可以自安。"
+                ],
+                [
+                  "I can take pleasure in what I have learned.",
+                  "所得之事。可以自樂。"
+                ],
+                [
+                  "Whether I am guilty rests with me alone.",
+                  "罪之有無。在我而已。"
+                ],
+                [
+                  "Why should anything that comes from outside cause me distress?",
+                  "由外至者。豈足憂戚。"
+                ],
+                [
+                  "If being punished for loyalty and good faith is a disgrace, would unjustly acquired wealth and rank then be an honor?",
+                  "若以忠信受譴爲辱。則不義而富且貴。亦在其所榮耶。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "2. A medicine refused",
+          "heading": "第二條",
+          "rows": [
+            [
+              102,
+              [
+                [
+                  "Suppose a man, anxious at the illness of his lord or his father, goes in search of a remedy.",
+                  "有人於此憂君父之疾病。而求之藥。"
+                ],
+                [
+                  "He is lucky enough to find one and knows it will work.",
+                  "幸而得之。且知其必有效也。"
+                ],
+                [
+                  "Whatever its price, whatever its reputation, he will certainly beg his lord or father to take it.",
+                  "則不問其品之貴賤。名之美惡。必請之於君父矣。"
+                ],
+                [
+                  "But the patient dislikes its name and refuses.",
+                  "君父惡其名而不許。"
+                ],
+                [
+                  "Will he turn over every possible means of administering it in secret?",
+                  "則多方謀之。竊有進之乎。"
+                ]
+              ]
+            ],
+            [
+              102,
+              [
+                [
+                  "Or will he sit and wait for the man to uncover his hands and feet on his deathbed?",
+                  "抑亦坐而俟其啓手足歟。"
+                ],
+                [
+                  "A son or subject who feels the full pain of his concern cannot sit by and watch the illness run its course.",
+                  "臣子至誠惻怛之情。固不可坐視其病患。"
+                ],
+                [
+                  "Even knowing the anger that awaits him, how could he fail to slip him the medicine?",
+                  "則雖知後逢其怒。亦豈得不竊進之哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "3. A debt to Heaven",
+          "heading": "第三條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Something others have yet to learn, I alone know.",
+                  "人所不及知。而我獨知之。"
+                ],
+                [
+                  "Something others have yet to accomplish, I alone can do.",
+                  "人所不及能。而我獨能之。"
+                ],
+                [
+                  "This too is a favor bestowed by Heaven.",
+                  "是亦荷天之寵也。"
+                ],
+                [
+                  "To have received such favor and think only of oneself, giving no thought to the realm, would be a terrible betrayal of Heaven.",
+                  "荷天之寵如此。而惟爲一身計不爲天下計。則其負天也。豈不亦大乎。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "4. What is worth grieving over",
+          "heading": "第四條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "How many since antiquity have been punished for their loyalty!",
+                  "自古懷忠被罪者。何限。"
+                ],
+                [
+                  "I feel no resentment.",
+                  "吾無怨焉。"
+                ],
+                [
+                  "What does grieve me is to see men fail to act while there is still time, letting an illness grow beyond all cure.",
+                  "但猶可及爲之時。而不爲。將使病弊至於不可復救。是則可悲已。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "5. A judgment yet to come",
+          "heading": "第五條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Even if I die today,",
+                  "縱予今日死。"
+                ],
+                [
+                  "the world in generations to come will judge fairly.",
+                  "天下後世當有公論。"
+                ],
+                [
+                  "What need have I for regret or bitterness?",
+                  "予又何悔何恨。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "6. My mother at eighty",
+          "heading": "第六條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Though in jail I have a clear conscience. My heart feels as open and bright as ever.",
+                  "身雖在囹圄心無愧怍。自覺方寸虚明。不異平日。"
+                ],
+                [
+                  "The spiritual power of the human heart flows through all things with Heaven and earth.",
+                  "人心之靈。與天地上下同流。"
+                ],
+                [
+                  "Here is proof that even life among strangers and barbarians, even danger and hardship, cannot weigh it down.",
+                  "夷狄患難。累他不得。亦可驗也。"
+                ],
+                [
+                  "My one concern is my mother. She is eighty and cannot eat, drink, sit or lie down in comfort without me.",
+                  "惟北堂年滿八十。飮食坐臥。非予不安。"
+                ],
+                [
+                  "We have had no word of one another since my arrest. I know nothing of how she is.",
+                  "自予逮繫。音問不通。動靜不知。"
+                ]
+              ]
+            ],
+            [
+              103,
+              [
+                [
+                  "How anxious and miserable she must be!",
+                  "其憂慮苦悶。當如何哉。"
+                ],
+                [
+                  "I can hardly bear the thought.",
+                  "一念及之。尤難爲情。"
+                ],
+                [
+                  "Even this I reason away, so that it does not weigh on my heart.",
+                  "然亦以理排遣。不至累心。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "7. One fall",
+          "heading": "第七條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Without this experience I should never have reached this understanding.",
+                  "吾不履此境。無此省覺。"
+                ],
+                [
+                  "“Take one fall, gain one insight.” There is truth in the saying.",
+                  "經一跌長一知。果非虛語。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "8. Standing alone",
+          "heading": "第八條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Rouse yourself and stand on your own.",
+                  "振拔特立可也。"
+                ],
+                [
+                  "Do not let excitement turn to spite.",
+                  "激昂忿戾。不可也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "9. A warning to the mind",
+          "heading": "第九條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Keep the mind from running off on its own.",
+                  "心戒走作。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "10. Holding on",
+          "heading": "第十條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Of the mind we say “hold fast” and “keep a grip.”",
+                  "心曰秉。曰操。"
+                ],
+                [
+                  "That too means continually calling oneself to attention and letting principle prevail.",
+                  "亦是時時提撕。以理勝之之謂。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "11. Misjudging people",
+          "heading": "第十一條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "I have long practiced the investigation of things, at home in my family and outside among neighbors, relatives and friends.",
+                  "吾雖久從事格物。內而家庭。外而鄕黨親朋。"
+                ],
+                [
+                  "I once thought myself quite adept at settling their affairs.",
+                  "異時停調處置。頗以爲當者。"
+                ],
+                [
+                  "On reflection I often went too far or fell short and left people dissatisfied.",
+                  "徐而省之。往往有大過不及不滿人意。"
+                ],
+                [
+                  "My practice is still immature. I have yet to see all the way into human feelings and the ways of the world.",
+                  "皆是工夫未熟。人情世故。未得通徹故也。"
+                ],
+                [
+                  "How can I fail to spur myself on?",
+                  "可不策勵哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "12. The harder investigation",
+          "heading": "第十二條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "In investigating things, the workings of Heaven and earth are comparatively easy.",
+                  "格物之於天地造化。卻易。"
+                ],
+                [
+                  "Human feelings and the ways of the world are hard.",
+                  "於人情世故。卻難。"
+                ],
+                [
+                  "We must never rest on our facility with the easy part and grow weary of the hard one.",
+                  "吾人須不可恃其所易而倦其所難。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "13. Two standards",
+          "heading": "第十三條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Apply strict rules to your own conduct. That is how to govern yourself.",
+                  "行身規矩。則不可不嚴。此治己之方也。"
+                ],
+                [
+                  "Governing yourself is itself a way of governing others.",
+                  "治己。卽所以治人。"
+                ],
+                [
+                  "In dealing with others do not insist too strictly on the rules. That is how to put people at ease.",
+                  "待人規矩則不可過嚴。此安人之道也。"
+                ],
+                [
+                  "Putting others at ease is itself a way of finding peace.",
+                  "安人。卽所以自安。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "14. The books I brought to prison",
+          "heading": "第十四條",
+          "rows": [
+            [
+              103,
+              [
+                [
+                  "Read a book until you can recite it. Otherwise it is little use to you.",
+                  "凡讀書須熟誦。不然。無甚受用。"
+                ],
+                [
+                  "I was allowed to bring no books in here.",
+                  "予來此中。書卷不得攜。"
+                ],
+                [
+                  "How different from sitting quietly in my study with cabinets on either side, reaching for whatever I wanted to look up!",
+                  "與端居書室。左右廚子。所欲檢查。輒隨手抽繹全然不同。"
+                ],
+                [
+                  "The passages I turn over silently each day as medicine for my ills, as needles to prick me awake, are simply the ones I read closely and learned by heart long ago.",
+                  "日日默念。而因以爲藥石。爲鍼砭者。不過平素所精讀暗記者。"
+                ]
+              ]
+            ],
+            [
+              103,
+              [
+                [
+                  "In my youth I made a point of ranging widely. I read many books, and most hover somewhere between memory and oblivion.",
+                  "少時專務博涉。多讀羣書率皆若存若亡。"
+                ],
+                [
+                  "Now I try to recall them and cannot. What good were all those books?",
+                  "今欲記起而卒不能。雖多亦奚以爲。"
+                ],
+                [
+                  "If I am lucky enough to get out, I shall give the young this advice, and take the warning to heart myself.",
+                  "他日幸得放還。當以諭後生。且以自警也。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Daily practice",
+      "jpTitle": "修養",
+      "title": "The work of each day",
+      "info": "§§15–24",
+      "sections": [
+        {
+          "title": "15. What my jailers did for me",
+          "heading": "第十五條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "Since coming here I have worked hard at overcoming my faults and tempering my body and mind. I have let no time go to waste.",
+                  "予自來此。勉勵克治。鍛鍊身心。未嘗虛度時日。"
+                ],
+                [
+                  "An old saying runs, “If in enforced leisure I truly let no day or month go by in vain, those who shut me up have all helped to make me.”",
+                  "古人云。儻閒居眞不空過日月。彼錮我者。皆成我也。"
+                ],
+                [
+                  "How well put!",
+                  "旨哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "16. Two trials of endurance",
+          "heading": "第十六條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "Though my family has come down in the world, I grew up warm and well fed, with no schooling in cold and hardship.",
+                  "予雖門葉衰薄。亦生長飽暖之中。未經牢鍊寒苦之境。"
+                ],
+                [
+                  "I was always afraid that in a national emergency I should find the conditions of life and food more than I could bear.",
+                  "常恐一旦國家緩急。起居飮食。多所不勝。"
+                ],
+                [
+                  "Then last summer American ships suddenly appeared and Edo went on alert.",
+                  "然去夏彌利堅舶突至。江都戒嚴。"
+                ],
+                [
+                  "I handled military affairs at our domain residence and went seven days and nights without sleep. My spirits rose to twice their usual pitch.",
+                  "予爲藩邸經理軍務。不得睡者。七晝夜。精神倍奮。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "This year I was sent to prison. I ate coarse food, bit on salt and spent weeks among men charged with serious crimes.",
+                  "今歲得罪下獄。飯麁食。囓鹽。與重囚爲伍數旬。"
+                ],
+                [
+                  "I settled in calmly. I was lively in spirit and sound in body.",
+                  "恬然安之。精神活潑。身亦健康。"
+                ],
+                [
+                  "In those two small trials I learned a great deal about myself. Call that too a gift of Heaven.",
+                  "此二事少自試驗得益不細。亦可謂天之賜矣。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "17. At night",
+          "heading": "第十七條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "Harmful influences from outside strike most often in sleep.",
+                  "外邪襲人。多在睡眠之時。"
+                ],
+                [
+                  "So when you go to bed at night, avoid sleeping too deeply. Keep the thought of waking in mind so that you can rouse yourself quickly.",
+                  "故中夜就寢。不得熟眠爲令速寤。常當係意在醒。"
+                ],
+                [
+                  "If a limb feels uncomfortable, rub it or turn over at will. Keep the blood and vital breath from stagnating.",
+                  "若支體有所不安。或以手摩之。或隨意轉側。務令血氣無所停滯。"
+                ],
+                [
+                  "If your throat is dry, move your tongue and swallow, or draw a deep breath, hold it and let it out after a moment.",
+                  "若咽喉不滑。或運舌嚥津。或深息閉氣。少焉放之。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "Do this and harmful influences cannot get in.",
+                  "如是行之。外邪亦侵不得。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "18. A short regimen",
+          "heading": "第十八條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "Steady the will within. Keep the blood and vital breath moving without.",
+                  "內定心志。外運血氣。"
+                ],
+                [
+                  "Eat and drink moderately by day. Sleep little at night.",
+                  "晝節飮食。夜少睡眠。"
+                ],
+                [
+                  "There really is very little to the secret of cultivating oneself.",
+                  "修養妙訣。果無多子。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "19. Earthquakes and omens",
+          "heading": "第十九條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "News has come of an earthquake in the west. It was especially severe between Ise and Iga.",
+                  "聞關西地震。勢賀之間。更甚。"
+                ],
+                [
+                  "Castle walls, offices, post stations and houses collapsed in countless numbers.",
+                  "城垣衙署。驛亭民屋。傾塌無算。"
+                ],
+                [
+                  "Trees were overturned and wells ran dry. We shall hardly ever know how many were crushed to death.",
+                  "樹木倒植。井水乾涸。人民壓死。殆不知其數。"
+                ],
+                [
+                  "When the great earthquake struck Shinano in 1847 I was at home and witnessed it myself.",
+                  "丁未信州地大震。予在鄕里。親閱其變。"
+                ],
+                [
+                  "The horror of it is more than I can bear to tell.",
+                  "慘毒之劇。所不忍言。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "Afterward in Shinano a sound like thunder often came from underground. At times the shaking would go on and on.",
+                  "信中變後。地下每作雷聲。時亦搖撼經久不止。"
+                ],
+                [
+                  "Seven years by our reckoning brought the disaster at Odawara. A year later comes this one in the west.",
+                  "後七年有小田原之變。又一年。今復有關西之變。"
+                ],
+                [
+                  "I recall reading in a Qing writer’s miscellany of a place that shook frequently for years before a great shock struck.",
+                  "嘗記淸人雜書所載。云其地常動。至數年後。有大震。"
+                ],
+                [
+                  "A paradise of ten thousand homes was suddenly a wilderness of rugged peaks.",
+                  "萬家樂土。忽變蠶叢。"
+                ],
+                [
+                  "So earthquakes can indeed come in a succession lasting several years.",
+                  "然則地震固有連數年者矣。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "The Han scholars of old took earthquakes as portents of invasion by the peoples beyond the borders.",
+                  "古來漢儒。以地震爲蠻夷侵陵之兆。"
+                ],
+                [
+                  "Western learning rejects such divination.",
+                  "占候之說。洋學所不取。"
+                ],
+                [
+                  "Still, we cannot say with certainty that Heaven and human affairs never respond to one another.",
+                  "雖然天人合應之理。不可謂必無之。"
+                ],
+                [
+                  "Set the earthquakes since 1847 beside the events of our time and the Han scholars seem to have a case.",
+                  "丁未以來。地震之變以時事驗之。漢儒之言。似不可誣。"
+                ],
+                [
+                  "We have yet to learn how far the foreigners’ designs extend.",
+                  "今夷虜之志。未知其所極。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "I cannot help fearing that these successive shocks may have still worse to come.",
+                  "則震之相連。而尙有劇甚者。亦不能無慮焉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "20. Five joys",
+          "heading": "第二十條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "A gentleman has five joys. Wealth and rank have no place among them.",
+                  "君子有五樂。而富貴不與焉。"
+                ],
+                [
+                  "For the whole household to understand ritual and right, with no rift between close kin, is the first.",
+                  "一門知禮義。骨肉無釁隙。一樂也。"
+                ],
+                [
+                  "To take and give with care and sustain oneself in integrity,",
+                  "取予不苟。廉潔自養。"
+                ],
+                [
+                  "to feel no shame before wife and children at home or the public outside, is the second.",
+                  "內不愧於妻孥。外不怍於衆民。二樂也。"
+                ],
+                [
+                  "To study and clarify the learning of the sages, know the great Way in one’s heart and be at ease doing what is right as circumstances change,",
+                  "講明聖學。心識大道。隨時安義。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "as calm in danger as on level ground, is the third.",
+                  "處險如夷。三樂也。"
+                ],
+                [
+                  "To have been born after Westerners opened up the recesses of principle and so to understand things the ancient sages and worthies never knew is the fourth.",
+                  "生乎西人啓理窟之後。而知古聖賢所未嘗識之理。四樂也。"
+                ],
+                [
+                  "The moral teachings of the East and the technical arts of the West,",
+                  "東洋道德。西洋藝術。"
+                ],
+                [
+                  "nothing omitted, fine or coarse, outward form and inner workings both embraced,",
+                  "精粗不遺。表裏兼該。"
+                ],
+                [
+                  "and with them to benefit people and all living things and repay what one owes one’s country. That is the fifth.",
+                  "因以澤民物。報國恩。五樂也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "21. Pleasure inside these walls",
+          "heading": "第二十一條",
+          "rows": [
+            [
+              104,
+              [
+                [
+                  "Hold high the resolve of Confucius, for whom riches were floating clouds. Nurture the floodlike vital force of the old man of Zou.",
+                  "抗孔聖浮雲之志。養鄒叟浩然之氣。"
+                ],
+                [
+                  "Unmoved by favor or disgrace, look up or down without shame.",
+                  "寵辱不驚。俯仰不怍。"
+                ],
+                [
+                  "Explore the bounds of Heaven and earth. Contemplate the transformations of history. Ponder the principles of things and examine the ordering of the human body.",
+                  "究天地之際。觀古今之變。玩萬物之理。稽人身之紀。"
+                ],
+                [
+                  "Even in the worst straits there is pleasure in all this.",
+                  "雖在困極。樂亦有在焉。"
+                ],
+                [
+                  "Hungry, I eat. Thirsty, I drink. I sit and think, grow tired and sleep.",
+                  "饑而食。渴而飮。坐而思。倦而睡。"
+                ]
+              ]
+            ],
+            [
+              104,
+              [
+                [
+                  "So content am I that once again I forget I am inside prison walls.",
+                  "陶然自得。又不知身在圜牆之中矣。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "22. The word “quick”",
+          "heading": "第二十二條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "One word, “quick,” gives the method of study.",
+                  "敏一字。是爲學之法。"
+                ],
+                [
+                  "As a key to government too there is nothing like it.",
+                  "而爲治之要。亦莫若焉。"
+                ],
+                [
+                  "So broad is the range of things in the world we can learn and do, so great their scale,",
+                  "天下可學可爲之務。如此其廣。如彼其大。"
+                ],
+                [
+                  "that both study and government demand quickness.",
+                  "故學與治。皆不可以不敏。"
+                ],
+                [
+                  "A life of study may leave a man shallow and useless. A life in office may leave him a creature of routine who has achieved nothing.",
+                  "彼終身于學而空疎無用。終身于官。而因仍無功者。"
+                ]
+              ]
+            ],
+            [
+              105,
+              [
+                [
+                  "In eight or nine cases out of ten, he put in the effort but lacked quickness.",
+                  "坐其勤力不敏。十常八九。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "23. How Confucius studied",
+          "heading": "第二十三條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "Even a sage like Confucius forgot his meals in his eagerness and pursued learning with alacrity.",
+                  "孔子之聖。猶且發憤忘食。敏以求之。"
+                ],
+                [
+                  "How much more should we!",
+                  "何況吾輩。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "24. The passing shadow",
+          "heading": "第二十四條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "Once the shadow on the dial moves, this moment will never return in a thousand years.",
+                  "日晷一移。千載無再來之今。"
+                ],
+                [
+                  "Once body and spirit part, there will never again be this self in all eternity.",
+                  "形神旣離。萬古無再生之我。"
+                ],
+                [
+                  "How can we be leisurely about study, the arts and the work of a lifetime?",
+                  "學藝事業豈可悠悠。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defense",
+      "jpTitle": "武備",
+      "title": "Preparing to defend Japan",
+      "info": "§§25–37",
+      "sections": [
+        {
+          "title": "25. A gun for the newborn",
+          "heading": "第二十五條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "There is ritual archery and there is archery for war. Both began as means of defense.",
+                  "射有禮射武射之別。然其初也。專爲防禦而設。"
+                ],
+                [
+                  "Defense is the first responsibility a man assumes in life.",
+                  "防禦之事。蓋男子立身第一義也。"
+                ],
+                [
+                  "So at his birth a mulberry bow and arrows of fleabane were shot toward Heaven, earth and the four quarters. Only then did one dare feed him grain.",
+                  "故其生。桑弧蓬矢。以射天地四方。然後敢用穀。"
+                ],
+                [
+                  "This too taught him what came first.",
+                  "亦示第一義也。"
+                ],
+                [
+                  "With the rise of firearms, bows, arrows and long weapons have lost their advantage.",
+                  "自銃砲興。弓矢長兵。皆失其爲利。"
+                ]
+              ]
+            ],
+            [
+              105,
+              [
+                [
+                  "Can a man born today afford to know nothing about guns and cannon?",
+                  "男子生乎今之世。不知銃砲。其可乎。"
+                ],
+                [
+                  "At his birth we ought to substitute a gun for the bow and arrows and fire up, down and toward the four quarters, to mark the task that awaits him.",
+                  "於其初生。亦宜以砲換弧矢。發於上下四方。以志於其所有事也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "26. The cost of a new idea",
+          "heading": "第二十六條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "I have long concerned myself with coastal defense. I believe I have discovered things that eluded my predecessors.",
+                  "予久留意於海防。其所發明。自謂前人有未及者。"
+                ],
+                [
+                  "In the end this brought disaster on me. Ordinary people find the origins of anything extraordinary strange.",
+                  "然卒由此取禍。亦非常之原。常人異焉耳。"
+                ],
+                [
+                  "If the ruler and his ministers ever come to their senses, my purpose will surely be carried out.",
+                  "君相如有省悟時。則吾志之行必矣。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "27. No shortcut to expertise",
+          "heading": "第二十七條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "All learning is cumulative. Understanding cannot come in a day or a night.",
+                  "凡學問。必以積累。非一朝一夕之所能通曉。"
+                ],
+                [
+                  "The advantages and disadvantages of measures for coastal defense constitute a great field of study in themselves.",
+                  "海防利害。亦是一大學問。"
+                ],
+                [
+                  "Anyone who has not made a habit of studying them will find it hard to grasp the essentials at once.",
+                  "自非講究有素者。未易遽得其要領。"
+                ],
+                [
+                  "That is probably why a man still fails to understand when someone takes him by the ear and tells him.",
+                  "人雖提耳告之。而不解。蓋亦由此。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "28. What invites contempt",
+          "heading": "第二十八條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "The first rule of defense is never to give foreigners cause to think us easy to despise.",
+                  "不令外夷開易侮之心。是防禦之至要也。"
+                ],
+                [
+                  "Our coastal defenses are improperly laid out. The guns on display are of the wrong pattern. The officials who receive visitors are ordinary mediocrities with no grasp of war.",
+                  "邊海防堵。皆不得其法。所陳銃器。皆不中其式。所接官吏。皆凡夫庸人。胸無甲兵。"
+                ],
+                [
+                  "How can we expect to keep foreigners from treating us with contempt?",
+                  "如此而欲無開夷人侮心。寧可得乎。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "29. Delay helps the invader",
+          "heading": "第二十九條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "Faced with a hostile power and a threat from abroad, men plead that our foundations are still insecure and our position unformed.",
+                  "有敵國外患。而託本根未固。形勢未成。"
+                ],
+                [
+                  "They lack the courage to advance decisively and fall back on a policy of delay.",
+                  "進無果決之勇。退持遷延之計者。"
+                ],
+                [
+                  "In trying to tie down the enemy they give him an opening and tie themselves down.",
+                  "其所欲縻敵。適足以啓敵而自縻。"
+                ],
+                [
+                  "In trying to slow the invader they supply him and slow themselves.",
+                  "其所欲緩寇。適足以資寇而自緩。"
+                ],
+                [
+                  "They mean to patch things up at leisure until our defenses are complete. They will have nothing but paperwork to show for it.",
+                  "其所欲從容補綴。而全其捍禦之備者。亦將徒爲文具。"
+                ]
+              ]
+            ],
+            [
+              105,
+              [
+                [
+                  "Meanwhile the country’s position grows ever harder to sustain.",
+                  "而國家之勢。愈至於不可支矣。"
+                ],
+                [
+                  "Those in authority have scantly reflected on this since antiquity. They go wrong in governing house, country and realm as though they all followed one road. How can one sigh enough?",
+                  "而古來當局者。曾不深省。誤家國天下。如出一塗。可勝歎哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "30. A volunteer corps",
+          "heading": "第三十條",
+          "rows": [
+            [
+              105,
+              [
+                [
+                  "Our present commanders are princes and grandees or sons of wealthy houses.",
+                  "今之當將帥之任者。非公侯貴人。卽膏粱氏族。"
+                ],
+                [
+                  "Ordinarily they amuse themselves with drinking, singing and dancing. What do they know of strategy or military discipline?",
+                  "平日以飮酒歌舞爲娛。不知兵謀師律爲何事。"
+                ],
+                [
+                  "When a national emergency comes, who among them can command the obedience of the troops and check an enemy charge? This is a grave danger today.",
+                  "一旦有國家之急。誰能爲軍士之所服。而遏敵人之衝突。是今之深患也。"
+                ],
+                [
+                  "I have therefore wanted to borrow the broad lines of Western military organization and look outside the official military rolls.",
+                  "故予嘗欲傚西洋武備之大略。於天下兵籍外。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "I would bring together men of old families, loyal, courageous and resolute, each a match for ten, to form a volunteer association.",
+                  "結故家世族忠勇剛毅。一可當十者。以爲義會。"
+                ],
+                [
+                  "Its sole object would be to defend the country and protect the people.",
+                  "一以保國護民爲志。"
+                ],
+                [
+                  "Test applicants on entry. Admit only those who prove willing to endure hardship.",
+                  "其初入會。校試稽攷。果不憚艱苦。方始聽入焉。"
+                ],
+                [
+                  "Choose leaders with a talent for strategy, planning and command.",
+                  "推有韜略謀猷統馭之才者。爲之長。"
+                ],
+                [
+                  "At the alarm they would assemble as a force and await official orders.",
+                  "遇警急之日則鳩集成師。以待官之指揮。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "In driving off invaders and winning distinction they might even surpass the men on the rolls.",
+                  "庶乎攘寇植勳。或居於在兵籍者之上也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "31. Setting the ranks in order",
+          "heading": "第三十一條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "You cannot ensure victory in battle without first making your defenses secure.",
+                  "欲戰必勝。不守必固。不可。"
+                ],
+                [
+                  "Nor can you secure your defenses unless you are certain of your formation.",
+                  "欲守必固。不陣必定不可。"
+                ],
+                [
+                  "The lord of Wei asked how to make sure of the formation. Wuzi replied,",
+                  "魏侯問陣必定之道。吳子曰。"
+                ],
+                [
+                  "“If you can put worthy men above and unworthy ones below, you have already set your ranks in order.”",
+                  "君能使賢者居上。不肖者處下。則陣已定矣。"
+                ],
+                [
+                  "In the domains today worthy men are not necessarily on top or unworthy men below. Our ranks are still in disorder.",
+                  "今天下諸國。賢者未必居上。不肖者未必處下。然則陣未定也。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "Never yet have men whose ranks were in disorder been sure of their defense or certain of victory.",
+                  "陣未定。而其守必固。戰必勝者。未之有也。"
+                ],
+                [
+                  "May rulers of ambition take this warning to heart.",
+                  "有志之主。尙其知所警省哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "32. A million men",
+          "heading": "第三十二條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "With poor training, uncertain rewards and punishments and nobody who can use the troops,",
+                  "敎練不精。賞罰不明。又無能用之者。"
+                ],
+                [
+                  "even a host of millions in battle or defense will be like brooding hens and nursing dogs. How can they stand up to wildcats and tigers?",
+                  "縱有億萬之衆。其於戰守。所謂伏鷄乳犬。如其貍與虎何哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "33. Does a true king value force?",
+          "heading": "第三十三條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "Between equals in strength compare virtue. Between equals in virtue weigh righteousness.",
+                  "同力度德。同德量義。"
+                ],
+                [
+                  "Even in praising King Wen we say only that great states feared his strength and small states cherished his virtue.",
+                  "雖稱文王之美。亦不過云大國畏其力。小國懷其德無其力而能保其國者。"
+                ],
+                [
+                  "From antiquity to the present I have yet to see anyone keep his country safe without strength.",
+                  "自古至今。吾未之見也。"
+                ],
+                [
+                  "Who says a true king sets no store by force?",
+                  "誰謂王者不尙力耶。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "34. Beyond knowing the enemy",
+          "heading": "第三十四條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "Know neither the enemy nor yourself and you will lose every battle. True enough.",
+                  "不知彼。不知己。每戰必敗。固也。"
+                ],
+                [
+                  "But today even knowing him and knowing yourself does not entitle you to speak of war.",
+                  "然知彼知己。在今時。未可言戰。"
+                ],
+                [
+                  "We must master all he does well and lose none of our own abilities. Only then can we begin to talk of war.",
+                  "悉善彼之所善。而不喪己之所能。然後始可以言戰。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "35. Proof and calculation",
+          "heading": "第三十五條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "The art of rigorous demonstration is the basis of all learning.",
+                  "詳證術。萬學之基本也。"
+                ],
+                [
+                  "When the far West developed this art, strategy advanced too. The break with the past was striking.",
+                  "泰西發明此術。兵略亦大進。賁然與往時別。"
+                ],
+                [
+                  "This is what it means to “study things close at hand and reach higher understanding.”",
+                  "所謂下學而上達也。"
+                ],
+                [
+                  "In Sunzi’s Art of War the steps of measurement, estimation, calculation, comparison and victory are an instance of this art.",
+                  "孫子兵法。度量數稱勝。亦其術也。"
+                ],
+                [
+                  "In China and here in Japan, ever since we have had Sunzi everyone has recited and expounded him.",
+                  "然漢與我。有孫子以來莫不誦習而講說。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "Yet military methods remain as of old, unable to stand beside those of the West.",
+                  "而其兵法依然如舊。不得與泰西比肩。"
+                ],
+                [
+                  "There is only one reason. We have neglected the work of elementary study.",
+                  "是無他。坐於無下學之功也。"
+                ],
+                [
+                  "If we seriously mean to put our defenses in order, we must first establish this field of study.",
+                  "今眞欲修飭武備。非先興此學科。不可。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "36. Courage and eloquence",
+          "heading": "第三十六條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "Only an officer of extraordinary courage can take the heart out of the foreigners and make his country’s strength felt.",
+                  "士大夫。必有過人之膽量。方能奪戎狄之氣。而伸本國之威。"
+                ],
+                [
+                  "Think of Guo Ziyi riding alone to meet them.",
+                  "如郭汾陽之單騎見虜。是矣。"
+                ],
+                [
+                  "Only exceptional learning and eloquence can answer the foreigners’ arguments and preserve the dignity of our country.",
+                  "必有過人之學問才辯。而能屈戎狄之辭。而存本國之體。"
+                ],
+                [
+                  "Think of Fu Bi refusing the two words “present” and “deliver.”",
+                  "如富文忠之卻獻納二字。是矣。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "Do the gentlemen of our court who so often meet foreign envoys really have Guo’s courage?",
+                  "今天朝縉紳。數與夷使接者。果有汾陽之膽量乎。"
+                ],
+                [
+                  "Have they Fu’s learning and eloquence? I fear for us.",
+                  "果有文忠之學問才辯乎。吾竊危之。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "37. Dignity in command",
+          "heading": "第三十七條",
+          "rows": [
+            [
+              106,
+              [
+                [
+                  "When people see nothing to stand in awe of, they are sure to treat a man lightly.",
+                  "人不見其可畏。則必慢易之。"
+                ],
+                [
+                  "Once he has invited their contempt, how is he to govern them?",
+                  "一啓其慢易之心。又何以能治之也。"
+                ],
+                [
+                  "That is why a gentleman meets them with dignity.",
+                  "故君子必臨之以莊。"
+                ],
+                [
+                  "To put his clothing and cap in order, compose his expression and keep vulgarity and perversity out of his voice are all means of achieving dignity.",
+                  "正其衣冠。尊其瞻視。出辭氣斯遠鄙倍。皆所以爲莊之方也。"
+                ],
+                [
+                  "Officers today often take pride in frivolous gestures and coarse talk.",
+                  "今士大夫。往往有擧措輕佻。言辭鄙猥。以自喜者。"
+                ]
+              ]
+            ],
+            [
+              106,
+              [
+                [
+                  "Apparently they think it hard otherwise to reach people’s feelings and win them over.",
+                  "其意蓋謂不如是難以通人情而服人。"
+                ],
+                [
+                  "Alas, there are proper ways of reaching and winning people.",
+                  "嗟乎通人情而服人者。自有其道在焉。"
+                ],
+                [
+                  "Abandon those ways and put on this ugly display and I fear that the very effort to win obedience will invite contempt.",
+                  "今不以其道。而露此醜態吾恐其欲服人者。適足以導其慢易也。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Useful learning",
+      "jpTitle": "有用之學",
+      "title": "Scholars, the state and the treasury",
+      "info": "§§38–45",
+      "sections": [
+        {
+          "title": "38. Praise and slander",
+          "heading": "第三十八條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "What does another person’s praise add to me?",
+                  "人譽己。於己何加。"
+                ],
+                [
+                  "If it makes me lazy, I am the worse for it.",
+                  "若因譽而自怠。則反損。"
+                ],
+                [
+                  "What can another person’s slander take from me?",
+                  "人毀己。於己何損。"
+                ],
+                [
+                  "If it spurs me to greater effort, I am the better for it.",
+                  "若因毀而自強。則反益。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "39. Two kinds of mistake",
+          "heading": "第三十九條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "There are faults of the person and mistakes in the conduct of an affair.",
+                  "有人之過。有事之過。"
+                ],
+                [
+                  "A mistake in an affair is no sure measure of the person.",
+                  "事之過。未可以觀人。"
+                ],
+                [
+                  "A fault of character is.",
+                  "人之過可以觀人。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "40. What do Confucians do?",
+          "heading": "第四十條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "What exactly do the people we call Confucians today do?",
+                  "今之所謂儒者。果何爲者耶。"
+                ],
+                [
+                  "Do they understand and inwardly grasp both the way our divine forebears founded Japan and the government of Yao and Shun and the rulers of the Three Dynasties?",
+                  "本朝神聖造國之道。堯舜三代帝王之治。兼明而默識之乎。"
+                ],
+                [
+                  "Have they discussed ritual, music, punishments and government, laws and institutions, down to tactics, discipline and the advantages of particular weapons, and grasped what matters in each?",
+                  "禮樂刑政。典章制度。以至兵法師律械器之利。講論而皆得其要乎。"
+                ],
+                [
+                  "Have they studied the lay of the land, the hazards and ease of routes by sea and land and conditions in other countries,",
+                  "土境之形勢。海陸道路之險夷。外蕃之情狀。"
+                ]
+              ]
+            ],
+            [
+              107,
+              [
+                [
+                  "the merits of defensive deployments, the use of castles and ramparts to command a position or support one another,",
+                  "防戍之利害。城堡堵堞控援之略。"
+                ],
+                [
+                  "the arts of calculation, gravity, geometry and demonstration? Do they know them thoroughly?",
+                  "推算重力幾何詳證之術。竝究而悉之乎。"
+                ],
+                [
+                  "I do not know.",
+                  "吾未之知也。"
+                ],
+                [
+                  "So what exactly do the people we call Confucians today do?",
+                  "然則今之所謂儒者。果何爲者耶。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "41. Empty talk",
+          "heading": "第四十一條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "To read and lecture, to offer empty words that never touch the work of our own time,",
+                  "讀書講學。徒爲空言。不及當世之務。"
+                ],
+                [
+                  "is a hair’s breadth from talking elegantly and neglecting business.",
+                  "與淸談廢事。一間耳。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "42. A summer shirt and a winter coat",
+          "heading": "第四十二條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "Learning whose presence adds nothing and whose absence costs nothing is useless learning.",
+                  "有之。無所補。無之。無所損。乃無用之學也。"
+                ],
+                [
+                  "Useful learning is like hemp cloth in summer and fur in winter.",
+                  "有用之學。譬如夏時之葛冬時之裘。"
+                ],
+                [
+                  "Were nobody to produce it, people would lack a necessity of life.",
+                  "脫無爲之者。則生民之用闕矣。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "43. Where the treasury belongs",
+          "heading": "第四十三條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "Under the government of the ancient kings wealth was stored among the people. The ruler took from their surplus and gave when they were short.",
+                  "帝王之政。藏財於民有餘而取。不足而與。"
+                ],
+                [
+                  "He did not alone grow rich while the people froze and starved. Nor did the state alone grow destitute while the people lived in idle plenty.",
+                  "故不凍餒百姓。而上獨富足亦不飽逸百姓。而國獨貧窶。"
+                ],
+                [
+                  "Hence the saying, “When the common people have enough, how can their ruler be short?",
+                  "故曰。百姓足。君孰與不足。"
+                ],
+                [
+                  "When the common people are short, how can their ruler have enough?”",
+                  "百姓不足。君孰與足。"
+                ],
+                [
+                  "This principle holds good everywhere in every age.",
+                  "此天下古今不易之道也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "44. Paying for ships and guns",
+          "heading": "第四十四條",
+          "rows": [
+            [
+              107,
+              [
+                [
+                  "Our country is famous for its gold and its grain.",
+                  "本邦金貨米粟。號爲富饒。"
+                ],
+                [
+                  "But our territory is small. Once we have met domestic needs out of domestic production there is very little to spare.",
+                  "然疆域不大故以邦內所生之財。享邦內所爲之用。無甚有餘。"
+                ],
+                [
+                  "Coastal defense is a demand that comes from outside.",
+                  "乃若海防之事。則起于外者也。"
+                ],
+                [
+                  "Hundreds of defensive posts, hundreds of large warships and thousands of heavy guns will cost immense sums.",
+                  "置防堵數百所。造大艦數百艘巨砲數千門。其費亦浩矣。"
+                ],
+                [
+                  "None of these things lasts forever. Every ten or twenty years they must be repaired or replaced.",
+                  "而皆非永存之物。每一二十年。必待修繕改造。"
+                ]
+              ]
+            ],
+            [
+              107,
+              [
+                [
+                  "Add the cost of receiving and supplying visitors from abroad and buying provisions at home. Where is the money to come from?",
+                  "況外之有應接給資之用、內之有餉糧購買之費、凡如此之類。將安取其給哉。"
+                ],
+                [
+                  "Suppose a household barely scraping by has a stream of guests and repeatedly gives banquets.",
+                  "夫劣濟困窮之家。多得賓客。屢設宴饗。"
+                ],
+                [
+                  "Its resources will run out and in the end it will certainly be unable to carry on.",
+                  "則其資財空乏。卒至於不可復繼也必矣。"
+                ],
+                [
+                  "How are our present circumstances any different? How, then, shall we manage them?",
+                  "今之時事。何以異乎是、然則其所以經理之者。何術。"
+                ]
+              ]
+            ],
+            [
+              107,
+              [
+                [
+                  "Anyone who aspires to order public affairs should make a careful reckoning of this first.",
+                  "有志於經世者。所宜先審計。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "45. A book denied publication",
+          "heading": "第四十五條",
+          "rows": [
+            [
+              108,
+              [
+                [
+                  "My work on the Hōka would help students of military science and contribute to our national defenses.",
+                  "予砲卦之著。不但有益於武學生徒。兼有裨於國家武備。"
+                ],
+                [
+                  "Some time ago the authorities stopped the cutting of the printing blocks. I do not understand what they meant by it.",
+                  "往日官阻其鐫版。吾不知其何意。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Across the sea",
+      "jpTitle": "海防",
+      "title": "Wei Yuan and the arrival of the Americans",
+      "info": "§§46–54",
+      "sections": [
+        {
+          "title": "46. My counterpart across the sea",
+          "heading": "第四十六條",
+          "rows": [
+            [
+              108,
+              [
+                [
+                  "When my late lord took a seat on the senior council he was subsequently put in charge of maritime defense.",
+                  "先公登相臺。嗣管防海事。"
+                ],
+                [
+                  "The British were then attacking the Qing empire. The effects were felt here too.",
+                  "時英夷寇淸國。聲勢相逮。"
+                ],
+                [
+                  "Moved by events, I submitted my proposals in a memorial. It was the eleventh month of 1842.",
+                  "予感慨時事。上書陳策。實天保壬寅十一月也。"
+                ],
+                [
+                  "I later read the Record of the Sacred Wars by Wei Yuan of the Qing. He too wrote in response to the crisis.",
+                  "後觀淸魏源聖武記。亦感慨時事之所著。"
+                ],
+                [
+                  "His preface was written in the seventh month of that very year, only four months before my memorial.",
+                  "而其書之序。又作於是歲之七月。則先予上書。纔四月矣。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "On point after point our arguments coincided without consultation.",
+                  "而其所論。往往有不約而同者。"
+                ],
+                [
+                  "How extraordinary! Wei and I were born in different countries and did not even know each other’s names.",
+                  "嗚乎。予與魏。各生異域不相識姓名。"
+                ],
+                [
+                  "We wrote about the times in the same year, and our views converged quite unbeknownst to us.",
+                  "感時著言。同在是歲而其所見亦有闇合者。一何奇也。"
+                ],
+                [
+                  "Here indeed was a kindred spirit across the sea.",
+                  "眞可謂海外同志矣。"
+                ],
+                [
+                  "But Wei says China has had coastal defense since high antiquity and no naval warfare.",
+                  "但魏云。自上世以來。中國有海防。而無海戰。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "So his rule for defending the coast is to fortify strongpoints, strip the countryside of supplies and cut off collaborators ashore.",
+                  "遂以堅壁淸野。杜絕岸奸。爲防海家法。"
+                ],
+                [
+                  "I want intensive study of gunnery and warships, plans to meet the enemy and strike, drive him off and intercept him, so as to hold his fate in our hands on the open sea.",
+                  "予則欲盛講砲艦之術而爲邀擊之計。驅逐防截。以制賊死命於外海。"
+                ],
+                [
+                  "That is where we differ.",
+                  "是爲異耳。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                2,
+                1,
+                "Shōzan’s eight proposals of 1842",
+                "kaibo-hassaku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "47. Learning foreign languages",
+          "heading": "第四十七條",
+          "rows": [
+            [
+              108,
+              [
+                [
+                  "To manage foreign peoples, first learn their circumstances.",
+                  "馭夷俗者。莫如先知夷情。"
+                ],
+                [
+                  "To learn their circumstances, first learn their languages.",
+                  "知夷情者。莫如先通夷語。"
+                ],
+                [
+                  "Knowledge of their languages is a step toward understanding them and the first order of business in dealing with them.",
+                  "故通夷語者。不惟爲知彼之楷梯。亦是馭彼之先務也。"
+                ],
+                [
+                  "I have thought long and hard about the ships that various countries have sent on one pretext or another to the waters between Sagami and Bōsō. Their intentions are hard to fathom.",
+                  "予竊深念。頃年諸蕃託事。屢寄舶於相房間。其情固爲難測。"
+                ],
+                [
+                  "I formed a plan to compile several volumes of a Comparative Lexicon for Imperial Japan to open the way to the languages of Europe. We have long traded with the Dutch,",
+                  "因有纂輯皇國同文鑑若干卷。以通歐羅諸國語之志而荷蘭久爲互市之國。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "and many Japanese can read Dutch books. I wanted to print the Dutch section first.",
+                  "邦人亦多知讀其國書。故欲先刊荷蘭部。"
+                ],
+                [
+                  "The government had already ordered all books to be submitted for official scrutiny before publication.",
+                  "先是官有命。凡刊行書籍。必經官看詳。"
+                ],
+                [
+                  "In the winter of 1849 I came to Edo and submitted the manuscript for approval.",
+                  "逮嘉永己酉冬。來江都。呈稿本以請。"
+                ],
+                [
+                  "They let more than a year slip by and in the end refused permission.",
+                  "遷延彌年卒不得允。"
+                ],
+                [
+                  "It was during my time in Edo that I first got hold of Wei Yuan’s book.",
+                  "其在江都日。始獲魏氏之書而讀之。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "He too wished to found schools inland to specialize in translating foreign books and histories so that a clear knowledge of the enemy could guide policy.",
+                  "亦欲內地設學。專譯夷書夷史。瞭悉敵情。以補於駕馭。"
+                ],
+                [
+                  "Here again our views agreed.",
+                  "是又其見之與予相符者。"
+                ],
+                [
+                  "I only wonder whether his country has acted on his advice.",
+                  "第不識彼國今日能用其言否耳。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "48. What Wei Yuan got wrong",
+          "heading": "第四十八條",
+          "rows": [
+            [
+              108,
+              [
+                [
+                  "Coastal defense rests on guns and ships. Guns come first.",
+                  "海防之要。在砲與艦。而砲最居首。"
+                ],
+                [
+                  "The accounts of firearms collected in Wei Yuan’s Illustrated Treatise on the Maritime Countries are largely sketchy, full of gaps and without foundation, like children at play.",
+                  "魏氏海國圖志中。輯銃砲之說。類皆粗漏無稽。如兒童戲嬉之爲。"
+                ],
+                [
+                  "Nobody gets to the heart of a matter without doing the work himself.",
+                  "凡事不自爲之。而能得其要領者無之。"
+                ],
+                [
+                  "How could a man of Wei’s gifts and discernment fail to see this?",
+                  "以魏之才識。而是之不察。"
+                ],
+                [
+                  "In an age like ours, knowing no gunnery himself, he has left these errors to mislead younger men.",
+                  "當今之世。身無砲學。貽此謬妄。反誤後生。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "I am deeply sorry for Wei.",
+                  "吾爲魏深惜之。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "49. Two portraits",
+          "heading": "第四十九條",
+          "rows": [
+            [
+              108,
+              [
+                [
+                  "Last summer the Americans came to Uraga Bay with four warships escorting their national letter.",
+                  "去夏墨虜。以兵艦四隻護送其國書。抵浦賀澳。"
+                ],
+                [
+                  "Their actions, language and manner were so outrageous and arrogant, the affront to our dignity so great, that everyone who heard of it ground his teeth.",
+                  "其擧動詞氣。殊極悖慢。辱國體不細。聞者莫不切齒。"
+                ],
+                [
+                  "A certain man then in command at Uraga swallowed his humiliation and did nothing.",
+                  "時某人鎭浦賀。屏氣負屈。遂無能爲。"
+                ],
+                [
+                  "After they left, he took a small knife and vented his anger by cutting the portrait they had left of their head of state into tiny pieces.",
+                  "虜退後。自抽小刀。寸斷其所遺虜主畫像以洩怒。"
+                ]
+              ]
+            ],
+            [
+              108,
+              [
+                [
+                  "Long ago Cao Wei of the Song, demoted to a post in Shaanxi, heard what kind of man Zhao Yuanhao was and sent an accomplished artist to paint him.",
+                  "昔宋曹瑋謫官陝西。聞趙元昊爲人乃使善畫者圖其貌。"
+                ],
+                [
+                  "One look told him that here was an exceptional man who would menace the frontier. He wanted preparations made in advance and men of ability sought out and inspected. Events proved him right.",
+                  "觀之知其英物必爲邊患。欲預講邊備。蒐閱人才。後果如其言。"
+                ],
+                [
+                  "So even a likeness may tell us what a man is capable of and help us prepare.",
+                  "然則觀其肖影。亦可以見其能否。而資吾豫備矣。"
+                ],
+                [
+                  "Our official lacked the foresight for that. What a pity he destroyed the picture.",
+                  "某人知慮不及此毀而滅之。可惜已。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "Ah, in both cases a foreigner, in both cases a portrait.",
+                  "嗚乎。均夷人也。均畫像也。"
+                ],
+                [
+                  "One man lacked a portrait and sought one out. The other had one and destroyed it.",
+                  "或無而求之。或有而毀之。"
+                ],
+                [
+                  "What a gulf between their depths of judgment and the reach of their plans!",
+                  "其知之深淺。謀之長短。一何遠哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "50. Guarding the talks at Yokohama",
+          "heading": "第五十條",
+          "rows": [
+            [
+              109,
+              [
+                [
+                  "When the Americans came this spring, the government set up temporary quarters at Yokohama to receive them.",
+                  "今春墨虜之來。官設便坐於橫濱。以爲應接之所。"
+                ],
+                [
+                  "It ordered the domains of Matsushiro and Kokura to send guards and to obey the instructions of the reception officials.",
+                  "命松城小倉二藩發兵以護衞之。且令聽約束於接待官吏。"
+                ],
+                [
+                  "When my lord received the order he took it for a genuine precaution against foreign misconduct.",
+                  "初吾公之受命也。以爲眞備虜之不虞也。"
+                ],
+                [
+                  "He sent two field guns, three howitzers, a hundred musketeers and fifty swordsmen and spearmen,",
+                  "乃發野戰砲二門。牛角天砲三門。銃卒百名。刀槍士五十名。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "under our domain elder Mochizuki.",
+                  "以國老望月貫恕督之。"
+                ],
+                [
+                  "I took part in the council of war. I said, “If the reception officers understand warfare and put us and Kokura at right angles to each other, our musketeers can show their strength.",
+                  "予參其軍議。謂接待官吏知兵。令吾與小倉一橫一直以陣。銃手可以逞威。"
+                ],
+                [
+                  "If they do not, and form us up facing one another, we cannot fire. Only short-range weapons will serve.",
+                  "若其不知兵。使相對而陣。則銃不可用。惟短兵利之。"
+                ],
+                [
+                  "We shall be within a few feet of the foreigners. In a sudden disturbance, however skillful they are with guns, we can rush them with sharp blades and take several heads at a stroke.”",
+                  "與虜相接咫尺。變起倉卒。彼雖精銃技。我以利兵乘之。一薙可斷數頭。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "We therefore took twenty long-handled swords along as well.",
+                  "乃別備長卷二十把以從。"
+                ],
+                [
+                  "When our men reached Kanagawa the officials sent word,",
+                  "吾兵至金川。官吏使人謂曰。"
+                ],
+                [
+                  "“Leave the heavy guns at the preceding station. Do not bring them into Yokohama.”",
+                  "大砲必置前驛。莫引入橫濱地。"
+                ],
+                [
+                  "Mochizuki answered, “Our domain is ordered to guard the meeting place. The guns are a precaution against trouble.",
+                  "望月對曰。吾藩奉命護衞應接之場。大砲所以備變。"
+                ],
+                [
+                  "Leave them elsewhere and we cannot respond to an unexpected emergency. I must decline.”",
+                  "置之隔地。變發非時。難以應卒。敢辭。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "The officials said, “We can absolutely guarantee that nothing will go wrong at this meeting.",
+                  "官吏曰。今玆應接。萬萬可保其無變。"
+                ],
+                [
+                  "Should trouble nevertheless threaten, we shall immediately send government men to bring the guns. We shall see to it that your domain lacks nothing.",
+                  "不幸將有變。卽時發官丁。搬運砲器。決不令貴藩有缺乏。"
+                ],
+                [
+                  "If you bring heavy guns into Yokohama, the foreigners may be alarmed by the strength of the guard and ask to move the meeting. That would embarrass the government.”",
+                  "今以大砲入橫濱。夷人或憚其守衞之嚴。請移於他地。官之累也。"
+                ],
+                [
+                  "Mochizuki had to comply. He withdrew, saying, “So that is what they meant by ordering us to obey instructions!”",
+                  "望月不得已從之。退曰。官命使聽約束者。幾是乎。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "When he came to inspect the ground to be guarded, the officers said,",
+                  "及相護衞之地。官吏曰。"
+                ],
+                [
+                  "“Start at the shore on the east, go two hundred paces west, turn north and go as far again. There is your position.”",
+                  "東起于海濱。西行二百歩。折而北行又如之。是其所也。"
+                ],
+                [
+                  "I was aghast. The reception quarters lay at least two hundred paces to the south, with houses and trees in between.",
+                  "予聞之驚駭。詳其地。南距應接便坐不下二百歩。有民屋樹林在其間。"
+                ],
+                [
+                  "In Edo I had privately assumed that even officials ignorant of war would have some regard for national dignity. With men from two domains they would surely close a tight ring around the meeting place and keep strict guard.",
+                  "初在江戶。竊意官吏雖不諳兵。自有國體且得二藩兵。當密圍繞便坐。以嚴警禦。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "I had never imagined arrangements so inept.",
+                  "不圖其區處之陋至斯也。"
+                ],
+                [
+                  "I spoke up. “The officials have stopped our heavy guns. All we have left are small arms.",
+                  "因建議曰。大砲則官吏停之。今所有者。小銃而已。"
+                ],
+                [
+                  "They are effective only within a hundred paces.",
+                  "小銃逞力。非百步內不可。"
+                ],
+                [
+                  "We have at most a hundred musketeers and no more than fifty men with blades.",
+                  "且銃卒不踰百名。執短兵者。不過五十名。"
+                ],
+                [
+                  "Yet we are to form up more than two hundred paces from the meeting with the foreigners, spread over three or four hundred paces of open fields.",
+                  "距夷虜集會之所。遠陣於二百步之外。又散守三四百歩之間田。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "This will do nothing to protect the meeting and everything to invite their scorn.",
+                  "不惟無益於警禦。適足以導虜之侮慢。"
+                ],
+                [
+                  "At Uraga last year the guard was in such disorder that the foreigners laughed and our own people were ashamed.",
+                  "去歲浦賀應接。護衞無法。夷虜嗤之。邦人恥之。"
+                ],
+                [
+                  "They have learned nothing and now we have this childish performance again.",
+                  "而不少省悟今又爲此兒戯。"
+                ],
+                [
+                  "The incompetence of the officials is hardly worth mentioning.",
+                  "官吏不肖。固不足道。"
+                ],
+                [
+                  "But how can we bear to see these fellows ruin our domain’s great military reputation?” I consulted Mochizuki.",
+                  "本藩武功盛名。爲此輩壞隳。豈可忍邪乃與望月謀。"
+                ]
+              ]
+            ],
+            [
+              109,
+              [
+                [
+                  "We sent a man in with this message.",
+                  "使入謂之曰。"
+                ],
+                [
+                  "“Under your arrangements our troops are here to keep our own people back for the foreigners’ sake, rather than to protect us against them.",
+                  "如公等所區處。是非以我兵備於夷虜。爲虜。禁呵邦民耳。"
+                ],
+                [
+                  "For crowd control there is no need to trouble samurai or even use weapons.",
+                  "禁呵邦民者。固不可煩士大夫。亦無用於兵器。"
+                ],
+                [
+                  "Post one or two sturdy fellows at each path with green bamboo staffs to challenge passersby. That will do.",
+                  "每逕路。出健兒一二名。執靑竹杖誰何之。足矣。"
+                ],
+                [
+                  "But we cannot disregard the order received at Edo.",
+                  "但江戶所受之命。則不可以廢應接之日。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "On the day of the talks our domain will send a separate body of men to form up in the hills against any sudden turn of events.",
+                  "吾藩當別出士卒。整陣於山間。以備於非時之變耳。"
+                ],
+                [
+                  "That will leave your business undisturbed and allow us to do our duty. Does that not meet both needs?”",
+                  "此不敗公等之事。又不墜吾職。豈不亦兩得乎。"
+                ],
+                [
+                  "The officials replied, “What you say is perfectly reasonable.",
+                  "官吏復曰。言皆當理。"
+                ],
+                [
+                  "But we have already told the foreigners that the government has called out men from two domains.",
+                  "然官發兩藩人士之事。吾輩旣告之夷人。"
+                ],
+                [
+                  "If the men fail to appear and take up a concealed position, the foreigners are certain to suspect some ulterior motive.",
+                  "若不出其人。設陣於隱僻之地。夷人必疑吾有異志。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "If the talks go badly, that too will embarrass the government.",
+                  "應接不諧。是亦官之累也。"
+                ],
+                [
+                  "Please oblige us and follow our instructions. As for how you deploy, disperse or concentrate your men, do as you see fit. We shall not interfere.”",
+                  "必曲從吾言。如其布陣收散離合。唯意所命。吾輩不敢掣肘。"
+                ],
+                [
+                  "Mochizuki and I were furious but could do nothing.",
+                  "予與望月。雖憤慍不樂。亦無可奈何。"
+                ],
+                [
+                  "That day we made up a single detachment and stationed it among the fields to discharge our duty.",
+                  "當日作一哨。置之田畝間。以塞其責。"
+                ],
+                [
+                  "Alas, public money spent, soldiers worn out and all our ingenuity exhausted in planning,",
+                  "鳴呼。耗損國用。勤勞士卒。盡思慮計畫。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "and the whole thing a children’s game. One can only heave a long sigh.",
+                  "而同爲兒戯。可付浩歎也已。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "51. Shimoda or Yokohama?",
+          "heading": "第五十一條",
+          "rows": [
+            [
+              110,
+              [
+                [
+                  "On the night of the twentieth day of the second month I heard that the decision about Shimoda was nearly settled.",
+                  "二月廿日夜。聞下田議略定。"
+                ],
+                [
+                  "I rose early next morning and went to see Mochizuki.",
+                  "翌朝早起。詣望月曰。"
+                ],
+                [
+                  "“Shimoda is a key position for Japan. It is to us what the Cape of Good Hope is to the whole world.",
+                  "下田。本邦要地。其形勢可比全世界之喜望峯。"
+                ],
+                [
+                  "If the foreigners lease it and establish themselves there as in a nest, the harm will be incalculable.",
+                  "夷虜僦之。屯駐以爲巢穴。其害不可言。"
+                ],
+                [
+                  "Our great castle is in Edo amid a vast population. Rice, grain and cloth all come by sea.",
+                  "且大城在江戶。而人口衆多。米穀布帛。皆資海運。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "In an emergency that closed the sea lanes, Edo would be the first to suffer.",
+                  "不幸有警。海路格塞。江戶首受其禍。"
+                ],
+                [
+                  "The rugged Amagi mountains cut across the province of Izu, with Shimoda at its southern tip.",
+                  "伊豆之爲州、天城之險。隔絕其中。而下田在其南端。"
+                ],
+                [
+                  "If trouble arose and we sent troops by land the artillery would be stopped by the terrain.",
+                  "一旦變起。陸路出兵。砲隊爲嶮所沮。不可以行。"
+                ],
+                [
+                  "By sea, we have no stout warships.",
+                  "海路則我無堅艦。"
+                ],
+                [
+                  "Even if we build them later, the foreigners will hold the advantage of ground and water that we gave up. Host and guest will have traded places and the balance between attack and defense will have shifted.",
+                  "他日縱得造作。虜有海陸之形勝。而我反喪之。主客易位。攻守殊勢。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "That is no policy.",
+                  "非計也。"
+                ],
+                [
+                  "A man who manages things well keeps the advantages on his side and the disadvantages on the other.",
+                  "夫善制事者常令其利在我。其害在彼。"
+                ],
+                [
+                  "If we must lend ground to the enemy, let us look ahead and choose a place troops can reach by sea and land.",
+                  "今不得已。而假敵人地。宜爲他日計。擇海陸得進兵之處。"
+                ],
+                [
+                  "From my own inspection Yokohama fits the bill admirably.",
+                  "竊覽橫濱之地勢。甚稱之。"
+                ],
+                [
+                  "Keep foreign ships permanently here, so close to Edo, and no one will forget the need to sleep on brushwood and taste gall.",
+                  "且使虜舶常在此去江戶甚近。則人人嘗膽坐薪之念。自不能已。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "Vigilance and defense will of necessity grow stricter.",
+                  "警衞守禦之方。亦自不得不嚴。"
+                ],
+                [
+                  "We shall see their skills firsthand and rapidly improve our own. Those are considerable advantages.",
+                  "又親觀彼之所長。可以速進我之智巧。是其所以爲多利。"
+                ],
+                [
+                  "Send them down to Shimoda and people will relax and the guards grow careless.",
+                  "如退下田。則人心必弛。守衞必懈矣。"
+                ],
+                [
+                  "Yet the foreign ships are fast and hard to restrain.",
+                  "而虜舶迅速。難以繋糜。"
+                ],
+                [
+                  "Whether at Yokohama or Shimoda, the difference in the danger they present to the very heart of Edo is less than a hair.",
+                  "在横濱。與在下田。其爲江戶腹心之患。則間不能以髮。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "That is why I say we would do better to lend them Yokohama. This is a matter of national policy.",
+                  "故吾謂不如以横濱假之之爲愈也。是天下之大計也。"
+                ],
+                [
+                  "You command the troops here and cannot keep silent. Write asking our lord to put forward a proposal.”",
+                  "君總士卒在茲。不可以默。上書乞公有獻策。可也。"
+                ],
+                [
+                  "Mochizuki said, “True, but better that you speak to him than that I write.”",
+                  "望月曰。然。然吾上書不如子之上言。"
+                ],
+                [
+                  "He ordered me back to Edo to tell our lord. Someone intervened and the attempt failed.",
+                  "乃命予還江戶。告之於公。有沮者。不果。"
+                ]
+              ]
+            ],
+            [
+              110,
+              [
+                [
+                  "Our lord allowed me to act on my own, so I privately submitted my views.",
+                  "公許予自爲之。於是竊有所建白。"
+                ],
+                [
+                  "I also had my pupil Kobayashi of Nagaoka write to his lord explaining the larger strategy.",
+                  "又使門人長岡小林虎上書其主侯。開陳大計。"
+                ],
+                [
+                  "I had him visit someone close to Senior Councillor Abe and explain the pros and cons in hopes of a timely remonstrance that might turn things around.",
+                  "又使之見阿閣老所親幸。爲論其利害欲得因時規諫。有所挽回。"
+                ],
+                [
+                  "Nothing came of it. Kobayashi incurred his lord’s displeasure and took his leave to go home.",
+                  "竝皆不行。小林生以此獲主侯之譴。遂辭歸國。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "52. A tour of the bay",
+          "heading": "第五十二條",
+          "rows": [
+            [
+              110,
+              [
+                [
+                  "Some time ago I went to Kamakura with a friend or two.",
+                  "曩予偕一二友生。爲鎌倉之遊。"
+                ],
+                [
+                  "We took to the water, passed Cape Ara, reached Jōgashima and put in at Misaki.",
+                  "遂泛海。過荒岬。抵城島。泊三崎。"
+                ],
+                [
+                  "We passed through Matsuwa, spent the night at Miyata and went on to Uraga.",
+                  "歷松輪。宿宮田。次浦賀。"
+                ],
+                [
+                  "We went up onto Sarushima, looked around Kanazawa and returned to Edo by way of Honmoku.",
+                  "上猿嶼。觀於金澤。出本牧而還都。"
+                ],
+                [
+                  "On the way out and back I saw at least a dozen defensive positions set up against raiders from the sea.",
+                  "其往來所由。親設防堵備海寇。無慮十餘所。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "All were wrongly sited. Not one would do for intercepting an attack.",
+                  "而錯置皆不得法。無一可當防截之選者。"
+                ],
+                [
+                  "I found myself looking up to heaven and sighing, beating my breast and weeping for a long time.",
+                  "至此不覺仰天浩歎。搥胸流涕者。久之。"
+                ],
+                [
+                  "Edo is the throat of the realm.",
+                  "夫江都、天下之咽喉也。"
+                ],
+                [
+                  "They call the spit at Futtsu a natural barrier, yet the entrance to the bay is still broad.",
+                  "富津洲觜。雖稱曰天險。海口猶闊。"
+                ],
+                [
+                  "Without warships and a navy we can hardly halt an invasion or keep prying eyes away.",
+                  "非有戰艦水軍。固難以遏敵入侵攘窺伺。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "Instead of attending to this we have set up ridiculous walls and useless battlements and displayed them high above the sea. We are advertising our lack of a plan to the world.",
+                  "今是之不務。設爲癡堵呆堞。高揭之於海表。此示我無謀於海外也。"
+                ],
+                [
+                  "In recent years ships from many countries east and west have come to scout. How could this fail to make them think little of us?",
+                  "頃年東西諸蕃。寄舶遊偵。豈不開輕我之心哉。"
+                ],
+                [
+                  "One hardly expects better from ordinary officials.",
+                  "吏員庸流。固不足責。"
+                ],
+                [
+                  "But what of those with gold saddles and splendid carriages, silk gowns and meat at table, who consider themselves far above their fellows?",
+                  "其金鞍華輿。綾衣肉食。自謂高出等類者。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "Why do they ignore the great designs of the realm and waste the country’s resources on these useless undertakings?",
+                  "不知天下之大計。糜國財用。以爲此無益之務。抑何歟。"
+                ],
+                [
+                  "If foreign ships came rushing in, how would they break the charge and repel the affront?",
+                  "有如虜舶馳突。將何以折衝禦侮。"
+                ],
+                [
+                  "I wanted to memorialize the authorities on the merits and faults of our coastal defenses, hoping to contribute some little thing to the policy of the day.",
+                  "因欲上疏論海防利病。冀以裨時政之萬一。"
+                ],
+                [
+                  "I prepared a draft and asked my late lord for leave. He refused and I let it rest.",
+                  "具草請之先公。先公不許。遂止。"
+                ],
+                [
+                  "This was early summer in 1850.",
+                  "是嘉永庚戌之首夏也。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "In the fourth year, sure enough, came the American affair.",
+                  "後四年。果墨夷之事起。"
+                ],
+                [
+                  "My late lord had stopped my memorial for fear I would give offense and incur punishment.",
+                  "當時先公尼予上書者。蓋懼觸忤抵罪也。"
+                ],
+                [
+                  "How great was the kindness with which he shielded me!",
+                  "其蓋覆之仁。亦大矣。"
+                ],
+                [
+                  "Were he alive today and knew I was in prison, how he would grieve!",
+                  "今日使先公在世。知予拘囚。則其爲憂勞。又當何如。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "53. An offer from Kawaji",
+          "heading": "第五十三條",
+          "rows": [
+            [
+              111,
+              [
+                [
+                  "When Kawaji transferred from the Osaka magistracy to the finance office, he gained a voice in coastal defense.",
+                  "川路司農。自大阪市尹轉任。與聞防海事。"
+                ],
+                [
+                  "We had long been close. I brought out my old draft memorial and showed it to him.",
+                  "予舊有厚交。因出擬上書舊稿。示之。"
+                ],
+                [
+                  "I argued forcefully that the defenses near Edo had been built without method and were useless. Even Kawaji was skeptical.",
+                  "極言近都防堵修築無法。不適實用。司農亦未甚信之。"
+                ],
+                [
+                  "When the Americans came, everything turned out as I had said. Only then did he fully accept my views.",
+                  "及墨夷事興。無一不如予嘗所論。於是始深納予言。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "One day he told me, “If you have something to say, I can take it to the senior councillors.”",
+                  "一日謂予曰。子欲有所言。吾能達之於閣老。"
+                ],
+                [
+                  "I replied, “I have poured out almost everything I have to say to you already.",
+                  "予曰。僕所欲言者。爲君傾倒幾盡。"
+                ],
+                [
+                  "If you can say it and act on it the country will benefit. That is all I ask.",
+                  "君能言之。君能行之。天下之福也僕但求天下之福耳。"
+                ],
+                [
+                  "Writing memorials to fish for a name was never my intention.”",
+                  "上書釣名非其本心也。"
+                ],
+                [
+                  "When we came to the plan to select capable men and buy ships abroad, Kawaji looked discouraged.",
+                  "及論選人材。購船於海外之策司農有沮色。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "I said, “That is the most pressing matter before us. If you are still so tied to precedent you cannot speak of it, what hope is there for anything else? I shall submit a memorial myself.”",
+                  "予曰。是當今先務之急。而君猶牽掣故常不能發言。他尙何望僕當上書以道之。"
+                ],
+                [
+                  "I set out ten urgent matters and sent them through Kawaji to Senior Councillor Abe. No reply came.",
+                  "乃條疏急務十事。因司農上之阿部閣老不報。"
+                ],
+                [
+                  "Then when the case of my pupil Yoshida arose, my circumstances received no consideration at all.",
+                  "至吉田生獄起。亦不少蒙明察。"
+                ],
+                [
+                  "So hard is it to change established custom or get the needs of the times understood.",
+                  "故常之不易變。時勢之不可明。如此。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "When, I wonder, will this country have a strategy worthy of the name?",
+                  "不知天下之大計將何日而能立也。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "4": [
+              [
+                1,
+                1,
+                "Shōin’s account of his imprisonment",
+                "yushuroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "54. Why batteries alone will fail",
+          "heading": "第五十四條",
+          "rows": [
+            [
+              111,
+              [
+                [
+                  "We cannot do without batteries at the entrance to Edo Bay. I have often said so.",
+                  "江戶海口。不可無砲臺。予亦嘗數數言之夫海口之防戰。"
+                ],
+                [
+                  "The advantage in defending a harbor entrance lies in batteries that make up for deficiencies in the terrain.",
+                  "利在砲臺其形勢所缺。不可不置此以補焉。"
+                ],
+                [
+                  "But their effectiveness depends entirely on having gunboats ready separately to support them as the occasion demands.",
+                  "然其得力之處。全在別備砲艘。隨機策應。"
+                ],
+                [
+                  "Get the essentials right and one or two positions in the water will suffice. There is no need to build many.",
+                  "故能得其要。海中唯置一二區而足。不必多築之。"
+                ]
+              ]
+            ],
+            [
+              111,
+              [
+                [
+                  "The plan of the Dutchman I call An’yaku’er gives us a precedent.",
+                  "荷蘭諳厄兒之策。可據也。"
+                ],
+                [
+                  "Today’s continuous chain of works is what an army on land builds to shelter itself. It is no way to meet invaders from the ocean at a harbor mouth.",
+                  "如今所爲。陸續相連。是陸軍爲壘以自屏之法。非海口以待洋寇之術也。"
+                ],
+                [
+                  "On land an attack includes an element of defense, and a defense an element of attack.",
+                  "蓋陸戰攻中寓守。守中寓攻。"
+                ],
+                [
+                  "On defense men shelter behind their works. On the attack they rush out from them.",
+                  "方其守也。以壘自屏。方其攻也。出壘以衝。"
+                ],
+                [
+                  "Both tasks fall to the same troops inside the works.",
+                  "其守與攻。竝係壘中之人。"
+                ]
+              ]
+            ],
+            [
+              112,
+              [
+                [
+                  "A large body of troops needs many works. However numerous, they do not get in one another’s way.",
+                  "故其人衆。固不能不多其壘。雖多其壘。亦不相障礙。"
+                ],
+                [
+                  "A battle at a harbor entrance is different.",
+                  "如海口之戰則不然。"
+                ],
+                [
+                  "Battery troops do not handle the gunboats, and the crews do not man the batteries. There is no merit in multiplying batteries. One can hardly have too many gunboats.",
+                  "砲臺之兵。不操砲艘。砲艘之兵。不在砲臺故砲臺不貴多。而砲艘不厭多也。"
+                ],
+                [
+                  "More batteries divide the force and require more men. Those on the left cannot reach the right, nor can those on the right help the left.",
+                  "蓋砲臺多則兵分兵分則用士衆。而左者不能抵右。右者不能救左。"
+                ]
+              ]
+            ],
+            [
+              112,
+              [
+                [
+                  "Should an enemy ship slip in between, the two sides will obstruct each other and be unable to fire.",
+                  "不幸賊船出于中間。左右之臺。相爲障礙。不能用砲。"
+                ],
+                [
+                  "Where is the advantage in that?",
+                  "惡在其爲利也。"
+                ],
+                [
+                  "With few gunboats we have no means of going out to attack.",
+                  "且砲艘匱乏。進剿無術。"
+                ],
+                [
+                  "What if the enemy draws a line of ships between Sagami and Bōsō and cuts our sea lanes? How will we drive him off?",
+                  "如賊連船於相房間。以絕我海運何以卻之。"
+                ],
+                [
+                  "A hundred batteries in the inner harbor would then be useless.",
+                  "當是時。縱令內港有百砲臺。亦屬無用。"
+                ]
+              ]
+            ],
+            [
+              112,
+              [
+                [
+                  "However much we wished to avoid surrendering without a fight, we could not.",
+                  "雖欲無不戰而屈。不可得也。"
+                ],
+                [
+                  "But equip plenty of gunboats and train the crews regularly and we can fight in the open or move to support any position.",
+                  "若乃多備砲艘。訓練以時。開戰策應。無所不可。"
+                ],
+                [
+                  "We can overawe the raiders and hold their fate in our hands.",
+                  "足以震服洋賊。而制其死命。"
+                ],
+                [
+                  "Why go to the trouble of building all these batteries in the sea? In such troubled times their cost is a deplorable waste.",
+                  "又何苦而海中以此許多之砲臺爲哉。多事之際其經費亦甚可惜矣。"
+                ],
+                [
+                  "A certain local magistrate, a man of a little ability but no learning,",
+                  "某地縣令某氏。小有才幹。素無學問。"
+                ]
+              ]
+            ],
+            [
+              112,
+              [
+                [
+                  "saw a Western drawing of field fortifications and, without understanding it, patched together a fanciful adaptation.",
+                  "見西洋陸戰壘圖而不知其解。杜撰牽合。"
+                ],
+                [
+                  "Thus he made a plan for guarding a harbor mouth. The authorities accepted and carried it out without looking closely into it.",
+                  "以成守海口策當道亦不深究之。以爲是而施行。"
+                ],
+                [
+                  "I knew how wrong it was and told Kawaji repeatedly. He came some way toward believing me.",
+                  "予深識其非。屢言之川路司農。司農稍信然予言。"
+                ],
+                [
+                  "Yet in the end nothing could be put right. That too is cause for lament.",
+                  "然而遂弗能救。是亦可歎也。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The wider world",
+      "jpTitle": "五世界",
+      "title": "One person and the world",
+      "info": "§§55–57",
+      "sections": [
+        {
+          "title": "55. Where to look for talent",
+          "heading": "第五十五條",
+          "rows": [
+            [
+              112,
+              [
+                [
+                  "A thousand sheepskins are worth less than the fur of one fox’s armpit.",
+                  "千羊之皮。不如一狐之腋。"
+                ],
+                [
+                  "Yet a robe worth a thousand gold pieces takes more than one fox skin.",
+                  "而千金之裘。又非一狐之皮。"
+                ],
+                [
+                  "If you want such a robe, can you order it from a butcher of sheep?",
+                  "今欲爲千金之裘。徴之屠羊之家。而可乎。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "56. Winning people over",
+          "heading": "第五十六條",
+          "rows": [
+            [
+              112,
+              [
+                [
+                  "Win their hearts and you can enlist the people of all five continents.",
+                  "苟得其心。五州之人。皆可得而使也。"
+                ],
+                [
+                  "Treat them generously, give them some advantage, guide them and give them a place.",
+                  "厚而利之導而舍之。"
+                ],
+                [
+                  "Even spies who come from the enemy to spy on us will work for us.",
+                  "敵間之來間我者。亦爲我用矣。"
+                ],
+                [
+                  "How much more so our own people!",
+                  "何況我民。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "57. What one person can mean",
+          "heading": "第五十七條",
+          "rows": [
+            [
+              112,
+              [
+                [
+                  "Only after twenty did I learn that a single ordinary man could matter to one country.",
+                  "予年二十以後。乃知匹夫有繫一國。"
+                ],
+                [
+                  "After thirty I learned he could matter to all under Heaven.",
+                  "三十以後乃知有繫天下。"
+                ],
+                [
+                  "After forty I learned he could matter to all five regions of the world.",
+                  "四十以後。乃知有繫五世界。"
+                ],
+                [
+                  "Fifty-seven entries in all.",
+                  "凡五十七條。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Shinano",
+      "native": "信州",
+      "period": "Central Japan",
+      "note": "Shōzan’s home province. He witnessed the devastation of the Zenkōji earthquake there in 1847."
+    },
+    {
+      "name": "Confucius",
+      "native": "孔聖",
+      "period": "551–479 BCE",
+      "note": "The floating clouds evoke Analects 7.16, on wealth and honor obtained unjustly.",
+      "ja": "孔聖|孔子"
+    },
+    {
+      "name": "Mencius",
+      "native": "鄒叟",
+      "period": "Fourth century BCE",
+      "note": "Shōzan alludes to the floodlike vital force in Mencius 2A.2. His five joys also recall the gentleman’s three joys in 7A.20.",
+      "en": "old man of Zou"
+    },
+    {
+      "name": "Wuzi",
+      "native": "吳子",
+      "period": "Military classic",
+      "note": "The dialogue between Wu Qi and the ruler of Wei makes ordering an army a matter of putting the right people in charge."
+    },
+    {
+      "name": "King Wen",
+      "native": "文王",
+      "period": "Early Zhou",
+      "note": "The exemplary ruler whose virtue drew the small states. Shōzan insists that strength also belonged to his reputation."
+    },
+    {
+      "name": "Sunzi",
+      "native": "孫子",
+      "period": "Art of War",
+      "note": "Chapter four of the Art of War sets out the sequence from measurement to victory. Shōzan thinks his contemporaries have memorized it without learning to calculate."
+    },
+    {
+      "name": "Guo Ziyi",
+      "native": "郭汾陽",
+      "period": "697–781",
+      "note": "Tang general enfeoffed as Prince of Fenyang. He famously rode out to negotiate with the Uyghurs.",
+      "en": "Guo Ziyi"
+    },
+    {
+      "name": "Fu Bi",
+      "native": "富文忠",
+      "period": "1004–1083",
+      "note": "Song envoy who resisted language implying that payments made to the Liao were tribute from a subordinate. Wenzhong was his posthumous title."
+    },
+    {
+      "name": "Sanada Yukitsura",
+      "native": "先公",
+      "period": "1791–1852",
+      "note": "Lord of Matsushiro and senior councillor responsible for maritime defense. Shōzan addressed his 1842 memorial to him.",
+      "en": "late lord"
+    },
+    {
+      "name": "Wei Yuan",
+      "native": "魏源",
+      "period": "1794–1857",
+      "note": "Qing scholar who compiled the Shengwu ji and Haiguo tuzhi. Shōzan recognizes a kindred spirit, then takes issue with his views on war at sea.",
+      "en": "Wei(?: Yuan)?",
+      "ja": "魏源|魏氏|魏"
+    },
+    {
+      "name": "Record of the Sacred Wars",
+      "native": "聖武記",
+      "period": "Shengwu ji",
+      "note": "Wei Yuan’s history of Qing campaigns. The date of its preface prompts Shōzan to compare the two men’s responses to the Opium War."
+    },
+    {
+      "name": "Illustrated Treatise on the Maritime Countries",
+      "native": "海國圖志",
+      "period": "Haiguo tuzhi",
+      "note": "Wei Yuan’s compendium of geography and defense. Its section on guns provokes Shōzan’s criticism of knowledge acquired without practice."
+    },
+    {
+      "name": "Uraga",
+      "native": "浦賀",
+      "period": "Sagami",
+      "note": "Port at the entrance to Edo Bay where Matthew Perry’s American squadron arrived in 1853."
+    },
+    {
+      "name": "Cao Wei",
+      "native": "曹瑋",
+      "period": "973–1030",
+      "note": "Northern Song frontier commander. Shōzan praises the use he made of a portrait as military intelligence."
+    },
+    {
+      "name": "Zhao Yuanhao",
+      "native": "趙元昊",
+      "period": "1003–1048",
+      "note": "Better known as Li Yuanhao, founder of the Western Xia state. The text uses the Zhao surname granted by the Song."
+    },
+    {
+      "name": "Yokohama",
+      "native": "橫濱",
+      "period": "Kanagawa",
+      "note": "Site of the 1854 talks with the United States. Shōzan argues that proximity to Edo could be turned to Japan’s advantage.",
+      "ja": "[横橫]濱"
+    },
+    {
+      "name": "Shimoda",
+      "native": "下田",
+      "period": "Izu Peninsula",
+      "note": "One of the ports named in the Convention of Kanagawa. Shōzan worries about bringing reinforcements across the Amagi mountains."
+    },
+    {
+      "name": "Kawaji Toshiakira",
+      "native": "川路司農",
+      "period": "1801–1868",
+      "note": "Shogunal finance magistrate and diplomat. The kanbun title 司農 refers here to his office in the Tokugawa government.",
+      "en": "Kawaji",
+      "ja": "川路司農|司農"
+    },
+    {
+      "name": "Abe Masahiro",
+      "native": "阿部閣老",
+      "period": "1819–1857",
+      "note": "Senior councillor who directed the shogunate’s response to Perry. Shōzan tried to reach him through Kawaji.",
+      "en": "(?:Senior Councillor )?Abe",
+      "ja": "阿部?閣老"
+    },
+    {
+      "name": "Yoshida Shōin",
+      "native": "吉田生",
+      "period": "1830–1859",
+      "note": "Shōzan’s pupil. His attempt to leave Japan on an American ship in 1854 led to the arrest of both men.",
+      "en": "Yoshida"
+    }
+  ]
+}

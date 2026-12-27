@@ -246,3 +246,6 @@ body[data-work=chisetsu]{--jp:Mincho,GuideMincho,EditionMincho,"Yu Mincho",serif
 .witnesses {width:100%;table-layout:fixed;border-collapse:collapse;text-align:left}
 .witnesses th, .witnesses td {padding:.5em .7em .5em 0;vertical-align:top;border-bottom:1px solid var(--line)}
 .witnesses th {font:600 .8em var(--sans)}
+
+.cell-plan {max-width:32rem;margin:1.6rem auto}
+.cell-plan img {display:block;width:100%;height:auto}
