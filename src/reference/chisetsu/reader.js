@@ -11,7 +11,6 @@ const byPage = work === 'hyakugaku-renkan';
 const schoolTexts = ['jukusei', 'kaibo-hassaku', 'seikenroku', 'kaikoroku', 'komo-yowa', 'ryukonroku', 'yushuroku'].includes(work) || typeof movedWork!=='undefined' || typeof formerReader!=='undefined';
 const byBook = work === 'seidan' || work === 'keizairoku';
 const installmentsView = work === 'gakumon-no-susume' || !isEdition;
-const sentenceFlow = work === 'nogyoshi' || work === 'gakumon-no-susume';
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
@@ -159,7 +158,14 @@ function renderPlate({file,alt,width,height}) {
     <img loading="lazy" decoding="async" width="${width}" height="${height}" src="../agriculture/plates/${file}" alt="${escapeText(alt)}">
     </button><figcaption>${escapeText(alt)}</figcaption></figure>`;
 }
-function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, heading) {
+// A tab-separated table keeps its existing phrase anchors. Several printed
+// rows can share a phrase, so make each segment a row group.
+function tableRows(html,header) {
+  const role=header ? 'columnheader' : 'cell';
+  return html.split('\n').map(row=>'<span role="row">'+row.split('\t').map(cell=>
+    '<span role="'+role+'">'+cell+'</span>').join('')+'</span>').join('');
+}
+function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, heading, tableHeader) {
   const plain=clean(ja);
   const base=installmentsView ? plain : ja;
   const links=concepts.index(ref,clean(en),base,enNames,jaNames,heading);
@@ -172,10 +178,42 @@ function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, head
   pairs.set(ref,pair);
   if(!isEdition) scans[page].ref ||= ref;
   if (!isEdition && jp.includes('class="break"')) scans[page+1].ref ||= ref;
-  return [`<span class="segment" id="${ref}" data-ref="${ref}" tabindex="0">${english}</span>`,
-    `<span class="segment" data-ref="${ref}">${jp}</span>`];
+  const tabular=illustrated && en.includes('\t');
+  const role=tabular ? ' role="rowgroup"' : '';
+  return [`<span class="segment" id="${ref}" data-ref="${ref}" tabindex="0"${role}>${tabular?tableRows(english,tableHeader):english}</span>`,
+    `<span class="segment" data-ref="${ref}"${role}>${tabular?tableRows(jp,tableHeader):jp}</span>`];
 }
-// Keep short runs of phrases together without letting the two columns drift apart.
+function sentenceEnd(text) {
+  return /[.!?][”’"')\]]*$/.test(text) &&
+    !/\b(?:Mr|Mrs|Ms|Dr|Prof|Rev|St|No|Fig|vol|pp?|(?:[A-Z]\.)*[A-Z])\.$/.test(text);
+}
+
+// Source rows can end at a page turn. Keep the citation slots and folios
+// intact, but read a sentence across as many consecutive rows as it needs.
+function readingGroups(groups,joinAfter) {
+  const runs=[];
+  groups.forEach((passages,row)=>{
+    const slots=passages.map(p=>illustrated ? p[2] : Array.isArray(p[0]) ? p : [p]);
+    const first=slots[0][0];
+    const run=runs.at(-1);
+    const prev=run?.at(-1).slots.at(-1).at(-1);
+    // Keep captions, outlines and marginalia separate. When a sentence
+    // continues past a plate, show the plate after the completed sentence.
+    const continuation=/^[“‘(]?[a-z]/.test(first[0]) || /^[0-9(]/.test(first[0]);
+    const prose=prev && (!byPage || (prev[2]>7 && first[2]<295 &&
+      !run.at(-1).slots.some(slot=>slot.some(p=>p[1].startsWith('〔細字〕'))))) &&
+      (!illustrated || continuation || !run.at(-1).passages.some(p=>p[3]?.length));
+    const continues=prose && !sentenceEnd(prev[0]) && (
+      continuation || /[,;—.]$/.test(prev[0]) ||
+      /[a-z0-9]$/.test(prev[0]) && prev[1].endsWith('、'));
+    const item={row,passages,slots};
+    if(run && (row===joinAfter || continues)) run.push(item);
+    else runs.push([item]);
+  });
+  return runs;
+}
+
+// Length is a preference among pauses, never a reason to cut a sentence.
 function aligned(group,sides) {
   const blocks=[];
   const page=byPage && group[0][2];
@@ -189,17 +227,16 @@ function aligned(group,sides) {
     const length=Math.max(clean(ja).length,en.length/3);
     let block=blocks.at(-1);
     const prev=group[j-1]?.[1] || '';
-    // In continuous prose a length limit or a stop in the original can
-    // otherwise leave an English clause stranded above the next block.
-    const enStop=/[.!?][”’)\]]*$/.test(group[j-1]?.[0] || '');
-    const jaStop=/[。！？][」』）]*$/.test(prev);
+    const enStop=sentenceEnd(group[j-1]?.[0] || '');
+    const jaStop=/[。！？!?][」』）】]*$/.test(prev);
+    // Some prose uses only commas, and some has no punctuation at all.
+    const pause=jaStop || /[、，,；;」』]$|(?:なり|たり|べし|候|けり|ぬ|ず)$/.test(prev);
     const size=(block?.length || 0)+length;
-    // Prefer a stop on both sides. Satō can run a whole page with only commas.
-    const wrap=sentenceFlow ? enStop && size>(jaStop ? 90 : 155) :
-      ((enStop || jaStop) && size>110) || size>175;
-    if(!block || separate || j<=headings || marginal!==block.marginal || wrap ||
-       (page && block.length>=180 && prev.endsWith('、'))) {
-      block={marginal,length:0,en:[],ja:[]};
+    const startsItem=/^○|^[一二三四五六七八九十]+、/.test(ja);
+    const wrap=enStop && (startsItem || size>(jaStop ? 105 : pause ? 155 : 215));
+    const table=illustrated && en.includes('\t');
+    if(!block || table!==block.table || separate || j<=headings || marginal!==block.marginal || wrap) {
+      block={marginal,table,length:0,en:[],ja:[]};
       blocks.push(block);
     }
     block.length+=length;
@@ -212,7 +249,10 @@ function aligned(group,sides) {
     const last=block.ja.length-1;
     block.ja[last]=block.ja[last].replace(/\u3000(?=<\/span>$)/,'');
   }
-  return blocks.map(b=>`<div class="aligned columns${b.marginal?' marginal':''}">
+  return blocks.map(b=>b.table ? `<div class="aligned columns">
+    <div class="english" role="table">${b.en.join('')}</div>
+    <div class="original" role="table" lang="ja">${b.ja.join('')}</div></div>` :
+    `<div class="aligned columns${b.marginal?' marginal':''}">
     <p class="english">${b.en.join(' ')}</p><p class="original" lang="ja">${b.ja.join('')}</p></div>`).join('');
 }
 // In the Yakugen reader one work spans seven editorial divisions.
@@ -271,49 +311,49 @@ function renderPart(part,i,text) {
     if (illustrated && glossary[heading]) {
       terms.set(heading,{reading:glossary[heading].reading,ref:sectionId,label:name,section});
     }
-    const rows = groups.map((passages,row) => {
-      // Satō's source rows follow printed pages. Read and search across a
-      // marked turn as one paragraph, keeping both sets of citation numbers.
-      if(joinAfter===row) return '';
-      const next=joinAfter===row+1 ? groups[row+1] : null;
-      const slots=(next ? passages.concat(next) : passages).map(p=>illustrated ? p[2] : Array.isArray(p[0]) ? p : [p]);
-      const group=slots.flat();
-      const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
-      const id = byPage ? 'page-'+num : 'p'+number+'-'+num;
-      let folio = part.pageLabel ? part.pageLabel+group[0][2] : '';
-      let alias='', range=num;
-      if(next) {
-        const end=String(++count).padStart(2,'0');
-        alias='p'+number+'-'+end;
-        range+='–'+end;
-        folio='pp. '+group[0][2]+'–'+group.at(-1)[2];
-        if(saved.delete(alias)) saved.add(id);
-      }
-      if(illustrated && passages[0][0]) {
-        const first=passages[0][0], last=passages.at(-1)[1];
-        folio=first===last ? 'p. '+first : 'pp. '+first+'–'+last;
-        for(const [start,end] of passages) {
-          for(let n=start; n<=end; n++) if(!pageRefs.has(n)) pageRefs.set(n,id);
+    const rows = readingGroups(groups,joinAfter).map(runRows => {
+      const refs=[], aliases=[], comparisons=[];
+      for(const item of runRows) {
+        const num=byPage ? item.slots[0][0][2] : String(++count).padStart(2,'0');
+        const id=byPage ? 'page-'+num : 'p'+number+'-'+num;
+        item.num=num;
+        item.id=id;
+        if(item!==runRows[0]) {
+          aliases.push('<span id="'+id+'" data-start="'+id+'-1"></span>');
+          if(saved.delete(id)) saved.add(runRows[0].id);
         }
+        if(byPage) pageRefs.set(name+' · p. '+num,id);
+        if(illustrated) for(const [start,end] of item.passages) {
+          for(let n=start; n && n<=end; n++) if(!pageRefs.has(n)) pageRefs.set(n,id);
+        }
+        comparisons.push(...(related?.[item.row+1] || []));
+        // Keep the original reference even for a clause in the middle of a run.
+        item.slots.forEach((clauses,j)=>{
+          const ref=id+'-'+(j+1);
+          clauses.forEach((_,c)=>refs.push(ref+(c ? '.'+(c+1) : '')));
+        });
+      }
+      const {row,num,id}=runRows[0];
+      const passages=runRows.flatMap(r=>r.passages);
+      const group=runRows.flatMap(r=>r.slots.flat());
+      const range=aliases.length ? num+'–'+runRows.at(-1).num : num;
+      let folio='';
+      if(illustrated || part.pageLabel) {
+        const first=illustrated ? passages[0][0] : group[0][2];
+        const last=illustrated ? passages.at(-1)[1] : group.at(-1)[2];
+        if(first) folio=first===last ? (part.pageLabel || 'p. ')+first : 'pp. '+first+'–'+last;
       }
       const label = name+(byPage?' · p. ':' · ¶')+range+(folio?' · '+folio:'');
-      // The first clause keeps the original passage link. Subdivisions get
-      // a suffix so existing links to later passages keep their destinations.
-      const refs=slots.flatMap((clauses,j)=>{
-        const ref=j<passages.length ? id+'-'+(j+1) : alias+'-'+(j+1-passages.length);
-        return clauses.map((_,c)=>ref+(c ? '.'+(c+1) : ''));
-      });
       const sides=group.map((p,j)=>renderPair(p,refs[j],label,part.ndl,section,
-        illustrated && !row && !j ? heading : undefined));
+        illustrated && !row && !j ? heading : undefined, illustrated && !group[j-1]?.[0].includes('\t')));
       const excerpt=clean(group.map(p=>p[0]).join(' '));
       paragraphs.set(id,{label,excerpt});
       const run=refs.map(ref=>pairs.get(ref));
       searchRows.push({run,en:searchFold(excerpt),ja:searchFold(run.map(p=>p.ja).join(''))});
-      const comparisons=related?.[row+1] || [];
-      const see = comparisons.concat(next && related?.[row+2] || []).map(([p,s,text,other]) =>
+      const see = comparisons.map(([p,s,text,other]) =>
         `<a href="${other ? '../'+other+'/' : ''}#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
       return `<div class="row" id="${id}">
-        <div class="actions"${alias?' id="'+alias+'"':''}>
+        <div class="actions${aliases.length?' joined':''}">${aliases.join('')}
           <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${range}</span>${icon('save')}</button>
           ${copyLink(id,label)}
         </div>
@@ -384,7 +424,7 @@ if(byPage || illustrated) {
   if(illustrated) {
     for(const [n,id] of pageRefs) picker.add(new Option('Page '+n,id));
   } else {
-    for(const [id,{label}] of paragraphs) picker.add(new Option(label,id+'-1'));
+    for(const [label,id] of pageRefs) picker.add(new Option(label,id+'-1'));
   }
   picker.onchange=()=>{
     const ref=picker.value;
@@ -601,9 +641,9 @@ function jump(id,scroll=true) {
   const anchor=sections.find(s=>s.sectionId===id)?.anchor || id;
   if(scroll) {
     let target = held ? $(id).closest('.aligned') : $(anchor);
-    if(target.classList.contains('actions')) target=target.closest('.row');
-    if(held) {
-      target=target.querySelector(`.${prefs.glosses?'english':'original'} [data-ref="${id}"]`);
+    const ref=held || target.dataset.start;
+    if(ref) {
+      target=$(ref).closest('.aligned').querySelector(`.${prefs.glosses?'english':'original'} [data-ref="${ref}"]`);
     }
     target.scrollIntoView({block:'start'});
   }

@@ -94,6 +94,63 @@ class ReferenceReadersTest(unittest.TestCase):
         self.assertIn("信ぜざるの優に若かず", reading_text(original))
         self.assertIn("far better to withhold our trust than to trust it lightly", comparison)
 
+        notes = patterns(book["names"])
+        for slot, index, native in (("p9-03-3", 1, "汝の額の汗"),
+                                    ("p9-07-4", 0, "肉を分かつ"),
+                                    ("p9-07-4", 1, "天下を掃除"),
+                                    ("p9-14-4", 1, "戦争の変動"),
+                                    ("p16-10-2", 0, "功に食ましめて")):
+            pair = annotate(*slots[slot][index], None, notes)
+            self.assertTrue(any(book["names"][i]["native"].startswith(native)
+                                for _, _, i in pair[3]), slot)
+
+    def test_nitobe_population_readings(self):
+        book = edition("nogyo-honron")
+        rows = [row for section in book["parts"][6]["sections"] for row in section["paragraphs"]]
+
+        def text(number, side=0):
+            return " ".join(pair[side] for passage in rows[number-1] for pair in passage[2])
+
+        self.assertIn("氏の言に曰く", text(77, 1))
+        self.assertIn("twenty-three", text(77))
+        self.assertIn("I wanted to leave home for a big city", text(78))
+        self.assertIn("蘭若若くは堂宇", text(101, 1))
+        self.assertIn("monastery", text(101))
+        self.assertIn("the German Lambl", text(192))
+        self.assertIn("Belgium", text(197))
+        self.assertIn("22 percent", text(198))
+        self.assertIn("Suzuki Utako", text(205))
+        for side in (0, 1):
+            grid = [line.split("\t") for pair in rows[202][0][2] if "\t" in pair[side]
+                    for line in pair[side].splitlines()]
+            self.assertEqual([len(row) for row in grid], [4] * 8)
+            digits = str.maketrans("〇一二三四五六七八九", "0123456789")
+            self.assertEqual([int(row[-1].translate(digits)) for row in grid[1:]],
+                             [13, 26, 52, 108, 180, 210, 300])
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js required to run reader JavaScript")
+    def test_reader_paragraphs_follow_sentences(self):
+        script = (build.SOURCE / "reference/chisetsu/reader.js").read_text(encoding="utf-8")
+        code = script[script.index("function sentenceEnd("):script.index("const library=")]
+        subprocess.run(["node"], input=code + """
+            const assert = require('node:assert/strict');
+            const clean = s => s, work = 'seiyo-jijo', byPage = false, illustrated = false;
+            const groups = [
+              [['The account of Mr.', '氏。', 1]],
+              [['John W.', '名', 2]],
+              [['Bookwalter continues', '文'.repeat(220), 3]],
+              [['across the page.', '終。', 4]],
+              [['A new paragraph.', '次。', 5]]
+            ];
+            const runs = readingGroups(groups);
+            assert.deepEqual(runs.map(run=>run.map(r=>r.row)), [[0,1,2,3],[4]]);
+            const pairs = groups.flat();
+            const html = aligned(pairs,pairs);
+            assert.equal(html.match(/class="aligned columns"/g).length, 2);
+            assert.ok(html.includes('Bookwalter continues across the page.</p>'));
+            assert.equal(readingGroups([[['A heading','標題']],groups[4]]).length, 2);
+        """, text=True, check=True)
+
     def test_nogyoshi_page_turns(self):
         book = edition("nogyoshi")
         turns = []
