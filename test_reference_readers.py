@@ -82,9 +82,12 @@ class ReferenceReadersTest(unittest.TestCase):
         self.assertIn("Shinran", slots["p15-12-3"][0][0])
         self.assertIn("親鸞", slots["p15-12-3"][0][1])
 
-        # The two corrected readings follow the early print held at Keiō.
+        # Readings where the early print held at Keiō differs from Aozora.
+        self.assertIn("白刃を携えて", slots["p7-04-2"][0][1])
+        self.assertIn("drawn sword", slots["p7-04-2"][0][0])
         self.assertIn("その子の不孝", slots["p8-15-3"][0][1])
         self.assertIn("近日中津", slots["p10-12-1"][0][1])
+        self.assertIn("不徳の箇条", slots["p13-01-1"][0][1])
         self.assertIn("may not so much as lay a finger", slots["p6-05-3"][0][0])
         self.assertIn("ten mon a head", slots["p7-06-7"][0][0])
         self.assertIn("14,100", slots["p11-12-10"][0][0])
@@ -95,11 +98,23 @@ class ReferenceReadersTest(unittest.TestCase):
         self.assertIn("far better to withhold our trust than to trust it lightly", comparison)
 
         notes = patterns(book["names"])
-        for slot, index, native in (("p9-03-3", 1, "汝の額の汗"),
+        for slot, index, native in (("p5-03-3", 0, "また悦ばしからずや"),
+                                    ("p6-03-6", 0, "威ありて猛からず"),
+                                    ("p8-17-1", 0, "氷の上に臥し"),
+                                    ("p8-17-2", 0, "蚊に食われ"),
+                                    ("p8-17-3", 0, "罪もなき子"),
+                                    ("p9-03-3", 1, "汝の額の汗"),
                                     ("p9-07-4", 0, "肉を分かつ"),
                                     ("p9-07-4", 1, "天下を掃除"),
                                     ("p9-14-4", 1, "戦争の変動"),
-                                    ("p16-10-2", 0, "功に食ましめて")):
+                                    ("p10-08-2", 0, "兄弟相鬩ぐ"),
+                                    ("p12-17-3", 0, "兄弟相鬩ぐ"),
+                                    ("p14-16-2", 0, "鰥寡孤独"),
+                                    ("p15-16-3", 0, "これを思うは"),
+                                    ("p16-10-2", 0, "功に食ましめて"),
+                                    ("p17-01-1", 0, "十人の見るところ"),
+                                    ("p17-17-1", 0, "道同じからざれば"),
+                                    ("p17-18-8", 0, "道同じからざれば")):
             pair = annotate(*slots[slot][index], None, notes)
             self.assertTrue(any(book["names"][i]["native"].startswith(native)
                                 for _, _, i in pair[3]), slot)
