@@ -14,7 +14,7 @@
   const find=card.querySelector('.find-name');
   // Readers with indexed names also preview technical vocabulary. Activating a term still
   // opens its full list of passages directly, including on touch devices.
-  const targets=indexedNames ? '.entity,.concept' : '.entity';
+  const targets='.entity,.concept';
   let source, pinned=false, enter, leave, restoring=false;
   function close(restore=false) {
     clearTimeout(enter);

@@ -10,138 +10,313 @@
     "description": "Read all seventeen installments of Fukuzawa Yukichi’s Gakumon no susume in Japanese and English, with linked phrases and a glossary.",
     "rail_note": "The seventeen installments follow the original publication order. Paragraph numbers restart in each installment.",
     "text_label": "Original",
-    "intro": "Hover or tap a phrase to see its counterpart. Select <b>Copy link</b> to share it. The English translation is an AI-assisted draft.",
+    "intro": "How can a person learn to stand alone, and what does that have to do with a country’s independence? Read all seventeen installments. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
     "search_hint": "Search all seventeen installments. Try “freedom”, “独立”, or “gakumon”.",
     "reading_label": "Japanese pronunciation guides",
     "image": "rice-fields-sarashina.webp",
     "image_alt": "Moonlit rice terraces at Sarashina",
     "image_credit": "Utagawa Hiroshige, <a href=\"https://www.metmuseum.org/art/collection/search/44980\"><i>Reflections of the Moon in the Rice Fields of Sarashina in Shinshu</i></a>, ca. 1832. The Metropolitan Museum of Art, public domain. Detail.",
-    "notes": "<p>Fukuzawa Yukichi published <i>Gakumon no susume</i> in seventeen installments between 1872 and 1876. The first, written with Obata Tokujirō <span lang=\"ja\">小幡篤次郎</span>, began as an explanation of the purpose of a new school in Nakatsu.</p>\n      <h3>Japanese text</h3>\n      <p>The <a href=\"https://www.aozora.gr.jp/cards/000296/files/47061_29420.html\">Aozora Bunko transcription</a> follows <span lang=\"ja\">『日本の名著 33 福沢諭吉』</span> (Chūō Kōronsha, 1984), based on volume 3 of <span lang=\"ja\">『福沢諭吉全集』</span> (Iwanami Shoten, 1959). Nintendo entered the text and Matsunaga Masatoshi proofread it. This reader uses the file revised on 28 April 2014.</p>\n      <p>Modern spelling and small pronunciation guides follow Aozora. The character <span lang=\"ja\">搐</span> replaces a character image. The author names and date share a single line. Transcriber’s notes and layout markers are omitted.</p>\n      <h3>English translation</h3>\n      <p>This working translation follows all seventeen installments. It was generated with AI and revised in selected passages. It may misread classical constructions, names, and quotations. Use the Japanese when citing Fukuzawa. The English headings, divisions within paragraphs, and glossary are editorial.</p>"
+    "notes": "<p>Fukuzawa Yukichi published <i>Gakumon no susume</i> in seventeen installments between 1872 and 1876. The first, written with Obata Tokujirō <span lang=\"ja\">小幡篤次郎</span>, began as an explanation of the purpose of a new school in Nakatsu.</p>\n      <h3>Japanese text</h3>\n      <p>The <a href=\"https://www.aozora.gr.jp/cards/000296/files/47061_29420.html\">Aozora Bunko transcription</a> follows <span lang=\"ja\">『日本の名著 33 福沢諭吉』</span> (Chūō Kōronsha, 1984), based on volume 3 of <span lang=\"ja\">『福沢諭吉全集』</span> (Iwanami Shoten, 1959). Nintendo entered the text and Matsunaga Masatoshi proofread it. This reader uses the file revised on 28 April 2014.</p>\n      <p>Modern spelling and small pronunciation guides follow Aozora. The character <span lang=\"ja\">搐</span> replaces a character image. The author names and date share a single line. Transcriber’s notes and layout markers are omitted.</p>\n      <h3>English translation</h3>\n      <p>This working translation follows all seventeen installments. It was generated with AI and revised in selected passages. It may misread classical constructions, names, and quotations. Use the Japanese when citing Fukuzawa. The English headings, divisions within paragraphs, and glossary are editorial.</p>\n      <h3>Names and arguments</h3>\n      <p>The <a href=\"#p3-09\">defeat at Okehazama</a> and <a href=\"#p6-07\">the Akō vendetta</a> are Fukuzawa’s arguments about independence and obedience to law. He returns to Akō in <a href=\"#p11-12\">an exercise in arithmetic</a>. In the tenth installment the transcription has 中律 where the context suggests the author’s home town, Nakatsu (中津). The English follows that reading.</p>\n      <p>In <a href=\"#p15-10\">Part XV</a> Fukuzawa switches the customs of East and West and invites a fictional enthusiast for civilization to judge the results. That reversal continues through <a href=\"#p15-12\">the comparison of Shinran and Luther</a>. Compare his earlier accounts of <a href=\"../seiyo-jijo/#part-4-8\">Watt</a> and <a href=\"../seiyo-jijo/#part-4-9\">Stephenson</a> with <a href=\"#p5-11\">their roles in the Keiō address</a>.</p>",
+    "english_label": "Working translation",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#p1-04\">Practical learning</a><a href=\"#p5-11\">The middle class</a><a href=\"#p6-07\">The Akō vendetta</a><a href=\"#p15-12\">Luther in Japan</a></nav>",
+    "source_url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+    "source_label": "Aozora",
+    "source_hint": "Open this section in Aozora Bunko"
   },
   "glossary": {
     "学問": {
       "reading": "gakumon",
-      "definition": "Learning or study. Fukuzawa includes practical skills, inquiry, and the exercise of judgment."
+      "definition": "Learning or study. Fukuzawa includes practical skills, inquiry, and the exercise of judgment.",
+      "kana": "がくもん",
+      "cue": "learning|study|studies|education"
     },
     "貴賤": {
       "reading": "kisen",
-      "definition": "High and low social status. The opening passage asks how such distinctions arose."
+      "definition": "High and low social status. The opening passage asks how such distinctions arose.",
+      "kana": "きせん",
+      "cue": "high and low|noble or base|high or low|rank"
     },
     "実学": {
       "reading": "jitsugaku",
-      "definition": "Practical learning. Knowledge tested in ordinary life and work."
+      "definition": "Practical learning. Knowledge tested in ordinary life and work.",
+      "kana": "じつがく",
+      "cue": "practical (?:learning|study|knowledge)"
     },
     "身分": {
       "reading": "mibun",
-      "definition": "One’s position or standing, especially under a hereditary status system."
+      "definition": "One’s position or standing, especially under a hereditary status system.",
+      "kana": "みぶん",
+      "cue": "social standing|standing|station|status|rank|position"
     },
     "地理学": {
       "reading": "chirigaku",
-      "definition": "Geography, including the conditions of countries beyond Japan."
+      "definition": "Geography, including the conditions of countries beyond Japan.",
+      "kana": "ちりがく",
+      "cue": "geography"
     },
     "独立": {
       "reading": "dokuritsu",
-      "definition": "Independence. The word moves between personal self-direction and national autonomy."
+      "definition": "Independence. The word moves between personal self-direction and national autonomy.",
+      "kana": "どくりつ",
+      "cue": "independence|independent(?:ly)?|stand on (?:his|their|its|our|your) own"
     },
     "自由": {
       "reading": "jiyū",
-      "definition": "Freedom to act within limits set by other people’s rights."
+      "definition": "Freedom to act within limits set by other people’s rights.",
+      "kana": "じゆう",
+      "cue": "free(?:ly|dom)?|liberty"
     },
     "分限": {
       "reading": "bungen",
-      "definition": "The bounds of a person’s proper conduct, means, or responsibilities."
+      "definition": "The bounds of a person’s proper conduct, means, or responsibilities.",
+      "kana": "ぶんげん",
+      "cue": "limits|station|sphere|bounds"
     },
     "人民": {
       "reading": "jinmin",
-      "definition": "The people considered in relation to those who govern them."
-    },
-    "中津": {
-      "reading": "Nakatsu",
-      "definition": "Former castle town in northeastern Kyushu, home domain of the two authors of the opening installment."
+      "definition": "The people considered in relation to those who govern them.",
+      "kana": "じんみん",
+      "cue": "people|citizens"
     },
     "権理通義": {
       "reading": "kenri tsūgi",
-      "definition": "An early expression for rights and the shared principles on which they rest."
+      "definition": "An early expression for rights and the shared principles on which they rest.",
+      "kana": "けんりつうぎ",
+      "cue": "rights|justice"
     },
     "権義": {
       "reading": "kengi",
-      "definition": "A rightful claim or entitlement. Fukuzawa often pairs it with an obligation."
+      "definition": "A rightful claim or entitlement. Fukuzawa often pairs it with an obligation.",
+      "kana": "けんぎ",
+      "cue": "rights?|obligation"
     },
     "同等": {
       "reading": "dōtō",
-      "definition": "Equality of standing, compatible in this account with differences in power or wealth."
+      "definition": "Equality of standing, compatible in this account with differences in power or wealth.",
+      "kana": "どうとう",
+      "cue": "equal(?:ity|ly)?|same standing"
     },
     "職分": {
       "reading": "shokubun",
-      "definition": "The duties associated with an actual role or occupation."
+      "definition": "The duties associated with an actual role or occupation.",
+      "kana": "しょくぶん",
+      "cue": "duties|duty|role|vocation|responsibilities"
     },
     "気力": {
       "reading": "kiryoku",
-      "definition": "The energy or resolve needed to act for oneself."
+      "definition": "The energy or resolve needed to act for oneself.",
+      "kana": "きりょく",
+      "cue": "spirit|energy|vigor|strength"
     },
     "文明": {
       "reading": "bunmei",
-      "definition": "Civilization. Fukuzawa distinguishes its visible institutions from the qualities that sustain them."
+      "definition": "Civilization. Fukuzawa distinguishes its visible institutions from the qualities that sustain them.",
+      "kana": "ぶんめい",
+      "cue": "civilization|civilized"
     },
     "私立": {
       "reading": "shiritsu",
-      "definition": "Established and run through private initiative, outside the apparatus of government."
+      "definition": "Established and run through private initiative, outside the apparatus of government.",
+      "kana": "しりつ",
+      "cue": "private|independent|independently"
     },
     "洋学者": {
       "reading": "yōgakusha",
-      "definition": "A student or scholar of Western learning."
-    },
-    "慶応義塾": {
-      "reading": "Keiō Gijuku",
-      "definition": "The private school founded by Fukuzawa, later Keiō University."
+      "definition": "A student or scholar of Western learning.",
+      "kana": "ようがくしゃ",
+      "cue": "scholars? of Western learning|Western scholars?"
     },
     "国法": {
       "reading": "kokuhō",
-      "definition": "The laws of the country, binding on officials and citizens alike."
+      "definition": "The laws of the country, binding on officials and citizens alike.",
+      "kana": "こくほう",
+      "cue": "laws? of the (?:country|land)|national laws?|law"
     },
     "私裁": {
       "reading": "shisai",
-      "definition": "Taking judgment and punishment into one’s own hands."
+      "definition": "Taking judgment and punishment into one’s own hands.",
+      "kana": "しさい",
+      "cue": "private judgment|private punishment|private justice"
     },
     "名代": {
       "reading": "myōdai",
-      "definition": "Someone authorized to act in another’s place, here the government as representative."
+      "definition": "Someone authorized to act in another’s place, here the government as representative.",
+      "kana": "みょうだい",
+      "cue": "representative|agent|proxy"
     },
     "人間交際": {
       "reading": "ningen kōsai",
-      "definition": "Human association. The many relationships and exchanges through which people form a society."
+      "definition": "Human association. The many relationships and exchanges through which people form a society.",
+      "kana": "にんげんこうさい",
+      "cue": "society|human relations|social intercourse|social relations"
     },
     "名分": {
       "reading": "meibun",
-      "definition": "The standing and obligations supposedly attached to a social title or rank."
+      "definition": "The standing and obligations supposedly attached to a social title or rank.",
+      "kana": "めいぶん",
+      "cue": "rank|distinctions|status|position"
     },
     "演説": {
       "reading": "enzetsu",
-      "definition": "A prepared address to an audience. Part XII discusses the English word “speech.”"
+      "definition": "A prepared address to an audience. Part XII discusses the English word “speech.”",
+      "kana": "えんぜつ",
+      "cue": "public speaking|speeches|speech|lectures?|speaking"
     },
     "見識": {
       "reading": "kenshiki",
-      "definition": "An informed capacity for judgment, especially in public matters."
+      "definition": "An informed capacity for judgment, especially in public matters.",
+      "kana": "けんしき",
+      "cue": "judgment|insight|discernment|understanding|knowledge"
     },
     "怨望": {
       "reading": "enbō",
-      "definition": "Resentment or grievance, particularly when someone’s opportunities have been blocked."
+      "definition": "Resentment or grievance, particularly when someone’s opportunities have been blocked.",
+      "kana": "えんぼう",
+      "cue": "resentment|resent|envy|grudge"
     },
     "棚卸し": {
       "reading": "tanaoroshi",
-      "definition": "Taking an inventory. Part XIV applies the practice of a shopkeeper to moral and intellectual life."
+      "definition": "Taking an inventory. Part XIV applies the practice of a shopkeeper to moral and intellectual life.",
+      "kana": "たなおろし",
+      "cue": "taking stock|take stock|inventory"
     },
     "世話": {
       "reading": "sewa",
-      "definition": "Care, assistance, or supervision. Fukuzawa explores when assistance becomes interference."
+      "definition": "Care, assistance, or supervision. Fukuzawa explores when assistance becomes interference.",
+      "kana": "せわ",
+      "cue": "care|help|assistance|looking after"
     },
     "心事": {
       "reading": "shinji",
-      "definition": "Inward aims, intentions, or concerns."
+      "definition": "Inward aims, intentions, or concerns.",
+      "kana": "しんじ",
+      "cue": "intentions|thoughts|motives|mind|heart"
     },
     "人望": {
       "reading": "jinbō",
-      "definition": "The confidence and esteem a person enjoys in the eyes of others."
+      "definition": "The confidence and esteem a person enjoys in the eyes of others.",
+      "kana": "じんぼう",
+      "cue": "public esteem|esteem|reputation|popularity|prestige"
+    },
+    "政府": {
+      "reading": "seifu",
+      "definition": "Government. Fukuzawa repeatedly asks which tasks belong to officials and which to citizens.",
+      "kana": "せいふ",
+      "cue": "government"
+    },
+    "国民": {
+      "reading": "kokumin",
+      "definition": "Members of a country, considered in relation to its laws, defense and independence.",
+      "kana": "こくみん",
+      "cue": "citizens?|people|countrymen|nation"
+    },
+    "権利": {
+      "reading": "kenri",
+      "definition": "A right or entitlement. Compare the earlier vocabulary of 権義 and 権理通義.",
+      "kana": "けんり",
+      "cue": "rights?"
+    },
+    "義務": {
+      "reading": "gimu",
+      "definition": "An obligation. Fukuzawa assigns duties both to government and to the governed.",
+      "kana": "ぎむ",
+      "cue": "dut(?:y|ies)|obligations?"
+    },
+    "学者": {
+      "reading": "gakusha",
+      "definition": "A learned person. The middle installments ask whether scholars can serve the public outside official employment.",
+      "kana": "がくしゃ",
+      "cue": "scholars?|learned (?:men|people)"
+    },
+    "智力": {
+      "reading": "chiryoku",
+      "definition": "Power of the intellect. In the address at Keiō it gives those of middling station the means to direct their age.",
+      "kana": "ちりょく",
+      "cue": "intellect|intellectual power|intelligence"
+    },
+    "智見": {
+      "reading": "chiken",
+      "definition": "Knowledge and judgment acquired through observation, inquiry and reading, exchanged in conversation and spread in speech or writing.",
+      "kana": "ちけん",
+      "cue": "knowledge|insight|understanding"
+    },
+    "交際": {
+      "reading": "kōsai",
+      "definition": "Dealings with others, from personal acquaintance to relations between countries.",
+      "kana": "こうさい",
+      "cue": "intercourse|relations|society|association"
+    },
+    "私塾": {
+      "reading": "shijuku",
+      "definition": "A privately run school. Keiō supplies the example of a dispute about freedom of instruction.",
+      "kana": "しじゅく",
+      "cue": "private school"
+    },
+    "独立の気力": {
+      "reading": "dokuritsu no kiryoku",
+      "definition": "The spirit of independence. Fukuzawa connects willingness to act on one’s own judgment with readiness to defend one’s country.",
+      "kana": "どくりつのきりょく",
+      "cue": "spirit of independence|independent spirit"
+    },
+    "ミッヅル・カラッス": {
+      "reading": "middle class",
+      "definition": "Fukuzawa’s transcription of the English expression. He places the scholar and inventor between those who hold power and those who perform manual labor.",
+      "kana": "みっづるからっす",
+      "cue": "middle[ -]class"
+    },
+    "義士": {
+      "reading": "gishi",
+      "definition": "A man who acts for right. Fukuzawa challenges the use of this honorific for the forty-seven retainers of Akō.",
+      "kana": "ぎし",
+      "cue": "righteous men|men of righteousness"
+    },
+    "敵討ち": {
+      "reading": "katakiuchi",
+      "definition": "Revenge for the killing of a relative or lord. The essay on law asks who may determine guilt and administer punishment.",
+      "kana": "かたきうち",
+      "cue": "vendettas?|revenge|avenge|vengeance"
+    },
+    "疑い": {
+      "reading": "utagai",
+      "definition": "Doubt, including the practice of questioning inherited beliefs and testing apparently self-evident customs.",
+      "kana": "うたがい",
+      "cue": "doubt|question(?:ed|ing)?|wondered"
+    },
+    "真理": {
+      "reading": "shinri",
+      "definition": "Truth. The essay on doubt traces discoveries to someone stopping to question a familiar sight.",
+      "kana": "しんり",
+      "cue": "truth"
+    },
+    "経済": {
+      "reading": "keizai",
+      "definition": "Economic life or the study of political economy. Its sense depends on the passage.",
+      "kana": "けいざい",
+      "cue": "political economy|economics|economy|economic"
+    },
+    "商売": {
+      "reading": "shōbai",
+      "definition": "Trade or business. Fukuzawa draws on commercial practice to discuss accountability and public confidence.",
+      "kana": "しょうばい",
+      "cue": "trade|commerce|business"
+    },
+    "教育": {
+      "reading": "kyōiku",
+      "definition": "Education, including the contested right of a private school to choose its teachers.",
+      "kana": "きょういく",
+      "cue": "education|instruction|teach(?:ing)?"
+    },
+    "法律": {
+      "reading": "hōritsu",
+      "definition": "Law. Compare 国法 in the account of citizens’ duty to obey and challenge government decisions.",
+      "kana": "ほうりつ",
+      "cue": "laws?|legislation"
+    },
+    "自主": {
+      "reading": "jishu",
+      "definition": "Directing one’s own conduct. Compare 独立, independence.",
+      "kana": "じしゅ",
+      "cue": "autonomy|independence|self-government"
     }
   },
   "parts": [
@@ -260,15 +435,27 @@
               null,
               [
                 [
-                  "Let us put these impractical studies second for now. What deserves our closest attention is practical learning that bears directly on the ordinary business of life.",
-                  "されば今、かかる実なき学問はまず次にし、もっぱら勤むべきは人間普通日用に近き実学なり。"
+                  [
+                    "Let us put such fruitless learning aside for now.",
+                    "されば今、かかる実なき学問はまず次にし、"
+                  ],
+                  [
+                    "What we should devote ourselves to first is practical learning close to the ordinary needs of daily life.",
+                    "もっぱら勤むべきは人間普通日用に近き実学なり。"
+                  ]
                 ],
                 [
-                  "We might begin by learning the forty-seven signs of the iroha, the wording of letters, how to keep accounts, reckon on an abacus and handle a balance. Beyond these lie a great many more things to learn.",
-                  "[譬|たと]えば、いろは四十七文字を習い、手紙の[文言|もんごん]、帳合いの仕方、[算盤|そろばん]の稽古、[天秤|てんびん]の取扱い等を心得、なおまた進んで学ぶべき箇条ははなはだ多し。"
+                  [
+                    "Learn, for instance, the forty-seven kana, the wording of letters, how to keep accounts, how to use the abacus and how to handle a balance.",
+                    "[譬|たと]えば、いろは四十七文字を習い、手紙の[文言|もんごん]、帳合いの仕方、[算盤|そろばん]の稽古、[天秤|てんびん]の取扱い等を心得、"
+                  ],
+                  [
+                    "Beyond these there are a great many more subjects to study.",
+                    "なおまた進んで学ぶべき箇条ははなはだ多し。"
+                  ]
                 ],
                 [
-                  "Geography is a guide to the lands and customs of every country in the world, including, of course, the whole of Japan.",
+                  "Geography is a guide to the lands, climates and roads of every country in the world, including our own.",
                   "地理学とは日本国中はもちろん世界万国の[風土|ふうど]道案内なり。"
                 ],
                 [
@@ -585,7 +772,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi100"
         },
         {
           "title": "Preface",
@@ -613,7 +801,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi110"
         }
       ],
       "title": "Why study?"
@@ -729,7 +918,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi220"
         },
         {
           "title": "The equality of people",
@@ -1035,7 +1225,7 @@
                   "元来、人民と政府との間柄はもと同一体にてその職分を区別し、政府は人民の名代となりて法を施し、人民は必ずこの法を守るべしと、固く約束したるものなり。"
                 ],
                 [
-                  "For example, at present, those who still use the Meiji era as their official title throughout Japan are people who have signed treaties to follow the laws of the current government.",
+                  "For example, everyone in Japan today who recognizes the era name Meiji is one of the people who have agreed to obey the laws of the present government.",
                   "[譬|たと]えば今、日本国中にて明治の年号を奉ずる者は、今の政府の法に従うべしと条約を結びたる人民なり。"
                 ],
                 [
@@ -1105,7 +1295,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi230"
         }
       ],
       "title": "Human equality"
@@ -1208,7 +1399,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi340"
         },
         {
           "title": "Individual and national independence",
@@ -1364,40 +1556,82 @@
               null,
               [
                 [
-                  "In the time of the Warring States period, Imawaka Yoshimoto tried to attack Oda Nobunaga with tens of thousands of soldiers. However, Nobunaga used a strategy where his troops took up a defensive position in a narrow opening. By doing this, he was able to approach Imawaka’s main army and capture Yoshimoto’s head.",
-                  "昔戦国の時、駿河の[今川義元|いまがわよしもと]、数万の兵を率いて[織田信長|おだのぶなが]を攻めんとせしとき、信長の策にて[桶狭間|おけはざま]に[伏勢|ふせぜい]を設け、今川の本陣に迫りて義元の首を取りしかば、"
+                  [
+                    "In the age of warring states, Imagawa Yoshimoto of Suruga marched at the head of tens of thousands of troops to attack Oda Nobunaga.",
+                    "昔戦国の時、駿河の[今川義元|いまがわよしもと]、数万の兵を率いて[織田信長|おだのぶなが]を攻めんとせしとき、"
+                  ],
+                  [
+                    "Nobunaga laid an ambush at Okehazama, closed in on the Imagawa headquarters and took Yoshimoto’s head.",
+                    "信長の策にて[桶狭間|おけはざま]に[伏勢|ふせぜい]を設け、今川の本陣に迫りて義元の首を取りしかば、"
+                  ]
                 ],
                 [
-                  "The forces of Shinano ran away without even engaging in any battles. The once famous Inaba government in Shinano also perished in just one day, leaving no trace behind.",
-                  "駿河の軍勢は[蜘蛛|くも]の子を散らすがごとく、戦いもせずして逃げ走り、当時名高き駿河の今川政府も一朝に亡びてその[痕|あと]なし。"
+                  [
+                    "The troops of Suruga scattered like so many young spiders and fled without a fight.",
+                    "駿河の軍勢は[蜘蛛|くも]の子を散らすがごとく、戦いもせずして逃げ走り、"
+                  ],
+                  [
+                    "The once famous Imagawa government of Suruga vanished overnight, leaving no trace.",
+                    "当時名高き駿河の今川政府も一朝に亡びてその[痕|あと]なし。"
+                  ]
                 ],
                 [
-                  "About two or three years ago, during the war between France and Prussia, both countries entered into a close conflict. Napoleon, the Emperor of France, was captured by the Prussians.",
-                  "近く両三年以前、フランスとプロイセンとの戦いに、両国接戦のはじめ、フランス帝ナポレオンはプロイセンに[生|い]け[捕|ど]られたれども、"
+                  [
+                    "Just two or three years ago, when France and Prussia went to war,",
+                    "近く両三年以前、フランスとプロイセンとの戦いに、両国接戦のはじめ、"
+                  ],
+                  [
+                    "the French emperor Napoleon was taken prisoner by the Prussians at the outset of the fighting.",
+                    "フランス帝ナポレオンはプロイセンに[生|い]け[捕|ど]られたれども、"
+                  ]
                 ],
                 [
-                  "The French, as a result of this situation, not only lost their hopes, but they also became even more determined to resist and fight. They suffered many losses in battle, and after months of siege, they finally agreed to make peace. However, France remained unchanged from its former state.",
-                  "仏人はこれによりて望みを失わざるのみならず、ますます憤発して防ぎ戦い、骨をさらし血を流し、数月籠城ののち和睦に及びたれども、フランスは依然として[旧|もと]のフランスに異ならず。"
+                  [
+                    "Far from losing heart, the French threw themselves all the more fiercely into the defense, laying down their lives and shedding their blood.",
+                    "仏人はこれによりて望みを失わざるのみならず、ますます憤発して防ぎ戦い、骨をさらし血を流し、"
+                  ],
+                  [
+                    "They made peace after months under siege, yet France remained the same France it had always been.",
+                    "数月籠城ののち和睦に及びたれども、フランスは依然として[旧|もと]のフランスに異ならず。"
+                  ]
                 ],
                 [
-                  "Compared to the handling of those Inokawa people, it’s not worth discussing it for even a single day.",
+                  "What comparison can there be with the end of the Imagawa?",
                   "かの今川の始末に比ぶれば日を同じゅうして語るべからず。"
                 ],
                 [
-                  "And what is that reason for that?",
+                  "Why such a difference?",
                   "そのゆえはなんぞや。"
                 ],
                 [
-                  "The people of Shinano relied solely on Yoshimoto for their support. They treated him as a guest, and there was no one who considered Shinano as their own country.",
-                  "駿河の人民はただ義元一人によりすがり、その身は客分のつもりにて、駿河の国をわが本国と思う者なく、"
+                  [
+                    "The people of Suruga depended entirely on Yoshimoto.",
+                    "駿河の人民はただ義元一人によりすがり、"
+                  ],
+                  [
+                    "They saw themselves as guests. No one thought of Suruga as his own country.",
+                    "その身は客分のつもりにて、駿河の国をわが本国と思う者なく、"
+                  ]
                 ],
                 [
-                  "In France, there are many people who are willing to take on the challenges of their country. They don’t wait for others’ advice or recommendations; instead, they fight for their homeland themselves. Therefore, such differences between countries are not something that can be avoided.",
-                  "フランスには報国の士民多くして国の難を銘々の身に引き受け、人の勧めを待たずしてみずから本国のために戦う者あるゆえ、かかる相違もできしことなり。"
+                  [
+                    "In France, many people were ready to serve their country. They took its troubles upon themselves",
+                    "フランスには報国の士民多くして国の難を銘々の身に引き受け、"
+                  ],
+                  [
+                    "and fought for their homeland of their own accord, without waiting to be urged. This accounts for the difference.",
+                    "人の勧めを待たずしてみずから本国のために戦う者あるゆえ、かかる相違もできしことなり。"
+                  ]
                 ],
                 [
-                  "In considering this, it can be said that when a country tries to protect itself from foreign forces, those citizens who have the spirit of independence will have a deep concern for their country. On the other hand, those who lack this spirit of independence will not show such deep concern for their country.",
-                  "これによりて考うれば、外国へ対して自国を守るに当たり、その国人に独立の気力ある者は国を思うこと深切にして、独立の気力なき者は不深切なること推して知るべきなり。"
+                  [
+                    "We can infer that when a country has to defend itself against others,",
+                    "これによりて考うれば、外国へ対して自国を守るに当たり、"
+                  ],
+                  [
+                    "those of its people who have the spirit of independence care deeply for it, and those who lack that spirit do not.",
+                    "その国人に独立の気力ある者は国を思うこと深切にして、独立の気力なき者は不深切なること推して知るべきなり。"
+                  ]
                 ]
               ]
             ],
@@ -1497,8 +1731,14 @@
               null,
               [
                 [
-                  "During the time of the old shogunate, there were also those who borrowed money under the guise of being “nominal loans”. They used the authority of powerful daimyos like the Three Great Houses to obtain loans. In doing so, they managed to carry out some very shady transactions.",
-                  "旧幕府の時代に[名目金|みょうもくきん]とて、御三家などと唱うる権威強き大名の名目を借りて金を貸し、ずいぶん無理なる取引きをなせしことあり。"
+                  [
+                    "Under the old shogunate there were loans called myōmokukin.",
+                    "旧幕府の時代に[名目金|みょうもくきん]とて、"
+                  ],
+                  [
+                    "People lent money under the names of powerful lords such as the Three Great Houses, often on outrageous terms.",
+                    "御三家などと唱うる権威強き大名の名目を借りて金を貸し、ずいぶん無理なる取引きをなせしことあり。"
+                  ]
                 ],
                 [
                   "That behavior is truly despicable.",
@@ -1563,7 +1803,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi350"
         }
       ],
       "title": "National independence"
@@ -1887,7 +2128,7 @@
                   "その疑いを存するとは、この学者士君子、みな官あるを知りて私あるを知らず、政府の上に立つの術を知りて、政府の下に[居|お]るの道を知らざるの一事なり。"
                 ],
                 [
-                  "After all, it’s inevitable that people who are influenced by Han scholars will continue to follow those bad traditions. It’s like using the Han culture as their foundation, while using Western customs as their “clothes”.",
+                  "In the end they cannot shake the bad habits of the scholars of Chinese learning. It is like dressing a Chinese body in Western clothes.",
                   "畢竟、漢学者流の悪習を免れざるものにて、あたかも漢を体にして洋を衣にするがごとし。"
                 ]
               ]
@@ -2111,7 +2352,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi460"
         },
         {
           "title": "Four objections",
@@ -2130,7 +2372,7 @@
               null,
               [
                 [
-                  "According to this principle, “Actions are carried out by a powerful government, and it’s not advisable to act too quickly.”",
+                  "First objection. “For getting things done, nothing is so convenient as relying on a powerful government.”",
                   "その一にいわく、「事をなすは有力なる政府によるの便利に[若|し]かず」と。"
                 ],
                 [
@@ -2151,7 +2393,7 @@
               null,
               [
                 [
-                  "According to Ni, “The government lacks capable people. If powerful individuals leave the government, it will lead to problems in the administration.”",
+                  "Second objection. “There is a shortage of talent in government. If capable men leave it, official business will suffer.”",
                   "二にいわく、「政府、人に乏し、有力の人物、政府を離れなば官務に差しつかえあるべし」と。"
                 ],
                 [
@@ -2176,7 +2418,7 @@
               null,
               [
                 [
-                  "According to Sani, “If private individuals, in addition to the government, also gather together, then they will naturally become like the government itself. This would lead to a weakening of the authority of this government.”",
+                  "Third objection. “If independent men band together outside the government, they will naturally come to resemble a government themselves and undermine the authority of the government proper.”",
                   "三にいわく、「政府のほかに私立の人物、集まることあらば、おのずから政府のごとくなりて、本政府の権を落とすに至らん」と。"
                 ],
                 [
@@ -2205,7 +2447,7 @@
               null,
               [
                 [
-                  "According to four people, “There are those who desire to remain private individuals. But if they abandon their official positions, they have no other way of making a living.”",
+                  "Fourth objection. “Some would like to make their own way, but outside government service they have no means of earning a living.”",
                   "四にいわく、「私立せんと欲する人物あるも、官途を離るれば他に活計の道なし」と。"
                 ],
                 [
@@ -2238,7 +2480,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi470"
         }
       ],
       "title": "The scholar’s vocation"
@@ -2293,7 +2536,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi570"
         },
         {
           "title": "A New Year’s address",
@@ -2461,7 +2705,7 @@
                   "請う、試みにこれを論ぜん。"
                 ],
                 [
-                  "In the past, under the governance of the Ashikaga-Tokugawa government, people were ruled solely through force. It was not enough to simply have power to rule over the people; they had to submit to the government’s authority.",
+                  "In the days of the Ashikaga and Tokugawa governments the people were ruled by force alone. They submitted because they lacked the strength to resist.",
                   "在昔、足利・徳川の政府においては民を御するにただ力を用い、人民の政府に服するは力足らざればなり。"
                 ],
                 [
@@ -2547,31 +2791,63 @@
               null,
               [
                 [
-                  "If we consider what should happen in the right direction, then the civilization of a country cannot arise from the upper government, nor can it arise from the lower common people.",
+                  "It follows from what I have said that a country’s civilization can originate neither with the government above nor with the common people below.",
                   "右に論ずるところをもって考うれば、国の文明は[上|かみ]政府より起こるべからず、[下|しも]小民より生ずべからず、"
                 ],
                 [
-                  "It is necessary to rise from that middle position, and to show where the people are headed. Only then can one stand alongside the government and hope for success.",
+                  "It must arise between them, show the multitude which way to go and take its stand alongside the government. Only then can we hope for success.",
                   "必ずその中間より興りて[衆庶|しゅうしょ]の向かうところを示し、政府と並び立ちてはじめて成功を期すべきなり。"
                 ],
                 [
-                  "When considering the history of Western countries, it can be seen that the paths of commerce and industry were created by the government itself. The true geniuses in these fields were those who belonged to the middle class of society.",
-                  "西洋諸国の史類を案ずるに、商売・工業の道、一として政府の創造せしものなし、その[本|もと]はみな中等の地位にある学者の心匠に成りしもののみ。"
+                  [
+                    "Consult the histories of the Western countries. In commerce and industry there is not one thing created by government.",
+                    "西洋諸国の史類を案ずるに、商売・工業の道、一として政府の創造せしものなし、"
+                  ],
+                  [
+                    "All owe their origin to the ingenuity of learned men of middling station.",
+                    "その[本|もと]はみな中等の地位にある学者の心匠に成りしもののみ。"
+                  ]
                 ],
                 [
-                  "The steam engine was invented by Watt. The railway system was developed by Stephenson. It was Adam Smith who first discussed the principles of economics and changed the way business was conducted.",
-                  "蒸気機関はワットの発明なり、鉄道はステフェンソンの[工夫|くふう]なり、はじめて経済の定則を論じ商売の法を一変したるはアダム・スミスの功なり。"
+                  [
+                    "Watt invented the steam engine.",
+                    "蒸気機関はワットの発明なり、"
+                  ],
+                  [
+                    "Stephenson devised the railway.",
+                    "鉄道はステフェンソンの[工夫|くふう]なり、"
+                  ],
+                  [
+                    "It was Adam Smith who first set out the laws of political economy and transformed the conduct of commerce.",
+                    "はじめて経済の定則を論じ商売の法を一変したるはアダム・スミスの功なり。"
+                  ]
                 ],
                 [
-                  "These great men were what we could call “ministers of the people”. They were not rulers of the country, nor did they have any power over the common people. Instead, they stood at the middle level among the people, and they guided the nation with their wisdom and intelligence.",
-                  "この諸大家はいわゆるミッヅル・カラッスなる者にて、国の執政にあらず、また[力役|りきえき]の小民にあらず、まさに国人の中等に位し、智力をもって一世を指揮したる者なり。"
+                  [
+                    "These great men belonged to what is called the middle class.",
+                    "この諸大家はいわゆるミッヅル・カラッスなる者にて、"
+                  ],
+                  [
+                    "They were neither ministers of state nor common laborers.",
+                    "国の執政にあらず、また[力役|りきえき]の小民にあらず、"
+                  ],
+                  [
+                    "They stood midway among their countrymen and directed the age by the power of their intellect.",
+                    "まさに国人の中等に位し、智力をもって一世を指揮したる者なり。"
+                  ]
                 ],
                 [
-                  "Those ingenious inventions, once they become part of one’s mind, can be made public and put into practice. To do this, it is necessary to establish partnerships between private individuals. In this way, these inventions can be utilized to bring great happiness to the people for generations to come.",
-                  "その工夫発明、まず一人の心に成れば、これを公にして実地に施すには私立の社友を結び、ますますその事を盛大にして人民無量の幸福を万世に[遺|のこ]すなり。"
+                  [
+                    "Once an invention takes shape in one man’s mind,",
+                    "その工夫発明、まず一人の心に成れば、"
+                  ],
+                  [
+                    "he joins forces with others in a private association to make it public and put it into practice. They expand the enterprise and leave untold benefits to generations to come.",
+                    "これを公にして実地に施すには私立の社友を結び、ますますその事を盛大にして人民無量の幸福を万世に[遺|のこ]すなり。"
+                  ]
                 ],
                 [
-                  "During this period, the government’s duty is simply to ensure that these actions are carried out in a proper manner, without hindering them. It should also try to understand where people’s hearts lie, and take steps to protect those areas where people’s hearts lie.",
+                  "The government’s duty here is simply to let the enterprise proceed as it should, without hindrance, and to discern and protect the aims of the people.",
                   "この間に当たり政府の義務は、ただその事を妨げずして適宜に行なわれしめ、人心の向かうところを察してこれを保護するのみ。"
                 ]
               ]
@@ -2605,27 +2881,43 @@
               null,
               [
                 [
-                  "In our country today, there is only one kind of person who can hold the position of those “Mitzūr Kālassu”. And that person must be a scholar. Only such a person can advocate for civilization and help to maintain the country’s independence.",
+                  "In Japan today only one kind of person can occupy that middle-class position, take the lead in advancing civilization and maintain the country’s independence. These are our scholars.",
                   "今わが国においてかのミッヅル・カラッスの地位に[居|お]り、文明を首唱して国の独立を維持すべき者はただ一種の学者のみなれども、"
                 ],
                 [
-                  "Should such scholars pay attention to the times they live in? Or should they rather care about the problems of their own country, just as they would care about their own well-being? Or perhaps they should simply indulge in the trends of the world, and leave everything to the government to handle.",
-                  "この学者なるもの時勢につき眼を着すること高からざるか、あるいは国を[患|うれ]うること身を患うるがごとく切ならざるか、あるいは世の気風に酔いひたすら政府に依頼して事をなすべきものと思うか、"
+                  [
+                    "Do they take too narrow a view of the times?",
+                    "この学者なるもの時勢につき眼を着すること高からざるか、"
+                  ],
+                  [
+                    "Do they feel less keenly for their country than for themselves?",
+                    "あるいは国を[患|うれ]うること身を患うるがごとく切ならざるか、"
+                  ],
+                  [
+                    "Or are they so intoxicated by the spirit of the age that they think everything must be done through the government?",
+                    "あるいは世の気風に酔いひたすら政府に依頼して事をなすべきものと思うか、"
+                  ]
                 ],
                 [
-                  "In general, everyone left their positions without feeling satisfied with them. They went ahead and took up official positions, dealing with trivial administrative tasks. As a result, they exhausted both their physical and mental energy. Although their behavior could be considered laughable at times, it’s still something that deserves to be laughed at.",
-                  "おおむね皆その地位に安んぜずして去りて官途に赴き、些末の事務に奔走していたずらに身心を労し、その挙動笑うべきもの多しといえども、"
+                  [
+                    "For the most part they are dissatisfied with their position and leave it for official life.",
+                    "おおむね皆その地位に安んぜずして去りて官途に赴き、"
+                  ],
+                  [
+                    "They wear themselves out running about on petty errands. Much of what they do is laughable.",
+                    "些末の事務に奔走していたずらに身心を労し、その挙動笑うべきもの多しといえども、"
+                  ]
                 ],
                 [
-                  "It is accepted by itself; no one doubts it either. Some people even say, “There are no wise teachings left in the wilderness.” And those who agree with this view are indeed happy.",
+                  "Yet they are quite content with it, and no one finds it strange. Some even rejoice that “no worthy man remains outside office.”",
                   "みずからこれを甘んじ、人もまたこれを怪しまず、はなはだしきは「[野|や]に遺賢なし」と言いてこれを悦ぶ者あり。"
                 ],
                 [
-                  "After all, it is the way things are now. Even if it’s not a single person who commits such a crime, it still represents a great disaster for the country’s civilization.",
+                  "Of course the times have made them so, and the fault lies with no single individual. For the civilization of the country it is a great calamity.",
                   "もとより時勢の然らしむるところにて、その罪一個の人にあらずといえども、国の文明のためには一大災難と言うべし。"
                 ],
                 [
-                  "It is truly a matter of great concern and sorrow that scholars who are entrusted with the task of nurturing civilization should allow their spirit to decline on this day. It is indeed something that deserves to be lamented.",
+                  "Our scholars are charged with nurturing civilization. Yet they look on while its spirit declines day by day, and no one takes it to heart. This is cause indeed for a deep sigh, even for bitter tears.",
                   "文明を養いなすべき任に当たりたる学者にして、その精神の日に衰うるを傍観してこれを患うる者なきは、実に長大息すべきなり、また[痛哭|つうこく]すべきなり。"
                 ]
               ]
@@ -2683,7 +2975,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi580"
         }
       ],
       "title": "Independence at Keiō"
@@ -2926,48 +3219,84 @@
               null,
               [
                 [
-                  "In the past, during the Tokugawa period, a member of the Asano family killed Yoshimura Ueno in order to avenge his master.",
+                  "In Tokugawa times the retainers of the house of Asano killed Kira Kōzuke no Suke to avenge their lord.",
                   "昔、徳川の時代に、浅野家の家来、主人の敵討ちとて[吉良上野介|きらこうずけのすけ]を殺したることあり。"
                 ],
                 [
-                  "People around the world call them “the heroes of Akihabu”.",
+                  "People call them the righteous men of Akō.",
                   "世にこれを[赤穂|あこう]の義士と唱えり。"
                 ],
                 [
-                  "It’s a major mistake, indeed.",
+                  "Is this not a grave mistake?",
                   "大なる間違いならずや。"
                 ],
                 [
-                  "At that time, the Japanese government was led by Tokugawa people.",
+                  "At that time it was the Tokugawa who governed Japan.",
                   "この時日本の政府は徳川なり。"
                 ],
                 [
-                  "Shonno Ujitora, Kira Ueno-suke, and all the retainers of the Shonno family were all considered to be citizens of Japan. They were promised that they would abide by the laws of the government and receive its protection.",
-                  "[浅野内匠頭|あさのたくみのかみ]も吉良上野介も浅野家の家来もみな日本の国民にて、政府の法に従いその保護を[蒙|こうむ]るべしと約束したるものなり。"
+                  [
+                    "Asano Takumi no Kami, Kira Kōzuke no Suke and the retainers of the house of Asano were all citizens of Japan.",
+                    "[浅野内匠頭|あさのたくみのかみ]も吉良上野介も浅野家の家来もみな日本の国民にて、"
+                  ],
+                  [
+                    "They had agreed to obey the laws of the government and receive its protection.",
+                    "政府の法に従いその保護を[蒙|こうむ]るべしと約束したるものなり。"
+                  ]
                 ],
                 [
-                  "However, due to a single mistake, someone named Ueno-suke offended the Chief of the Inner Guards. Without knowing that the Chief of the Inner Guards would report this to the government, he took advantage of his anger and tried to kill Ueno-suke. As a result, both sides ended up in a fight.",
-                  "しかるに一朝の間違いにて上野介なる者内匠頭へ無礼を加えしに、内匠頭これを政府に訴うることを知らず、怒りに乗じて私に上野介を切らんとしてついに双方の喧嘩となりしかば、"
+                  [
+                    "One day, through some misunderstanding, Kōzuke no Suke insulted Takumi no Kami.",
+                    "しかるに一朝の間違いにて上野介なる者内匠頭へ無礼を加えしに、"
+                  ],
+                  [
+                    "Instead of bringing his grievance before the government, Takumi no Kami gave way to anger and tried to cut down Kōzuke no Suke on his own account. The two came to blows.",
+                    "内匠頭これを政府に訴うることを知らず、怒りに乗じて私に上野介を切らんとしてついに双方の喧嘩となりしかば、"
+                  ]
                 ],
                 [
-                  "In the trials conducted by the Tokugawa government, it was ordered that the chief priest should commit seppuku. However, no punishment was imposed on Ueno-suke. This act of justice was truly unjust and corrupt.",
-                  "徳川政府の裁判にて内匠頭へ切腹を申しつけ、上野介へは刑を加えず、この一条は実に不正なる裁判というべし。"
+                  [
+                    "The Tokugawa government ordered Takumi no Kami to commit seppuku and imposed no penalty on Kōzuke no Suke.",
+                    "徳川政府の裁判にて内匠頭へ切腹を申しつけ、上野介へは刑を加えず、"
+                  ],
+                  [
+                    "That was indeed an unjust judgment.",
+                    "この一条は実に不正なる裁判というべし。"
+                  ]
                 ],
                 [
-                  "If the servants of the Asano family consider this trial to be unfair, then why don’t they report it to the government?",
+                  "If the Asano retainers thought the judgment unjust, why did they not appeal to the government?",
                   "浅野家の家来どもこの裁判を不正なりと思わば、何がゆえにこれを政府へ訴えざるや。"
                 ],
                 [
-                  "The forty-seven soldiers agreed to do this. If each of them would comply with the law and report to the government according to their own duties, then, of course, since it was a matter involving a tyrannical government, they wouldn’t take any action regarding those complaints at first.",
-                  "四十七士の面々申し合わせて、おのおのその筋により法に従いて政府に訴え出でなば、もとより暴政府のことゆえ、最初はその訴訟を取り上げず、"
+                  [
+                    "Suppose the forty-seven men had agreed that each would appeal to the government through the proper legal channels.",
+                    "四十七士の面々申し合わせて、おのおのその筋により法に従いて政府に訴え出でなば、"
+                  ],
+                  [
+                    "With so oppressive a government, their appeals would at first have gone unheard.",
+                    "もとより暴政府のことゆえ、最初はその訴訟を取り上げず、"
+                  ]
                 ],
                 [
-                  "Or, it could be said that they might capture that person and kill him. But even if one person is killed, they don’t seem to be afraid of that. Instead, they will report the matter to someone else. As a result, forty-seven of their servants are killed.",
-                  "あるいはその人を捕えてこれを殺すこともあるべしといえども、たとい一人は殺さるるもこれを恐れず、また代わりて訴え出で、したがって殺されしたがって訴え、四十七人の家来、"
+                  [
+                    "The authorities might even have seized and killed the petitioner.",
+                    "あるいはその人を捕えてこれを殺すこともあるべしといえども、"
+                  ],
+                  [
+                    "But suppose that when one was killed another came forward undeterred, and that for each man killed another lodged an appeal, until all forty-seven retainers",
+                    "たとい一人は殺さるるもこれを恐れず、また代わりて訴え出で、したがって殺されしたがって訴え、四十七人の家来、"
+                  ]
                 ],
                 [
-                  "If people are forced to suffer and lose their lives because of such unjust laws, then no matter what kind of evil government it is, it will eventually be forced to submit to those laws. And it’s only then that justice can be served, and punishment can be imposed on those who have committed crimes.",
-                  "理を訴えて命を失い尽くすに至らば、いかなる悪政府にてもついには必ずその理に伏し、上野介へも刑を加えて裁判を正しゅうすることあるべし。"
+                  [
+                    "had given their lives pleading their case.",
+                    "理を訴えて命を失い尽くすに至らば、"
+                  ],
+                  [
+                    "Even the worst government would at last have had to bow to reason and right its judgment by punishing Kōzuke no Suke as well.",
+                    "いかなる悪政府にてもついには必ずその理に伏し、上野介へも刑を加えて裁判を正しゅうすることあるべし。"
+                  ]
                 ]
               ]
             ],
@@ -2975,27 +3304,39 @@
               null,
               [
                 [
-                  "It is only in this way that one can be called a true hero. But in the past, those who did not understand this principle…",
+                  "Only then would they have deserved to be called truly righteous men. Yet they had no grasp of this principle.",
                   "かくありてこそはじめて真の義士とも称すべきはずなるに、かつてこの理を知らず、"
                 ],
                 [
-                  "It can be said that those who, while holding positions of trust among the people, disregard national laws and arbitrarily kill Ueno-suke, have misused their roles as citizens. They have also violated the authority of the government by imposing judgment upon me for someone else’s crimes.",
-                  "身は国民の地位にいながら国法の重きを顧みずしてみだりに上野介を殺したるは、国民の職分を誤り、政府の権を犯して、私に人の罪を裁決したるものと言うべし。"
+                  [
+                    "Though citizens themselves, they ignored the weight of the law and took it upon themselves to kill Kōzuke no Suke.",
+                    "身は国民の地位にいながら国法の重きを顧みずしてみだりに上野介を殺したるは、"
+                  ],
+                  [
+                    "They mistook their duty as citizens, usurped the authority of government and passed private judgment on a man’s crime.",
+                    "国民の職分を誤り、政府の権を犯して、私に人の罪を裁決したるものと言うべし。"
+                  ]
                 ],
                 [
-                  "Fortunately, at that time, the Tokugawa government punished those violent people accordingly. As a result, everything was brought under control. But if they had been spared from punishment, then the Kira family would surely have taken revenge by killing the retainers of Akashiō.",
-                  "幸いにしてその時、徳川の政府にてこの乱暴人を刑に処したればこそ無事に治まりたれども、もしもこれを[免|ゆる]すことあらば、吉良家の一族また敵討ちとて赤穂の家来を殺すことは[必定|ひつじょう]なり。"
+                  [
+                    "Fortunately the Tokugawa government punished these violent men, and so the affair ended peacefully.",
+                    "幸いにしてその時、徳川の政府にてこの乱暴人を刑に処したればこそ無事に治まりたれども、"
+                  ],
+                  [
+                    "Had it pardoned them, the Kira family would surely have avenged him in turn by killing the Akō retainers.",
+                    "もしもこれを[免|ゆる]すことあらば、吉良家の一族また敵討ちとて赤穂の家来を殺すことは[必定|ひつじょう]なり。"
+                  ]
                 ],
                 [
-                  "But at that time, this group of retainers might attack the Yoshira family as well. It’s a matter of revenge.",
+                  "The retainers’ families would then have attacked the Kira family in revenge.",
                   "しかるときはこの家来の一族、また敵討ちとて吉良の一族を攻むるならん。"
                 ],
                 [
-                  "It was a constant cycle of revenge and retaliation. It seemed to never end. Eventually, both sides’ entire families were wiped out. Then, it finally came to an end.",
+                  "Revenge would have followed revenge without end until the families and friends on both sides were dead to the last man.",
                   "敵討ちと敵討ちとにて、はてしもあらず、ついに双方の一族朋友死し尽くるに至らざれば止まず。"
                 ],
                 [
-                  "This is what is meant by a world where there is no government or law.",
+                  "That is what is meant by a world without government or law.",
                   "いわゆる無政無法の世の中とはこのことなるべし。"
                 ],
                 [
@@ -3176,23 +3517,41 @@
                   "近くは先月わが慶応義塾にも一事あり。"
                 ],
                 [
-                  "Ms. Taida Mitsumi, a member of the imperial family, has been hiring Americans to work as teachers at our school since last year. However, now that the contract for her employment is coming to an end, she wants to hire other Americans instead. The negotiations with her have been finalized, and it’s time for her to be replaced by someone else.",
-                  "華族[太田資美|おおたすけよし]君、一昨年より私金を投じて米国人を雇い、義塾の教員に供えしが、このたび交代の期限に至り、他の米人を雇い入れんとして、当人との内談すでに整いしにつき、"
+                  [
+                    "Two years ago Ōta Sukeyoshi, a member of the peerage, began paying an American out of his own pocket to teach at Keiō.",
+                    "華族[太田資美|おおたすけよし]君、一昨年より私金を投じて米国人を雇い、義塾の教員に供えしが、"
+                  ],
+                  [
+                    "When the time came for a change, he reached a private agreement with another American to take the post.",
+                    "このたび交代の期限に至り、他の米人を雇い入れんとして、当人との内談すでに整いしにつき、"
+                  ]
                 ],
                 [
-                  "Mr. Ota sent a letter to the Tokyo Prefecture, requesting that this American be employed as a teacher in the educational institution, to teach literature and science. However, according to the regulations of the Ministry of Education and Science…",
-                  "太田氏より東京府へ書面を出だしこの米人を義塾に入れて文学・科学の教師に供えんとの趣を出願せしところ、文部省の規則に、"
+                  [
+                    "Ōta applied in writing to Tokyo Prefecture for permission to bring this American into the school to teach literature and science.",
+                    "太田氏より東京府へ書面を出だしこの米人を義塾に入れて文学・科学の教師に供えんとの趣を出願せしところ、"
+                  ],
+                  [
+                    "But a regulation of the Ministry of Education provided as follows.",
+                    "文部省の規則に、"
+                  ]
                 ],
                 [
-                  "It is stated in this clause that “no one may be employed as a teacher in my private school, unless that person has obtained a diploma from a relevant university in their home country, and possesses such a diploma.”",
-                  "「私金をもって私塾の教師を雇い、私に人を教育するものにても、その教師なる者、本国にて学科卒業の免状を得てこれを所持するものにあらざれば雇入れを許さず」との箇条あり。"
+                  [
+                    "“Even when private funds are used to employ a teacher at a private school to teach pupils privately,",
+                    "「私金をもって私塾の教師を雇い、私に人を教育するものにても、"
+                  ],
+                  [
+                    "no appointment shall be permitted unless the teacher holds a certificate of graduation in his subject from his home country.”",
+                    "その教師なる者、本国にて学科卒業の免状を得てこれを所持するものにあらざれば雇入れを許さず」との箇条あり。"
+                  ]
                 ],
                 [
-                  "However, the Americans who will be hired this time do not have those certificates. Even if they are teachers of languages, they still don’t qualify for such positions.",
+                  "The American we wished to employ had no such certificate. An appointment as a language teacher might have been another matter,",
                   "しかるにこのたび雇い入れんとする米人、かの免状を所持せざるにつき、ただ語学の教師とあればともかくもなれども、"
                 ],
                 [
-                  "As a teacher of literature and science, I have received a message from Tokyo Prefecture, addressed to Mr. Oda. The content of the message is quite interesting, but it’s difficult to understand at this moment.",
+                  "but Tokyo Prefecture informed Ōta that it could hardly grant his application for a teacher of literature and science.",
                   "文学・科学の教師としては願いの趣、聞き届け難き[旨|むね]、東京府より太田氏へ御沙汰なり。"
                 ]
               ]
@@ -3201,48 +3560,73 @@
               null,
               [
                 [
-                  "I, Fukuzawa Yukichi, therefore wrote to the prefectural government. “Though he holds no certificate, this teacher is amply qualified to teach our students. I ask you to grant Mr. Ōta’s request. We could probably secure approval by calling him a language teacher,",
-                  "よって福沢諭吉より同府へ書を呈し、「この教師なる者、免状を所持せざるもその学力は当塾の生徒を教うるため十分なるゆえ、太田氏の願いのとおりに命ぜられたく、あるいは語学の教師と申し立てなば願いも済むべきなれども、"
+                  [
+                    "I, Fukuzawa Yukichi, therefore wrote to the prefecture. “Though he holds no certificate, his learning amply qualifies him to teach our pupils. Please grant Ōta’s request.",
+                    "よって福沢諭吉より同府へ書を呈し、「この教師なる者、免状を所持せざるもその学力は当塾の生徒を教うるため十分なるゆえ、太田氏の願いのとおりに命ぜられたく、"
+                  ],
+                  [
+                    "We might get our wish by calling him a language teacher,",
+                    "あるいは語学の教師と申し立てなば願いも済むべきなれども、"
+                  ]
                 ],
                 [
-                  "but our students intend to study literature and science. We cannot bring ourselves to deceive the authorities by pretending that they are studying languages.” My petition too was returned, on the grounds that the Ministry of Education’s regulations could not be altered.",
-                  "もとよりわが生徒は文学・科学を学ぶつもりなれば、語学と偽り官を[欺|あざむ]くことはあえてせざるところなり」と出願したりしかども、文部省の規則変ずべからざる由にて、諭吉の願書もまた返却したり。"
+                  [
+                    "but our pupils intend to study literature and science, and we will not deceive the authorities by calling it language study.”",
+                    "もとよりわが生徒は文学・科学を学ぶつもりなれば、語学と偽り官を[欺|あざむ]くことはあえてせざるところなり」と出願したりしかども、"
+                  ],
+                  [
+                    "The Ministry of Education’s regulation could not be altered, I was told, and my petition too was returned.",
+                    "文部省の規則変ずべからざる由にて、諭吉の願書もまた返却したり。"
+                  ]
                 ],
                 [
-                  "As a result of this situation, it was not possible to arrange anything regarding the hiring of teachers. In late December last year, he left and returned to the United States. Thus, Ota-kun’s plans also became moot for the time being.",
-                  "これがためすでに内約の整いし教師を雇い入るるを得ず、去年十二月下旬、本人は去りて米国へ帰り、太田君の素志も一時の水の泡となり、"
+                  [
+                    "So we could not engage the teacher with whom we had already come to terms.",
+                    "これがためすでに内約の整いし教師を雇い入るるを得ず、"
+                  ],
+                  [
+                    "Late last December he left for America. Ōta’s long-cherished hopes came to nothing in an instant,",
+                    "去年十二月下旬、本人は去りて米国へ帰り、太田君の素志も一時の水の泡となり、"
+                  ]
                 ],
                 [
-                  "Hundreds of students also lost their hopes. This was not only a great misfortune for one private school, but it also became a major obstacle to the development of literature throughout the world. It’s a ridiculous and painful situation indeed.",
+                  "and hundreds of pupils lost heart. The affair was a misfortune for one private school and a great obstacle to learning throughout the land. Absurd and galling as it was,",
                   "数百の生徒も望みを失い、実に一私塾の不幸のみならず、天下文学のためにも大なる妨げにて、馬鹿らしく苦々しきことなれども、"
                 ],
                 [
-                  "It is an important matter under national law. It cannot be done in any way that is not permitted by law. I will definitely submit another application for it in the near future.",
+                  "so great is the weight of the law that we had to submit. We intend to apply again shortly.",
                   "国法の貴重なる、これを[如何|いかん]ともすべからず、いずれ近日また重ねて出願のつもりなり。"
                 ],
                 [
-                  "Regarding this issue of one of the “one-strings,” it was decided that Mr. Ota and the rest of the members should discuss it in a meeting.",
+                  "When Ōta and the other members of our society met to discuss the affair in private,",
                   "今般の一条につきては、太田氏をはじめ社中集会してその内話に、"
                 ],
                 [
-                  "“The rules established by the Ministry of Education regarding teachers in private schools are also considered to be important regulations. Therefore, if we simply remove the words related to literature and science from those rules, and instead use only terms related to language studies, then our wishes would be fulfilled. It would be a great benefit for the students.” However, despite repeated discussions, it wasn’t possible to make any changes to these rules.",
-                  "「かの文部省にて定めたる私塾教師の規則もいわゆる御大法なれば、ただ文学・科学の文字を消して語学の二字に改むれば、願いも済み、生徒のためには大幸ならん」と再三商議したれども、"
+                  [
+                    "they repeatedly considered the following suggestion. “The ministry’s rule about teachers in private schools is, after all, one of those grand laws of theirs.",
+                    "「かの文部省にて定めたる私塾教師の規則もいわゆる御大法なれば、"
+                  ],
+                  [
+                    "Simply strike out ‘literature and science’ and write the two characters for ‘language study.’ The request will go through, to the great good fortune of the pupils.”",
+                    "ただ文学・科学の文字を消して語学の二字に改むれば、願いも済み、生徒のためには大幸ならん」と再三商議したれども、"
+                  ]
                 ],
                 [
-                  "In the end, it is shameful for a gentleman to deceive those who are in positions of authority. After all, without having teachers to guide them, students may have to abandon their studies or retreat from their duties.",
+                  "In the end we concluded that even if the loss of this teacher set back our pupils’ studies, it would disgrace a gentleman to deceive the authorities.",
                   "結局のところ、このたびの教師を得ずして社中生徒の学業あるいは退歩することあるも、官を欺くは士君子の恥ずべきところなれば、"
                 ],
                 [
-                  "It is advisable for those who abide by the laws and do not misbehave as citizens to take this matter seriously. That’s why we have finally come to this decision.",
+                  "The wisest course was to obey the law scrupulously and keep faith with our duties as citizens. That is how things came to this pass.",
                   "謹んで法を守り国民たるの分を誤らざるの方、上策なるべしとて、ついにこの始末に及びしことなり。"
                 ],
                 [
-                  "Of course, this matter seems trivial in the context of a single school’s actions. However, I believe that the implications of this discussion should also be considered in relation to worldly matters. Therefore, I have decided to write about it at the end of this text.",
+                  "The decision of one private school may seem a trifle. But the principle at issue bears on the education of society at large, and so I take this occasion to record it at the end of the installment.",
                   "もとより一私塾の処置にてこのこと些末に似たれども、議論の趣意は世教にも関わるべきことと思い、ついでながらこれを巻末に記すのみ。"
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi690"
         }
       ],
       "title": "Respect for the law"
@@ -3711,12 +4095,18 @@
                   "元来、文明とは、人の智徳を進め、[人々|にんにん][身|み]みずからその身を支配して世間相交わり、相害することもなく害せらるることもなく、おのおのその権義を達して一般の安全繁盛を致すを言うなり。"
                 ],
                 [
-                  "So, whether it’s through some of these masters or through some form of revenge, if this can truly align with the goals of this civilization, and if we can defeat these enemies and achieve this revenge, then surely, this world will be able to progress towards civilization.",
+                  "Take war or a vendetta. Suppose it truly served the ends of civilization, that victory over the enemy in battle or the vindication of a lord’s honor through revenge would surely advance civilization,",
                   "さればかの[師|いくさ]にもせよ敵討ちにもせよ、はたしてこの文明の趣意に[叶|かな]い、この師に勝ちてこの敵を滅ぼし、この敵討ちを遂げてこの主人の面目を立つれば、必ずこの世は文明に赴き、"
                 ],
                 [
-                  "Businesses are conducted, and industries are developed. The goal should be to ensure the safety and prosperity of everyone involved. Of course, it’s acceptable to die in battle or to take revenge against the enemy. But in any situation, such actions must not be carried out with that purpose in mind.",
-                  "商売も行なわれ工業も起こりて、一般の安全繁盛を致すべしとの目的あらば、討死も敵討ちも[尤|もっと]ものようなれども、事柄においてけっしてその目的あるべからず。"
+                  [
+                    "promote trade and industry and secure peace and prosperity for all.",
+                    "商売も行なわれ工業も起こりて、一般の安全繁盛を致すべしとの目的あらば、"
+                  ],
+                  [
+                    "Then dying in battle or avenging one’s lord might well be justified. But these acts can have no such aim.",
+                    "討死も敵討ちも[尤|もっと]ものようなれども、事柄においてけっしてその目的あるべからず。"
+                  ]
                 ]
               ]
             ],
@@ -3784,11 +4174,21 @@
                   "これらの挙動をもってマルチルドムと称すべからず。"
                 ],
                 [
-                  "According to what I have heard, there was only one person in ancient times who truly advocated for the rights of the people and spoke in accordance with justice. He refused to accept any kind of oppression or injustice. Such a person should be ashamed of himself before the whole world. That person was Sakuragi Sogo.",
-                  "余輩の聞くところにて、人民の権義を主張し正理を唱えて政府に迫り、その命を棄てて終わりをよくし、世界中に対して恥ずることなかるべき者は、古来ただ一名の[佐倉宗五郎|さくらそうごろう]あるのみ。"
+                  [
+                    "Of all the people I have heard of from ancient times to the present,",
+                    "余輩の聞くところにて、"
+                  ],
+                  [
+                    "only one championed the people’s rights, pressed their just claims on the government, and gave his life in a manner worthy of his cause, without shame before the world.",
+                    "人民の権義を主張し正理を唱えて政府に迫り、その命を棄てて終わりをよくし、世界中に対して恥ずることなかるべき者は、"
+                  ],
+                  [
+                    "That man was Sakura Sōgorō.",
+                    "古来ただ一名の[佐倉宗五郎|さくらそうごろう]あるのみ。"
+                  ]
                 ],
                 [
-                  "However, the stories about Jōgo is just those that have been passed down through folk tales and stories. There is still no detailed historical record of him.",
+                  "Even so, the story of Sōgorō comes down to us only in popular booklets. I have yet to find a detailed account in an authoritative history.",
                   "ただし宗五郎の伝は俗間に伝わる草紙の類のみにて、いまだその[詳|つまび]らかなる正史を得ず。"
                 ],
                 [
@@ -3797,7 +4197,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi800"
         }
       ],
       "title": "The duties of citizens"
@@ -4003,19 +4404,25 @@
                   "仮りにその一例を挙げて言わん。"
                 ],
                 [
-                  "The Imperial Consort is of a higher rank than the shogun. Therefore, she can use her influence to manipulate the shogun’s actions at will. If she wants to prevent something from happening, she can say “Stop”.",
-                  "禁裏さまは[公方|くぼう]さまよりも貴きものなるゆえ、禁裏さまの心をもって公方さまの身を勝手次第に動かし、行かんとすれば「[止|と]まれ」と言い、"
+                  [
+                    "The emperor outranks the shogun. By this reasoning the emperor could do as he liked with the shogun’s person.",
+                    "禁裏さまは[公方|くぼう]さまよりも貴きものなるゆえ、禁裏さまの心をもって公方さまの身を勝手次第に動かし、"
+                  ],
+                  [
+                    "When the shogun wanted to go, the emperor would say “Stop!”",
+                    "行かんとすれば「[止|と]まれ」と言い、"
+                  ]
                 ],
                 [
-                  "If one tries to stop doing something, then they should be told to “go ahead”. One should be able to do whatever they want—sleep, eat, drink, etc., without any restrictions.",
+                  "When he wanted to stop, the emperor would say “Go!” He could neither sleep nor rise, eat nor drink, as he pleased.",
                   "止まらんとすれば「行け」と言い、寝るも起きるも飲むも食うもわが思いのままに行なわるることなからん。"
                 ],
                 [
-                  "The lord also has control over his subordinates, allowing him to treat them with freedom and discretion.",
+                  "The shogun in turn would control the lords under him, disposing of their persons just as he pleased.",
                   "公方さまはまた手下の大名を制し、自分の心をもって大名の身を自由自在に取り扱わん。"
                 ],
                 [
-                  "The daimyo should also control the family officials with his own will. The family officials should control the servants with their own will. The servants should control the soldiers. The soldiers should control the foot soldiers. And the foot soldiers should control the commoners.",
+                  "The lord would impose his will on his elders, the elders on the stewards, the stewards on the foot guards, the guards on the foot soldiers and the soldiers on the peasants.",
                   "大名はまた自分の心をもって家老の身を制し、家老は自分の心をもって用人の身を制し、用人は[徒士|かち]を制し、徒士は足軽を制し、足軽は百姓を制するならん。"
                 ]
               ]
@@ -4024,19 +4431,37 @@
               null,
               [
                 [
-                  "When we come to the peasants we are in a bit of a quandary, for there is no one left beneath them. Still, our argument rests on a principle supposed to apply to everyone. Like a great string of prayer beads passed round and round, it must come back to its starting point.",
-                  "さて百姓に至りてはもはや目下の者もあらざれば少し当惑の次第なれども、元来この議論は人間世界に通用すべき当然の理に基づきたるものなれば、百万遍の道理にて、回れば[本|もと]に返らざるを得ず。"
+                  [
+                    "When we come to the peasant, we are in a bit of a quandary. There is no one below him.",
+                    "さて百姓に至りてはもはや目下の者もあらざれば少し当惑の次第なれども、"
+                  ],
+                  [
+                    "But since this argument rests on a principle supposed to hold throughout the human world, it must come round to its starting point, like the beads of a great prayer circle.",
+                    "元来この議論は人間世界に通用すべき当然の理に基づきたるものなれば、百万遍の道理にて、回れば[本|もと]に返らざるを得ず。"
+                  ]
                 ],
                 [
-                  "“Even common people are human beings. And so are those who hold high positions in society. There’s no need for any hesitation.” With this excuse, they managed to treat those who held high positions with kindness and respect. If someone tried to act in a way that would be considered improper, they would simply say, “Stop.”",
-                  "「百姓も人なり、禁裏さまも人なり、遠慮はなし」と御免を蒙り、百姓の心をもって禁裏さまの身を勝手次第に取り扱い、行幸あらんとすれば「止まれ」と言い、"
+                  [
+                    "“The peasant is human. The emperor too is human. No need to stand on ceremony!”",
+                    "「百姓も人なり、禁裏さまも人なり、遠慮はなし」"
+                  ],
+                  [
+                    "With that permission the peasant could do just as he pleased with the emperor’s person. When the emperor set out on a progress, he would say “Stop!”",
+                    "と御免を蒙り、百姓の心をもって禁裏さまの身を勝手次第に取り扱い、行幸あらんとすれば「止まれ」と言い、"
+                  ]
                 ],
                 [
-                  "If one tries to stop living in such a manner, then it’s called “returning to the old ways”. Everything related to living, eating, and sleeping is done according to the desires of the common people. They abandon the use of gold and fine foods, and instead eat only wheat-based meals. What will happen then?",
-                  "[行在|あんざい]に止まらんとすれば「[還御|かんぎょ]」と言い、起居眠食、みな百姓の思いのままにて、金衣玉食を廃して麦飯を進むるなどのことに至らば如何。"
+                  [
+                    "When the emperor wished to stay at his temporary residence he would say “Go home!”",
+                    "[行在|あんざい]に止まらんとすれば「[還御|かんぎょ]」と言い、"
+                  ],
+                  [
+                    "What if rising, retiring, sleeping and eating all depended on the peasant’s whim, and he abolished splendid robes and sumptuous fare and served the emperor barley rice?",
+                    "起居眠食、みな百姓の思いのままにて、金衣玉食を廃して麦飯を進むるなどのことに至らば如何。"
+                  ]
                 ],
                 [
-                  "In such a situation, it means that the people throughout Japan have no right to control their own bodies. Instead, they have the right to control others.",
+                  "On this principle no one in Japan would have the right to govern his own person, yet everyone would have the right to govern someone else.",
                   "かくのごときはすなわち日本国中の人民、身みずからその身を制するの権義なくしてかえって他人を制するの権あり。"
                 ]
               ]
@@ -4132,19 +4557,25 @@
               null,
               [
                 [
-                  "In the book “Women’s Universities”, it is said that women should follow three rules of conduct. In their youth, they should follow their parents. When they become wives, they should follow their husbands. And in old age, they should follow their children.",
-                  "『女大学』という書に、「婦人に三従の道あり、[稚|おさな]き時は父母に従い、[嫁|よめ]いる時は夫に従い、老いては子に従うべし」と言えり。"
+                  [
+                    "A book called The Greater Learning for Women speaks of three obediences for a woman.",
+                    "『女大学』という書に、「婦人に三従の道あり、"
+                  ],
+                  [
+                    "In childhood she must obey her parents, after marriage her husband, and in old age her children.",
+                    "[稚|おさな]き時は父母に従い、[嫁|よめ]いる時は夫に従い、老いては子に従うべし」と言えり。"
+                  ]
                 ],
                 [
-                  "It is indeed proper for a young person to follow their parents during their youth. But how can one truly follow one’s husband after becoming a wife? It is necessary to consider how such obedience should be carried out.",
+                  "Obeying one’s parents as a child is reasonable enough. But what does it mean to obey one’s husband after marriage? We must ask what this obedience entails.",
                   "稚き時に父母に従うは[尤|もっと]もなれども、嫁いりて後に夫に従うとはいかにしてこれに従うことなるや、その従うさまを問わざるべからず。"
                 ],
                 [
-                  "According to the text from “Women in Universities”, the husband drinks alcohol, indulges in women’s company, scolds his wife and children. He behaves in a way that is completely promiscuous and lewd. Yet, the women still comply with such behavior.",
+                  "According to The Greater Learning for Women, even if her husband drinks, frequents prostitutes, curses his wife, scolds his children and abandons himself to debauchery, the wife must obey him.",
                   "『女大学』の文によれば、亭主は酒を飲み、女郎に[耽|ふけ]り、妻をののしり子を叱りて、放蕩淫乱を尽くすも、婦人はこれに従い、"
                 ],
                 [
-                  "It is only mentioned that this licentious man should be honored and respected as if he were a god. His face should be made gentle, and he should be spoken to in words of praise. No further details about how this was handled are given.",
+                  "She is merely told to revere this libertine as she would Heaven and remonstrate with him pleasantly, with a gentle expression. What happens next the book does not say.",
                   "この[淫夫|いんぷ]を天のごとく敬い尊み、顔色を和らげ、悦ばしき言葉にてこれを意見すべしとのみありて、その先の始末をば記さず。"
                 ],
                 [
@@ -4169,8 +4600,14 @@
                   "実にこの有様を見れば、女は生まれながら大罪を犯したる[科人|とがにん]に異ならず。"
                 ],
                 [
-                  "On the other hand, it is extremely inappropriate to blame women. In the book “Women’s Universities”, there are seven cases of women who were condemned as being “lewd”. It is clearly stated that those who were considered lewd were condemned accordingly.",
-                  "また一方より婦人を責むることはなはだしく、『女大学』に婦人の七去とて、「淫乱なれば去る」と明らかにその裁判を記せり。"
+                  [
+                    "Women, on the other hand, are judged with extraordinary severity.",
+                    "また一方より婦人を責むることはなはだしく、"
+                  ],
+                  [
+                    "Among its seven grounds for dismissing a wife, The Greater Learning for Women expressly gives the verdict “Dismiss her for sexual misconduct.”",
+                    "『女大学』に婦人の七去とて、「淫乱なれば去る」と明らかにその裁判を記せり。"
+                  ]
                 ],
                 [
                   "It’s very convenient for men.",
@@ -4288,7 +4725,7 @@
               null,
               [
                 [
-                  "After all, those who have human emotions in them will surely believe whatever Mengzi says.",
+                  "Who with a human heart could believe such nonsense from Mencius?",
                   "いやしくも人心を具えたる者なれば、誰か孟子の[妄言|ぼうげん]を信ぜん。"
                 ],
                 [
@@ -4449,7 +4886,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi910"
         }
       ],
       "title": "The limits of authority"
@@ -4804,8 +5242,18 @@
               null,
               [
                 [
-                  "Our Japanese civilization also originated from Korea and China. Over time, it was developed through the efforts of our own people. It reached its current state during the modern period. The concept of Western learning dates back to the Bunkyo era in the Edo period. [One should refer to the book “Lanxue Shishi” for more details.]",
-                  "わが日本の文明も、そのはじめは朝鮮・支那より来たり、[爾来|じらい]わが国人の力にて[切磋琢磨|せっさたくま]、もって近世の有様に至り、洋学のごときはその[源|みなもと]遠く宝暦年間にあり〔『蘭学事始』という版本を見るべし〕。"
+                  [
+                    "Our Japanese civilization too came originally from Korea and China.",
+                    "わが日本の文明も、そのはじめは朝鮮・支那より来たり、"
+                  ],
+                  [
+                    "Since then our own people have worked to refine it into its present form.",
+                    "[爾来|じらい]わが国人の力にて[切磋琢磨|せっさたくま]、もって近世の有様に至り、"
+                  ],
+                  [
+                    "Western learning here dates back as far as the Hōreki era [see the printed book Rangaku kotohajime].",
+                    "洋学のごときはその[源|みなもと]遠く宝暦年間にあり〔『蘭学事始』という版本を見るべし〕。"
+                  ]
                 ],
                 [
                   "Since foreign relations began in recent times, Western ideas have gradually become popular in society. There are those who teach Western studies, and those who translate Western books into our language. This has changed the mindset of people around the world in a significant way.",
@@ -4920,7 +5368,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1010"
         }
       ],
       "title": "Learning for self and society"
@@ -5340,7 +5789,7 @@
               null,
               [
                 [
-                  "However, I hear that in the near future, there will be old friends of Lu’s who are still engaged in academic pursuits. But occasionally, there are people who, before even completing their studies, already seek ways to make a living.",
+                  "Yet I hear that among my old friends in Nakatsu who have taken up learning, a few are already looking for a way to earn a living before they are even halfway through their studies.",
                   "しかるに聞く、近日中律の旧友、学問につく者のうち、まれには学業いまだ半ばならずして早くすでに生計の道を求むる人ありと。"
                 ],
                 [
@@ -5389,7 +5838,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1130"
         }
       ],
       "title": "A letter to friends in Nakatsu"
@@ -5562,8 +6012,14 @@
                   "かつ右のごとく、聖明の君と賢良の士と柔順なる民とその注文はあれども、いずれの学校に入れば、かく[無疵|むきず]なる聖賢を造り出だすべきや、なんらの教育を施せばかく結構なる民を得べきや、"
                 ],
                 [
-                  "It seems that the Tang people have been constantly troubled by these issues since the Zhou Dynasty. So far, there hasn’t ever been a time when their requests were fulfilled as they wished. In other words, it’s not like they were forced to submit to the foreigners’ demands as it is now.",
-                  "唐人も周の世以来しきりにここに心配せしことならんが、今日まで一度も注文どおりに治まりたる時はなく、とどのつまりは今のとおりに外国人に押し付けられたるにあらずや。"
+                  [
+                    "The Chinese must have been much concerned about this ever since the Zhou dynasty.",
+                    "唐人も周の世以来しきりにここに心配せしことならんが、"
+                  ],
+                  [
+                    "Yet never once have things gone according to plan, and in the end have they not been pushed about by foreigners as we see today?",
+                    "今日まで一度も注文どおりに治まりたる時はなく、とどのつまりは今のとおりに外国人に押し付けられたるにあらずや。"
+                  ]
                 ]
               ]
             ],
@@ -5608,15 +6064,21 @@
                   "今その一例を挙げて言わん。"
                 ],
                 [
-                  "In the store, the husband is the person who knows the most about all matters related to the business. He’s the only one who handles the books and records. Therefore, there’s a manager and an accountant. Each of them performs their respective duties. However, neither the manager nor the accountant really understand how the entire business operates.",
-                  "店中に旦那が一番の物知りにて、元帳を扱う者は旦那一人、したがって番頭あり、手代ありて、おのおのその職分を勤むれども、番頭・手代は商売全体の仕組みを知ることなく、"
+                  [
+                    "The master is the best-informed man in the shop and the only one who handles the main ledger.",
+                    "店中に旦那が一番の物知りにて、元帳を扱う者は旦那一人、"
+                  ],
+                  [
+                    "Under him are a head clerk and assistants, each with his duties, but none knows how the business works as a whole.",
+                    "したがって番頭あり、手代ありて、おのおのその職分を勤むれども、番頭・手代は商売全体の仕組みを知ることなく、"
+                  ]
                 ],
                 [
-                  "Just follow the instructions of the noisy master. The wages and tasks are also determined by those instructions. The profits or losses from business dealings can only be known by looking at the accounts.",
+                  "They simply do what the demanding master tells them. He dictates their pay and their work. They cannot learn from the main ledger whether the business is making a profit or a loss.",
                   "ただ[喧|やかま]しき旦那の指図に任せて、給金も指図次第、仕事も指図次第、商売の損得は元帳を見て知るべからず、"
                 ],
                 [
-                  "One should pay attention to the man’s facial expressions throughout the day. When there is a smile on his face, it indicates good luck in business dealings. On the other hand, if there are wrinkles above his eyebrows, it suggests that business dealings may not go as well as expected. There’s really no need to worry about such things at all.",
+                  "Morning and evening they study his face. A smile means business is good, a furrowed brow that business is bad. That is about the extent of their worries.",
                   "朝夕旦那の顔色を[窺|うかが]い、その顔に[笑|え]みを含むときは商売の当たり、眉の上に皺をよするときは商売の[外|はず]れと推量するくらいのことにて、なんの心配もあることなし。"
                 ]
               ]
@@ -5625,23 +6087,29 @@
               null,
               [
                 [
-                  "The only concern is that I might be trying to carry out my duties in the inner circle by using my pen to write down everything that needs to be done.",
+                  "Their only concern is how, with a few strokes of the brush, to conduct a little secret business of their own in the accounts entrusted to them.",
                   "ただ一つの心配は己が預かりの帳面に筆の働きをもって[極内|ごくない]の仕事を行なわんとするの一事のみ。"
                 ],
                 [
-                  "Even the eyes of a man who could compare with a vulture were not yet developed at that time. Besides the loyal and devoted Shudō, there were also those who died tragically or suddenly. Only when such great holes were created in the ground, did people realize how difficult it was to rely on such people.",
-                  "[鷲|わし]に等しき旦那の眼力もそれまでには及び兼ね、律儀一偏の忠助と思いのほかに、[駆落|かけお]ちかまたは頓死のその跡にて帳面を改むれば、[洞|ほら]のごとき大穴をあけ、はじめて人物の頼み難きを歎息するのみ。"
+                  [
+                    "Even the master’s eagle eye cannot see that far.",
+                    "[鷲|わし]に等しき旦那の眼力もそれまでには及び兼ね、"
+                  ],
+                  [
+                    "He thinks Chūsuke the soul of honesty. Only when the man runs off or dies suddenly and an audit discloses a gaping hole in the accounts does he sigh over the untrustworthiness of men.",
+                    "律儀一偏の忠助と思いのほかに、[駆落|かけお]ちかまたは頓死のその跡にて帳面を改むれば、[洞|ほら]のごとき大穴をあけ、はじめて人物の頼み難きを歎息するのみ。"
+                  ]
                 ],
                 [
-                  "But this person is not someone who can be relied upon; rather, he is a person who cannot be trusted at all.",
+                  "What he cannot depend on, however, is autocratic rule.",
                   "されどもこは人物の頼み難きにあらず、専制の頼み難きなり。"
                 ],
                 [
-                  "My husband and Chūsuke aren’t just ordinary people who are strangers to each other.",
+                  "Are the master and Chūsuke not both grown men, quite unrelated to each other?",
                   "旦那と忠助とは赤の他人の大人にあらずや。"
                 ],
                 [
-                  "It is truly unreasonable of the master to treat this matter as if it were a child’s play, without even giving any guarantees regarding the proportion of business that should be assigned to him.",
+                  "The master was foolish to try to treat Chūsuke like a child without even agreeing to give him a share in the business.",
                   "その忠助に商売の割合をば約束もせずして、子供のごとくにこれを扱わんとせしは旦那の[不了簡|ふりょうけん]と言うべきなり。"
                 ]
               ]
@@ -5757,19 +6225,19 @@
                   "答えていわく、「まことに然り、古来義士なきにあらず、ただその数少なくして算当に合わぬなり。"
                 ],
                 [
-                  "The year of Genroku was a time when the flowers of loyalty and devotion were in full bloom.",
+                  "The Genroku era might be called the heyday of the spirit of righteousness.",
                   "元禄年中は義気の花盛りとも言うべき時代なり。"
                 ],
                 [
-                  "During this time, among the 70,000 koku of land owned by Akao, there were forty-seven heroes who fought bravely for their cause.",
+                  "At that time Akō, a domain of seventy thousand koku, produced forty-seven righteous men.",
                   "この時に赤穂七万石の内に義士四十七名あり。"
                 ],
                 [
-                  "Under the jurisdiction of seventy thousand koku, there should be approximately seventy thousand people living there.",
+                  "A domain of seventy thousand koku would have a population of some seventy thousand.",
                   "七万石の領分におよそ七万の人口あるべし。"
                 ],
                 [
-                  "If there are forty-seven among seventy thousand people, then among seven million people, there should be four thousand seven hundred people like that.",
+                  "If there were forty-seven in seventy thousand, there ought to be forty-seven hundred in seven million.",
                   "七万の内に四十七あれば、七百万の内には四千七百あるべし。"
                 ],
                 [
@@ -5777,7 +6245,7 @@
                   "物[換|か]わり星移り、人情はしだいに薄く、義気も落花の時節となりたるは、世人の常に言うところにて相違もあらず。"
                 ],
                 [
-                  "Therefore, starting from the year of Genroku, if we reduce the proportion of people who are motivated by righteousness by 30%, then it becomes 7 times that amount. In other words, for every 7 million people, there would be 3,290 such people who are motivated by righteousness.",
+                  "So let us allow for a thirty percent decline in the spirit of righteousness since Genroku. At seventy percent of the old rate we get 3,290 for every seven million.",
                   "ゆえに元禄年中より人の義気に三割を減じて七掛けにすれば、七百万につき三千二百九十の割合なり。"
                 ],
                 [
@@ -5856,7 +6324,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1240"
         }
       ],
       "title": "Rank and hypocrisy"
@@ -5939,8 +6408,14 @@
                   "活用なき学問は無学に等し。"
                 ],
                 [
-                  "In the past, there were scholars who studied Zhu Xi’s teachings. They spent many years studying in Edo. They copied the teachings of various great scholars. Over several years, they managed to create hundreds of copies of these teachings. Now that they had achieved great success in their studies, they decided to return to their hometown.",
-                  "[在昔|ざいせき]或る朱子学の書生、多年江戸に修業して、その学流につき諸大家の説を写し取り、日夜怠らずして数年の間にその写本数百巻を成し、もはや学問も成業したるがゆえに故郷へ帰るべしとて、"
+                  [
+                    "Long ago a student of Zhu Xi’s teachings spent years studying in Edo, copying the views of the great authorities of his school.",
+                    "[在昔|ざいせき]或る朱子学の書生、多年江戸に修業して、その学流につき諸大家の説を写し取り、"
+                  ],
+                  [
+                    "Working day and night, in a few years he filled several hundred manuscript volumes. His studies now complete, he planned to go home.",
+                    "日夜怠らずして数年の間にその写本数百巻を成し、もはや学問も成業したるがゆえに故郷へ帰るべしとて、"
+                  ]
                 ],
                 [
                   "His body was carried down the Tokaido route. The manuscript was placed in a chest, and then it was loaded onto ships for transportation. Unfortunately, during the journey along the Far East coast, the ship encountered difficulties.",
@@ -6051,7 +6526,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1350"
         },
         {
           "title": "Conduct and judgment",
@@ -6371,7 +6847,7 @@
                   "徒党もここに止まり、勝敗栄辱ともに他の有様の全体を目的とすることを知らずして、万民太平を謡うか、または[兄弟|けいてい][墻|かき]に[鬩|せめ]ぐのその間に、商売の権威に圧しられて国を失うたるものなり。"
                 ],
                 [
-                  "The merchants from foreign countries have no enemies in Ajya.",
+                  "Wherever Western merchants go, they have no rival in Asia.",
                   "洋商の向かうところはアジヤに敵なし。"
                 ],
                 [
@@ -6384,7 +6860,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1360"
         }
       ],
       "title": "Public speaking and conduct"
@@ -6648,35 +7125,47 @@
               null,
               [
                 [
-                  "In nature, when people have no freedom to act as they please, their impulses inevitably lead them to resent others.",
+                  "By human nature, people denied freedom of action are bound to resent others.",
                   "元来人の性情において働きに自由を得ざれば、その勢い必ず他を怨望せざるを得ず。"
                 ],
                 [
-                  "The clear principle of cause and effect is like sowing wheat, resulting in the growth of wheat.",
+                  "The link between cause and effect is as plain as the fact that sowing wheat produces wheat.",
                   "因果応報の明らかなるは、麦を[蒔|ま]きて麦の生ずるがごとし。"
                 ],
                 [
-                  "It’s quite unfortunate that Confucius, who received the title of “sage,” didn’t understand this principle at all. He simply complained about it without any real solutions or ideas.",
+                  "It hardly inspires confidence to hear that Confucius, renowned as a sage, failed to grasp this principle and could do nothing but grumble.",
                   "聖人の名を得たる孔夫子がこの理を知らず、別に工夫もなくしていたずらに愚痴をこぼすとはあまりたのもしからぬ話なり。"
                 ],
                 [
-                  "In fact, during the time of Confucius, more than two thousand years had passed since the Meiji era. It was a time of barbarism and ignorance.",
+                  "The age of Confucius, after all, lay more than two thousand years before Meiji. It was a rough and uncultivated age.",
                   "そもそも孔子の時代は明治を去ること二千有余年、野蛮[草昧|そうまい]の世の中なれば、"
                 ],
                 [
-                  "The teachings should also be in accordance with the customs and traditions of that era. In order to maintain the hearts of people throughout the world, it is necessary to impose certain rules and restrictions on knowledge.",
-                  "教えの趣意もその時代の風俗人情に従い、天下の人心を維持せんがためには、知りてことさらに束縛するの権道なかるべからず。"
+                  [
+                    "The intent of his teaching had to suit the customs and sentiments of the time.",
+                    "教えの趣意もその時代の風俗人情に従い、"
+                  ],
+                  [
+                    "To hold the hearts of the people together he must sometimes have found it expedient to impose restraints deliberately, knowing what he was doing.",
+                    "天下の人心を維持せんがためには、知りてことさらに束縛するの権道なかるべからず。"
+                  ]
                 ],
                 [
-                  "If Confucius had been truly a sage, and if he had possessed the wisdom to foresee things that will happen in the future, then it would certainly not have been possible for those who ruled at that time to act in ways that would lead to people’s hearts being filled with dissatisfaction.",
-                  "もし孔子をして真の聖人ならしめ、万世の後を洞察するの明識あらしめなば、当時の権道をもって必ず心に[慊|こころよ]しとしたることはなかるべし。"
+                  [
+                    "If Confucius was indeed a sage with the discernment to see ten thousand generations ahead,",
+                    "もし孔子をして真の聖人ならしめ、万世の後を洞察するの明識あらしめなば、"
+                  ],
+                  [
+                    "he surely cannot have been content in his heart with the expedients of his day.",
+                    "当時の権道をもって必ず心に[慊|こころよ]しとしたることはなかるべし。"
+                  ]
                 ],
                 [
-                  "Therefore, those who study Confucius in later generations must take into account the ideas of that time period when making decisions.",
+                  "So those who study Confucius in later ages must take the times into account in choosing what to keep and what to discard.",
                   "ゆえに後世の孔子を学ぶ者は、時代の考えを勘定のうちに入れて取捨せざるべからず。"
                 ],
                 [
-                  "Those who want to continue practicing the teachings that were carried out two thousand years ago, and who want to replicate those teachings during the Meiji period, must be people who have no knowledge of the current market conditions of various things.",
+                  "With people who would copy out teachings practiced two thousand years ago and apply them unchanged in the Meiji era, there is no discussing the current worth of anything.",
                   "二千年前に行なわれたる教えをそのままに、しき写しして明治年間に行なわんとする者は、ともに事物の相場を談ずべからざる人なり。"
                 ]
               ]
@@ -6901,7 +7390,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1470"
         }
       ],
       "title": "The harm of resentment"
@@ -7033,7 +7523,7 @@
                   "貧書生が「われに万両の金あれば、明日より日本国中の[門並|かどな]みに学校を設けて家に不学の輩なからしめん」と言う者を、"
                 ],
                 [
-                  "If it is truly possible to become the adoptive son of Mitsuishi and Kōnoike through a good matchmaking arrangement today, then surely it should be possible to do so.",
+                  "If by a lucky connection he were adopted into the Mitsui or Kōnoike family today, would he really do as he says?",
                   "今日良縁によりて三井・鴻ノ池の養子たらしむることあらば、はたしてその言のごとくなるべきや。"
                 ],
                 [
@@ -7215,7 +7705,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1580"
         },
         {
           "title": "The meanings of care",
@@ -7451,7 +7942,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1590"
         }
       ],
       "title": "Self-examination and care"
@@ -7480,7 +7972,7 @@
                   "娘の縁談に[家相見|かそうみ]の指図を信じて良夫を失い、熱病に医師を招かずして念仏を申すは[阿弥陀如来|あみだにょらい]を信ずるがためなり。"
                 ],
                 [
-                  "It is faith in Fudō Myōō that costs them their lives in a twenty-one-day fast.",
+                  "A man who dies in a fast of three times seven days does so out of faith in Fudō Myōō.",
                   "三七日の断食に落命するは[不動明王|ふどうみょうおう]を信ずるがゆえなり。"
                 ],
                 [
@@ -7513,23 +8005,39 @@
                   "西洋諸国の人民が今日の文明に達したるその源を尋ぬれば、疑いの一点より出でざるものなし。"
                 ],
                 [
-                  "Galileo questioned the old theories of astronomy and invented the theory of Earth’s rotation. Galvani questioned the idea that frog legs could contract, and thus invented the theory of animal electricity. Newton questioned the laws of gravity after observing how apples fall from trees.",
-                  "ガリレオが天文の旧説を疑いて地動を発明し、ガルハニが[蟆|がま]の脚の[搐搦|ちくじゃく]するを疑いて動物のエレキを発明し、ニュートンが[林檎|りんご]の落つるを見て重力の理に疑いを起こし、"
+                  [
+                    "Galileo questioned the old astronomy and discovered that the earth moves.",
+                    "ガリレオが天文の旧説を疑いて地動を発明し、"
+                  ],
+                  [
+                    "Galvani wondered at the twitch of a frog’s leg and discovered animal electricity.",
+                    "ガルハニが[蟆|がま]の脚の[搐搦|ちくじゃく]するを疑いて動物のエレキを発明し、"
+                  ],
+                  [
+                    "Newton saw an apple fall and began to question the principle of gravity.",
+                    "ニュートンが[林檎|りんご]の落つるを見て重力の理に疑いを起こし、"
+                  ]
                 ],
                 [
-                  "It seems that Watt, by manipulating the steam from the iron pot, raised doubts regarding the effectiveness of the steam. But in truth, all of them reached the truth through a path of doubt.",
-                  "ワットが鉄瓶の湯気を[弄|もてあそ]んで蒸気の働きに疑いを生じたるがごとく、いずれもみな疑いの路によりて真理の奥に達したるものと言うべし。"
+                  [
+                    "Watt played with the steam from an iron kettle and wondered how steam worked.",
+                    "ワットが鉄瓶の湯気を[弄|もてあそ]んで蒸気の働きに疑いを生じたるがごとく、"
+                  ],
+                  [
+                    "All these men, we may say, reached the depths of truth by following the path of doubt.",
+                    "いずれもみな疑いの路によりて真理の奥に達したるものと言うべし。"
+                  ]
                 ],
                 [
-                  "Beyond the realm of mere understanding and reasoning, when we look at the progress made in human affairs, it is also in this manner.",
+                  "Leave the investigation of things and principles and look at the progress of human affairs. Here too it is the same.",
                   "格物窮理の域を去りて、顧みて人事進歩の有様を見るもまたかくのごとし。"
                 ],
                 [
-                  "The person who doubted the validity of the laws regarding slavery and thereby ended all forms of cruelty in history was Thomas Clarendon.",
+                  "It was Thomas Clarkson who questioned the justice of the slave trade and cut off a source of misery for generations to come.",
                   "売奴法の当否を疑いて天下後世に惨毒の源を絶えたる者は、トーマス・クラレクソンなり。"
                 ],
                 [
-                  "The person who doubted the absurdities of Roman religion and made changes to its teachings was Martin Luther.",
+                  "It was Martin Luther who questioned the falsehoods of the Roman Church and gave religious teaching a new face.",
                   "ローマ宗教の妄誕を疑いて教法に一面目を改めたる者はマルチン・ルーザなり。"
                 ],
                 [
@@ -7550,11 +8058,11 @@
               null,
               [
                 [
-                  "In current human resources management practices, men are responsible for working outside, while women are in charge of managing internal affairs. This relationship seems to be quite natural.",
+                  "In our present arrangements men attend to affairs outside and women manage the household. The relation seems almost natural.",
                   "今の人事において男子は外を務め婦人は内を治むるとてその関係ほとんど天然なるがごとくなれども、"
                 ],
                 [
-                  "Stuart Mill wrote “On Women’s Roles”, attempting to break away from this unchanging and irrevocable habit.",
+                  "Yet John Stuart Mill wrote The Subjection of Women to challenge this supposedly eternal and unalterable custom.",
                   "スチュアルト・ミルは『婦人論』を著わして、万古一定動かすべからざるのこの習慣を破らんことを試みたり。"
                 ],
                 [
@@ -7757,11 +8265,11 @@
               null,
               [
                 [
-                  "Let’s assume that, for now, we trade Eastern and Western customs and traditions. Then, let’s use the words from Professor Kaizho’s commentary to describe this situation.",
+                  "Suppose we exchanged the customs of East and West and submitted them to Professor Civilization for judgment. Let me imagine and record what he would say.",
                   "仮りに今、東西の風俗習慣を交易して開化先生の評論に付し、その評論の言葉を想像してこれを記さん。"
                 ],
                 [
-                  "Westerners bathe in water every day. If Japanese people only bathe once or twice a month, then, Mr. Kaizō, you shouldn’t comment on this.",
+                  "If Westerners bathed daily and the Japanese only once or twice a month, Professor Civilization would pass the following judgment.",
                   "西洋人は日に浴湯して日本人の浴湯は一月わずかに一、二次ならば、開化先生これを評して言わん、"
                 ],
                 [
@@ -7855,75 +8363,117 @@
               null,
               [
                 [
-                  "There is no end to listing these items.",
+                  "There would be no end to such examples.",
                   "これらの箇条を枚挙すれば際限あることなし。"
                 ],
                 [
-                  "Let’s move on to something a little more noble. Let’s talk about the principles involved in this matter.",
+                  "Let us rise a little higher and turn to religion.",
                   "今少しく高尚に進みて宗旨のことに及ばん。"
                 ],
                 [
-                  "Four hundred years ago, in the West, there was the monk Honen. In Japan, there was Martin Luther. Honen brought about reforms to Buddhism in the West, and he also spread the Pure Land School of Buddhism throughout the West.",
-                  "四百年前西洋に[親鸞|しんらん]上人を生じ、日本にマルチン・ルーザを生じ、上人は西洋に行なわるる仏法を改革して浄土真宗を[弘|ひろ]め、"
+                  [
+                    "Suppose that four hundred years ago Shinran had been born in the West and Martin Luther in Japan.",
+                    "四百年前西洋に[親鸞|しんらん]上人を生じ、日本にマルチン・ルーザを生じ、"
+                  ],
+                  [
+                    "Suppose Shinran had reformed the Buddhism practiced in the West and spread the teachings of the True Pure Land school,",
+                    "上人は西洋に行なわるる仏法を改革して浄土真宗を[弘|ひろ]め、"
+                  ]
                 ],
                 [
-                  "If Luza were to introduce Protestant teachings in opposition to the Japanese Roman religion, then those who argue against this must surely say that “the true purpose of religion is to save people, not to kill them.”",
-                  "ルーザは日本のローマ宗教に敵してプロテスタントの教えを開きたることあらば、論者必ず評して言わん、「宗教の大趣意は[衆生済度|しゅじょうさいど]にありて人を殺すにあらず。"
+                  [
+                    "while Luther had challenged the Roman Church in Japan and founded Protestantism.",
+                    "ルーザは日本のローマ宗教に敵してプロテスタントの教えを開きたることあらば、"
+                  ],
+                  [
+                    "Our critic would surely say, “The great purpose of religion is to save all living beings. It is no part of it to kill.",
+                    "論者必ず評して言わん、「宗教の大趣意は[衆生済度|しゅじょうさいど]にありて人を殺すにあらず。"
+                  ]
                 ],
                 [
-                  "Indeed, if one misinterprets this intention, then it becomes worthless to even consider it at all.",
+                  "Miss that purpose and the rest is scarcely worth considering.",
                   "いやしくもこの趣意を誤ればその余は見るに足らざるなり。"
                 ],
                 [
-                  "The Western Zen master, Honen, often practiced this principle. He would lie in the wilderness, using stones as his pillow. Despite all the hardships he faced, he used all his energy to reform the religion of that country. Eventually, he succeeded in converting most of the people in that country.",
-                  "西洋の親鸞上人はよくこの旨を体し、野に[臥|ふ]し、石を枕にし、千辛万苦、生涯の力を尽くしてついにその国の宗教を改革し、今日に至りては全国人民の大半を[教化|きょうげ]したり。"
+                  [
+                    "“Shinran of the West understood this well. He slept in the fields with a stone for a pillow and endured a thousand hardships.",
+                    "西洋の親鸞上人はよくこの旨を体し、野に[臥|ふ]し、石を枕にし、千辛万苦、"
+                  ],
+                  [
+                    "He devoted his life to reforming the religion of his country and by now has converted the greater part of its people.",
+                    "生涯の力を尽くしてついにその国の宗教を改革し、今日に至りては全国人民の大半を[教化|きょうげ]したり。"
+                  ]
                 ],
                 [
-                  "Although this evangelization was extensive and far-reaching, after the death of the saint, those who became his followers continued to be involved in religious matters.",
+                  "“Yet for all the extent of his influence, after his death his followers, in matters of religion,",
                   "その教化の広大なることかくのごとしといえども、上人の死後、その門徒なる者、宗教の事につき、"
                 ],
                 [
-                  "It can be said that those who did not intentionally kill people from other religions, nor were killed themselves, truly transformed people through their religious virtues.",
+                  "neither killed people of other sects nor were killed by them. We may say that they won others over by religious virtue alone.",
                   "あえて他宗の人を殺したることなくまた殺されたることもなきは、もっぱら宗徳をもって人を化したるものと言うべし。"
                 ],
                 [
-                  "Looking at the situation in Japan, it can be said that even when Luza stepped into the world and opposed the old religion of Rome, it wasn’t easy for the followers of Rome to simply submit to him. The old religion was like a tiger, while the new religion was like a wolf.",
-                  "顧みて日本の有様を見れば、ルーザひとたび世に出でてローマの旧教に敵対したりといえども、ローマの宗徒容易にこれに服するにあらず、旧教は虎のごとく新教は狼のごとく、"
+                  [
+                    "“Look now at Japan. Luther came forward to challenge the old Church of Rome, but its adherents were slow to yield.",
+                    "顧みて日本の有様を見れば、ルーザひとたび世に出でてローマの旧教に敵対したりといえども、ローマの宗徒容易にこれに服するにあらず、"
+                  ],
+                  [
+                    "The old religion was a tiger and the new a wolf.",
+                    "旧教は虎のごとく新教は狼のごとく、"
+                  ]
                 ],
                 [
-                  "When tigers and wolves fight each other, blood is shed among the animals. After Luza’s death, people in Japan were killed for the sake of religion. The country was destroyed, and its resources were wasted. This tragedy is too painful to be described with words. It cannot be recorded by writing or spoken aloud.",
-                  "虎狼相闘い食肉流血、ルーザの死後、宗教のために日本の人民を殺し日本の国財を費やし、[師|いくさ]を起こし国を滅ぼしたるその禍は、筆もって記すべからず、口もって語るべからず、"
+                  [
+                    "“Tiger and wolf fought, tearing flesh and shedding blood.",
+                    "虎狼相闘い食肉流血、"
+                  ],
+                  [
+                    "After Luther’s death, people were killed in Japan for religion, the country’s wealth was spent, armies were raised and states destroyed. No pen can describe the calamities, no tongue recount them.",
+                    "ルーザの死後、宗教のために日本の人民を殺し日本の国財を費やし、[師|いくさ]を起こし国を滅ぼしたるその禍は、筆もって記すべからず、口もって語るべからず、"
+                  ]
                 ],
                 [
-                  "It’s truly brutal. Those barbaric Japanese people use the teachings of compassion to torment living beings. They kill innocent people because they have a tendency to love their enemies.",
+                  "“How bloodthirsty these barbarous Japanese are! With a teaching meant to save all beings they plunge the living into misery. With a religion of love for one’s enemies they slaughter their innocent fellows.",
                   "殺伐なるかな、野蛮の日本人は、衆生済度の教えをもって生霊を塗炭に[陥|おとしい]れ、敵を愛するの宗旨によりて[無辜|むこ]の同類を[屠|ほふ]り、"
                 ],
                 [
-                  "As of today, if we ask about the results of these efforts, it can be said that the Protestant movement led by Luza has yet to succeed in converting even half of the Japanese people.",
+                  "“And what have they accomplished to this day? Luther’s new religion, we are told, has yet to convert even half the people of Japan.",
                   "今日に至りてその成跡[如何|いかん]を問えば、ルーザの新教はいまだ日本人民の半ばを化すること能わずと言えり。"
                 ],
                 [
-                  "It seems that the religions of the East and West differ in their nature.",
+                  "“Such is the difference between religion in East and West.",
                   "東西の宗教その趣を異にすることかくのごとし。"
                 ],
                 [
-                  "It has been a long time since I last entertained any doubts regarding this matter. However, I still haven’t been able to determine the exact cause of it.",
+                  "“I have long wondered about this, yet I have found no certain explanation.",
                   "余輩ここに疑いを[容|い]るること日すでに久しといえども、いまだその原因の確かなるものを得ず。"
                 ],
                 [
-                  "It seems that both Japanese Shintoism and Western Buddhism have similar characteristics. However, when practiced in barbaric lands, they tend to lead to a violent approach. On the other hand, when practiced in civilized countries, they tend to promote a more gentle and harmonious approach.",
-                  "[竊|ひそか]に[按|あん]ずるに日本の耶蘇教も西洋の仏法も、その性質は同一なれども、野蛮の国土に行なわるればおのずから殺伐の気を促し、文明の国に行なわるればおのずから温厚の風を存するによりて然るものか、"
+                  [
+                    "“I venture to ask whether Christianity in Japan and Buddhism in the West might be alike in nature.",
+                    "[竊|ひそか]に[按|あん]ずるに日本の耶蘇教も西洋の仏法も、その性質は同一なれども、"
+                  ],
+                  [
+                    "Could it be that a religion fosters bloodshed when practiced in a barbarous country and preserves gentle manners when practiced in a civilized one?",
+                    "野蛮の国土に行なわるればおのずから殺伐の気を促し、文明の国に行なわるればおのずから温厚の風を存するによりて然るものか、"
+                  ]
                 ],
                 [
-                  "Or, perhaps, Eastern Yezuism and Western Buddhism have different elements from the beginning, and that’s why they are distinct from each other.",
+                  "“Or have Christianity in the East and Buddhism in the West differed in their elements from the very beginning?",
                   "あるいは東方の耶蘇教と西方の仏法とは、はじめよりその元素を異にするによりて然るものか、"
                 ],
                 [
-                  "Or, there must be a difference between the Japanese Luza, who was the founder of reform movements, and the Western Zen master Honen. There cannot be any arbitrary judgment regarding which of them is superior in terms of their virtues and principles.",
-                  "あるいは改革の始祖たる日本のルーザと西洋の親鸞上人とその徳義に優劣ありて然るものか、みだりに浅見をもって臆断すべからず。"
+                  [
+                    "“Or does the difference lie in the relative merits of the two reformers, Luther of Japan and Shinran of the West?",
+                    "あるいは改革の始祖たる日本のルーザと西洋の親鸞上人とその徳義に優劣ありて然るものか、"
+                  ],
+                  [
+                    "We must resist the temptation to judge rashly on the strength of shallow impressions.",
+                    "みだりに浅見をもって臆断すべからず。"
+                  ]
                 ],
                 [
-                  "“We can only wait for the opinions of those who are learned and wise in the future.”",
+                  "“We can only await the considered verdict of learned men in generations to come.”",
                   "ただ後世博識家の確説を待つのみ」と。"
                 ]
               ]
@@ -8024,7 +8574,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1700"
         }
       ],
       "title": "Doubt and judgment"
@@ -8201,7 +8752,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1810"
         },
         {
           "title": "Intentions and actions",
@@ -8532,7 +9084,8 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1820"
         }
       ],
       "title": "Independence in practice"
@@ -8590,11 +9143,17 @@
                   "[目付|めつけ]に目をつけるがために目付を置き、監察を監察するがために監察を命じ、結局なんの取締りにもならずしていたずらに人の気配を損じたるの奇談は、古今にその例はなはだ多し。"
                 ],
                 [
-                  "Also, the products from Mitsui and Daifu were sold at their recommended prices. There was no need to change anything about their quality or characteristics. Since these products were created by Maqin, they were definitely interesting. Many people ordered these products just because they heard the titles of the items.",
-                  "また三井・大丸の品は[正札|しょうふだ]にて大丈夫なりとて品柄をも改めずしてこれを買い、馬琴の作なれば必ずおもしろしとて、表題ばかりを聞きて注文する者多し。"
+                  [
+                    "People buy goods from Mitsui and Daimaru without inspecting their quality, confident that the marked price is reliable.",
+                    "また三井・大丸の品は[正札|しょうふだ]にて大丈夫なりとて品柄をも改めずしてこれを買い、"
+                  ],
+                  [
+                    "Many order a work by Bakin on hearing the title alone, certain it will be entertaining.",
+                    "馬琴の作なれば必ずおもしろしとて、表題ばかりを聞きて注文する者多し。"
+                  ]
                 ],
                 [
-                  "Therefore, Mitsui and Daifu’s stores became even more prosperous. Meanwhile, Maqin’s books became even more popular. This was a great advantage for both business and writing activities.",
+                  "Thus the shops of Mitsui and Daimaru prosper more and more, and Bakin’s books circulate ever more widely. Reputation greatly favors both commerce and authorship.",
                   "ゆえに三井・大丸の店はますます繁盛し、馬琴の著書はますます流行して、商売にも著述にもはなはだ都合よきことあり。"
                 ],
                 [
@@ -8817,7 +9376,7 @@
                   "「円き水晶の玉」と言うばかりなれども、もしこの教師が言葉に富みて言い回しのよき人物にして、"
                 ],
                 [
-                  "“Enki” refers to something that has a rounded shape, similar to a dumpling. “Kusui” refers to glass that is extracted from mountains. There are many kinds of kusui produced in Kōsho region.",
+                  "“Round means without corners, like a dumpling. Crystal is a kind of glass dug out of the mountains. There is plenty of it in Kōshū, for instance.",
                   "「円きとは[角|かど]の取れて団子のようなということ、水晶とは山から掘り出すガラスのようなもので甲州なぞからいくらも出ます。"
                 ],
                 [
@@ -9057,11 +9616,11 @@
                   "人望栄名なぞの話はしばらく[擱|お]き、今日世間に知己朋友の多きは、差し向きの便利にあらずや。"
                 ],
                 [
-                  "You might run into someone on the streets of Ginza today who shared your boat at the Miya crossing years ago, and the unexpected encounter might benefit you both.",
+                  "Someone who once crossed with you on the Miya ferry may turn up in the streets of Ginza today, to the unexpected benefit of you both.",
                   "先年宮の渡しに同船したる人を、今日銀座の往来に見かけて双方図らず便利を得ることあり。"
                 ],
                 [
-                  "The greengrocer who comes to your door this year may be the very person who looks after you next year when you have a stomachache at an inn on the Ōshū highway.",
+                  "The greengrocer who calls at your door this year may nurse you through a stomachache at an inn on the Ōshū highway next year.",
                   "今年出入りの八百屋が、来年奥州街道の[旅籠屋|はたごや]にて腹痛の介抱してくれることもあらん。"
                 ]
               ]
@@ -9107,10 +9666,410 @@
                 ]
               ]
             ]
-          ]
+          ],
+          "sourceAnchor": "midashi1930"
         }
       ],
       "title": "Public esteem"
+    }
+  ],
+  "names": [
+    {
+      "name": "Teaching of Words of Truth",
+      "native": "実語教",
+      "period": "Jitsugokyō",
+      "note": "A verse primer long used in elementary education. Fukuzawa quotes its opening contrast between study and ignorance."
+    },
+    {
+      "name": "Nakatsu",
+      "native": "中津",
+      "period": "Buzen province",
+      "note": "Castle town in present-day Ōita. Fukuzawa and Obata wrote the first installment for the opening of a school here. In the tenth installment the transcription reads 中律.",
+      "en": "Nakatsu",
+      "ja": "中津|中律"
+    },
+    {
+      "name": "Keiō Gijuku",
+      "native": "慶応義塾",
+      "period": "Private school in Tokyo",
+      "note": "Fukuzawa’s school, named Keiō Gijuku in 1868. It printed the opening installment. The New Year’s address in Part V speaks to its members.",
+      "en": "Keiō(?: Gijuku)?",
+      "ja": "(?:慶応)?義塾"
+    },
+    {
+      "name": "Fukuzawa Yukichi",
+      "native": "福沢諭吉",
+      "period": "1835–1901",
+      "note": "Author of the series and founder of Keiō. He signs the first installment with Obata and appears as the petitioner in the dispute over a teacher in Part VI."
+    },
+    {
+      "name": "Obata Tokujirō",
+      "native": "小幡篤次郎",
+      "period": "1842–1905",
+      "note": "Educator from Nakatsu and colleague of Fukuzawa at Keiō. He coauthored the first installment."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era in which Commodore Perry’s fleet arrived in Japan. Fukuzawa takes this as the beginning of a new period in foreign trade."
+    },
+    {
+      "name": "Tōkaidō",
+      "native": "東海道",
+      "period": "Edo-period highway",
+      "note": "Principal road between Edo and Kyoto along the Pacific coast. The passage recalls the procession carrying tea for the shogun.",
+      "en": "Tōkaidō|Tokaido"
+    },
+    {
+      "name": "Analects",
+      "native": "論語",
+      "period": "Rongo",
+      "note": "Collection of sayings and conversations associated with Confucius and his disciples."
+    },
+    {
+      "name": "Confucius",
+      "native": "孔子",
+      "period": "551–479 BCE",
+      "note": "The teacher whose sayings appear in the Analects. Fukuzawa repeatedly asks how far the authority of an ancient teacher extends."
+    },
+    {
+      "name": "Imagawa Yoshimoto",
+      "native": "今川義元",
+      "period": "1519–1560",
+      "note": "Lord of Suruga killed at Okehazama. The house of Imagawa survived the battle under his son. Fukuzawa compresses its decline into the story of a single day.",
+      "en": "(?:Imagawa )?Yoshimoto|Imagawa",
+      "ja": "今川義元|義元|今川"
+    },
+    {
+      "name": "Oda Nobunaga",
+      "native": "織田信長",
+      "period": "1534–1582",
+      "note": "Lord of Owari who defeated Imagawa Yoshimoto at Okehazama in 1560.",
+      "en": "(?:Oda )?Nobunaga",
+      "ja": "(?:織田)?信長"
+    },
+    {
+      "name": "Okehazama",
+      "native": "桶狭間",
+      "period": "Owari province",
+      "note": "Site of the battle of 1560 in which Imagawa Yoshimoto died. Fukuzawa contrasts the rout with French resistance after Sedan."
+    },
+    {
+      "name": "Suruga",
+      "native": "駿河",
+      "period": "Province of central Japan",
+      "note": "Home province of the Imagawa, in present-day Shizuoka Prefecture."
+    },
+    {
+      "name": "Napoleon III",
+      "native": "ナポレオン",
+      "period": "1808–1873",
+      "note": "Emperor of the French captured at Sedan in September 1870 during the Franco-Prussian War. French resistance continued after his capture.",
+      "en": "Napoleon(?: III)?"
+    },
+    {
+      "name": "Prussia",
+      "native": "プロイセン",
+      "period": "Kingdom in central Europe",
+      "note": "Prussia led the German coalition against France in 1870–71.",
+      "en": "Prussia|Prussians?"
+    },
+    {
+      "name": "Yokohama",
+      "native": "横浜",
+      "period": "Treaty port",
+      "note": "The port opened to foreign trade in 1859. Fukuzawa imagines the impression its foreign trading houses made on visiting merchants."
+    },
+    {
+      "name": "Three Great Houses",
+      "native": "御三家",
+      "period": "Gosanke",
+      "note": "The Owari, Kii and Mito branches of the Tokugawa. Here the prestige of their names gives leverage to lenders."
+    },
+    {
+      "name": "Ashikaga",
+      "native": "足利",
+      "period": "1336–1573",
+      "note": "Family of the Muromachi shoguns. Fukuzawa pairs their rule with that of the Tokugawa."
+    },
+    {
+      "name": "Tokugawa",
+      "native": "徳川",
+      "period": "1603–1868",
+      "note": "House of the shoguns who ruled from Edo. The judgment against Asano discussed here was issued by their government."
+    },
+    {
+      "name": "James Watt",
+      "native": "ワット",
+      "period": "1736–1819",
+      "note": "Scottish engineer whose improvements to existing steam engines greatly extended their use. Fukuzawa credits him with the invention itself.",
+      "en": "(?:James )?Watt"
+    },
+    {
+      "name": "George Stephenson",
+      "native": "ステフェンソン",
+      "period": "1781–1848",
+      "note": "English engineer associated with early steam railways. See also the biographical account in the supplement to Seiyō jijō.",
+      "en": "(?:George )?Stephenson"
+    },
+    {
+      "name": "Adam Smith",
+      "native": "アダム・スミス",
+      "period": "1723–1790",
+      "note": "Scottish moral philosopher and author of The Wealth of Nations. He is Fukuzawa’s example of a scholar changing commerce from outside government."
+    },
+    {
+      "name": "Akō",
+      "native": "赤穂",
+      "period": "Harima province",
+      "note": "Domain of the Asano family. Fukuzawa questions the praise given to the forty-seven retainers who avenged their lord. He returns to them in Part XI."
+    },
+    {
+      "name": "Asano Takumi no Kami",
+      "native": "浅野内匠頭",
+      "period": "1667–1701",
+      "note": "Asano Naganori, lord of Akō. Takumi no Kami was his court title. He was ordered to commit seppuku after attacking Kira in Edo Castle.",
+      "en": "(?:Asano )?Takumi no Kami",
+      "ja": "(?:浅野)?内匠頭"
+    },
+    {
+      "name": "Kira Kōzuke no Suke",
+      "native": "吉良上野介",
+      "period": "1641–1703",
+      "note": "Kira Yoshinaka, a shogunal official versed in court ceremonial. Kōzuke no Suke was his title. The Akō retainers killed him in the twelfth month of Genroku 15.",
+      "en": "(?:Kira )?Kōzuke no Suke",
+      "ja": "(?:吉良)?上野介"
+    },
+    {
+      "name": "Ōta Sukeyoshi",
+      "native": "太田資美",
+      "period": "1854–1913",
+      "note": "Former lord of Kakegawa and later Shibayama. He paid for a teacher at Keiō and sought permission to hire a successor.",
+      "en": "Ōta(?: Sukeyoshi)?",
+      "ja": "太田(?:資美|氏|君)"
+    },
+    {
+      "name": "Ministry of Education",
+      "native": "文部省",
+      "period": "Established in 1871",
+      "note": "The central ministry responsible for schooling. Its rule on teachers’ qualifications is the subject of the petition to Tokyo Prefecture.",
+      "en": "(?:Ministry of Education|ministry)"
+    },
+    {
+      "name": "Tokyo Prefecture",
+      "native": "東京府",
+      "period": "Tōkyō-fu",
+      "note": "The prefectural authority to which Ōta submitted his request to employ a teacher at Keiō."
+    },
+    {
+      "name": "Sakura Sōgorō",
+      "native": "佐倉宗五郎",
+      "period": "Seventeenth-century tradition",
+      "note": "Remembered as a village headman who petitioned on behalf of farmers and was put to death. Fukuzawa warns that his account comes from popular literature.",
+      "en": "(?:Sakura )?Sōgorō",
+      "ja": "(?:佐倉)?宗五郎"
+    },
+    {
+      "name": "Francis Wayland",
+      "native": "エイランド",
+      "period": "1796–1865",
+      "note": "American educator and author of The Elements of Moral Science. Fukuzawa begins his argument against arbitrary authority with this work.",
+      "en": "(?:Francis )?Wayland"
+    },
+    {
+      "name": "Moral Science",
+      "native": "モラル・サイヤンス",
+      "period": "1835",
+      "note": "Francis Wayland’s The Elements of Moral Science, a textbook of ethics. The passage concerns a person’s right to govern mind and body."
+    },
+    {
+      "name": "The Greater Learning for Women",
+      "native": "女大学",
+      "period": "Onna daigaku",
+      "note": "A conduct manual for women circulating in the Edo period. Fukuzawa tests its prescriptions by asking what an obedient wife should do about a dissolute husband."
+    },
+    {
+      "name": "Mencius",
+      "native": "孟子",
+      "period": "Fourth century BCE",
+      "note": "Chinese thinker associated with the text of the same name. Fukuzawa takes issue with an appeal to filial duty.",
+      "en": "Mencius|Mengzi"
+    },
+    {
+      "name": "Twenty-Four Filial Exemplars",
+      "native": "二十四孝",
+      "period": "Nijūshikō",
+      "note": "A collection of Chinese stories of devotion to parents, widely read and illustrated in Japan.",
+      "en": "Twenty-Four Filial Exemplars"
+    },
+    {
+      "name": "Hōreki",
+      "native": "宝暦",
+      "period": "1751–1764",
+      "note": "Japanese era to which Fukuzawa traces the beginnings of Western learning in his country."
+    },
+    {
+      "name": "Rangaku kotohajime",
+      "native": "蘭学事始",
+      "period": "Sugita Genpaku",
+      "note": "An account of the beginnings of Dutch studies in Japan. Fukuzawa helped bring this reminiscence into print."
+    },
+    {
+      "name": "Chūsuke",
+      "native": "忠助",
+      "period": "An illustrative name",
+      "note": "The shop clerk in Fukuzawa’s example of a master who withholds knowledge of the accounts. The name suggests loyal service."
+    },
+    {
+      "name": "Genroku",
+      "native": "元禄",
+      "period": "1688–1704",
+      "note": "The Akō vendetta took place in this era. Fukuzawa uses the forty-seven retainers in a mock calculation about public virtue."
+    },
+    {
+      "name": "Zhu Xi",
+      "native": "朱子",
+      "period": "1130–1200",
+      "note": "Song scholar whose commentaries shaped the study of the Four Books in Japan. Here a student copies authorities for years on end."
+    },
+    {
+      "name": "Edo",
+      "native": "江戸",
+      "period": "Tokugawa capital",
+      "note": "The shogun’s seat and a center of learning. Renamed Tokyo in 1868."
+    },
+    {
+      "name": "Mitsui",
+      "native": "三井",
+      "period": "Merchant house",
+      "note": "A family prominent in textiles and finance. Fukuzawa uses the trust inspired by its name to explain the value of reputation."
+    },
+    {
+      "name": "Kōnoike",
+      "native": "鴻ノ池",
+      "period": "Merchant house",
+      "note": "An Osaka merchant and banking family. Adoption into the household is a test of a critic’s professed indifference to wealth."
+    },
+    {
+      "name": "Amida",
+      "native": "阿弥陀如来",
+      "period": "Amitābha",
+      "note": "Buddha of the Western Pure Land. Fukuzawa’s example concerns reliance on recitation of the Buddha’s name during illness.",
+      "en": "Amida(?: Buddha)?"
+    },
+    {
+      "name": "Fudō Myōō",
+      "native": "不動明王",
+      "period": "Acala",
+      "note": "Buddhist wisdom king associated with ascetic practice. The example concerns a prolonged fast."
+    },
+    {
+      "name": "Galileo",
+      "native": "ガリレオ",
+      "period": "1564–1642",
+      "note": "Italian astronomer who defended the motion of the earth. Fukuzawa uses his challenge to received astronomy as an example of inquiry."
+    },
+    {
+      "name": "Luigi Galvani",
+      "native": "ガルハニ",
+      "period": "1737–1798",
+      "note": "Italian physician who investigated electrical stimulation of muscles in frogs. The printed spelling represents his surname.",
+      "en": "(?:Luigi )?Galvani"
+    },
+    {
+      "name": "Isaac Newton",
+      "native": "ニュートン",
+      "period": "1642–1727",
+      "note": "English natural philosopher. The falling apple is a familiar anecdote about his inquiry into gravitation.",
+      "en": "(?:Isaac )?Newton"
+    },
+    {
+      "name": "Thomas Clarkson",
+      "native": "トーマス・クラレクソン",
+      "period": "1760–1846",
+      "note": "British abolitionist who collected evidence against the slave trade. Fukuzawa gives a single reformer credit for a much wider campaign."
+    },
+    {
+      "name": "Martin Luther",
+      "native": "マルチン・ルーザ",
+      "period": "1483–1546",
+      "note": "German reformer. Later in Part XV Fukuzawa imagines Luther born in Japan and Shinran born in the West, reversing the usual terms of comparison.",
+      "en": "(?:Martin )?Luther",
+      "ja": "(?:マルチン・)?ルーザ"
+    },
+    {
+      "name": "John Stuart Mill",
+      "native": "スチュアルト・ミル",
+      "period": "1806–1873",
+      "note": "British philosopher and political economist. Fukuzawa cites his attack on the legal subordination of women."
+    },
+    {
+      "name": "The Subjection of Women",
+      "native": "婦人論",
+      "period": "1869",
+      "note": "John Stuart Mill’s argument for equality between the sexes. Fukuzawa uses it to question the claim that the division of domestic labor is natural."
+    },
+    {
+      "name": "Professor Civilization",
+      "native": "開化先生",
+      "period": "Satirical speaker",
+      "note": "Fukuzawa’s imaginary critic praises whatever he believes Westerners do. Fukuzawa switches the customs of East and West to expose the critic’s assumptions."
+    },
+    {
+      "name": "Shinran",
+      "native": "親鸞",
+      "period": "1173–1263",
+      "note": "Japanese Buddhist teacher to whom Jōdo Shinshū traces its origins. The Western Shinran here is part of Fukuzawa’s thought experiment."
+    },
+    {
+      "name": "True Pure Land school",
+      "native": "浄土真宗",
+      "period": "Jōdo Shinshū",
+      "note": "Buddhist tradition rooted in Shinran’s teaching. The passage imagines its spread in Europe."
+    },
+    {
+      "name": "Daimaru",
+      "native": "大丸",
+      "period": "Merchant house",
+      "note": "A drapery business founded in Kyoto in 1717. Here its marked prices exemplify the commercial value of a trusted name."
+    },
+    {
+      "name": "Kyokutei Bakin",
+      "native": "馬琴",
+      "period": "1767–1848",
+      "note": "Author of the long novel Nansō Satomi hakkenden. The name alone, Fukuzawa says, sells a book.",
+      "en": "(?:Kyokutei )?Bakin"
+    },
+    {
+      "name": "Kōshū",
+      "native": "甲州",
+      "period": "Kai province",
+      "note": "An old name for the region of present-day Yamanashi Prefecture, known for rock crystal."
+    },
+    {
+      "name": "Miya ferry",
+      "native": "宮の渡し",
+      "period": "Tōkaidō",
+      "note": "The water crossing from Miya at Atsuta to Kuwana on the highway between Edo and Kyoto."
+    },
+    {
+      "name": "Ginza",
+      "native": "銀座",
+      "period": "Tokyo",
+      "note": "A commercial district in Tokyo. Here it is the setting for a chance meeting with a former traveling companion."
+    },
+    {
+      "name": "Ōshū highway",
+      "native": "奥州街道",
+      "period": "Ōshū kaidō",
+      "note": "Road north from Edo toward northeastern Japan. Fukuzawa imagines an unexpected friend at a posting inn."
+    },
+    {
+      "name": "Meiji",
+      "native": "明治",
+      "period": "1868–1912",
+      "note": "The Japanese era in which the installments appeared. Dates of the first installment use the old lunisolar calendar."
     }
   ]
 }

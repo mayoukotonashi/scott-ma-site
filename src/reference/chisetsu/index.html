@@ -13,16 +13,20 @@
   <meta property="og:url" content="https://www.scott-ma.com/reference/chisetsu/">
   <link rel="icon" href="seal.svg">
   <link rel="stylesheet" href="reader.css?v=8">
-  <script defer src="text.js"></script>
-  <script defer src="glossary.js"></script>
-  <script defer src="reader.js?v=16"></script>
+  <script defer src="../characters.js?v=1"></script>
+  <script defer src="../result-keys.js?v=1"></script>
+  <script defer src="text.js?v=2"></script>
+  <link rel="stylesheet" href="../meiji/guide.css?v=9">
+  <script defer src="../meiji/concepts.js?v=6"></script>
+  <script defer src="reader.js?v=17"></script>
+  <script defer src="../meiji/names.js?v=5"></script>
 </head>
-<body id="top">
+<body id="top" data-work="chisetsu">
   <a class="skip" href="#book">Skip to text</a>
   <header>
     <div class="brand">
       <a href="#top"><img src="seal.svg" alt="" width="35" height="35">Chisetsu</a>
-      <button id="rail-toggle" class="square" aria-controls="rail" aria-label="Toggle bookmarks" title="Toggle bookmarks" data-icon="panel"></button>
+      <button id="rail-toggle" class="square" aria-controls="rail" aria-label="Toggle contents" title="Toggle contents" data-icon="panel"></button>
     </div>
     <div class="tools">
       <button data-open="find" data-icon="search" aria-label="Search" title="Search (/)"><span>Search</span></button>
@@ -33,11 +37,11 @@
     <div class="meter"><div id="progress"></div></div>
   </header>
   <div id="scrim" hidden></div>
-  <aside id="rail" aria-label="Bookmarks">
+  <aside id="rail" aria-label="Contents">
     <div class="rail-scroll">
-      <div class="rail-title"><h2>Bookmarks</h2><button id="hide-rail" class="square" data-icon="close" aria-label="Close bookmarks"></button></div>
+      <div class="rail-title"><h2>Contents</h2><button id="hide-rail" class="square" data-icon="close" aria-label="Close contents"></button></div>
       <nav id="contents" aria-label="Parts and topics"></nav>
-      <p class="rail-note">Titles in parentheses are editorial.</p>
+      <p class="rail-note">Topic headings are editorial.</p>
       <div class="saves">
         <h3 data-icon="save">Saved passages <span id="total"></span></h3>
         <div id="saved"></div>
@@ -57,6 +61,8 @@
         </div>
         <div class="print"><img src="../../assets/rice-fields-sarashina.webp" alt="Moonlit rice terraces in Sarashina, a woodblock print by Utagawa Hiroshige"></div>
       </div>
+      <p class="editorial">How does the knowledge of many become a science? Compare the five installments in Japanese and English. Teal terms open the glossary. Dotted names open notes.</p>
+      <nav class="paths" aria-label="Selected passages"><a href="#part-1-5">Who should govern?</a><a href="#part-2-2">Collective knowledge</a><a href="#part-4-2">Science and art</a><a href="#part-5-4">Living languages</a></nav>
       <div class="compare">
         <div class="columns">
           <div>English <span>Translation</span></div>
@@ -97,7 +103,11 @@
     <div class="pad">
       <div class="setting">Text size <div><button class="square" id="less" aria-label="Smaller text" data-icon="minus"></button><output id="size"></output><button class="square" id="more" aria-label="Larger text" data-icon="plus"></button></div></div>
       <label class="setting mobile">Side by side on narrow screens<input id="parallel" type="checkbox"></label>
-      <label class="setting">Terms in the translation<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Show English translation<input id="glosses" type="checkbox" checked></label>
+      <label class="setting">Show original text<input id="source-text" type="checkbox" checked></label>
+      <label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>
+      <label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>
+      <label class="setting">Terms in the translation<input id="inline-glosses" type="checkbox" checked></label>
       <label class="setting">Printed readings in Japanese<input id="ruby" type="checkbox" checked></label>
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
       <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
@@ -110,8 +120,9 @@
       <h3>Reading across the page</h3>
       <p>Hover over a sentence in either language to see its translation. Click or tap a passage, then choose <b>Copy link</b> to share it or <b>View scan</b> to find it in print. With no passage selected, both tools use the first visible passage. A small vertical stroke in the Japanese marks a page turn within a passage.</p>
       <p>Use the paragraph number to bookmark it on this device. The link icon below the number copies a link to the whole paragraph. You can also copy links beside headings, search results, and glossary entries.</p>
+      <p>Each glossary term lists the phrases containing it across the five installments. Filter by part or search by reading. Name notes identify people, works and places in context. Compare Nishi’s earlier <a href="../hyakugaku-renkan/">lectures and notebooks</a>.</p>
       <h3>Text and translation</h3>
-      <p>The English is an AI-generated working translation, prepared for comparison with the Japanese. <i>On Knowledge</i>, the paragraph divisions, glosses, and all topic titles in parentheses are editorial. The five numbered parts are Nishi’s. His claims about race, languages, and natural science reflect the period and include errors. For example, Persian is an Indo-European language, and Sanskrit is related to European languages through a common ancestor.</p>
+      <p>The English is an AI-generated working translation, prepared for comparison with the Japanese. <i>On Knowledge</i>, the paragraph divisions, glosses, and all topic titles are editorial. The five numbered parts are Nishi’s. His claims about race, languages, and natural science reflect the period and include errors. For example, Persian is an Indo-European language, and Sanskrit is related to European languages through a common ancestor.</p>
       <p>The reading text follows the 1874 printing, using the <a href="https://doi.org/10.15084/00003337">NINJAL Meiroku Zasshi Corpus, version 1.1</a> to check the transcription. The corpus is distributed under <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a>. No linguistic annotations or corpus files are reproduced here.</p>
       <p>Katakana and historical spellings are retained, with some variant forms normalized for display. The small type next to the original words appears above them here. Spacing and alignment are interpretive. Consult the scans for exact type, line breaks, and marks of emphasis. The faint character after <span lang="ja">學ト術ト</span> in Part IV is read as <span lang="ja">ハ</span>. The last engineering specialty in Part II is uncertain. Part V follows the printing where a closing parenthesis after <span lang="ja">思量體</span> is missing.</p>
       <h3>Original issues</h3>

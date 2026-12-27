@@ -126,8 +126,8 @@ const passageList=(()=>{
       const continuation=!p.file&&results[shown-1]?.p.row===p.row;
       const number=p.file&&p.row.notes.some(group=>group[0].who===p.who&&group.length>1)?' · note '+p.ref.split('-').pop():'';
       const label=p.file?p.row.label+' · '+p.author+number:p.row.label+(continuation?' · continued':'');
-      html+='<a href="#'+p.ref+'"><small>'+escapeText(label)+'</small>'+excerpt(en,enHit)+
-        '<span lang="zh">'+excerpt(zh,zhHit)+'</span></a>';
+      html+=resultWithLink(p,'<a href="#'+p.ref+'"><small>'+escapeText(label)+'</small>'+excerpt(en,enHit)+
+        '<span lang="zh">'+excerpt(zh,zhHit)+'</span></a>');
     }
     list.insertAdjacentHTML('beforeend',html);
     if(shown<results.length){
@@ -154,7 +154,7 @@ const passageList=(()=>{
   // Keep this list and its scroll position independent of ordinary searches.
   list.addEventListener('click',e=>{
     const a=e.target.closest('a');
-    if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    if(!a||a.matches('.cite-link')||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     e.preventDefault();
     const id=a.hash.slice(1),top=list.scrollTop,person=card;
     const saved={kind,shown,books:[...selectedBooks],sources:[...selectedNotes]};

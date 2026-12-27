@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const entries=Object.values(library);
 const editions=['e67','e72','e88'];
-const worker=new Worker('search.js?v=5');
+const worker=new Worker('search.js?v=6');
 let seq=0, state={}, results=[], failed=[], completed=0, expected=0;
 let selection=null, hits=[], hit=0, zoom=100, loaded=false, timer, pendingLink;
 const mobile=()=>window.matchMedia('(max-width: 820px)').matches;
@@ -525,6 +525,22 @@ $('share').onclick=async()=>{
    clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,2000);
  }catch{prompt('Copy this page link',url)}
 };
+// Submitting the same query again advances through its occurrences without
+// starting another worker search or moving focus away from the query.
+$('q').addEventListener('keydown',e=>{
+ if(e.key!=='Enter'||e.isComposing||e.keyCode===229)return;
+ if(e.repeat){e.preventDefault();return}
+ if(!$('q').value.trim()||$('q').value.trim()!==state.q)return;
+ e.preventDefault();
+ if(e.ctrlKey||e.metaKey){if(selection)scrollToPage();return}
+ if(completed!==expected||!results.length)return;
+ const step=e.shiftKey?-1:1;
+ const i=results.findIndex(selected);
+ const index=(i<0||!hits.length)?-1:hit+step;
+ if(index>=0&&index<hits.length){hit=index;drawHit();write(true);return}
+ const next=results[i<0?0:(i+step+results.length)%results.length];
+ openPage(next.id,next.n,true,false,0,1,step<0?next.count-1:0);
+});
 $('form').onsubmit=e=>{e.preventDefault();run()};
 
 $('language').onchange=()=>{setScope($('language').value,'');run()};

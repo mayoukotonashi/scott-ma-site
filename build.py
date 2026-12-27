@@ -676,9 +676,25 @@ def site_aliases():
     return aliases
 
 
+def write_glossary_index():
+    """Give Resources direct links into the readers without loading the texts."""
+    books = {}
+    for slug in (*MEIJI_READERS, "chisetsu", *AGRICULTURAL_READERS):
+        data = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
+        title = data["meta"]["series"] if slug != "chisetsu" else "Chisetsu"
+        terms = [[key, item["reading"], item["definition"], item.get("kana", ""), *item.get("forms", [])]
+                 for key, item in data["glossary"].items()]
+        names = [[item["native"], item["name"]] for item in data["names"]]
+        if len(set(name for name, _ in names)) != len(names):
+            raise ValueError(f"Ambiguous name link in {slug}")
+        books[slug] = {"title": title, "terms": terms, "names": names}
+    index = json.dumps(books, ensure_ascii=False, separators=(",", ":"))
+    (OUTPUT / "reference/glossaries.js").write_text(f"const glossaries = {index};\n", encoding="utf-8")
+
+
 def write_meiji_readers():
     layout = Template((SOURCE / "templates/meiji.html").read_text(encoding="utf-8"))
-    for slug in MEIJI_READERS:
+    for slug in (*MEIJI_READERS, "chisetsu"):
         edition = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
         parts = edition["parts"]
         notes = edition.get("notebooks", [])
@@ -704,7 +720,11 @@ def write_meiji_readers():
             if not part["title"] or not part["sections"]:
                 raise ValueError(f"Missing topic in {slug}")
             for section in part["sections"]:
-                rows = section.pop("rows")
+                if slug == "chisetsu":
+                    # A page turn can fall inside a paragraph or even a phrase.
+                    rows = [(None, group) for group in section.pop("paragraphs")]
+                else:
+                    rows = section.pop("rows")
                 if not rows:
                     raise ValueError(f"Empty section in {slug}, {section['title']}")
                 for row, links in section.get("related", {}).items():
@@ -716,7 +736,7 @@ def write_meiji_readers():
                             raise ValueError(f"Broken cross-reference in {slug}")
                 paragraphs = section["paragraphs"] = []
                 for page, phrases in rows:
-                    if edition["meta"].get("ndl"):
+                    if edition.get("meta", {}).get("ndl"):
                         if not isinstance(page, int) or page <= 0:
                             raise ValueError(f"Missing NDL image number in {slug}")
                         images.append(page)
@@ -724,18 +744,31 @@ def write_meiji_readers():
                         if not isinstance(page, int) or page < 5 or (page >= 295) != (part in notes):
                             raise ValueError(f"Unexpected page {page} in {part['title']}")
                         pages.append(page)
-                    if not phrases or any(not text.strip() or "[pending]" in text
-                                          or len(text.splitlines()) != 1
-                                          for phrase in phrases for text in phrase):
-                        raise ValueError(f"Invalid passage in {slug}, {section['title']}")
+                    if not phrases:
+                        raise ValueError(f"Empty passage in {slug}")
                     paragraph = []
-                    for en, ja in phrases:
-                        if "㆐" <= ja[0] <= "㆟":
-                            raise ValueError(f"Detached return mark in {slug}, {section['title']}")
-                        pair = edition_names.annotate(en, ja, page, names)
-                        if len(pair) > 3:
-                            used_names.update(index for _, _, index in pair[3])
-                        paragraph.append(pair)
+                    for phrase in phrases:
+                        # Existing link numbers refer to the original pairs. Preserve
+                        # each slot even where the editor supplies finer alignments.
+                        divided = isinstance(phrase[0], list)
+                        clauses = []
+                        for clause in (phrase if divided else [phrase]):
+                            if slug == "chisetsu":
+                                en, ja, page = clause
+                                if not part["first"] <= page < part["first"] + part["count"]:
+                                    raise ValueError(f"Bad scan number in {slug}")
+                            else:
+                                en, ja = clause
+                            if any(not s.strip() or "[pending]" in s or len(s.splitlines()) != 1
+                                   for s in (en, ja)):
+                                raise ValueError(f"Invalid passage in {slug}, {section['title']}")
+                            if "㆐" <= ja[0] <= "㆟":
+                                raise ValueError(f"Detached return mark in {slug}, {section['title']}")
+                            pair = edition_names.annotate(en, ja, page, names)
+                            if len(pair) > 3:
+                                used_names.update(index for _, _, index in pair[3])
+                            clauses.append(pair)
+                        paragraph.append(clauses if divided else clauses[0])
                     paragraphs.append(paragraph)
         for index, entry in enumerate(entries):
             if index not in used_names:
@@ -746,7 +779,18 @@ def write_meiji_readers():
             raise ValueError("Printed page numbers must be unique and in order")
         route = f"reference/{slug}"
         destination = OUTPUT / route
-        destination.mkdir()
+        destination.mkdir(exist_ok=True)
+        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
+        (destination / "text.js").write_text(
+            f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
+            f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
+            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
+            f"const nameNotes = {json.dumps(cards, ensure_ascii=False)};\n",
+            encoding="utf-8",
+        )
+        if slug == "chisetsu":
+            # Keep the original issue viewer and attribution on the static page.
+            continue
         tabs = ""
         if notes:
             tabs = """<div role="tablist" aria-label="Choose text">
@@ -756,30 +800,20 @@ def write_meiji_readers():
         meta = {"ndl": "", "jp_label": "日本語", "english_label": "Translation",
                 "shortcuts": "", **edition["meta"]}
         scan = ""
-        concept_script = ""
-        concept_setting = ""
-        if meta["ndl"] or notes:
-            concept_script = '<script defer src="../meiji/concepts.js?v=5"></script>'
-            concept_setting = '<label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>'
         if meta["ndl"]:
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'
+        elif meta.get("source_url"):
+            scan = (f'<button id="show-scan" data-icon="scan" data-source="{escape(meta["source_url"])}" '
+                    f'title="{escape(meta["source_hint"])}">{escape(meta["source_label"])}</button>')
         names_script = ""
         name_setting = ""
         if names:
-            names_script = '<script defer src="../meiji/names.js?v=4"></script>'
+            names_script = '<script defer src="../meiji/names.js?v=5"></script>'
             name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
         html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
-                                 concept_script=concept_script, concept_setting=concept_setting,
                                  scan=scan, name_setting=name_setting, names_script=names_script, **meta)
         (destination / "index.html").write_text(html, encoding="utf-8")
-        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
-        (destination / "text.js").write_text(
-            f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
-            f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
-            f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
-            f"const nameNotes = {json.dumps(cards, ensure_ascii=False)};\n",
-            encoding="utf-8",
-        )
+
 
 
 def write_agricultural_readers():
@@ -790,6 +824,7 @@ def write_agricultural_readers():
         names = edition_names.patterns(entries)
         used_names = set()
         pages = set()
+        openings = iter(edition["opening_images"])
         for part in edition["parts"]:
             for section in part["sections"]:
                 if not section["paragraphs"]:
@@ -797,14 +832,22 @@ def write_agricultural_readers():
                 for paragraph in section["paragraphs"]:
                     if not paragraph:
                         raise ValueError(f"Empty paragraph in {slug}, {section['title']}")
+                    # Opening leaves have no folio numbers. The numbered text
+                    # has even and following odd pages on each NDL spread.
+                    opening = None
+                    if not paragraph[0][0]:
+                        opening = next(openings, None)
                     for first, last, clauses, *plates in paragraph:
+                        image = edition["first_image"] + first // 2 if first else opening
+                        if not image or image < 1:
+                            raise ValueError(f"Missing NDL spread in {slug}, {section['title']}")
                         if not clauses or first > last:
                             raise ValueError(f"Invalid passage in {slug}, {section['title']}")
                         pages.update(range(first, last + 1))
                         for i, (english, japanese) in enumerate(clauses):
                             if not english.strip() or not japanese.strip() or "㆐" <= japanese[0] <= "㆟":
                                 raise ValueError(f"Invalid clause in {slug}, {section['title']}")
-                            pair = edition_names.annotate(english, japanese, first, names)
+                            pair = edition_names.annotate(english, japanese, image, names)
                             if len(pair) > 3:
                                 used_names.update(index for _, _, index in pair[3])
                             clauses[i] = pair
@@ -815,6 +858,8 @@ def write_agricultural_readers():
             if index not in used_names:
                 raise ValueError(f"Unmatched name in {slug}: {entry['name']}")
         cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
+        if next(openings, None) is not None:
+            raise ValueError(f"Extra opening spreads in {slug}")
         for start, end in edition["ranges"]:
             missing = set(range(start, end + 1)) - pages
             if missing:
@@ -866,6 +911,7 @@ def build():
     shutil.copytree(SOURCE / "reference", OUTPUT / "reference")
     write_meiji_readers()
     write_agricultural_readers()
+    write_glossary_index()
     publication_listing = write_publications()
     write_profile_pages(sys.modules[__name__], publication_listing)
     for old, new in site_aliases().items():

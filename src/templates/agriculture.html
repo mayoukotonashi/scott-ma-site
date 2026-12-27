@@ -12,14 +12,16 @@
   <meta property="og:url" content="$canonical">
   <link rel="icon" href="../meiji/seal.svg">
   <link rel="stylesheet" href="../chisetsu/reader.css?v=8">
-  <link rel="stylesheet" href="../meiji/guide.css?v=8">
+  <link rel="stylesheet" href="../meiji/guide.css?v=9">
   <link rel="stylesheet" href="../agriculture/reader.css?v=3">
-  <script defer src="text.js?v=2"></script>
-  <script defer src="../meiji/concepts.js?v=5"></script>
-  <script defer src="../chisetsu/reader.js?v=16"></script>
-  <script defer src="../meiji/names.js?v=4"></script>
+  <script defer src="../characters.js?v=1"></script>
+  <script defer src="../result-keys.js?v=1"></script>
+  <script defer src="text.js?v=3"></script>
+  <script defer src="../meiji/concepts.js?v=6"></script>
+  <script defer src="../chisetsu/reader.js?v=17"></script>
+  <script defer src="../meiji/names.js?v=5"></script>
 </head>
-<body id="top" data-work="$slug" data-edition="agriculture">
+<body id="top" data-work="$slug" data-edition="agriculture" data-ndl="$ndl">
   <a class="skip" href="#book">Skip to text</a>
   <header>
     <div class="brand">
@@ -67,6 +69,7 @@
         </div>
         <div class="reading-tools">
           <button id="copy-link" data-icon="link" title="Copy link to the selected or first visible passage">Copy link</button>
+          <button id="show-scan" data-icon="scan" title="Open the beginning of this passage at the National Diet Library">View scan</button>
         </div>
       </div>
       <noscript>Please enable JavaScript to read the aligned text and enlarge illustrations.</noscript>
@@ -113,6 +116,8 @@
     <div class="cap"><h2 id="edition-title">About this edition</h2></div>
     <div class="pad prose">
       $notes
+      <p>Open <b>Glossary</b> to find a term or name. The link beside its heading copies the list of passages, including any filter you’ve chosen. <b>Compare across editions</b> looks up the same spelling in the other glossaries.</p>
+      <p><b>View scan</b> opens the spread where the selected passage begins in the National Diet Library copy. The numbers beside the text refer to printed pages.</p>
       <h3>Using this reader</h3>
       <p>Clause divisions are editorial and machine-assisted. Some highlights group several clauses where the two languages put them in a different order.</p>
       <p>Select a clause in either column to hold the highlight. Choose <b>Copy link</b> to share it. With no selection, the button follows the top of the reading area.</p>

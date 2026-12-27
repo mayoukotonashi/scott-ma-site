@@ -1,5 +1,8 @@
 {
+  "first_image": 15,
+  "opening_images": [3, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 8, 8, 8],
   "meta": {
+    "ndl": "839311",
     "title": "Principles of Agriculture",
     "japanese": "農業本論",
     "series": "Nōgyō honron",

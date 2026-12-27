@@ -12,10 +12,12 @@
   <meta property="og:url" content="$canonical">
   <link rel="icon" href="../meiji/seal.svg">
   <link rel="stylesheet" href="../chisetsu/reader.css?v=8">
-  <link rel="stylesheet" href="../meiji/guide.css?v=8">
-  <script defer src="text.js?v=5"></script>
-  $concept_script
-  <script defer src="../chisetsu/reader.js?v=16"></script>
+  <link rel="stylesheet" href="../meiji/guide.css?v=9">
+  <script defer src="../characters.js?v=1"></script>
+  <script defer src="../result-keys.js?v=1"></script>
+  <script defer src="text.js?v=6"></script>
+  <script defer src="../meiji/concepts.js?v=6"></script>
+  <script defer src="../chisetsu/reader.js?v=17"></script>
   $names_script
 </head>
 <body id="top" data-work="$slug" data-ndl="$ndl">
@@ -104,7 +106,7 @@
       <label class="setting">Show English translation<input id="glosses" type="checkbox" checked></label>
       <label class="setting">Show original text<input id="source-text" type="checkbox" checked></label>
       <label class="setting">$reading_label<input id="ruby" type="checkbox" checked></label>
-      $concept_setting
+      <label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>
       $name_setting
       <label class="setting">Highlight matching text<input id="highlight" type="checkbox" checked></label>
       <p class="hint">Hover over either language to compare. Click or tap a passage to hold the highlight, then choose <b>Copy link</b> to share it. Tap it again or press Escape to release it.</p>
@@ -114,6 +116,7 @@
     <div class="cap"><h2 id="edition-title">About this edition</h2></div>
     <div class="pad prose">
       $notes
+      <p>Open <b>Glossary</b> to find a term or name. The link beside its heading copies the list of passages, including any filter you’ve chosen. <b>Compare across editions</b> looks up the same spelling in the other glossaries.</p>
       <h3>Using this reader</h3>
       <p>Select a passage in either column to hold the highlight. Choose <b>Copy link</b> to share that phrase. With no selection, the link goes to the first visible passage.</p>
       <p>The number beside a passage saves your place on this device. The chain below it copies a direct link. Use <b>Aa</b> to adjust text size, choose one or both languages, or read side by side on a phone.</p>
