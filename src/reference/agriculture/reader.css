@@ -31,7 +31,14 @@ figcaption{margin-top:8px;color:var(--light);font:15px/1.5 var(--serif)}
   .compare .columns span{display:none}
 }
 @media print{figure{break-inside:avoid}}
-@font-face{font-family:FarmMincho;src:url(supplement.woff2?v=2) format("woff2");font-display:swap}
+@font-face{font-family:FarmMincho;src:url(supplement.woff2?v=3) format("woff2");font-display:swap}
 :root{--jp:GuideMincho,EditionMincho,FarmMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 #contextBox h3{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 .english,.original{overflow-wrap:anywhere}
+:where(.aligned) [role=table]{display:table;width:100%;table-layout:fixed;border-collapse:collapse;font-size:calc(15px * var(--scale));line-height:1.45;letter-spacing:0;font-variant-numeric:tabular-nums}
+.aligned [role=rowgroup]{display:table-row-group}
+.aligned [role=row]{display:table-row}
+.aligned :is([role=cell],[role=columnheader]){display:table-cell;text-align:right;vertical-align:bottom;padding:7px 2px;border-bottom:1px solid var(--line)}
+.aligned [role=columnheader]{font-weight:600;color:var(--light);font-size:.9em}
+.aligned [role=row]>:first-child{width:34%;text-align:left}
+@media(max-width:1120px){:where(.aligned) [role=table]{font-size:calc(13px * var(--scale))}}
