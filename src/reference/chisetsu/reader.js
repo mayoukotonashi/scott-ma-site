@@ -9,8 +9,9 @@ const illustrated = document.body.dataset.edition === 'agriculture';
 const clauseLinks = illustrated || Boolean(document.body.dataset.ndl);
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
+const schoolTexts = ['jukusei', 'gakusei-ikensho', 'gakko-mondo', 'shoka-sonjuku'].includes(work);
 const byBook = work === 'seidan' || work === 'keizairoku';
-const indexedNames = byPage || illustrated || byBook;
+const indexedNames = byPage || illustrated || byBook || schoolTexts;
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths = {
   panel:'M3 4h18v16H3z M9 4v16',
@@ -390,7 +391,7 @@ if ($('source-text')) toggles.push('source-text');
 if ($('names')) toggles.push('names');
 if (concepts) toggles.push('concept-links');
 const prefs = {size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true,...read('settings',{})};
-if (work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
+if (schoolTexts || work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
 let held, hover, focusRef, active;
 function compare() {
   const ref = prefs.highlight && (hover || held || focusRef);
@@ -454,7 +455,7 @@ function toggleRail(open) {
   $('main').inert=!$('scrim').hidden;
   document.querySelector('.tools').inert=!$('scrim').hidden;
   if(narrow.matches && open) $('hide-rail').focus();
-  if(open && (library || byBook)) requestAnimationFrame(followSection);
+  if(open && (library || byBook || schoolTexts)) requestAnimationFrame(followSection);
 }
 toggleRail(!narrow.matches);
 narrow.onchange=()=>toggleRail(!narrow.matches);

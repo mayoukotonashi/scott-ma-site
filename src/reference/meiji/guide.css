@@ -1,5 +1,5 @@
 @font-face{font-family:GuideMincho;src:url(serif-jp.woff2?v=2) format("woff2");font-display:swap}
-@font-face{font-family:EditionMincho;src:url(edition-jp.woff2?v=3) format("woff2");font-display:swap}
+@font-face{font-family:EditionMincho;src:url(edition-jp.woff2?v=4) format("woff2");font-display:swap}
 :root{--jp:GuideMincho,EditionMincho,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
 .brand a{font-size:24px;letter-spacing:-.8px;white-space:nowrap}
 #rail select{font:14px var(--sans);color:var(--teal);background:var(--paper);padding:7px 10px;border:1px solid var(--line);border-radius:4px;width:calc(100% - 20px);margin:0 10px 14px}

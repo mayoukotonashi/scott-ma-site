@@ -28,7 +28,10 @@ PUBLICATIONS = json.loads((SOURCE / "publications.json").read_text(encoding="utf
 GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
-MEIJI_READERS = ("hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "seidan", "keizairoku")
+MEIJI_READERS = (
+    "hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "seidan", "keizairoku",
+    "jukusei", "gakusei-ikensho", "gakko-mondo", "shoka-sonjuku",
+)
 AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (
     "reference/dictionaries", "reference/four-books", "reference/chunqiu", "reference/chisetsu",
@@ -756,7 +759,7 @@ def write_meiji_readers():
         concept_script = ""
         concept_setting = ""
         if meta["ndl"] or notes:
-            concept_script = '<script defer src="../meiji/concepts.js?v=4"></script>'
+            concept_script = '<script defer src="../meiji/concepts.js?v=5"></script>'
             concept_setting = '<label class="setting">Link glossary terms in the text<input id="concept-links" type="checkbox" checked></label>'
         if meta["ndl"]:
             scan = f'<button id="show-scan" data-icon="scan" title="{escape(meta["scan_title"])}">View scan</button>'

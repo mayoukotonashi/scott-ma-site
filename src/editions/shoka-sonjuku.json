@@ -1,0 +1,1121 @@
+{
+  "meta": {
+    "title": "Warriors and a Village School",
+    "short": "Shōka Sonjuku",
+    "japanese": "士規七則・松下村塾記",
+    "series": "Shiki shichisoku · Shōka Sonjuku ki",
+    "author": "Yoshida Shōin",
+    "author_ja": "吉田松陰",
+    "dates": "1855–1856",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "754748",
+    "english_label": "Working translation",
+    "jp_label": "漢文",
+    "text_label": "Kanbun",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Yoshida Shōin’s Shiki shichisoku · Shōka Sonjuku ki (1855–1856) in kanbun and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "What should a young warrior do with all the fine sayings he reads? Shōin offers his cousin seven rules. A year later, an uncle asks him for something the boys of their village can use. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “讀書”, “読書” or “dokusho”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1\">Seven rules</a><a href=\"#part-2\">Hagi</a><a href=\"#part-2-5\">Two uncles</a><a href=\"#part-2-8\">Ranking pupils</a></nav>",
+    "notes": "<h3>A gift and a village history</h3>\n<p>Yoshida Shōin (1830–1859) wrote <a href=\"#part-1\">士規七則</a> for his cousin’s coming of age in 1855. The seven articles each begin with 一 in the print. The preamble and three-point conclusion are part of the work. <a href=\"#part-2\">松下村塾記</a>, dated 1856 and signed 吉田矩方, is a separate piece. At his maternal uncle’s request, Shōin recounts how the school got its name.</p>\n<p>The source is <i>Shōin sensei icho</i> 松陰先生遺著, vol. 1, edited by 吉田庫三 (民友社, NDL catalogue record for 1908–09). The complete <i>Shiki shichisoku</i> is in 野山文稿, pp. 5–6, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/754748/1/200\">images 200</a>–<a href=\"https://dl.ndl.go.jp/pid/754748/1/201\">201</a>. The preceding essay explains the name 毅甫. The complete <i>Shōka Sonjuku ki</i> is in 幽室文稿, pp. 43–44, <a href=\"https://dl.ndl.go.jp/pid/754748/1/246\">images 246</a>–<a href=\"https://dl.ndl.go.jp/pid/754748/1/247\">247</a>. Other writings in between are separate entries in the collection.</p>\n<h3>Which Matsumoto?</h3>\n<p>松下 names the village of Matsumoto (松本) by Hagi. The two graphs are read <i>Shōka</i> in the name of the school. <a href=\"#part-2-5\">Two uncles</a> play different parts. 家叔 is Shōin’s paternal uncle Tamaki, who named the school. 外叔 is his maternal uncle Kubo, who used that name again. Some local names and readings are uncertain.</p>\n<p>Shōin proposes <a href=\"#part-2-8\">three grades and six categories</a> in a conversation. The passage alone cannot tell us how the school operated. 專心 here means concentration. Compare the different term 專門 in <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō’s discussion of specialization</a> and the role of rank in <a href=\"/reference/jukusei/#part-1-10\">Baien’s school</a>.</p>\n<h3>Reading Japanese kanbun</h3>\n<p>The left-to-right transcription keeps the kanbun in its original word order. The printing supplies no systematic return marks here. None have been added. The English reads the text in its Japanese historical setting. In particular, the opposition 華夷 in Shōin’s argument places imperial Japan at the center of civilization. The language of hierarchy and exclusion is his.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/754748\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+  },
+  "glossary": {
+    "爲人": {
+      "reading": "hito to naru",
+      "kana": "ひととなる",
+      "definition": "Being or becoming human. Shōin opens his account of learning by asking what makes human life distinctive.",
+      "cue": "human|human beings"
+    },
+    "君臣": {
+      "reading": "kunshin",
+      "kana": "くんしん",
+      "definition": "Ruler and minister. For Shōin the relationship also raises the question of allegiance to the imperial house.",
+      "cue": "ruler"
+    },
+    "忠孝": {
+      "reading": "chūkō",
+      "kana": "ちゅうこう",
+      "definition": "Loyalty to one’s lord and devotion to parents. Shōin claims that in Japan the two coincide.",
+      "cue": "loyalty|filial devotion"
+    },
+    "讀書": {
+      "reading": "dokusho",
+      "kana": "どくしょ",
+      "definition": "Reading books as a way of finding teachers and friends in the past.",
+      "cue": "read(?:ing)?"
+    },
+    "君子": {
+      "reading": "kunshi",
+      "kana": "くんし",
+      "definition": "A gentleman who cultivates character and chooses his company carefully.",
+      "cue": "gentleman"
+    },
+    "聖賢": {
+      "reading": "seiken",
+      "kana": "せいけん",
+      "definition": "Sages and worthies taken as teachers through their writings.",
+      "cue": "sages|worthies"
+    },
+    "志": {
+      "reading": "kokorozashi",
+      "kana": "こころざし",
+      "definition": "A settled purpose connecting the resolve of a father to the choices of a son.",
+      "cue": "intentions|purpose|sets his sights"
+    },
+    "先生": {
+      "reading": "sensei",
+      "kana": "せんせい",
+      "definition": "An honorific for a teacher. In the school record it refers principally to Shōin’s two uncles.",
+      "cue": "master|uncle[s]?"
+    },
+    "子弟": {
+      "reading": "shitei",
+      "kana": "してい",
+      "definition": "The sons and younger brothers of local families, the prospective pupils of the village school.",
+      "cue": "sons|boys|young men"
+    },
+    "一邑": {
+      "reading": "ichiyū",
+      "kana": "いちゆう",
+      "definition": "The village as a whole. Its name and reputation are bound up with its pupils’ conduct.",
+      "cue": "village|villagers"
+    },
+    "孝悌": {
+      "reading": "kōtei",
+      "kana": "こうてい",
+      "definition": "Filial devotion and deference to elder siblings, practiced within the household.",
+      "cue": "filial|brotherly respect"
+    },
+    "忠信": {
+      "reading": "chūshin",
+      "kana": "ちゅうしん",
+      "definition": "Loyalty and trustworthiness in dealings beyond the home.",
+      "cue": "loyal(?:ty)?|trust(?:worthy)?"
+    },
+    "華夷之辨": {
+      "reading": "ka’i no ben",
+      "kana": "かいのべん",
+      "definition": "The distinction between a civilized center and outsiders. Shōin claims the center for imperial Japan.",
+      "cue": "distinction|civilization|civilized center"
+    },
+    "忿惋": {
+      "reading": "fun’en",
+      "kana": "ふんえん",
+      "definition": "Anger and grief left by violent events and imagined as a force in the landscape.",
+      "cue": "grief|grievance|angry"
+    },
+    "山川": {
+      "reading": "sansen",
+      "kana": "さんせん",
+      "definition": "Mountains and waters, the terrain in which Shōin locates the spirit of past events.",
+      "cue": "mountains|waters"
+    },
+    "奮發": {
+      "reading": "funpatsu",
+      "kana": "ふんぱつ",
+      "definition": "Rousing oneself to decisive action. The verb echoes the image of thunder.",
+      "cue": "rous(?:e|es)|stir(?:ring)?"
+    },
+    "震動": {
+      "reading": "shindō",
+      "kana": "しんどう",
+      "definition": "A shaking or stirring that can spread from family to village and then beyond Japan.",
+      "cue": "shak(?:e|es|ing)"
+    },
+    "三等": {
+      "reading": "santō",
+      "kana": "さんとう",
+      "definition": "Three grades, upper, middle and lower, under a proposal for monthly review.",
+      "cue": "three grades"
+    },
+    "六科": {
+      "reading": "rokka",
+      "kana": "ろっか",
+      "definition": "The six categories of conduct in Shōin’s proposal for ranking pupils.",
+      "cue": "six categories"
+    },
+    "專心": {
+      "reading": "senshin",
+      "kana": "せんしん",
+      "definition": "Concentration or singleness of mind, one of two marks of the upper grade. Compare the different word 專門 for a field of specialization.",
+      "cue": "singleness of mind"
+    }
+  },
+  "parts": [
+    {
+      "name": "Seven rules",
+      "title": "Seven rules for warriors",
+      "info": "1855 · A coming-of-age gift",
+      "jpTitle": "士規七則",
+      "sections": [
+        {
+          "title": "What is left to say?",
+          "heading": "贈毅甫加冠",
+          "rows": [
+            [
+              200,
+              [
+                [
+                  "Presented to Kiho on his capping. First month, fifth day.",
+                  "贈毅甫加冠。正月五日。"
+                ]
+              ]
+            ],
+            [
+              200,
+              [
+                [
+                  "Open a book. Fine sayings stand as thick as trees in a forest,",
+                  "披繙册子、嘉言如林、"
+                ],
+                [
+                  "springing off the page and pressing in on you.",
+                  "躍々迫人。"
+                ],
+                [
+                  "Yet people do not read. Even if they read, they do not act.",
+                  "顧人不讀、即讀不行。"
+                ],
+                [
+                  "If only we read and acted on what we read,",
+                  "苟讀而行之、"
+                ],
+                [
+                  "a thousand or ten thousand generations could never exhaust it.",
+                  "則雖千萬世、不可得盡。"
+                ]
+              ]
+            ],
+            [
+              200,
+              [
+                [
+                  "Ah, what more is there to say?",
+                  "噫、復何言。"
+                ],
+                [
+                  "And yet, to know something and be unable to keep from saying it",
+                  "雖然、有所知矣、不能不言、"
+                ],
+                [
+                  "is the most natural of human feelings.",
+                  "人之至情也。"
+                ],
+                [
+                  "The ancients said it in their day. Today I say it in mine.",
+                  "古人言諸古、今我言諸今、"
+                ],
+                [
+                  "What harm can there be in that? I write these seven rules for warriors.",
+                  "亦詎傷焉。作士規七則。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "1. What distinguishes us from animals",
+          "heading": "",
+          "rows": [
+            [
+              200,
+              [
+                [
+                  "Everyone born human ought to know what sets human beings apart from birds and beasts.",
+                  "一、凡生爲人、宜知人所以異於禽獸。"
+                ],
+                [
+                  "We have the five relationships.",
+                  "蓋人有五倫、"
+                ],
+                [
+                  "Of these, ruler and minister, father and son, are paramount.",
+                  "而君臣父子爲最大。"
+                ],
+                [
+                  "So loyalty and filial devotion are at the root of what makes us human.",
+                  "故人之所以爲人、忠孝爲本。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                2,
+                6,
+                "What makes us human?"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "2. Serving ruler and father",
+          "heading": "",
+          "rows": [
+            [
+              200,
+              [
+                [
+                  "Everyone born in the imperial land ought to know what gives us our preeminence in the world.",
+                  "一、凡生皇國、宜知吾所以尊於宇內。"
+                ],
+                [
+                  "Our imperial house is a single line through ten thousand generations.",
+                  "蓋皇朝萬葉一統、"
+                ],
+                [
+                  "The warriors of the domains inherit stipends and rank from one generation to the next.",
+                  "邦國士夫、世襲祿位。"
+                ]
+              ]
+            ],
+            [
+              200,
+              [
+                [
+                  "The ruler nurtures the people to carry on the work of his ancestors.",
+                  "人君養民、以續祖業。"
+                ],
+                [
+                  "Subjects are loyal to their lord to fulfill their fathers’ intentions.",
+                  "臣民忠君、以繼父志。"
+                ],
+                [
+                  "Ruler and minister form one body, loyalty and filial devotion are one.",
+                  "君臣一體、忠孝一致。"
+                ],
+                [
+                  "In our country alone is this so.",
+                  "唯吾國爲然。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "3. Courage and right",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "In the warrior’s Way nothing surpasses doing what is right.",
+                  "一、士道、莫大於義。"
+                ],
+                [
+                  "Courage puts right into action.",
+                  "義因勇行、"
+                ],
+                [
+                  "Right makes courage grow.",
+                  "勇因義長。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "4. The shame of covering up",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "The essentials of a warrior’s conduct are plain honesty and freedom from deceit.",
+                  "一、士行、以質實不欺爲要、"
+                ],
+                [
+                  "Let him be ashamed of clever tricks and of dressing up his faults.",
+                  "以巧詐文過爲恥。"
+                ],
+                [
+                  "Everything bright, open, upright and true comes from this.",
+                  "光明正大、皆由是出。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "5. Friends among the ancients",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "A man ignorant of past and present who fails to take the sages and worthies as teachers",
+                  "一、人不通古今、不師聖賢、"
+                ],
+                [
+                  "is a mere boor.",
+                  "則鄙夫耳。"
+                ],
+                [
+                  "Reading and seeking friends among the ancients are the business of a gentleman.",
+                  "讀書尙友、君子之事也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "6. Choosing companions",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "In bringing virtue to maturity and talent to full expression,",
+                  "一、成德達材、"
+                ],
+                [
+                  "we owe much to the kindness of teachers and the help of friends.",
+                  "師恩友益、居多焉。"
+                ],
+                [
+                  "So the gentleman takes care in choosing his companions.",
+                  "故君子愼交游。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "7. Stop only at death",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "Four characters, “Stop only at death.”",
+                  "一、死而後已四字、"
+                ],
+                [
+                  "Few words, immense meaning.",
+                  "言簡而義廣。"
+                ],
+                [
+                  "For endurance and resolution, for a firmness no one can shake,",
+                  "堅忍果決、確乎不可拔者、"
+                ],
+                [
+                  "there is no other method.",
+                  "舍是無術也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Seven rules in three points",
+          "heading": "",
+          "rows": [
+            [
+              201,
+              [
+                [
+                  "The seven rules above come down to three points.",
+                  "右士規七則、約爲三端。"
+                ],
+                [
+                  "Set your purpose as the wellspring of everything you do.",
+                  "曰、立志以爲萬事之源、"
+                ],
+                [
+                  "Choose your companions to help you practice humanity and right.",
+                  "擇交以輔仁義之行、"
+                ],
+                [
+                  "Read to examine the teachings of sages and worthies.",
+                  "讀書以稽聖賢之訓。"
+                ],
+                [
+                  "If a warrior gains something here, he too can become a complete human being.",
+                  "士苟有得於此、亦可以成人矣。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                2,
+                8,
+                "Three grades, six categories"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "School record",
+      "title": "A record of the Shōka Sonjuku",
+      "info": "1856 · A village school in Hagi",
+      "jpTitle": "松下村塾記",
+      "sections": [
+        {
+          "title": "Hagi between the mountains and the sea",
+          "heading": "九月四日",
+          "rows": [
+            [
+              246,
+              [
+                [
+                  "Fourth day of the ninth month.",
+                  "九月四日。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "The province of Nagato lies remote in the western corner of the San’yō circuit.",
+                  "長門之爲國、僻在山陽之西陬、"
+                ],
+                [
+                  "Hagi Castle stands hidden behind range upon range of mountains, yet commands a key approach from the open sea.",
+                  "而萩城蔽連山之陰、當渤海之衝。"
+                ],
+                [
+                  "With its back to the sea and its face to the mountains, the site is low, damp, secluded and dark.",
+                  "其地背海面山、卑濕隱暗。"
+                ],
+                [
+                  "Once a stronghold of the Yoshimi, it had little renown of old.",
+                  "吉見氏之故墟、而古不甚顯。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "For two hundred years now it has been the seat of our domain.",
+                  "二百年來、乃爲本藩治所。"
+                ],
+                [
+                  "Produce of mountain and sea pours in from every direction, like spokes converging on a hub.",
+                  "於是山產海物、四方輻湊、"
+                ],
+                [
+                  "It stands today a great city in its own right.",
+                  "儼然爲一都會矣。"
+                ],
+                [
+                  "On the eastern outskirts of the castle town lies our village of Matsumoto.",
+                  "城之東郊、則吾松下邑也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Captives, potters and a defeated general",
+          "heading": "",
+          "rows": [
+            [
+              246,
+              [
+                [
+                  "A great river girdles Matsumoto on the south.",
+                  "松下之爲邑、南帶大川。"
+                ],
+                [
+                  "Its upper waters run through ravines for dozens of ri. No one can trace them all the way back.",
+                  "川之源、溪澗數十里、人莫能窮。"
+                ],
+                [
+                  "Here, they say, survivors of the Taira once hid.",
+                  "蓋平氏遺民、嘗所隱匿。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "There are two mountains to the northeast.",
+                  "其東北二山、"
+                ],
+                [
+                  "The larger, Tōjin-yama, is where captives from Korea made pottery.",
+                  "大者爲唐人山、朝鮮俘虜之所鈞陶也。"
+                ],
+                [
+                  "The smaller, Nagasoe-yama, holds the ruins of Matsukura Iga’s stronghold.",
+                  "小者爲長添山、松倉伊賀之廢址也。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "Iga once fought Iwanari Bungo, a general of the Ōuchi, several times on the field of Jinbara.",
+                  "伊賀嘗與大內氏將岩成豐後、數戰陣原、"
+                ],
+                [
+                  "Defeated time and again, he finally threw himself into the General’s Pool and died.",
+                  "連爲所敗、遂投大將淵而死。"
+                ],
+                [
+                  "Both field and pool are said to be there still.",
+                  "原與淵、今皆存云。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What could change the spirit of a place?",
+          "heading": "",
+          "rows": [
+            [
+              246,
+              [
+                [
+                  "Between mountains and river are a thousand households.",
+                  "山川之間、人戶一千、"
+                ],
+                [
+                  "Warriors and farmers live here, artisans and merchants too.",
+                  "士農在焉、工商在焉。"
+                ],
+                [
+                  "The pent-up spirit of indignation and grief of those times now gathers thick as mist",
+                  "昔時忿惋不平之氣、今則鬱然靄然、"
+                ],
+                [
+                  "and finds expression in men of distinction. The place shines as a region of rare beauty.",
+                  "發爲人物、煥乎爲一勝區矣。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "Yet something has always puzzled me.",
+                  "然吾常怪"
+                ],
+                [
+                  "For that old spirit of grievance to flow as a river, tower as a mountain,",
+                  "昔時忿惋不平之氣、流而爲川、峙而爲山、"
+                ],
+                [
+                  "and break forth as remarkable people to make what we call a beautiful district",
+                  "發則爲人物、以成所謂一勝區者、"
+                ],
+                [
+                  "is only the ordinary course of things.",
+                  "固其常耳。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "Unless someone of extraordinary gifts arises, rouses himself and shakes things up,",
+                  "苟自非起奇傑非常之人、奮發震動、"
+                ],
+                [
+                  "turns heaven and earth about and brings glory to the country,",
+                  "轉乾坤、以成邦家之休美、"
+                ],
+                [
+                  "what could ever transform the spirit of these mountains and waters and appease their grief?",
+                  "將何以足一變山川之氣、平其忿惋乎哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Thunder in the east",
+          "heading": "",
+          "rows": [
+            [
+              246,
+              [
+                [
+                  "Besides, Hagi long lay hidden in obscurity.",
+                  "况萩城之隱暗不顯、亦已久矣。"
+                ],
+                [
+                  "It now stands a great city.",
+                  "今則儼然爲一都會。"
+                ],
+                [
+                  "Even this is not true eminence, only its first intimation.",
+                  "是猶非眞顯者、特其機先兆耳。"
+                ]
+              ]
+            ],
+            [
+              246,
+              [
+                [
+                  "Now Matsumoto lies east of the castle.",
+                  "今松下在城之東方、"
+                ],
+                [
+                  "The east corresponds to Zhen, Thunder. From Zhen the myriad things come forth.",
+                  "東方爲震、震萬物之所出、"
+                ],
+                [
+                  "It also bears the image of a great stirring and shaking.",
+                  "又有奮發震動之象。"
+                ],
+                [
+                  "So I say, when Hagi at last wins great renown, must it not begin here in Matsumoto?",
+                  "故吾謂、萩城之將大顯、其必始于松下邑也歟。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "After prison, two uncles and a school",
+          "heading": "",
+          "rows": [
+            [
+              246,
+              [
+                [
+                  "Last year I was released from prison and lived at home in Matsumoto, seeing no outsiders.",
+                  "去年余免獄、家居松下、不接外人。"
+                ],
+                [
+                  "Only my maternal uncle, Master Kubo, and my cousins visited now and then.",
+                  "獨外叔久保先生及諸從兄弟、時々過訪、"
+                ],
+                [
+                  "Together we investigated the Way and the arts.",
+                  "因共講究道藝。"
+                ],
+                [
+                  "My father, my paternal uncle and my elder brother lent us their encouragement.",
+                  "家嚴家叔與家兄、又從而奬勵之。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "Our family is large and flourishing. Perhaps it is about to stir and shake the whole village.",
+                  "吾族盛大、蓋將往奮發震動一邑也。"
+                ],
+                [
+                  "When my paternal uncle first gathered pupils to teach,",
+                  "初家叔先生之集徒教授也、"
+                ],
+                [
+                  "he put up a plaque at his home school that read “Shōka Sonjuku,” the Matsumoto Village School.",
+                  "扁其家塾、曰松下村塾。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "Once he went into official service, the name fell into disuse for a long time.",
+                  "家叔已爲官、其號久廢。"
+                ],
+                [
+                  "My maternal uncle gathered the sons of the village to teach them and took up the name again.",
+                  "外叔已會邑子弟而教之、沿用其號。"
+                ],
+                [
+                  "Recently he asked me to write a record of it.",
+                  "頃命余記之。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What it means to bear the village name",
+          "heading": "",
+          "rows": [
+            [
+              247,
+              [
+                [
+                  "I said, “To learn is to learn what makes us human.",
+                  "余曰、學、學所以爲人也。"
+                ],
+                [
+                  "The school carries the village name.",
+                  "塾係以村名、"
+                ],
+                [
+                  "If the people of the whole village were filial and respectful to their elders at home, loyal and trustworthy abroad,",
+                  "誠使一邑之人、入則孝悌、出則忠信、"
+                ],
+                [
+                  "then the name attached to the school would suffer no disgrace.",
+                  "則村名係焉、而不辱。"
+                ],
+                [
+                  "If they could not manage that, would it not disgrace the whole village?",
+                  "若或不能然、不亦爲一邑之辱乎。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“The weightiest human obligation is the right relation between ruler and minister.",
+                  "抑人之所最重者、君臣之義也。"
+                ],
+                [
+                  "The greatest concern of a state is the distinction between the civilized center and the barbarians.",
+                  "國之所最大者、華夷之辨也。"
+                ],
+                [
+                  "What times are these we live in?",
+                  "今天下何如時也。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“For more than six hundred years the right relation of ruler and minister has gone untaught.",
+                  "君臣之義、不講六百餘年、"
+                ],
+                [
+                  "In recent times we have lost the distinction between civilization and barbarism as well.",
+                  "至近時、合華夷之辨而又失之。"
+                ],
+                [
+                  "Yet people everywhere sit complacent, congratulating themselves on their good judgment.",
+                  "然而天下之人、方且安然爲得計。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“Born on the soil of the divine land, enjoying the bounty of the imperial house,",
+                  "生神州之地、蒙皇室之恩、"
+                ],
+                [
+                  "we lose the right relation of ruler and minister at home and abandon the distinction between civilization and barbarism abroad.",
+                  "內失君臣之義、外遺華夷之辨、"
+                ],
+                [
+                  "Where then is what makes learning learning, what makes a human being human?",
+                  "則學之所以爲學、人之所以爲人、其安在哉。"
+                ],
+                [
+                  "This is what grieves my two uncles. It is also why I cannot decline to write this record.",
+                  "是二先生之所以痛心、而余不得不爲之記亦在于斯。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "An ambition for Nagato",
+          "heading": "",
+          "rows": [
+            [
+              247,
+              [
+                [
+                  "“Ah, if only my maternal uncle could indeed instruct all the village boys,",
+                  "噫、外叔先生、誠能教誨一邑子弟、"
+                ],
+                [
+                  "in great matters making clear the duties of ruler and minister and the distinction between civilization and barbarism,",
+                  "上明君臣之義華夷之辨、"
+                ],
+                [
+                  "and in lesser ones keeping hold of filial devotion, brotherly respect, loyalty and trust.",
+                  "下又不失孝悌忠信。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“Then if a man of extraordinary gifts rose to follow him,",
+                  "然後奇傑非常之人、起而從之、"
+                ],
+                [
+                  "transformed at a stroke the angry spirit of these mountains and waters,",
+                  "以一變山川忿惋之氣、"
+                ],
+                [
+                  "and gradually brought the country to glorious prosperity,",
+                  "馴致邦家休美之盛、"
+                ],
+                [
+                  "there would lie the true renown of Hagi.",
+                  "則萩城之眞顯、將於是乎在。"
+                ],
+                [
+                  "Why stop at a beautiful district or a great city?",
+                  "豈特一勝區一都會而已哉。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“If this came to pass, remote though Nagato lies in the western corner,",
+                  "果然、則長門雖僻在西陬、"
+                ],
+                [
+                  "who could measure its power to rouse the realm and shake the barbarians on all four sides?",
+                  "其奮發天下、而震動四夷、亦未可量也已。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“I am a man just out of prison, hardly worth mentioning.",
+                  "余罪囚之餘、無足言者。"
+                ],
+                [
+                  "Still, I am fortunate enough to have the lowest place in the family.",
+                  "然幸居族人之末、"
+                ],
+                [
+                  "When it comes to gathering young men to carry on the work of my two uncles, I dare not spare myself.”",
+                  "若其糾輯子弟以繼二先生之後、則不敢不勉也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Three grades, six categories",
+          "heading": "",
+          "rows": [
+            [
+              247,
+              [
+                [
+                  "My maternal uncle said, “Your words are grand indeed. I dare not go so far.",
+                  "外叔先生曰、子言則大矣、吾不敢也。"
+                ],
+                [
+                  "Tell me something that bears directly on the villagers.”",
+                  "請聞切于邑人者。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "I replied, “The ancients had their appraisals on the first day of the month.",
+                  "余曰、古人有月旦之評、"
+                ],
+                [
+                  "For now, set up three grades for the boys, divided into six categories.",
+                  "今且爲子弟、設立三等、分爲六科、"
+                ],
+                [
+                  "Mark each boy’s place and move him up or down at each new moon to test his diligence or neglect.",
+                  "各標其所居、月朔升降、以驗其勤惰。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“Advancing in virtue and singleness of mind make up the upper grade.",
+                  "曰進德、曰專心、是爲上等。"
+                ],
+                [
+                  "Applying oneself and pursuing one’s studies make up the middle grade.",
+                  "曰勵精、曰修業、是爲中等。"
+                ],
+                [
+                  "Idleness and self-indulgence make up the lower grade.",
+                  "曰怠惰、曰放縱、是爲下等。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“With three grades and six categories, what is beyond a person who sets his sights on a goal and settles his heart on it?",
+                  "三等六科、志之所趨、心之所安、無爲而不可。"
+                ],
+                [
+                  "If everyone in the village actually advanced to the upper grade,",
+                  "誠使邑人皆進爲上等之選、"
+                ],
+                [
+                  "you might have no need to worry that my earlier words were too grand.”",
+                  "則吾之前言、未必憂其大也。"
+                ]
+              ]
+            ],
+            [
+              247,
+              [
+                [
+                  "“Good,” said my uncle. So I record this exchange as well.",
+                  "先生曰、善。因併記。"
+                ],
+                [
+                  "Ninth month of Ansei 3, year of the Fire Dragon [1856].",
+                  "安政三年丙辰九月、"
+                ],
+                [
+                  "Composed by Yoshida Norikata.",
+                  "吉田矩方撰。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Kiho",
+      "native": "毅甫",
+      "period": "Tamaki Hikosuke",
+      "note": "Shōin’s younger cousin. The preceding essay explains the choice of his courtesy name for the ceremony of taking the adult cap."
+    },
+    {
+      "name": "Nagato",
+      "native": "長門",
+      "period": "Western Honshu",
+      "note": "Province on the Sea of Japan in what is now western Yamaguchi Prefecture. Hagi was the seat of the Mōri domain."
+    },
+    {
+      "name": "San’yō",
+      "native": "山陽",
+      "period": "Western Japan",
+      "note": "A circuit of provinces in western Honshu. Shōin begins with Nagato’s position at its far end."
+    },
+    {
+      "name": "Hagi",
+      "native": "萩城",
+      "period": "Chōshū",
+      "note": "Castle town of the Mōri lords from the early seventeenth century. Shōin distinguishes size and prosperity from the renown he imagines for it.",
+      "en": "Hagi(?: Castle)?"
+    },
+    {
+      "name": "Yoshimi",
+      "native": "吉見氏",
+      "period": "Medieval Japan",
+      "note": "Warrior family connected with the earlier history of the Hagi area. Shōin introduces the site through the memory of its former occupants."
+    },
+    {
+      "name": "Matsumoto",
+      "native": "松下",
+      "period": "Hagi",
+      "note": "The village east of Hagi Castle, usually written 松本. The record writes 松下 and uses the same graphs in the school name, read Shōka.",
+      "en": "Matsumoto",
+      "ja": "松下(?:邑)?(?!村塾)"
+    },
+    {
+      "name": "Taira",
+      "native": "平氏",
+      "period": "Twelfth century",
+      "note": "Warrior house defeated in the Genpei War. Stories of refugees from the Taira survive in mountain communities across Japan."
+    },
+    {
+      "name": "Tōjin-yama",
+      "native": "唐人山",
+      "period": "Hagi",
+      "note": "Mountain identified with the Korean potters whose work helped establish the ceramic tradition of Hagi."
+    },
+    {
+      "name": "Nagasoe-yama",
+      "native": "長添山",
+      "period": "Hagi",
+      "note": "The smaller of the two mountains in Shōin’s account. The reading of the local name is provisional."
+    },
+    {
+      "name": "Matsukura Iga",
+      "native": "松倉伊賀",
+      "period": "Local history",
+      "note": "Warrior whose defeats and death Shōin associates with the nearby field and pool. Iga is a provincial title.",
+      "en": "(?:Matsukura )?Iga",
+      "ja": "(?:松倉)?伊賀"
+    },
+    {
+      "name": "Ōuchi",
+      "native": "大內氏",
+      "period": "Medieval Japan",
+      "note": "Powerful warrior house based in what are now Yamaguchi and neighboring prefectures."
+    },
+    {
+      "name": "Iwanari Bungo",
+      "native": "岩成豐後",
+      "period": "Local history",
+      "note": "An Ōuchi commander in this story. Bungo is a provincial title. The reading of the family name is provisional."
+    },
+    {
+      "name": "Zhen",
+      "native": "震",
+      "period": "Book of Changes",
+      "note": "The trigram of thunder and the east. The phrase about the emergence of the myriad things recalls the Discussion of the Trigrams.",
+      "en": "Zhen(?:, Thunder)?",
+      "ja": "震(?!動)"
+    },
+    {
+      "name": "Master Kubo",
+      "native": "久保先生",
+      "period": "Kubo Gorozaemon",
+      "note": "Shōin’s maternal uncle, who renewed the village school and asked for this record. His request for a practical proposal elicits the plan of three grades.",
+      "en": "(?:maternal uncle, )?Master Kubo|maternal uncle",
+      "ja": "外叔久保先生|外叔先生|外叔"
+    },
+    {
+      "name": "Tamaki Bunnoshin",
+      "native": "家叔",
+      "period": "1810–1876",
+      "note": "Shōin’s paternal uncle, who had given the school its name. Shōin distinguishes him from Kubo, his mother’s brother.",
+      "en": "paternal uncle"
+    },
+    {
+      "name": "Shōka Sonjuku",
+      "native": "松下村塾",
+      "period": "Hagi",
+      "note": "A private school in Matsumoto. Shōin describes how the name passed between two teaching households in his family.",
+      "en": "Shōka Sonjuku"
+    },
+    {
+      "name": "Yoshida Norikata",
+      "native": "吉田矩方",
+      "period": "1830–1859",
+      "note": "Yoshida Shōin signs the school record with his personal name, Norikata. He wrote the two pieces in different periods of confinement."
+    }
+  ]
+}

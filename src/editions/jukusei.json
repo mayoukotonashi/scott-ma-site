@@ -1,0 +1,1843 @@
+{
+  "meta": {
+    "title": "School Rules",
+    "short": "Jukusei",
+    "japanese": "塾制",
+    "series": "Jukusei",
+    "author": "Miura Baien",
+    "author_ja": "三浦梅園",
+    "dates": "1766–1774",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "949195",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Miura Baien’s Jukusei (1766–1774) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "Half the boys at Baien’s school have servants at home. Here they may have to fetch the water. Who gets to teach, and who decides when a junior has overtaken his seniors? Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “學頭”, “学頭” or “gakutō”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1-5\">A junior takes over</a><a href=\"#part-1-9\">Rank at the gate</a><a href=\"#part-1-15\">One teacher, many pupils</a><a href=\"#part-1-26\">Later rules</a></nav>",
+    "notes": "<h3>Rules and additions</h3>\n<p>Miura Baien (1723–1789) signs his personal name 晋. He calls himself a farmer and asks why he should take precedence over anyone of higher rank. His answer depends on <a href=\"#part-1-9\">which side of the gate he stands on</a>.</p>\n<p>This is the complete <i>Jukusei</i> 塾制 in <i>Baien zenshū</i> 梅園全集, lower volume, edited by 梅園會 (弘道館, 1912), pp. 299–306, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/949195/1/164\">images 164</a>–<a href=\"https://dl.ndl.go.jp/pid/949195/1/168\">168</a>. It begins after 養生訓 and ends before 梅園讀法. The separate sheet of duties mentioned under 監事 is not part of the printed text here.</p>\n<p>The signature dates the rules to the first month of 1766. The print already incorporates a change of office mentioning <a href=\"#part-1-3\">An’ei 2 (1773)</a>. Two provisions follow the signature, on <a href=\"#part-1-26\">leaving at night</a> (1767) and <a href=\"#part-1-27\">cash in hand</a> (1774). These dates follow the order of the print. The lunar month and day are retained.</p>\n<h3>A teacher made of pupils</h3>\n<p>At <a href=\"#p1-11-3\">學正</a> a pupil can lose his teaching duties to a junior. At <a href=\"#p1-41-5\">責善</a> the students’ individual strengths together constitute the one gentleman from whom even Baien learns. Compare <a href=\"/reference/gakusei-ikensho/#part-2-8\">Shōzan on replacing tutors</a>, <a href=\"/reference/shoka-sonjuku/#part-2-8\">Shōin on monthly rankings</a> and <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō on fields of study</a>.</p>\n<h3>Readings to check</h3>\n<p>The printing on <a href=\"https://dl.ndl.go.jp/pid/949195/1/166\">image 166</a> has 善怒哀樂. The translation takes the first graph as 喜, “joy,” following the familiar sequence and the handwritten correction in the margin. In the same section three <i>bu</i> (三分) is a very small measure for the circumference of a rod. The numeral stands as printed. The wording about the rod is difficult. So is 四度計なく in the penalties for brawling on <a href=\"https://dl.ndl.go.jp/pid/949195/1/167\">image 167</a> contain difficult wording. “A mere thoughtless outburst” is a tentative rendering.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/949195\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+  },
+  "glossary": {
+    "塾中": {
+      "reading": "jukuchū",
+      "kana": "じゅくちゅう",
+      "definition": "Within the school. Baien draws the boundary quite literally at the gate.",
+      "cue": "school|here"
+    },
+    "學頭": {
+      "reading": "gakutō",
+      "kana": "がくとう",
+      "definition": "Head student. A senior pupil reports to the teacher and can be corrected by his deputy.",
+      "cue": "head student"
+    },
+    "監事": {
+      "reading": "kanji",
+      "kana": "かんじ",
+      "definition": "Supervisor. Duties rotate and a successor can refuse to take over unfinished work.",
+      "cue": "supervisors?"
+    },
+    "威儀": {
+      "reading": "igi",
+      "kana": "いぎ",
+      "definition": "Decorum, visible in the way one walks, sits and moves among others.",
+      "cue": "deportment|bearing"
+    },
+    "諸兄弟": {
+      "reading": "shokeitei",
+      "kana": "しょけいてい",
+      "definition": "Fellow pupils addressed as brothers. Seniority within this circle affects duties and precedence.",
+      "cue": "brothers",
+      "forms": [
+        "諸兄"
+      ]
+    },
+    "入門": {
+      "reading": "nyūmon",
+      "kana": "にゅうもん",
+      "definition": "Formal entry as a pupil. The pledge made on entry does not bind the departing pupil for life.",
+      "cue": "enter(?:ed|ing)|admission"
+    },
+    "後進": {
+      "reading": "kōshin",
+      "kana": "こうしん",
+      "definition": "A pupil who came later. A junior can surpass a senior and assume a teaching duty.",
+      "cue": "junior"
+    },
+    "位次": {
+      "reading": "iji",
+      "kana": "いじ",
+      "definition": "Order of precedence. Social rank, age, merit and date of admission can all enter into it.",
+      "cue": "precedence|place|position"
+    },
+    "等位": {
+      "reading": "tōi",
+      "kana": "とうい",
+      "definition": "Standing in a hierarchy, subject to adjustment within the school.",
+      "cue": "rank"
+    },
+    "鄙事": {
+      "reading": "hiji",
+      "kana": "ひじ",
+      "definition": "Humble manual tasks. Baien makes the experience of such labor part of studying the Way.",
+      "cue": "chores|tasks"
+    },
+    "奴僕": {
+      "reading": "doboku",
+      "kana": "どぼく",
+      "definition": "Household servants. Baien asks what the sons of wealthy houses know of their labor.",
+      "cue": "servants?"
+    },
+    "氏族": {
+      "reading": "shizoku",
+      "kana": "しぞく",
+      "definition": "Family or lineage, a source of social precedence outside school.",
+      "cue": "family"
+    },
+    "賓主": {
+      "reading": "hinshu",
+      "kana": "ひんしゅ",
+      "definition": "Guest and host. A relationship distinct from that between pupil and teacher.",
+      "cue": "guest|host"
+    },
+    "群居": {
+      "reading": "gunkyo",
+      "kana": "ぐんきょ",
+      "definition": "Living or gathering together. An occasion for learning from others and for collective misconduct.",
+      "cue": "living together|gathering"
+    },
+    "朋友": {
+      "reading": "hōyū",
+      "kana": "ほうゆう",
+      "definition": "Friends bound by the duty to correct one another.",
+      "cue": "friends"
+    },
+    "責善": {
+      "reading": "sekizen",
+      "kana": "せきぜん",
+      "definition": "Holding a friend to the good, after Mencius 4B.30. The school sets aside days for mutual correction.",
+      "cue": "mutual admonition|hold one another",
+      "forms": [
+        "善を責"
+      ]
+    },
+    "不言": {
+      "reading": "fugen",
+      "kana": "ふげん",
+      "definition": "Without words. A rod in plain view is itself meant to serve as a rebuke.",
+      "cue": "silent"
+    },
+    "羞惡": {
+      "reading": "shūo",
+      "kana": "しゅうお",
+      "definition": "Shame at wrongdoing and aversion to it. In Mencius 2A.6 this feeling is the beginning of righteousness.",
+      "cue": "shame"
+    },
+    "讀書": {
+      "reading": "dokusho",
+      "kana": "どくしょ",
+      "definition": "Reading books, a daily assignment with its own penalties for neglect.",
+      "cue": "read(?:ing)?"
+    },
+    "懈怠": {
+      "reading": "ketai",
+      "kana": "けたい",
+      "definition": "Negligence. Making up missed reading becomes a standard penalty for minor infractions.",
+      "cue": "neglect"
+    },
+    "日課": {
+      "reading": "nikka",
+      "kana": "にっか",
+      "definition": "The day’s assigned work. Time spent reading can be measured by sticks of incense.",
+      "cue": "daily assignment|day’s work"
+    },
+    "罰錢": {
+      "reading": "bassen",
+      "kana": "ばっせん",
+      "definition": "A monetary fine. The person liable may be an individual, a supervisor or a whole group.",
+      "cue": "fine(?:d|s)?"
+    },
+    "夜陰": {
+      "reading": "yain",
+      "kana": "やいん",
+      "definition": "After dark, when the gate is closed and movement restricted.",
+      "cue": "night|dark"
+    },
+    "君子": {
+      "reading": "kunshi",
+      "kana": "くんし",
+      "definition": "The exemplary person formed here by gathering the separate strengths of the pupils.",
+      "cue": "gentleman"
+    },
+    "文學": {
+      "reading": "bungaku",
+      "kana": "ぶんがく",
+      "definition": "Learning through books and letters, including classical study.",
+      "cue": "letters|literary"
+    },
+    "子弟": {
+      "reading": "shitei",
+      "kana": "してい",
+      "definition": "The younger generation of a household, especially its sons and younger brothers.",
+      "cue": "boys|sons|youth"
+    }
+  },
+  "parts": [
+    {
+      "name": "School rules",
+      "title": "Life in Baien’s school",
+      "info": "Offices, precedence and discipline",
+      "jpTitle": "塾制",
+      "sections": [
+        {
+          "title": "What the head student owes his fellows",
+          "heading": "學頭",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "Miura Baien",
+                  "三浦晋"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "My wish is that each of you should keep the rules of the school",
+                  "塾中は各その制を守り、"
+                ],
+                [
+                  "and live long in harmony with the others,",
+                  "久しく睦じく、"
+                ],
+                [
+                  "bound in a friendship as strong as metal and as fragrant as orchids, unbroken till the day you die.",
+                  "金蘭の交り身を沒る迄たえずあらまほしき事なり。"
+                ],
+                [
+                  "Living together, one slips easily into misconduct.",
+                  "群居は不善におよびやすきものなり。"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "The head student should be someone who entered the school early and knows its affairs well.",
+                  "學頭は入門之先輩、事に熟する人たるべし。"
+                ],
+                [
+                  "My eyes and ears reach only so far.",
+                  "吾耳目の及ぶところ遠からねば、"
+                ],
+                [
+                  "He must set the standard here for what you brothers say and do.",
+                  "諸兄弟の言行中人の規正たるべし。"
+                ],
+                [
+                  "Let him keep faithfully to the school rules, making a fresh effort every day,",
+                  "塾制違はずつとめて日日に新にし、"
+                ],
+                [
+                  "caring for the others and respecting them, correcting them without partiality.",
+                  "あはれんで敬ひ正してかたよらず。"
+                ],
+                [
+                  "At the end of the month he must report what he has accomplished.",
+                  "月盡に其成功を告べし。"
+                ],
+                [
+                  "When he is absent, the next in line must fill his place.",
+                  "闕る日は其次の人を以て補ふべし。"
+                ]
+              ]
+            ]
+          ],
+          "group": "Running the school"
+        },
+        {
+          "title": "Someone to correct the head student",
+          "heading": "補正",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "There will be things the head student fails to see or hear.",
+                  "學頭耳目のおよばざる處あるべし。"
+                ],
+                [
+                  "He will make mistakes.",
+                  "學頭蹉跌あるべし。"
+                ],
+                [
+                  "Unless someone helps him, there will be no order in the school.",
+                  "是をたすくる人なくんば塾中治るべからず。"
+                ],
+                [
+                  "The deputy must work for peace and quiet, agreeing with the head student here and differing there, yielding or pressing a point.",
+                  "學頭と異同出入して靜謐をはかるべし。"
+                ],
+                [
+                  "Failing that, he must share the credit or blame equally with the head student.",
+                  "しからずんば功罪學頭にひとしかるべし。"
+                ],
+                [
+                  "If the place falls vacant, I shall choose someone to fill it.",
+                  "闕るにあはば是よりゑらみて補ふべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Clappers for keeping order",
+          "heading": "威儀監",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "Up to the second year of An’ei [1773] there was one supervisor.",
+                  "安永二年迄は監事一人なり。"
+                ],
+                [
+                  "From the seventh day of the fourth month I divide the office between two.",
+                  "四月七日よりわかつて兩かんとなす。"
+                ],
+                [
+                  "The monitor of deportment has charge of all matters of bearing and manners.",
+                  "いぎかんのしよくは威儀にあづかる事をしるなり。"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "One pair of wooden clappers shall serve as the clappers of the office.",
+                  "柝一對これをいぎ柝とす。"
+                ],
+                [
+                  "He must always wear them at his side.",
+                  "常に身に佩べし。"
+                ],
+                [
+                  "Whenever decorum breaks down, whatever the hour,",
+                  "いぎみだれん事あらんにはいつたりとも"
+                ],
+                [
+                  "he must sound them to warn the company.",
+                  "うちて衆を警むべし。"
+                ],
+                [
+                  "When the students go out or come in, the monitor of deportment leads them.",
+                  "衆の出入、威儀監これを引。"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "How one walks, how one rises and sits, coming and going,",
+                  "一、步趨　一、起座　一、出入"
+                ],
+                [
+                  "conduct toward the lecturer, and making a racket.",
+                  "一、講師　一、喧噪。"
+                ],
+                [
+                  "These are the main things.",
+                  "是を大綱とす。"
+                ],
+                [
+                  "For the rest he must judge what suits the occasion.",
+                  "餘は時に臨んで宜しきをはかるべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The gate closes at starlight",
+          "heading": "門監",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "Women and merchants may not enter the gate.",
+                  "婦女商人門內に入べからず。"
+                ],
+                [
+                  "Close it as soon as the stars show.",
+                  "門はほしみゆるを以て閉ぢ、"
+                ],
+                [
+                  "Sound the board for any passage after dark.",
+                  "夜陰の出入板を擊。"
+                ],
+                [
+                  "At night no one may come or go.",
+                  "夜陰は人の出入を禁ず。"
+                ],
+                [
+                  "Even in daylight, the gate monitor must know of everyone who goes out.",
+                  "ひるといへども門外に出なんは皆この監の知るべき事なり。"
+                ],
+                [
+                  "The monitor of deportment holds this post as well.",
+                  "これはいぎかんの兼務する所なり。"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "From ancient times our country has honored the Buddhist Way as few lands have.",
+                  "本邦古より佛道を尊む事諸國の類にあらず。"
+                ],
+                [
+                  "Since the present government arose, it has placed the clergy under the magistrates for temples and shrines",
+                  "國家起て已後是を寺社監に隸して"
+                ],
+                [
+                  "and gradually cut back their power.",
+                  "其勢漸くそぐといへども、"
+                ],
+                [
+                  "Yet our imperial court follows ancient precedent in its ceremonies,",
+                  "天朝の典禮ふるきによれば"
+                ],
+                [
+                  "so custom remains as of old.",
+                  "其俗猶古のごとし。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "For this reason we give the seat of honor to monks who lay down their traveling staffs here.",
+                  "これを以故に緇流桂錫の徒これを上座とす。"
+                ],
+                [
+                  "Monks are by nature men of the four quarters.",
+                  "緇流もと東西南北の人、"
+                ],
+                [
+                  "Their own founders left them rules of conduct.",
+                  "規矩自其祖法あり。"
+                ],
+                [
+                  "Since they now have separate quarters, they must keep watch over one another.",
+                  "已に寮別に構へぬればその徒相ともに警べし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "When a junior surpasses his seniors",
+          "heading": "學正",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "Whoever is furthest along in study, whether senior or junior,",
+                  "先進後進となく學にすすめる人"
+                ],
+                [
+                  "shall put questions in my place.",
+                  "吾にかはりて問をかくべし。"
+                ],
+                [
+                  "If a junior surpasses you, respectfully yield him the post.",
+                  "後進己より勝らば謹んでこれを讓るべし。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                1,
+                15,
+                "A teacher made of many pupils"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Taking turns on duty",
+          "heading": "監事兩人",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "The two duty supervisors must keep an eye on whatever goes undone each day and do the work themselves as well.",
+                  "兩務監は日日の闕事を監しかつ役をとるべし。"
+                ],
+                [
+                  "All you brothers must take this duty in daily rotation.",
+                  "諸兄弟日輪相つとむべし。"
+                ],
+                [
+                  "The duties are small matters set out on the sheet I gave you separately.",
+                  "其監務は別紙にしるし渡し侍る通の瑣事なり。"
+                ],
+                [
+                  "If the outgoing supervisor has left work undone,",
+                  "前の監事怠あらば"
+                ],
+                [
+                  "his successor must refuse to take over, even if this goes on for days.",
+                  "連日たりとも後の監事うけつぐべからず。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "Children under thirteen are to take no part in this duty.",
+                  "但十三未滿の小兒このつとめにあづからざるべし。"
+                ],
+                [
+                  "The head student is exempt,",
+                  "しかし學頭この役を除く。"
+                ],
+                [
+                  "the deputy exempt from half his turns.",
+                  "輔正その半をのぞく。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Tea and tobacco for guests",
+          "heading": "給仕番",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "On days when guests arrive, the student on serving duty sees to tobacco, wine, tea and the like.",
+                  "賓いたるの日烟酒茶等の役この人にあり。"
+                ],
+                [
+                  "This duty falls in particular to boys who have yet to finish the Four Books.",
+                  "尤四書未その兒此つとめに服すべし。"
+                ],
+                [
+                  "If one is absent, someone else must take his place.",
+                  "闕る日にあはば其他より補ふべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What a servant knows",
+          "heading": "僕",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "The servant sees to firewood, water and all the menial chores.",
+                  "薪水の役、鄙事すべて此者にあり。"
+                ],
+                [
+                  "He must show respect to all the brothers and be quick to run their errands.",
+                  "つとめて諸兄弟をうやまひ趨走の事に怠るべからず。"
+                ],
+                [
+                  "When a turn goes unfilled, all you brothers must share the work.",
+                  "次闕るにあはば諸兄弟相ともにつとむべし。"
+                ],
+                [
+                  "The study prefect, however, is exempt.",
+                  "しかし學正此役をのぞく。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "Half of you brothers are sons of prosperous families brought up in comfort.",
+                  "諸兄弟半は富貴幸養の子弟なり。"
+                ],
+                [
+                  "At home you give orders to servants and know nothing of their hardships.",
+                  "家に在て奴僕を使令し奴僕の苦辛をしらずと。"
+                ],
+                [
+                  "There is more to studying the Way than the study of letters.",
+                  "道を學ばん事必文學のみにしもあらず。"
+                ],
+                [
+                  "Knowing the hardships of people of low estate is part of it too.",
+                  "鄙賤の辛苦をしるも其一事なり。"
+                ],
+                [
+                  "And so all the students here, high and low alike,",
+                  "しかれば塾中の諸生貴となく賤となく"
+                ],
+                [
+                  "are to put their backs into the humble chores of this thatched house.",
+                  "茅屋の鄙事敢て筋骨の勞をかる。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The farmer at the head of the school",
+          "heading": "位次",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "I, Baien, am a farmer of Futagoyama.",
+                  "晋は孖山之農夫なり。"
+                ],
+                [
+                  "To carry loads and perform labor service is my lot.",
+                  "負擔して繇役をとるわが分なり。"
+                ],
+                [
+                  "That I am fortunate enough to hire a laborer out of the resources my father left me",
+                  "しかるを幸に先人の餘資を以て傭作をかりて"
+                ],
+                [
+                  "and so escape carrying the loads myself is my father’s gift.",
+                  "負擔之役をみずからせざることを得たるものは先人の賜なり。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "By rights I should stand shoulder to shoulder with artisans and merchants.",
+                  "しかれば我肩をならぶべきものは工商なり。"
+                ],
+                [
+                  "Only actors, prostitutes, beggars and slaughterers would rank behind me.",
+                  "我後につくべき者は俳優賣婬乞兒屠人にきす。"
+                ],
+                [
+                  "I can hardly aspire to dispute precedence with anyone.",
+                  "もとより位次のあらそふべき望もなし。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "Yet a bat like me has somehow stolen the name of bird.",
+                  "しかるを蝙蝠の質を以て誤て鳥の名をぬすむ。"
+                ],
+                [
+                  "A few of you credit me, quite undeservedly, with a day’s head start.",
+                  "似べくもあらぬ一日の長を二三兄弟に推さる。"
+                ],
+                [
+                  "I have never acquired enough learning to teach others.",
+                  "もとより人を教ふべき學をつまねにて"
+                ],
+                [
+                  "How embarrassing to stand so solemnly above you all!",
+                  "嚴然として諸兄弟之上にたたんも面差氣なり。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "Still, once accorded that day’s advantage, however mistakenly, I cannot decline.",
+                  "しかれども妄に一日の長を推され侍れば辭する事を得ず"
+                ],
+                [
+                  "I am master of the school.",
+                  "塾中の主人たり。"
+                ],
+                [
+                  "It is your courtesy that puts me first.",
+                  "長を我に推すは諸賢の恭なり。"
+                ],
+                [
+                  "I know full well how little I have of the virtues of a teacher.",
+                  "教授の德なきは我自しる處也。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "So let me take precedence, for the time being, even over men of noble house inside these gates.",
+                  "さるを以て門內の位次はしばらく貴介の人を凌ぐ事をゆるさるべし。"
+                ],
+                [
+                  "Outside the gate I am a mere countryman.",
+                  "門を出れば一田夫なり。"
+                ],
+                [
+                  "There is a public order of high and low. How could I, Baien, violate it?",
+                  "貴賤の公あり、晋豈犯すべけんや。"
+                ]
+              ]
+            ]
+          ],
+          "group": "Rank and friendship"
+        },
+        {
+          "title": "Two orders of precedence",
+          "heading": "",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "Here in the school we distinguish two ranks, warriors and commoners.",
+                  "塾中又士庶の二等をわかつ。"
+                ],
+                [
+                  "For sons of warriors take the standing of their fathers and elder brothers as a starting point, weighing age and virtue as well.",
+                  "士の子弟父兄の階級より齒德相はからふべし。"
+                ],
+                [
+                  "Among sons of commoners there may well be an order of family standing,",
+                  "庶人の子弟は氏族の次第も有べけれども"
+                ],
+                [
+                  "but that is no business of the school.",
+                  "塾中の議すべき事にあらず。"
+                ],
+                [
+                  "Where there is no distinction of rank, follow the order of admission.",
+                  "等位に階級なければ入門の先後にしたがふ。"
+                ],
+                [
+                  "This is my rule within the gates.",
+                  "是晋が門內の制なり。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "In your own community, observe distinctions of family, age and occupation,",
+                  "其鄕黨にありて氏族年齒職業に從ひ"
+                ],
+                [
+                  "keep your modest bearing, and never go ahead of one who ought to precede you.",
+                  "謙遜の風をうしなはず先だつべき人に先達べからず。"
+                ],
+                [
+                  "In that way you will preserve both propriety outside and the order of precedence.",
+                  "然れば外其宜をうしなはず其次第を失はざるべし。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "Here, then, there is no need to yield your place out of courtesy.",
+                  "この故に塾中の位次は讓るに及ばず"
+                ],
+                [
+                  "Each should occupy his own.",
+                  "各その位に有べし。"
+                ],
+                [
+                  "If a junior outstrips his rank, I shall assign him a place myself.",
+                  "しかれども後進等位を出たらん人あらば是より位次を定むべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Guests and pupils",
+          "heading": "去就",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "All sorts of people will come on the strength of my ill-gotten reputation.",
+                  "晋が竊名の爲に來る人も品多かるべし。"
+                ],
+                [
+                  "Some will come for a talk.",
+                  "來りかたらはんとする人も有べし。"
+                ],
+                [
+                  "One who comes to talk is my guest.",
+                  "來りかたらふ人は我客なり。"
+                ],
+                [
+                  "The courtesies are those of host and guest.",
+                  "禮賓主にあり。"
+                ],
+                [
+                  "With someone who takes a place here to study, our relationship can only be that of teacher and pupil.",
+                  "位し學ぶ人は師弟たらざる事を得ず。"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "I have no greed for presents,",
+                  "物をむさぼるとにはあらねども"
+                ],
+                [
+                  "but anyone who comes without offering the pupil’s gift and saying he wishes to study is my guest.",
+                  "贄をもつて來り學ぶの一語なきは我賓なり。"
+                ],
+                [
+                  "To the students he is an honored guest. Show him an extra measure of courtesy.",
+                  "塾生の爲には尊客なり。禮一等をあつふすべし。"
+                ],
+                [
+                  "In study and debate, however, hold nothing back.",
+                  "講習討論の間におゐては意を隔つべからず。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Let people leave",
+          "heading": "",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "Some will join us outwardly but keep their hearts apart.",
+                  "又かたちつき心つかざるあるべし。"
+                ],
+                [
+                  "Others will join us in heart alone.",
+                  "心つきかたちつかざるあるべし。"
+                ],
+                [
+                  "Bells and drums sound in answer to the stroke they receive.",
+                  "鐘鼓うつに隨つて響應す。"
+                ],
+                [
+                  "There is no call to blame anyone or to rejoice.",
+                  "人をとがむべきにあらず、よろこぶべきにあらず。"
+                ],
+                [
+                  "Some, too, will follow you the day they join and drop you the day they go.",
+                  "又つく日はしたがひ去日はすつる人も有べし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "How tiresome to reproach a man on the strength of the pledge he made on entering!",
+                  "さきに入門の約あるを以て其人を責んはうるさし。"
+                ],
+                [
+                  "I treat some as friends, others as a host treats his guests.",
+                  "或は朋友を以て接し或は賓主を以て接す。"
+                ],
+                [
+                  "Tie down no one who comes, pursue no one who goes.",
+                  "來る者ほだすべからず、去者追べからず。"
+                ],
+                [
+                  "That is my part. Let your dealings with one another be the same.",
+                  "是晋が役なり。諸兄の交も亦しかるべし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Even if a man leaves the group and lives alone, so long as your hearts are one,",
+                  "たとひ離群索居すとも心だに同じからば"
+                ],
+                [
+                  "you should still admonish and sharpen one another.",
+                  "相ともに規諫磨礪すべし。"
+                ],
+                [
+                  "Offer loyal counsel and guide him well. If he has set his sights elsewhere,",
+                  "忠につけよく道びけども志他にあらば"
+                ],
+                [
+                  "do not persist till you drive him away.",
+                  "しばしばして疏せらるべからず。"
+                ],
+                [
+                  "I hardly mean you should break off the friendship and look on him as a stranger.",
+                  "かくいふものは交をたち路人の看をなすべきことにはあらず。"
+                ],
+                [
+                  "Simply let the pledge slip from your mind,",
+                  "唯約を心にとめざれば"
+                ],
+                [
+                  "and you have no fault to find in him and no grievance to nurse yourself.",
+                  "人にとがむべきの罪もなく吾にうらむべきの事もなし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Besides, each person has his own occupation and his own aspirations.",
+                  "且人各業とするところあり志すところあり。"
+                ],
+                [
+                  "Fishermen make for the valleys and hunters for the mountains.",
+                  "漁者は谷にはしり獵者は山にはしる事なれば"
+                ],
+                [
+                  "Follow those aspirations and seek a teacher suited to them.",
+                  "その志をつけさすかたの師をもとむべし。"
+                ],
+                [
+                  "You must follow your own inclinations.",
+                  "諸賢の志にしたがふべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Why keep a rod?",
+          "heading": "杖",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "When I look carefully at living things,",
+                  "つらつらいきとしいけるものをみるに"
+                ],
+                [
+                  "I find in them all the love of parent and child, attraction between the sexes,",
+                  "親子之恩愛雌雄の感想"
+                ],
+                [
+                  "attachment to life and fear of death, even joy, anger, sorrow and pleasure.",
+                  "生を惜み死を恐るるより善怒哀樂にいたる迄人に具はるものは彼にそなふ。"
+                ],
+                [
+                  "Yet the capacity for shame alone seems to me peculiar to human beings.",
+                  "しかるに物を羞る心ばかりを人より外になしと思はれ侍る。"
+                ],
+                [
+                  "So nothing sets us further apart from the beasts than our sense of shame.",
+                  "しかれば人の禽獸にことなるものは恥を知るより大なるはなし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Unworthy as I am, families have entrusted me with the cherished jewels they carry in their palms.",
+                  "晋不肖の身を以て人の掌上之珠をあづかる事"
+                ],
+                [
+                  "I have more cause for fear than I can say.",
+                  "恐れて餘りある事なり。"
+                ],
+                [
+                  "You cannot direct beasts with words.",
+                  "されば畜生は言を以てつかふべからず。"
+                ],
+                [
+                  "They do a man’s bidding for fear of the whip and the pain it brings.",
+                  "鞭策を恐れ苦痛の爲に人の使令をうく。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Your fine full-grown bodies are a legacy from your parents.",
+                  "諸賢堂堂たる五尺の身卽父母之遺體なり。"
+                ],
+                [
+                  "You have ears to hear and intelligence to distinguish.",
+                  "耳有て聞、智有て辨ず。"
+                ],
+                [
+                  "What leaves my mouth is already in your hearts.",
+                  "晋が口より出るものは諸賢の胸臆にいるものなり。"
+                ],
+                [
+                  "Why should I drive you with a whip like cattle and horses?",
+                  "なんぞ牛馬のごとく鞭策を以て御すべけん。"
+                ],
+                [
+                  "I have always shunned the rod because I know that to use it would be to treat you like cattle and horses.",
+                  "晋がむかしより杖を用ひざるは牛馬にあたることをしれば也。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Even so, I keep a single rod at hand, less than three bu around.",
+                  "されどひとつの杖をば設け侍る、圍三分に盈たす。"
+                ],
+                [
+                  "It is there to forbid wrongdoing, not to injure anyone’s skin.",
+                  "事非法を禁ずるにあり、人の肌膚をそこなはんとにあらず。"
+                ],
+                [
+                  "A man who knows what to be ashamed of will surely be careful in everything.",
+                  "唯人羞べきことをしる侍る事事におさおさ敷かるべし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "How much more so when it comes to peering into another’s storehouse, scaling a wall,",
+                  "ましてや人之藏中をうかがひ或者牆をこえ"
+                ],
+                [
+                  "breaking in through a hole or cheating a man out of his property,",
+                  "穴隙をきり或は人を貨財にたぶらかし"
+                ],
+                [
+                  "or to drinking, gambling and the like!",
+                  "或は飲酒博杖の類においてをや。"
+                ],
+                [
+                  "If by any chance someone should spy into a storehouse or climb a wall,",
+                  "千一藏をうかがひ牆をこゆるの類あらば"
+                ],
+                [
+                  "those who know of it must lay the rod on a desk in our midst at our meeting for mutual admonition.",
+                  "しれる處の人人責善の日杖を几上に置席の中に置くべし。"
+                ],
+                [
+                  "Let it serve as a silent rebuke.",
+                  "不言の責なり。"
+                ],
+                [
+                  "If that will not do, I shall deal with the matter myself.",
+                  "猶已ざるに於ては晋處する處あるべし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "My rod, then, is for one who has lost his sense of shame and aversion to wrong.",
+                  "さるによりてわが杖は羞惡の心をうしない侍る人に用ひ侍れば"
+                ],
+                [
+                  "What I wish above all is to go to my grave without your ever making me take it up.",
+                  "晋をして身を終る迄此杖をとらしむべからざらんこそあらまほしけれ。"
+                ],
+                [
+                  "I beg you, gentlemen, never lose the heart that feels shame and loathes wrong.",
+                  "諸賢あなかしこ羞惡の心をうしない給ふべからず。"
+                ]
+              ]
+            ]
+          ],
+          "group": "Discipline and mutual aid",
+          "related": {
+            "6": [
+              [
+                1,
+                18,
+                "Silent rebuke"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Friends hold one another to the good",
+          "heading": "責善",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Each ten-day period, on days ending in one and five, we read together.",
+                  "每旬一五會讀。"
+                ],
+                [
+                  "Verse composition falls on these days too.",
+                  "吟詩在此日。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Every one of your home districts has teachers.",
+                  "各その地教授の師なきにあらず。"
+                ],
+                [
+                  "Why then leave the care of your parents and come here to study?",
+                  "さるを膝下の養にたがひ各こゝに遊ぶ事抑何の故ぞや。"
+                ],
+                [
+                  "It is the added force of rubbing and polishing one another that will turn you into jewels.",
+                  "磨勵の力をくはへて汝を玉にせんとなり。"
+                ],
+                [
+                  "Never slacken in the diligence of those who read by fireflies and snowlight.",
+                  "螢雪の功怠るべからず。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "The sage warns against gathering in a crowd and never speaking of what is right.",
+                  "群居して言義に及有ざるは聖人のいましめにして"
+                ],
+                [
+                  "To hold one another to the good is the way of friends.",
+                  "善を責るは朋友の道なり。"
+                ],
+                [
+                  "This need hardly be confined to the ones and fives.",
+                  "一五にしも限る事にあらざれども"
+                ],
+                [
+                  "But I fear the pull of private affection, so I have set those days aside for mutual admonition.",
+                  "人情の私にひかれんことを恐れて一五を責善之日とは定め侍る。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "One teacher made of many pupils",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Whoever teaches must offer himself as an example.",
+                  "夫人を教るものは身を以て表とす。"
+                ],
+                [
+                  "Others take him for their standard.",
+                  "人とつて規矩とす。"
+                ],
+                [
+                  "I fall short and cannot discharge that office.",
+                  "晋無似にて其任にあたらず。"
+                ],
+                [
+                  "Fortunately there is one gentleman here in the school.",
+                  "塾中幸に一君子有。"
+                ],
+                [
+                  "You and I alike should take him for our model.",
+                  "われと諸賢とこれを模範となすべし。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "Among the dozen or so students here, one is full of affection,",
+                  "盖塾生十數輩の間愛にあつき人有、"
+                ],
+                [
+                  "another bold in doing right,",
+                  "義にいさむ人有、"
+                ],
+                [
+                  "one perseveres through hardship, another is generous and mild.",
+                  "苦節勉勵の人あり、施惠和順の人あり。"
+                ],
+                [
+                  "Everyone has some one strength.",
+                  "各一長なきはなし。"
+                ],
+                [
+                  "Bring them all together and there stands a single gentleman of consummate virtue.",
+                  "是を集めて一成德の君子あり。"
+                ],
+                [
+                  "Whenever I see a man’s strong point I learn it from him.",
+                  "其長を見ては我其人にこれを學ぶ。"
+                ],
+                [
+                  "That is how I have arranged my studies.",
+                  "是晋が學の設也。"
+                ],
+                [
+                  "You and I are fellow pupils of this same teacher.",
+                  "ともに我と諸賢と同じく此師に學ぶもの也。"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "There is an old saying about whipping the one that lags behind.",
+                  "古語に後れたるに鞭うつといふ事あり。"
+                ],
+                [
+                  "We each have strengths and shortcomings.",
+                  "これぞ人に長ずる處あり短かき處あり。"
+                ],
+                [
+                  "Where I fall short, there I lag behind.",
+                  "短かきは我後れたる也。"
+                ],
+                [
+                  "To advance along the Way, that is where I must apply the whip.",
+                  "道にすすむはここに鞭うつにあるべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Showing off what you have read",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "The study of letters is a means to cultivate oneself.",
+                  "學文は修身の具也。"
+                ],
+                [
+                  "Yet a man has only to glance at a few books and he starts lecturing others with an air of great importance,",
+                  "さるをすこし書籍を見侍れば子細らしく人にとき聞せ"
+                ],
+                [
+                  "puffing himself up with a look that says, “I’m the man who knows.”",
+                  "我こそしりつれとおもふ顏色にてほこるが"
+                ],
+                [
+                  "How tedious and pitiful it looks to me.",
+                  "うるさく淺ましくみえ侍れ。"
+                ],
+                [
+                  "Worse, it earns him hatred and ridicule and in the end brings trouble on his head.",
+                  "それのみか人に惡まれあざけられ終には禍をかふ媒とは成侍る。"
+                ],
+                [
+                  "Never bring up literary learning in conversation except among fellow students.",
+                  "同列の人にあらずんば必文學の話に及ぶべからず。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Cleaning for the new and full moon",
+          "heading": "洒掃",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "We sprinkle and sweep every morning.",
+                  "洒掃は每朝の役たりといへども、"
+                ],
+                [
+                  "Twice each month, just before the full moon and at month’s end, give the place a thorough cleaning inside and out.",
+                  "毎月望前月盡の兩日內外掃除し"
+                ],
+                [
+                  "When you have finished, wash your hands and dress your hair",
+                  "事了りて手洗ひ髮ゆひ"
+                ],
+                [
+                  "so that all is in order for the observances at new and full moon.",
+                  "朔望の儀をただすべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Theft and sexual conduct",
+          "heading": "禁",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Theft.",
+                  "一、竊盜。"
+                ],
+                [
+                  "Sexual misconduct.",
+                  "一、媱慾。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "“Tread on frost and hard ice comes,” the saying goes.",
+                  "霜を覆んで堅氷いたるといへれば"
+                ],
+                [
+                  "Small beginnings may end in scandal heard on all sides.",
+                  "はじめ小なりといへども終に醜名四方にきこゆ。"
+                ],
+                [
+                  "Thus what begins with taking someone’s hand to guide them on the road",
+                  "此故に路に導ひて手をとるに始りて"
+                ],
+                [
+                  "ends in leaving home and dying together.",
+                  "鄕を離れ死を同じふするにいたる。"
+                ],
+                [
+                  "Theft goes without saying. Keep a close check on one another’s sexual conduct.",
+                  "竊盜は更なり、媱慾ふかく相ただすべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "If silent rebuke fails and word reaches my ears,",
+                  "不言の責行れず事吾耳にもれ侍らば"
+                ],
+                [
+                  "I shall ask everyone aged fourteen and over to cease lodging at the school.",
+                  "十四已上一同に塾中逗留の事辭し侍るべし。"
+                ],
+                [
+                  "Those absent at the time are excepted.",
+                  "さりながら此時ありあわざる人はあづからざるべし。"
+                ],
+                [
+                  "The same admonition applies to relations between males.",
+                  "男色の戒同じき事に候。"
+                ],
+                [
+                  "There is also the danger of passing on syphilis, so no one is to share a bed.",
+                  "まして黴瘡傳染の恐れも侍れば同床にふし候事有まじき事也。"
+                ]
+              ]
+            ]
+          ],
+          "group": "Prohibitions and penalties"
+        },
+        {
+          "title": "Gaming and deceit",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Gambling.",
+                  "一、博。"
+                ],
+                [
+                  "Allow games of Go and shōgi for relief when the mind is weary and the body tired.",
+                  "碁將戲、志うみ體つかるゝ時鬱を開くにまかすべし。"
+                ],
+                [
+                  "Otherwise they are strictly forbidden.",
+                  "其他かたく禁ずべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Deceit.",
+                  "一、欺詐。"
+                ],
+                [
+                  "Correct one another rigorously.",
+                  "ふかく相ただすべし。"
+                ],
+                [
+                  "A persistent offender must drop one place in the order of precedence.",
+                  "屢やまざるに於ては列次一等を下すべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "When a quarrel comes to blows",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Quarreling and striking one another.",
+                  "一、口論幷毆擊。"
+                ],
+                [
+                  "I have made a particular request of you all about this before.",
+                  "この事は平生別に諸賢にたのみ置き侍る事なれば"
+                ],
+                [
+                  "On any breach both parties must leave the school for two days.",
+                  "違犯に及ばん日は雙方二日塾外に出す。"
+                ],
+                [
+                  "Burn incense and reflect on what led you to do wrong.",
+                  "香をたき非をなす故を思惟し"
+                ],
+                [
+                  "Let this be a foundation for restraint in future.",
+                  "行末をつつしむ基となすべし。"
+                ],
+                [
+                  "A mere thoughtless outburst is to be treated like neglect of reading.",
+                  "唯四度計なく荒び侍らんは讀書懈怠の例に準ずべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Should a difference of opinion become unbearable,",
+                  "もし又異議あり事忍びがたきにいたらば"
+                ],
+                [
+                  "discuss it among yourselves at school and report it to me.",
+                  "學中相議し吾に告べし。"
+                ],
+                [
+                  "I shall put the matter right.",
+                  "是より相正すべし。"
+                ],
+                [
+                  "Otherwise even a man with good reason for his conduct will find it hard to escape punishment.",
+                  "しからずんば事たとひことはりに出るとも罰遁れがたかるべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Two sticks of incense for missed reading",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Neglect of reading.",
+                  "一、讀書懈怠。"
+                ],
+                [
+                  "If anyone neglects his daily assignment, the supervisor must offer him two sticks of incense and have him read while they burn.",
+                  "日課に怠り侍らんは監事より線香二炷をすすめて讀書せしむべし。"
+                ],
+                [
+                  "If he has finished the day’s work, of course he is exempt.",
+                  "尤日課相了り候ば其外たるべし。"
+                ],
+                [
+                  "Apply this rule to all other minor offenses.",
+                  "其他の小過すべてこれに準ずべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Disrupting the order of precedence.",
+                  "一、亂位次。"
+                ],
+                [
+                  "The penalty is the same.",
+                  "罰同じかるべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Bedding, drink and tobacco",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Quilted sleeping mats.",
+                  "一、敷蒲團。"
+                ],
+                [
+                  "Cold as it is here, do not use them.",
+                  "寒の地たりといへども用ふべからず。"
+                ],
+                [
+                  "The rule does not apply during illness.",
+                  "病ある時は制の限にあらず。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Drinking and smoking.",
+                  "一、飮酒幷煙。"
+                ],
+                [
+                  "Neither is permitted without my knowledge.",
+                  "此方しり候外用ふべからず。"
+                ],
+                [
+                  "Those who already smoked on arrival may go on doing so.",
+                  "煙はかねて吸來りし人は其ままに侍らん、"
+                ],
+                [
+                  "Set fixed times and smoke only when the signal sounds.",
+                  "時を極め打より吸べし。"
+                ],
+                [
+                  "Guard strictly against smoking in an unseemly way.",
+                  "不行儀に吸事はかたくいましむべし。"
+                ],
+                [
+                  "No one is to take up smoking at school.",
+                  "塾中にて吸ならひ侍らんは無用なり。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "If anyone breaks this rule, everyone in the company must contribute a hundred copper cash in atonement.",
+                  "もし此制をやぶり侍らば衆中各鳥目一百銅を出し罪をあがなふべし。"
+                ],
+                [
+                  "I shall collect the fine and give it to the hungry and thirsty.",
+                  "罰錢は吾得て饑渴の者にあたふべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Three meals and a short supply of greens",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Irregular eating and drinking.",
+                  "一、飮食不法。"
+                ],
+                [
+                  "Keep strictly to three meals a day.",
+                  "三度の外食事かたく制すべし。"
+                ],
+                [
+                  "Do not help yourselves greedily to sweets and the like.",
+                  "菓子等尾籠にとるべからず。"
+                ],
+                [
+                  "Vegetables are scarce.",
+                  "菜蔬は拂底に侍れば"
+                ],
+                [
+                  "Take none on your own beyond what the kitchen serves.",
+                  "調膳のかたより相出し候外ほしゐままにすべからず。"
+                ],
+                [
+                  "We must make them last.",
+                  "幾久しく用ふべき也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Who minds the shoes and the pipes?",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Putting on the wrong footwear.",
+                  "一、履屐亂著。"
+                ],
+                [
+                  "Pay a fine of one copper and take charge of the shoes until someone else makes the same mistake.",
+                  "罰錢一銅を出しかさねて他人亂著の間履屐のことを監すべし。"
+                ],
+                [
+                  "When that happens, take care to put the mismatched footwear right",
+                  "他人亂著の日つつしんで亂著の履屐を改め"
+                ],
+                [
+                  "and pass the job on to the offender.",
+                  "役を其人にゆづるべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Household things out of order.",
+                  "一、調度不次。"
+                ],
+                [
+                  "Tobacco trays, pipes, Go boards and stones, towels, combs and all other equipment",
+                  "烟盆烟管碁局碁子巾櫛等一切調度"
+                ],
+                [
+                  "are to be inspected in ten-day rotation.",
+                  "旬輪に相しらぶべし。"
+                ],
+                [
+                  "This is a task for those who have yet to finish their reading.",
+                  "讀書未了の人の役なるべし。"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Fire precautions.",
+                  "一、愼火。"
+                ],
+                [
+                  "Remind one another to take care with everything, the kitchen hearth, pipes and braziers.",
+                  "竈下烟斗火鉢すべて互に相いましむべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Caring for the sick",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Nursing.",
+                  "一、看病。"
+                ],
+                [
+                  "Look after one another, paying close attention to meals, getting up and going to bed.",
+                  "互に介抱飮食起臥して心を用ふべし。"
+                ],
+                [
+                  "Do not bring the various restrictions and prohibitions to bear on a sick man.",
+                  "病人種種の制禁沙汰にわたるべからず。"
+                ],
+                [
+                  "On all other points let each of you follow what best suits the circumstances.",
+                  "其外種種の節目互によろしきに隨ふべきもの也。"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "Twentieth day of the first month, Meiwa 3, year of the Fire Dog [1766].",
+                  "明和三年丙戌正月二十日"
+                ],
+                [
+                  "Recorded by Miura Baien.",
+                  "三浦晋識。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Slipping out at night, 1767",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "One article added in Meiwa 4, year of the Fire Boar [1767],",
+                  "同四年丁亥追加の一件"
+                ],
+                [
+                  "in effect from the eleventh day of the eleventh month.",
+                  "霜月十一日已後。"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "Should anyone slip out at night,",
+                  "一、もし夜陰に忍び出侍らん人あらんには"
+                ],
+                [
+                  "everyone present will be fined 120 coppers apiece,",
+                  "有合候はん面面罰錢百二十銅、"
+                ],
+                [
+                  "any accomplice 200, and the supervisor on duty 200.",
+                  "これと心をあはせ候はん人二百銅、時之監事二百銅。"
+                ],
+                [
+                  "Of the supervisor’s 200, however, he may recover eighty from the ordinary members.",
+                  "但監事の二百銅はその內八十銅平人よりつぐなひをとり候べし。"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "Should all of you report the matter to me in confidence, I shall waive these proceedings.",
+                  "若し一同にこなたへひそかに訴へ侍らん上はその沙汰に及ばじ。"
+                ],
+                [
+                  "I shall then deal with it myself as circumstances warrant.",
+                  "その上はこれより時宜にしたがひはからひ侍らんかし。"
+                ]
+              ]
+            ]
+          ],
+          "group": "Additions"
+        },
+        {
+          "title": "No money in hand, 1774",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Rule in force from the fifth month of An’ei 3, year of the Wood Horse [1774].",
+                  "一、安永三年甲午五月より定め候。"
+                ],
+                [
+                  "Those lodging at the school must turn over their silver and cash to the officer for the year.",
+                  "塾中逗留の人銀錢年行事へ相わたし"
+                ],
+                [
+                  "No one may carry a single coin on his person.",
+                  "一錢も其身たづさへ申間敷事。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Four Books",
+      "native": "四書",
+      "period": "Confucian curriculum",
+      "note": "The Great Learning, Analects, Mencius and Doctrine of the Mean, studied together with Zhu Xi’s commentaries."
+    },
+    {
+      "name": "Miura Baien",
+      "native": "三浦晋",
+      "period": "1723–1789",
+      "note": "Teacher, physician and philosopher in Bungo, now Ōita Prefecture. He signs his personal name 晋 and speaks of himself as a farmer.",
+      "en": "(?:Miura )?Baien",
+      "ja": "三浦晋|晋"
+    },
+    {
+      "name": "Futagoyama",
+      "native": "孖山",
+      "period": "Bungo",
+      "note": "The twin peaks of the Kunisaki Peninsula in present-day Ōita. Elsewhere in this printing the name appears as 二子山."
+    },
+    {
+      "name": "Meiwa",
+      "native": "明和",
+      "period": "1764–1772",
+      "note": "The date attached to the rules is in the third year. An additional provision is dated to the fourth."
+    },
+    {
+      "name": "An’ei",
+      "native": "安永",
+      "period": "1772–1781",
+      "note": "An era under the shogun Ieharu. Two later changes to the rules are dated in this era."
+    },
+    {
+      "name": "Metal and orchids",
+      "native": "金蘭",
+      "period": "Book of Changes",
+      "note": "The Commentary on the Appended Phrases compares the strength of two people of one mind to an edge that cuts metal and their words to the fragrance of orchids.",
+      "en": "as strong as metal and as fragrant as orchids"
+    },
+    {
+      "name": "fireflies and snowlight",
+      "native": "螢雪",
+      "period": "Stories of study",
+      "note": "Che Yin is said to have read by the glow of fireflies and Sun Kang by reflected snowlight when they could not afford oil."
+    }
+  ]
+}
