@@ -375,6 +375,27 @@
       "note": "Seat of the shogunate, now Tokyo. Shōzan wants leave from his teaching duties to return there.",
       "en": "Edo",
       "ja": "江戶|出府"
+    },
+    {
+      "name": "Winter of the Snake year",
+      "native": "巳の冬",
+      "period": "Tenpō 4, 1833",
+      "note": "The sixth sign of the twelve-year cycle identifies the year Shōzan left Matsushiro for further study in Edo. His letter is dated four years later.",
+      "en": "winter of the Snake year"
+    },
+    {
+      "name": "Past Monkey year",
+      "native": "去申",
+      "period": "Tenpō 7, 1836",
+      "note": "The sign 申 recurs every twelve years. Here it dates Shōzan’s return from Edo to the second lunar month of the year before his letter.",
+      "en": "past Monkey year"
+    },
+    {
+      "name": "Monthly castle lectures",
+      "native": "御城月次講釋",
+      "period": "Matsushiro domain",
+      "note": "A regular occasion for expounding texts to an audience at the castle. Shōzan’s appointment as an assistant brought him back from Edo.",
+      "en": "monthly lectures at the castle"
     }
   ]
 }

@@ -806,6 +806,28 @@
       "native": "樂毅",
       "period": "Third century BCE",
       "note": "General of Yan who led a coalition against Qi. Zhuge Liang was said to have compared himself with him."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era name at the time of Perry’s arrival. The Japanese calendar changed to Ansei late in 1854."
+    },
+    {
+      "name": "Tang dynasty",
+      "native": "唐",
+      "period": "618–907",
+      "note": "The Chinese dynasty centred on Chang’an. Its court, laws and learning provided models for institutions in Japan.",
+      "en": "Tang",
+      "ja": "唐(?!山|人山)"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書)"
     }
   ]
 }

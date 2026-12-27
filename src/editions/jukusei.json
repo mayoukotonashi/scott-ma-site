@@ -1838,6 +1838,41 @@
       "native": "螢雪",
       "period": "Stories of study",
       "note": "Che Yin is said to have read by the glow of fireflies and Sun Kang by reflected snowlight when they could not afford oil."
+    },
+    {
+      "name": "Reading days",
+      "native": "每旬一五",
+      "period": "School calendar",
+      "note": "Baien divides the lunar month into three ten-day periods. The meetings fall on the first, fifth, eleventh, fifteenth, twenty-first and twenty-fifth days.",
+      "en": "Each ten-day period, on days ending in one and five"
+    },
+    {
+      "name": "Group reading",
+      "native": "會讀",
+      "period": "Tokugawa schools",
+      "note": "Participants took turns interpreting a common text and discussing its difficulties. Baien also scheduled verse composition for these days.",
+      "en": "read together"
+    },
+    {
+      "name": "Shimotsuki",
+      "native": "霜月",
+      "period": "Traditional calendar",
+      "note": "The “month of frost,” a conventional name for the eleventh lunar month. The rule took effect on its eleventh day in 1767.",
+      "en": "eleventh month"
+    },
+    {
+      "name": "Officer for the year",
+      "native": "年行事",
+      "period": "School administration",
+      "note": "Student officer entrusted with the residents’ money. The 1774 addition forbids students to carry even a single coin.",
+      "en": "officer for the year"
+    },
+    {
+      "name": "Two sticks of incense",
+      "native": "線香二炷",
+      "period": "School discipline",
+      "note": "The burning of incense sets the duration of a supervised reading session for a student who has fallen behind.",
+      "en": "two sticks of incense"
     }
   ]
 }

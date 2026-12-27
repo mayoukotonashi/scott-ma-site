@@ -1209,7 +1209,7 @@
                   "故に墨奴江戶に入ることを得すして去る自ら其事を談し誇ること甚し"
                 ],
                 [
-                  "They say Gengo is both a kinsman and a close friend of Nagashima Genzaemon of Ōtsu Tado village in Sagami. These are men who could be put to good use in an emergency.",
+                  "They say Gengo is both a kinsman and a close friend of Nagashima Genzahei of Ōtsu Tado village in Sagami. These are men who could be put to good use in an emergency.",
                   "源吾相州大津田戶村の永島源左兵衛と同族且親交の由此輩有事の時用に供すへき者なり"
                 ],
                 [
@@ -4333,7 +4333,11 @@
       "period": "1811–1864",
       "note": "Matsushiro scholar and artillery teacher. His personal designation Shuri appears during the examination. The authorities suspected him of devising the escape.",
       "en": "Shōzan|Shuri",
-      "ja": "象山|修理"
+      "ja": "象山|修理",
+      "link": [
+        "Read Shōzan’s own account",
+        "../seikenroku/#part-5"
+      ]
     },
     {
       "name": "Matthew Calbraith Perry",
@@ -4526,6 +4530,905 @@
       "period": "1037–1101",
       "note": "Song poet and statesman also known as Dongpo. Shōin borrows his observation about excessive praise and blame.",
       "en": "Su Dongpo"
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸]"
+    },
+    {
+      "name": "Shimoda",
+      "native": "下田",
+      "period": "Izu Peninsula",
+      "note": "Port opened to American ships under the Convention of Kanagawa in 1854. Shōin and Kaneko tried to board Perry’s squadron in the bay."
+    },
+    {
+      "name": "Uraga",
+      "native": "浦賀",
+      "period": "Miura Peninsula",
+      "note": "Harbour near the entrance to Edo Bay. The shogunate’s magistrates here dealt with the arrival of Perry’s squadron in 1853."
+    },
+    {
+      "name": "Yokohama",
+      "native": "橫濱",
+      "period": "Edo Bay",
+      "note": "The village across the inlet from Kanagawa where American and Japanese officials negotiated in 1854. The treaty port opened in 1859.",
+      "en": "Yokohama",
+      "ja": "[橫横][濱浜]"
+    },
+    {
+      "name": "Kanagawa",
+      "native": "神奈川",
+      "period": "Musashi Province",
+      "note": "A post town on the Tōkaidō facing Yokohama. Its name is attached to the agreement of 1854 between Japan and the United States.",
+      "en": "Kanagawa",
+      "ja": "神奈川|金川"
+    },
+    {
+      "name": "Matsushiro",
+      "native": "松代",
+      "period": "Shinano Province",
+      "note": "Domain of the Sanada house in present-day Nagano. Sakuma Shōzan was a retainer and military adviser of the domain.",
+      "en": "Matsushiro",
+      "ja": "松代|松城"
+    },
+    {
+      "name": "Kokura",
+      "native": "小倉",
+      "period": "Buzen Province",
+      "note": "Castle town at the Kyushu end of the Kanmon Strait. The Ogasawara domain based here supplied guards for the negotiations in 1854."
+    },
+    {
+      "name": "Hagi",
+      "native": "萩",
+      "period": "Nagato Province",
+      "note": "Castle town of the Mōri rulers of Chōshū and the home of Yoshida Shōin. Noyama Prison and the Shōka Sonjuku school were both here."
+    },
+    {
+      "name": "Nagato",
+      "native": "長門",
+      "period": "Western Honshu",
+      "note": "Province at the western tip of Honshu. Together with Suō it formed the core of the Chōshū domain.",
+      "en": "Nagato",
+      "ja": "長門|長州"
+    },
+    {
+      "name": "Suō",
+      "native": "周防",
+      "period": "Western Honshu",
+      "note": "Province on the Inland Sea in present-day Yamaguchi. It was ruled with Nagato by the Mōri house.",
+      "en": "Suō"
+    },
+    {
+      "name": "Ōshū",
+      "native": "奧州",
+      "period": "Northern Honshu",
+      "note": "Another name for Mutsu Province, also used more broadly for the northeast.",
+      "en": "Ōshū",
+      "ja": "[奧奥]州"
+    },
+    {
+      "name": "Shinano",
+      "native": "信濃",
+      "period": "Central Honshu",
+      "note": "Mountain province corresponding to present-day Nagano. Its domains included Matsushiro.",
+      "en": "Shinano",
+      "ja": "信濃|信州|信中"
+    },
+    {
+      "name": "Tosa",
+      "native": "土佐",
+      "period": "Shikoku",
+      "note": "Province in southern Shikoku, now Kōchi. Its domain was ruled by the Yamauchi."
+    },
+    {
+      "name": "Kamakura",
+      "native": "鎌倉",
+      "period": "Sagami Province",
+      "note": "Seat of the warrior government founded by Minamoto no Yoritomo. Its shrines and temples remained landmarks for travellers.",
+      "ja": "鎌倉|鎌府"
+    },
+    {
+      "name": "Odawara",
+      "native": "小田原",
+      "period": "Sagami Province",
+      "note": "Castle town and Tōkaidō post station on the eastern approach to the Hakone pass."
+    },
+    {
+      "name": "Hakone",
+      "native": "箱根",
+      "period": "Tōkaidō",
+      "note": "Mountain crossing between Sagami and the eastern approaches to Suruga. The shogunate maintained a checkpoint beside Lake Ashi.",
+      "en": "Hakone",
+      "ja": "箱根|函根|箱嶺"
+    },
+    {
+      "name": "Honmoku",
+      "native": "本牧",
+      "period": "Edo Bay",
+      "note": "Headland on the western shore of Edo Bay, southeast of the old village of Yokohama."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era name at the time of Perry’s arrival. The Japanese calendar changed to Ansei late in 1854."
+    },
+    {
+      "name": "United States",
+      "native": "米利堅",
+      "period": "Mid-nineteenth century",
+      "note": "The text alternates between phonetic renderings of America and derogatory abbreviations such as 墨夷 and 墨奴. The fleet at Yokohama and Shimoda was under Commodore Perry.",
+      "en": "United States|Americans?|America",
+      "ja": "亞美理駕|米利堅|墨夷|墨奴|米國|合衆國"
+    },
+    {
+      "name": "Canton",
+      "native": "廣東",
+      "period": "South China",
+      "note": "Guangzhou, the principal port for European trade with Qing China before the treaty ports opened. The same characters can denote the surrounding province.",
+      "en": "Canton|Guangdong"
+    },
+    {
+      "name": "Classic of Filial Piety",
+      "native": "孝經",
+      "period": "Confucian classics",
+      "note": "A dialogue between Confucius and Zengzi on obligations to parents and their place in political order.",
+      "en": "Classic of Filial Piety",
+      "ja": "孝[經経]"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "China, to 206 BCE",
+      "note": "The western state that conquered its rivals and unified the Chinese empire in 221 BCE. Its imperial dynasty collapsed soon after the First Emperor’s death.",
+      "en": "Qin",
+      "ja": "秦(?!人|漢等|大津|伴造)"
+    },
+    {
+      "name": "Noyama Prison",
+      "native": "野山獄",
+      "period": "Hagi",
+      "note": "Chōshū’s prison for samurai. Shōin taught fellow prisoners there and continued to write during his confinement.",
+      "en": "Noyama(?: Prison)?",
+      "ja": "野山(?:獄|牢)?"
+    },
+    {
+      "name": "Kanazawa",
+      "native": "金澤",
+      "period": "Musashi province",
+      "note": "Coastal district south of Yokohama, now Kanazawa Ward. The name here refers to the shores of Edo Bay, far from the castle town of Kaga.",
+      "en": "Kanazawa",
+      "ja": "金[澤沢]"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書)"
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Historical spelling",
+      "note": "A phonetic rendering of Europe. In Japanese accounts of foreign affairs it also occurs shortened to 歐.",
+      "en": "Europe(?:an)?",
+      "ja": "歐羅巴(?:洲)?|歐洲"
+    },
+    {
+      "name": "Yoshida Shōin",
+      "native": "吉田寅次郞",
+      "period": "1830–1859",
+      "note": "Torajirō was Shōin’s everyday name. He shortens it to Tora or Toraji in speaking of himself. Even his friends’ words of remonstrance appear under these familiar forms.",
+      "en": "(?:Yoshida )?Torajirō|Yoshida|Tora",
+      "ja": "吉田(?:寅次[郞郎])?|寅次[郞郎]?|寅(?=等|$|已)"
+    },
+    {
+      "name": "Fujiwara no Norikata",
+      "native": "藤原矩方",
+      "period": "1830–1859",
+      "note": "Shōin signs with a traditional clan name, Fujiwara, and his formal personal name, Norikata. The signature belongs to the same person as Yoshida Torajirō."
+    },
+    {
+      "name": "Sugi Umetarō",
+      "native": "杉梅太郞",
+      "period": "1828–1910",
+      "note": "Shōin’s elder brother, later known as Sugi Minji. Shōin belonged by birth to the Sugi family and by adoption to the Yoshida family."
+    },
+    {
+      "name": "Akira",
+      "native": "秋良",
+      "period": "Chōshū domain",
+      "note": "The surname of the man at the domain residence whom Shōin asks for money. He offers help for any purpose except the proposed voyage."
+    },
+    {
+      "name": "Sassa",
+      "native": "佐々",
+      "period": "Edo, 1854",
+      "note": "One of the friends who met to hear Shōin’s plan. His tearful objection is recorded in the account of their farewell at the Isemoto."
+    },
+    {
+      "name": "Tsuboi",
+      "native": "坪井",
+      "period": "Edo, 1854",
+      "note": "A friend invited to discuss the voyage. He is among the men who accompany Shōin part of the way as he leaves Edo."
+    },
+    {
+      "name": "Akagawa",
+      "native": "赤川",
+      "period": "Edo and Yokohama, 1854",
+      "note": "One of Shōin’s companions in Edo. He later comes with Kuruhara to discuss the plan near the ships."
+    },
+    {
+      "name": "Ginzō",
+      "native": "銀藏",
+      "period": "Yokohama, 1854",
+      "note": "Servant of Sakuma Shōzan whom the two men meet by chance while trying to reach Perry’s ships."
+    },
+    {
+      "name": "Yoshimura Ichirō",
+      "native": "吉村一郞",
+      "period": "Uraga magistracy",
+      "note": "Constable assigned to Kanagawa. Shōzan gives the travellers a letter to him in the hope of arranging access to a supply boat.",
+      "en": "Yoshimura(?: Ichirō)?",
+      "ja": "吉村(?:一[郞郎])?"
+    },
+    {
+      "name": "Taiya Saburōbei",
+      "native": "鯛屋三郞兵衛",
+      "period": "Kanagawa, 1854",
+      "note": "Contact to whom Yoshimura refers the travellers about boats supplying water and fuel. Taiya is a house or business name.",
+      "en": "Taiya(?: Saburōbei)?",
+      "ja": "鯛屋(?:三郞兵衛)?"
+    },
+    {
+      "name": "Hamaya",
+      "native": "濱屋",
+      "period": "Kanagawa post town",
+      "note": "Lodging at which Shōin stayed with Nagatori and where he left a letter on deciding to head for Shimoda."
+    },
+    {
+      "name": "Nagashima Gengo",
+      "native": "永島源吾",
+      "period": "Kanagawa, 1854",
+      "note": "Innkeeper and veteran police agent. Shōin admires his vigour at over seventy and considers how he might be useful in a crisis.",
+      "en": "(?:Nagashima )?Gengo",
+      "ja": "(?:永島)?源吾"
+    },
+    {
+      "name": "Nagashima Genzahei",
+      "native": "永島源左兵衛",
+      "period": "Sagami province",
+      "note": "Gengo’s kinsman in the area of present-day Yokosuka. The text writes 源左兵衛. The reading of this personal name is tentative.",
+      "en": "Nagashima Genzahei"
+    },
+    {
+      "name": "Matsuura",
+      "native": "松浦",
+      "period": "Edo magistracy",
+      "note": "Examining clerk who questions Shōzan. Shōin preserves his outburst and the later easing of relations between the two."
+    },
+    {
+      "name": "Isogai",
+      "native": "磯貝",
+      "period": "Edo magistracy",
+      "note": "One of the clerks who took the depositions. Shōin says he died before the case was settled."
+    },
+    {
+      "name": "Takahashi",
+      "native": "高橋",
+      "period": "Edo magistracy",
+      "note": "Clerk who succeeded Isogai in the examination of the case."
+    },
+    {
+      "name": "Toyoda",
+      "native": "豐田",
+      "period": "Chōshū escort, 1854",
+      "note": "Officer in charge of the prisoners’ journey back to Hagi. Shōin later asked that his harsh account of Toyoda be deleted. The editor preserves that request in the margin.",
+      "en": "Toyoda",
+      "ja": "[豐豊](?:田|氏|(?=[武等か]))"
+    },
+    {
+      "name": "Eikichi",
+      "native": "榮吉",
+      "period": "Chōshū escort, 1854",
+      "note": "Guard whom Shōin challenges over the delay in changing Kaneko’s clothes. Shōin is unsure whether he has remembered his name correctly."
+    },
+    {
+      "name": "Ikuta Genshichi",
+      "native": "生田源七",
+      "period": "Edo, 1854",
+      "note": "At the domain prison he argued with Toyoda over clothing for Kaneko. Shōin overheard the dispute and later cited it to the guards.",
+      "en": "Ikuta Genshichi",
+      "ja": "生田源七"
+    },
+    {
+      "name": "Fukugawa Sainosuke",
+      "native": "福川犀之助",
+      "period": "Hagi",
+      "note": "Official associated with Noyama Prison. The guards mention him in explaining where the prisoners will be handed over."
+    },
+    {
+      "name": "Yamamoto Keizō",
+      "native": "山本啓藏",
+      "period": "Edo magistracy",
+      "note": "One of the two constables who came to Shimoda to escort Shōin and Kaneko to Edo."
+    },
+    {
+      "name": "Ōyagi Shirōsaburō",
+      "native": "大八木四郞三郞",
+      "period": "Edo magistracy",
+      "note": "Constable sent with Yamamoto and five police agents to collect the prisoners from Shimoda."
+    },
+    {
+      "name": "Tamura Kintarō",
+      "native": "田村金太郞",
+      "period": "Tenmachō jail",
+      "note": "Keeper of the keys on duty when Shōin entered prison. He asked each prisoner to state the charge under examination."
+    },
+    {
+      "name": "Genzaemon",
+      "native": "源左衞門",
+      "period": "Edo, 1854",
+      "note": "Palanquin bearer who carried Shōin from the magistrate’s office to jail. Kaneko had to walk."
+    },
+    {
+      "name": "Kurazō",
+      "native": "庫三",
+      "period": "Editorial note",
+      "note": "The editor marks his intervention here to record a later instruction in Shōin’s own hand about the passage on Toyoda."
+    },
+    {
+      "name": "Yakuken",
+      "native": "譯鍵",
+      "period": "Dutch studies",
+      "note": "Short title of the Dutch–Japanese dictionary compiled by Fujibayashi Fuzan. Shōin packed it with a Dutch grammar for the proposed voyage."
+    },
+    {
+      "name": "Tōshisen shōko",
+      "native": "唐詩選掌故",
+      "period": "Chinese poetry",
+      "note": "A guide to precedents and literary allusions in the anthology Tōshisen, Selections of Tang Poetry. Two volumes were a farewell gift to Shōin."
+    },
+    {
+      "name": "Dutch grammar",
+      "native": "和蘭文典",
+      "period": "Language study",
+      "note": "A language aid Shōin packed along with the Yakuken. He specifies two parts but gives no author or edition.",
+      "en": "Dutch grammar"
+    },
+    {
+      "name": "Mikawa go fudoki",
+      "native": "三河後風土記",
+      "period": "Tokugawa historical narrative",
+      "note": "An account of Tokugawa Ieyasu and his house, associated with their ancestral province of Mikawa. One of the books Shōin borrowed in custody.",
+      "en": "Later Gazetteer of Mikawa"
+    },
+    {
+      "name": "Sanada sandaiki",
+      "native": "眞田三代記",
+      "period": "Military narrative",
+      "note": "A popular account of three generations of the Sanada warrior family, celebrated for their campaigns in the age of the unification of Japan.",
+      "en": "Chronicle of Three Generations of the Sanada"
+    },
+    {
+      "name": "Lives of the Loyal Men of Akō",
+      "native": "赤穂義士傳",
+      "period": "Akō vendetta, 1702–1703",
+      "note": "Biographical accounts of the former retainers of Asano Naganori who avenged their lord by killing Kira Yoshinaka. Shōin gives no author or edition."
+    },
+    {
+      "name": "The loyal men of Akō",
+      "native": "赤穗義士",
+      "period": "1702–1703",
+      "note": "Former retainers of Asano Naganori who avenged their lord. Shōin invokes their fate to question whether the worth of an action depends on its success.",
+      "en": "loyal men of Akō"
+    },
+    {
+      "name": "Hangu Pass",
+      "native": "函谷關",
+      "period": "Ancient China",
+      "note": "Strategic gateway on the eastern approach to the Guanzhong plain. The Han envoy Zhong Jun had thrown away the silk token he would have needed to return as an ordinary traveller."
+    },
+    {
+      "name": "Mount Fuji",
+      "native": "富嶽",
+      "period": "Eastern Japan",
+      "note": "Shōin pairs the mountain with the Tone River in a vow. Even the collapse of one and the drying up of the other would leave his resolve intact.",
+      "en": "Fuji",
+      "ja": "富[嶽岳]"
+    },
+    {
+      "name": "Tone River",
+      "native": "刀水",
+      "period": "Eastern Japan",
+      "note": "Literary name for the great river of the Kantō plain. Shōin twice couples it with Mount Fuji as an emblem of permanence.",
+      "en": "Tone"
+    },
+    {
+      "name": "Mukōjima",
+      "native": "向島",
+      "period": "Edo",
+      "note": "District on the east bank of the Sumida, a favourite place for spring outings."
+    },
+    {
+      "name": "Shirahige",
+      "native": "白髭",
+      "period": "Mukōjima, Edo",
+      "note": "The vicinity of Shirahige Shrine on the Sumida, one of the destinations of the spring outing."
+    },
+    {
+      "name": "Umewaka",
+      "native": "梅穉",
+      "period": "Mukōjima, Edo",
+      "note": "The place associated with the grave of the child Umewaka at Mokuboji, commemorated in the Noh play Sumidagawa."
+    },
+    {
+      "name": "Kyōbashi",
+      "native": "京橋",
+      "period": "Edo",
+      "note": "Bridge and commercial district just south of Nihonbashi on the road out of Edo."
+    },
+    {
+      "name": "Isemoto",
+      "native": "伊勢本",
+      "period": "Edo",
+      "note": "The restaurant near Kyōbashi where Shōin gathered his friends to hear their objections."
+    },
+    {
+      "name": "Suzugamori",
+      "native": "鈴森",
+      "period": "Edo",
+      "note": "Execution ground on the Tōkaidō just outside Shinagawa. The place is usually written 鈴ヶ森."
+    },
+    {
+      "name": "Akabanebashi",
+      "native": "赤羽根橋",
+      "period": "Edo",
+      "note": "Bridge over the Furukawa near Shiba. The friends agreed to regroup here before leaving the city."
+    },
+    {
+      "name": "Mita",
+      "native": "三田",
+      "period": "Edo",
+      "note": "District south of Akabanebashi on the way to Shinagawa."
+    },
+    {
+      "name": "Hodogaya",
+      "native": "保土谷",
+      "period": "Tōkaidō",
+      "note": "Post town west of Kanagawa in present-day Yokohama. Shōin and Kaneko repeatedly return to their lodgings here while looking for a way aboard the American ships."
+    },
+    {
+      "name": "Kawasaki",
+      "native": "河崎",
+      "period": "Tōkaidō",
+      "note": "Post town at the crossing of the Tama River, between Shinagawa and Kanagawa. Now written 川崎."
+    },
+    {
+      "name": "Rokugō River",
+      "native": "六鄕川",
+      "period": "Edo Bay",
+      "note": "Name for the lower reach of the Tama River near its crossing at Kawasaki.",
+      "en": "Rokugō(?: River)?"
+    },
+    {
+      "name": "Haneda",
+      "native": "羽田",
+      "period": "Edo Bay",
+      "note": "Fishing village near the mouth of the Tama River, on the western shore of the bay."
+    },
+    {
+      "name": "Ikegami",
+      "native": "池上",
+      "period": "Musashi province",
+      "note": "District south of Edo dominated by the temple of Honmonji, in present-day Ōta Ward."
+    },
+    {
+      "name": "Honmonji",
+      "native": "本門寺",
+      "period": "Ikegami",
+      "note": "Nichiren Buddhist temple with a prominent five-storey pagoda. In the anecdote a Japanese officer misidentifies the landmark to Perry."
+    },
+    {
+      "name": "Zōjōji",
+      "native": "增上寺",
+      "period": "Shiba, Edo",
+      "note": "Buddhist temple and Tokugawa family burial ground closer to the centre of Edo than Honmonji."
+    },
+    {
+      "name": "Totsuka",
+      "native": "戶塚",
+      "period": "Tōkaidō",
+      "note": "Post town southwest of Hodogaya, where the travellers turn toward Kamakura."
+    },
+    {
+      "name": "Zuisenji",
+      "native": "瑞泉寺",
+      "period": "Kamakura",
+      "note": "Zen temple founded by Musō Soseki in the fourteenth century. The two travellers spent the night here."
+    },
+    {
+      "name": "Fujisawa",
+      "native": "藤澤",
+      "period": "Tōkaidō",
+      "note": "Post town near the road to Enoshima, between Totsuka and Hiratsuka."
+    },
+    {
+      "name": "Sakawa River",
+      "native": "酒匂川",
+      "period": "Sagami province",
+      "note": "River crossing just east of Odawara. Shōin describes stepping into deep water while fording it.",
+      "en": "Sakawa(?: River)?"
+    },
+    {
+      "name": "Nebukawa",
+      "native": "根婦川",
+      "period": "Sagami coast",
+      "note": "Checkpoint on the coastal road from Odawara toward Atami. The place is now written 根府川."
+    },
+    {
+      "name": "Atami",
+      "native": "熱海",
+      "period": "Izu Peninsula",
+      "note": "Hot-spring town on the east coast of Izu. A visit to the baths was the reason given for passing the checkpoint."
+    },
+    {
+      "name": "Itō",
+      "native": "伊東",
+      "period": "Izu Peninsula",
+      "note": "Hot-spring town on the route south from Atami to Shimoda."
+    },
+    {
+      "name": "Ōkawa",
+      "native": "大河",
+      "period": "Izu Peninsula",
+      "note": "Overnight stop on the east coast. Shōin expressly warns that he is unsure of the place name."
+    },
+    {
+      "name": "Izu Ōshima",
+      "native": "大島",
+      "period": "Sagami Sea",
+      "note": "Volcanic island visible from the coast near Atami. Shōin describes a plume rising above the clouds.",
+      "en": "Ōshima"
+    },
+    {
+      "name": "Sakura",
+      "native": "佐倉",
+      "period": "Shimōsa province",
+      "note": "Domain in present-day Chiba whose retainer Kimura shared lodgings with Shōin."
+    },
+    {
+      "name": "Rendaiji",
+      "native": "蓮臺寺",
+      "period": "Izu Peninsula",
+      "note": "Hot-spring village inland from Shimoda. Taking rooms here as well as in town helped the two men account for their nighttime absences."
+    },
+    {
+      "name": "Kakizaki",
+      "native": "柿崎",
+      "period": "Shimoda Bay",
+      "note": "Village on the east side of Shimoda harbour. The two men watched the squadron from the shore, then reported to the village headman after the attempt failed."
+    },
+    {
+      "name": "Benten shrine",
+      "native": "辨天",
+      "period": "Kakizaki, Shimoda",
+      "note": "Shrine dedicated to Benzaiten by the shore where the two men found fishing boats. Shōin’s accounts use both 社 and 祠 for the shrine.",
+      "en": "Benten(?: shrine)?",
+      "ja": "辨天[社祠]?"
+    },
+    {
+      "name": "Ryōsenji",
+      "native": "了仙寺",
+      "period": "Shimoda",
+      "note": "Buddhist temple where Japanese officials received Perry and the two sides negotiated the supplementary regulations to the Treaty of Kanagawa."
+    },
+    {
+      "name": "Tosaya",
+      "native": "土佐屋",
+      "period": "Shimoda",
+      "note": "House name of the boatman from Suō to whom Shōin entrusted a letter for his elder brother."
+    },
+    {
+      "name": "Chōmeiji",
+      "native": "長命寺",
+      "period": "Shimoda",
+      "note": "Temple where the local officers placed the two men under guard after their surrender."
+    },
+    {
+      "name": "Hiraname",
+      "native": "平滑",
+      "period": "Shimoda",
+      "note": "Site of the small lockup in which Shōin remembers having scarcely a single mat of floor space to share with Kaneko."
+    },
+    {
+      "name": "Nashimoto",
+      "native": "梨下",
+      "period": "Izu Peninsula",
+      "note": "Mountain village on the road north from Shimoda across the Amagi range. Today the name is written 梨本."
+    },
+    {
+      "name": "Mishima",
+      "native": "三島",
+      "period": "Tōkaidō",
+      "note": "Station on the western approach to Hakone, where the escort from Shimoda joined the main road to Edo."
+    },
+    {
+      "name": "Hatchōbori",
+      "native": "八町堀",
+      "period": "Edo",
+      "note": "District where many constables attached to the city magistrates lived. The name could also stand for the officers themselves."
+    },
+    {
+      "name": "Tenmachō jail",
+      "native": "傳馬街獄",
+      "period": "Edo",
+      "note": "Shogunal prison in Kodenmachō. Both spellings in this account refer to the jail whose wards and admission procedures Shōin describes.",
+      "en": "Tenmachō jail",
+      "ja": "傳馬街獄|郵街獄"
+    },
+    {
+      "name": "Hall of Enma",
+      "native": "閻魔堂",
+      "period": "Tenmachō jail",
+      "note": "Enma is the Buddhist judge of the dead. At the hall bearing his name the officers checked each new prisoner against the papers from the magistrate."
+    },
+    {
+      "name": "Arai",
+      "native": "荒井",
+      "period": "Tōkaidō",
+      "note": "Barrier station west of Lake Hamana in Tōtōmi, usually written 新居. Shōin compares its procedures with those at Hakone."
+    },
+    {
+      "name": "Yui",
+      "native": "由井",
+      "period": "Tōkaidō",
+      "note": "Post town on Suruga Bay, now written 由比. Here Kaneko again asked for a change of clothes."
+    },
+    {
+      "name": "Fuchū",
+      "native": "府中",
+      "period": "Suruga province",
+      "note": "Post town at the former provincial capital, also called Sunpu, in present-day Shizuoka."
+    },
+    {
+      "name": "Mariko",
+      "native": "鞠子",
+      "period": "Tōkaidō",
+      "note": "Station just west of Fuchū. The escort finally let Kaneko change his clothes here."
+    },
+    {
+      "name": "Hanza",
+      "native": "半左",
+      "period": "Mariko",
+      "note": "The name used for the host or his premises at Mariko. Kaneko describes being made to change outdoors in the back garden."
+    },
+    {
+      "name": "Kanaya",
+      "native": "金谷",
+      "period": "Tōkaidō",
+      "note": "Post station on the west bank of the Ōi River, where Shōin was able to ask Kaneko what had happened."
+    },
+    {
+      "name": "Fukuroi",
+      "native": "袋井",
+      "period": "Tōkaidō",
+      "note": "Post town in Tōtōmi, present-day western Shizuoka."
+    },
+    {
+      "name": "Kannabe",
+      "native": "神邊",
+      "period": "San’yōdō",
+      "note": "Post town in Bingo province, now part of Fukuyama in Hiroshima."
+    },
+    {
+      "name": "Akiragi",
+      "native": "明木",
+      "period": "Nagato province",
+      "note": "Post station on the Hagi road. As the prisoners neared Hagi the guards discussed the handover at Noyama."
+    },
+    {
+      "name": "Tōkaidō",
+      "native": "東海道",
+      "period": "Tokugawa roads",
+      "note": "Main coastal highway linking Edo and Kyoto. The escort carried Shōin west by this route before travelling along the Inland Sea."
+    },
+    {
+      "name": "San’yōdō",
+      "native": "山陽道",
+      "period": "Western Honshū",
+      "note": "Highway running along the Inland Sea side of western Honshū toward Shimonoseki."
+    },
+    {
+      "name": "Nichimyō",
+      "native": "日命",
+      "period": "Tenmachō jail",
+      "note": "Buddhist monk serving as deputy to the head prisoner. He challenges Shōin’s account of his motives."
+    },
+    {
+      "name": "Tsuda Utata",
+      "native": "津田轉",
+      "period": "Matsushiro domain",
+      "note": "Shōin entrusted him with a letter shortly before setting out from Yokohama for Shimoda."
+    },
+    {
+      "name": "Ōtsuki Heiji",
+      "native": "大槻平治",
+      "period": "Kanagawa, 1854",
+      "note": "A contact Shōin calls on at Kanagawa while trying to secure passage to the American ships."
+    },
+    {
+      "name": "Yanosuke",
+      "native": "矢之介",
+      "period": "Correspondence",
+      "note": "The question about seals on depositions comes from Yanosuke. It prompts Shōin’s description of how he signed the record."
+    },
+    {
+      "name": "Master Zuo",
+      "native": "左氏",
+      "period": "Chinese historiography",
+      "note": "Zuo Qiuming, to whom the Zuo Commentary was traditionally attributed. Shōin admires the historian’s grasp of the small details that can decide a battle."
+    },
+    {
+      "name": "Sagami",
+      "native": "相州",
+      "period": "Eastern Japan",
+      "note": "Province on the western shore of the entrance to Edo Bay, including the Miura Peninsula."
+    },
+    {
+      "name": "Hikone",
+      "native": "彥根",
+      "period": "Ōmi province",
+      "note": "Domain of the Ii family on Lake Biwa. One of four domains charged here with provisioning the ships."
+    },
+    {
+      "name": "Aizu",
+      "native": "會津",
+      "period": "Mutsu province",
+      "note": "Matsudaira domain in present-day Fukushima, among the domains contributing to the shogunate’s coastal defences."
+    },
+    {
+      "name": "Kawagoe",
+      "native": "河越",
+      "period": "Musashi province",
+      "note": "Domain based in present-day Saitama. The Matsudaira house was responsible for coastal guard duties in Edo Bay."
+    },
+    {
+      "name": "Oshi",
+      "native": "忍",
+      "period": "Musashi province",
+      "note": "Castle town and domain in present-day Gyōda, Saitama. One of four domains named in connection with supplies for the squadron.",
+      "en": "Oshi",
+      "ja": "忍(?=）)"
+    },
+    {
+      "name": "Mount Unzen",
+      "native": "溫山",
+      "period": "Shimabara Peninsula",
+      "note": "Volcanic complex in present-day Nagasaki prefecture. The vapours at Atami remind Shōin of this and another volcanic mountain.",
+      "en": "Unzen"
+    },
+    {
+      "name": "Shimabara",
+      "native": "島原",
+      "period": "Hizen province",
+      "note": "Peninsula on the west side of the Ariake Sea in Kyushu, dominated by Mount Unzen."
+    },
+    {
+      "name": "Mount Asama",
+      "native": "朝間岳",
+      "period": "Central Honshū",
+      "note": "Active volcano on the border of Shinano and Kōzuke, normally written 浅間山.",
+      "en": "(?:Mount )?Asama"
+    },
+    {
+      "name": "Satsuma",
+      "native": "薩人",
+      "period": "Southern Kyushu",
+      "note": "The text abbreviates the province and domain of Satsuma to its first character in identifying two visitors.",
+      "en": "Satsuma"
+    },
+    {
+      "name": "Kajibashi",
+      "native": "鍛冶橋",
+      "period": "Edo",
+      "note": "Bridge and gate on the outer moat of Edo Castle near Kyōbashi."
+    },
+    {
+      "name": "Kobiki residence",
+      "native": "木挽邸",
+      "period": "Edo",
+      "note": "A domain residence in Kobikichō, the district east of present-day Ginza where Miyabe went before the party regrouped."
+    },
+    {
+      "name": "Upper residence",
+      "native": "上屋敷",
+      "period": "Edo",
+      "note": "The principal compound maintained by a domain in the shogun’s capital. Shōin returns there to ask for help financing the voyage.",
+      "en": "upper residence",
+      "ja": "上邸"
+    },
+    {
+      "name": "Toriyama Saburōbei",
+      "native": "鳥山三郞兵衛",
+      "period": "Edo, 1854",
+      "note": "Named among those summoned when the deposition was signed. Shōin gives a different personal name for the Toriyama with whom he lodged before leaving Edo."
+    },
+    {
+      "name": "Boyi",
+      "native": "伯夷",
+      "period": "Shang–Zhou transition",
+      "note": "Elder brother of Shuqi. They opposed King Wu’s campaign against Shang and refused to eat the grain of Zhou. Shōin pairs them with the Akō retainers when asking how to judge an apparently futile act.",
+      "link": [
+        "Compare Mencius 5B.1",
+        "../four-books/#mencius-5B-1"
+      ]
+    },
+    {
+      "native": "舜",
+      "name": "Shun",
+      "period": "Legendary sage ruler",
+      "note": "A sage king said to have risen from the fields to succeed Yao. His devotion to a family that tried to kill him made him the great exemplar of filial piety. Mencius devotes much of Book 5A to the difficulties of that example.",
+      "en": "Shun",
+      "ja": "帝舜|虞舜|舜",
+      "link": [
+        "Compare Mencius 5A.1",
+        "../four-books/#mencius-5A-1"
+      ]
+    },
+    {
+      "native": "禹",
+      "name": "Yu the Great",
+      "period": "Legendary founder of Xia",
+      "note": "The hero who brought the great flood under control by opening channels for the waters. Tradition makes him the successor of Shun and founder of the Xia dynasty. With the accession of his son Qi, rule passed from father to son.",
+      "en": "Yu(?: the Great)?",
+      "ja": "夏禹|大禹|禹"
+    },
+    {
+      "native": "象",
+      "name": "Xiang",
+      "period": "Legendary antiquity",
+      "note": "Shun’s jealous half brother. Mencius is pressed to explain how Shun could give a domain to a man who had tried to kill him.",
+      "en": "Xiang",
+      "ja": "(?<!氣)象(?!山|形)",
+      "link": [
+        "Compare Mencius 5A.3",
+        "../four-books/#mencius-5A-3"
+      ]
+    },
+    {
+      "native": "叔齊",
+      "name": "Shu Qi",
+      "period": "Traditionally late Shang and early Zhou",
+      "note": "The brother of Bo Yi. Each is said to have refused his father’s throne in favor of the other. Their rejection of the Zhou conquest made them models of fidelity.",
+      "en": "Shu Qi|Shuqi",
+      "ja": "叔齊",
+      "link": [
+        "Compare Analects 7.14",
+        "../four-books/#analects-7-14-2"
+      ]
+    },
+    {
+      "native": "左傳",
+      "name": "Zuo Commentary",
+      "period": "Early historical narrative · date debated",
+      "note": "A major early work of narrative history, transmitted as a commentary on the Spring and Autumn Annals. Its accounts of diplomacy, warfare and family conflicts preserve the speeches and decisions behind the chronicle’s brief entries.",
+      "en": "Zuo Commentary|Zuo’s Commentary",
+      "ja": "左[氏]?傳"
     }
   ]
 }

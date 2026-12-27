@@ -1,6 +1,7 @@
 """Coverage of the work directory, legacy links and the Nōgyōshi selection."""
 
 import json
+import re
 import unittest
 
 import build
@@ -21,6 +22,18 @@ class ReferenceDirectoryTest(unittest.TestCase):
         for route in build.PUBLIC_REFERENCE_ROUTES:
             with self.subTest(route=route):
                 self.assertEqual(page.count(f'href="../{route}/"'), 1)
+
+    def test_each_romanized_title_has_a_date(self):
+        page = (build.SOURCE / "pages/resources.html").read_text(encoding="utf-8")
+        entries = re.findall(r'<a [^>]*href="../reference/([^/]+)/"><span><i>(.*?)</i>(.*?)</a>', page)
+        self.assertEqual({slug for slug, _, _ in entries},
+                         {*build.MEIJI_READERS, *build.AGRICULTURAL_READERS, "chisetsu"})
+        for slug, title, rest in entries:
+            with self.subTest(slug=slug):
+                self.assertRegex(rest, r'^ <span class="work-date"[^>]*>\((?:c\. )?\d{4}(?:–\d{4})?\)</span>')
+                if slug == "keizairoku":
+                    self.assertEqual(title, "Keizairoku")
+                    self.assertIn("(1729)", rest)
 
     def test_original_passage_numbers(self):
         for old, new, moved in [

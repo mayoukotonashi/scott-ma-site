@@ -775,6 +775,32 @@
       "native": "吉田矩方",
       "period": "1830–1859",
       "note": "Yoshida Shōin signs the school record with his personal name, Norikata."
+    },
+    {
+      "name": "Ansei",
+      "native": "安政",
+      "period": "1854–1860",
+      "note": "Era name spanning the opening of the treaty ports and the political purge in which Shōin was executed."
+    },
+    {
+      "name": "Korea",
+      "native": "朝鮮",
+      "period": "Joseon dynasty",
+      "note": "The kingdom across the strait from Tsushima. Under the Tokugawa shogunate diplomatic exchanges passed through the Sō house. Claims of ancient subjection in Shōin’s argument reflect his reading of Japanese court chronicles.",
+      "en": "Korea(?:n)?",
+      "ja": "朝鮮|韓地|征韓"
+    },
+    {
+      "name": "Jinbara",
+      "native": "陣原",
+      "period": "Hagi area",
+      "note": "The field where local tradition places repeated battles between Iga and the Ōuchi commander Iwanari Bungo."
+    },
+    {
+      "name": "General’s Pool",
+      "native": "大將淵",
+      "period": "Hagi area",
+      "note": "Local name for a deep pool. Shōin recounts the tradition that the defeated warrior Iga drowned himself there."
     }
   ]
 }

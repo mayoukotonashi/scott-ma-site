@@ -1418,7 +1418,7 @@
                   "或謂、東海東山二道、專仰侯伯徃來之利、"
                 ],
                 [
-                  "If the lords all go by sea, the post stations, porters, inns and shops will lose their livelihood overnight.",
+                  "If the lords all travel by sea, those who supply post horses and relay porters or keep inns and shops will lose their livelihood overnight.",
                   "今侯伯皆從海路、驛馬遞夫、旅舍市廛、一旦失利、"
                 ],
                 [
@@ -3152,7 +3152,11 @@
       "period": "1811–1864",
       "note": "Shōin’s teacher. Taira is the lineage name used here. His proposals for coastal defense date from 1842. His own words enter this text several times.",
       "en": "(?:Taira )?Shōzan",
-      "ja": "平?象山"
+      "ja": "平?象山",
+      "link": [
+        "Read Shōzan’s eight policies",
+        "../kaibo-hassaku/"
+      ]
     },
     {
       "name": "Tō In",
@@ -3270,7 +3274,12 @@
       "native": "澁木生",
       "period": "1831–1855",
       "note": "Shibuki was an assumed name of Shōin’s traveling companion Kaneko, who died in prison at Hagi. The final 生 addresses a younger scholar.",
-      "en": "Shibuki"
+      "en": "Shibuki",
+      "ja": "澁木生|(?<=余與)生(?=亦送)",
+      "link": [
+        "Read the account of the voyage",
+        "../kaikoroku/#part-3"
+      ]
     },
     {
       "name": "Sunzi",
@@ -3290,19 +3299,22 @@
       "name": "Oda Nobunaga",
       "native": "平信長",
       "period": "1534–1582",
-      "note": "Shōin uses Taira, the lineage name. Azuchi Castle stood above Lake Biwa."
+      "note": "Shōin uses Taira, the lineage name. Azuchi Castle stood above Lake Biwa.",
+      "ja": "平信長|信長",
+      "en": "(?:Oda )?Nobunaga"
     },
     {
       "name": "Engishiki",
       "native": "延喜式",
       "period": "Presented in 927",
-      "note": "Regulations compiled for the Heian court. Shōin quotes rules for transport, worship and the escort of envoys."
+      "note": "The Procedures of the Engi Era, a collection of rules for the imperial court. Shōin turns to its routes for delivering provincial dues to the capital as evidence that coastal shipping could coexist with land transport."
     },
     {
-      "name": "Ezo",
+      "name": "Ezo and the Emishi",
       "native": "蝦夷",
       "period": "Northern territories",
-      "note": "Used in the contemporary proposals for the northern lands including Hokkaidō. In the ancient records the same characters designate the Emishi."
+      "note": "In Shōin’s plans for the north, Ezo means territory including present-day Hokkaidō. In the ancient chronicles he quotes, the same characters denote the Emishi, peoples beyond or on the expanding frontier of the Yamato court.",
+      "en": "Ezo|Emishi"
     },
     {
       "name": "Okhotsk",
@@ -3356,7 +3368,9 @@
       "name": "Ono no Imoko",
       "native": "小野臣妹子",
       "period": "Early seventh century",
-      "note": "Yamato envoy to Sui China. The character 臣 in his full name represents the title omi."
+      "note": "Yamato envoy to Sui China. The character 臣 in his full name represents the title omi.",
+      "ja": "(?:小野臣)?妹子",
+      "en": "(?:Ono no )?Imoko"
     },
     {
       "name": "Kanroku",
@@ -3380,7 +3394,7 @@
       "name": "Dazaifu",
       "native": "大宰府",
       "period": "Northern Kyushu",
-      "note": "Regional headquarters responsible for diplomacy and defense.",
+      "note": "The court’s administrative and diplomatic headquarters in northern Kyushu. Its officials received foreign envoys. Shōin also traces shipments from its jurisdiction east to the port of Naniwa.",
       "ja": "[大太]宰府"
     },
     {
@@ -3400,20 +3414,1397 @@
       "name": "Tenryū River",
       "native": "天龍川",
       "period": "Central Japan",
-      "note": "The river runs from Shinano, Shōzan’s home province, toward the Pacific. Shōin asks its water for news of his friend."
+      "note": "The Tenryū runs from Lake Suwa in Shinano, Shōzan’s home province, to the Pacific. The poem calls it “dragon waters” and asks it for news of an old friend.",
+      "en": "Tenryū River|dragon river",
+      "ja": "天龍川|龍水"
     },
     {
       "name": "Ouyang Xiu",
       "native": "歐陽永叔",
       "period": "1007–1072",
       "note": "The Song statesman is named by his courtesy name Yongshu. The dispute concerned the title due the biological father of Emperor Yingzong, who had succeeded by adoption.",
-      "en": "Ouyang Yongshu"
+      "en": "(?:Ouyang )?Yongshu",
+      "ja": "歐陽永叔|永叔"
     },
     {
       "name": "Noyama Prison",
       "native": "野山獄",
       "period": "Hagi",
       "note": "The domain prison where Shōin wrote the record and began his talks on Mencius."
+    },
+    {
+      "name": "Tōkaidō",
+      "native": "東海",
+      "period": "Eastern Sea Circuit",
+      "note": "The Pacific coast route from the capital through the eastern provinces. In the Tokugawa period its post towns served travellers between Kyoto and Edo. Shōin later uses Tōkai for the older administrative circuit.",
+      "en": "Tōkai(?:dō)?",
+      "ja": "東海道?"
+    },
+    {
+      "name": "Tōsandō",
+      "native": "東山",
+      "period": "Eastern Mountain Circuit",
+      "note": "The old inland circuit running through central Honshu toward the northeast. In discussing the lords’ journeys Shōin evokes the inland road between Kyoto and Edo, known in his day as the Nakasendō.",
+      "en": "Tōsan(?:dō)?",
+      "ja": "東山道?"
+    },
+    {
+      "name": "Kinai",
+      "native": "畿内",
+      "period": "Home provinces",
+      "note": "The five provinces surrounding the ancient capitals, Yamashiro, Yamato, Kawachi, Izumi and Settsu. Together with the seven circuits they formed the court’s geographical framework.",
+      "en": "home provinces",
+      "ja": "畿[内內]外?"
+    },
+    {
+      "name": "San’in",
+      "native": "山陰",
+      "period": "Western Honshu",
+      "note": "The circuit along the Sea of Japan side of the Chūgoku mountains. Its name means the shaded side of the mountains. San’yō lay on the opposite slope.",
+      "en": "San’in",
+      "ja": "山陰道?"
+    },
+    {
+      "name": "San’yō",
+      "native": "山陽",
+      "period": "Western Honshu",
+      "note": "The circuit on the sunny side of the Chūgoku mountains, facing the Inland Sea. It linked the capital region with the passage to Kyushu.",
+      "en": "San’yō",
+      "ja": "山陽道?"
+    },
+    {
+      "name": "Hokuriku",
+      "native": "北陸",
+      "period": "Northern Land Circuit",
+      "note": "The old circuit along the Sea of Japan north of the capital. Goods from its provinces could reach Kyoto by crossing the divide between Tsuruga and Lake Biwa.",
+      "en": "Hokuriku",
+      "ja": "北陸道?"
+    },
+    {
+      "name": "Nankai",
+      "native": "南海",
+      "period": "Southern Sea Circuit",
+      "note": "The circuit comprising Kii, Awaji and the four provinces of Shikoku. Sea routes linked them with the ports of the Inland Sea.",
+      "en": "Nankai",
+      "ja": "南海道?"
+    },
+    {
+      "name": "Saikai",
+      "native": "西海",
+      "period": "Western Sea Circuit",
+      "note": "The nine provinces of Kyushu and the islands of Iki and Tsushima. Dazaifu administered foreign relations here.",
+      "en": "Saikai|western sea circuit",
+      "ja": "西海道?"
+    },
+    {
+      "name": "Tsuruga",
+      "native": "敦賀津",
+      "period": "Echizen Province",
+      "note": "Port on the Sea of Japan in present-day Fukui. Cargo landed here and travelled over the mountain pass to Shiotsu at the north end of Lake Biwa.",
+      "en": "Tsuruga",
+      "ja": "敦賀津?"
+    },
+    {
+      "name": "Shiotsu",
+      "native": "鹽津",
+      "period": "Ōmi Province",
+      "note": "Port at the northern tip of Lake Biwa, now in Nagahama, Shiga. Goods brought overland from Tsuruga were loaded onto lake boats for Ōtsu."
+    },
+    {
+      "name": "Ōtsu",
+      "native": "大津",
+      "period": "Ōmi Province",
+      "note": "Port at the southwestern end of Lake Biwa. Goods from Shiotsu landed here for the short journey over the hills to Kyoto.",
+      "en": "Ōtsu",
+      "ja": "大津(?!父)"
+    },
+    {
+      "name": "Yodo",
+      "native": "與等津",
+      "period": "Yamashiro Province",
+      "note": "River port south of Kyoto near the meeting of the Katsura, Uji and Kizu rivers. Boats brought provincial dues inland from Osaka Bay.",
+      "en": "Yodo",
+      "ja": "與等津"
+    },
+    {
+      "name": "Naniwa",
+      "native": "難波津",
+      "period": "Settsu Province",
+      "note": "The ancient port in present-day Osaka at the eastern end of the Inland Sea. Ships from northern Kyushu landed goods here."
+    },
+    {
+      "name": "The domain lords",
+      "native": "侯伯",
+      "period": "Tokugawa Japan",
+      "note": "Shōin uses the old titles of marquis and earl for the daimyō. Their retinues supported inns and carriers along the roads used for alternate attendance at Edo.",
+      "en": "[Ll]ords|[Dd]aimyō"
+    },
+    {
+      "name": "Post horses and relay porters",
+      "native": "驛馬遞夫",
+      "period": "Tokugawa roads",
+      "note": "Post towns supplied horses and carriers for the next stage of a journey. The objection to Shōin’s plan concerns the livelihoods that depended on the lords’ processions.",
+      "en": "post horses and relay porters"
+    },
+    {
+      "name": "Shuairan",
+      "native": "率然",
+      "period": "Sunzi, chapter 11",
+      "note": "The snake in “Nine Grounds” counters a blow to the head with its tail and a blow to the tail with its head. Shōin asks whether a fleet could give the archipelago the same responsiveness."
+    },
+    {
+      "name": "Mount Chang",
+      "native": "常山",
+      "period": "Sunzi, chapter 11",
+      "note": "The mountain in the parable of the snake. Changshan is an old name for the northern sacred peak, Hengshan.",
+      "en": "Mount Chang"
+    },
+    {
+      "name": "Proposal on foreign invasion",
+      "native": "外寇議",
+      "period": "Sakuma Shōzan, 1842",
+      "note": "Shōin recalls his teacher’s memorial to Sanada Yukitsura on coastal defence, commonly known as Kaibō hassaku, the Eight Policies.",
+      "en": "proposal on foreign invasion",
+      "link": [
+        "Read Kaibō hassaku",
+        "../kaibo-hassaku/"
+      ]
+    },
+    {
+      "name": "Personal Views on the Conduct of Commanders",
+      "native": "將及私言",
+      "period": "Yoshida Shōin, 1853",
+      "note": "Nine essays on military command. Shōin recalls submitting them to his domain after the American squadron appeared at Uraga."
+    },
+    {
+      "name": "Proposals on Urgent Affairs",
+      "native": "急務條議",
+      "period": "Yoshida Shōin, 1853",
+      "note": "A set of proposals to the Chōshū authorities following the arrival of Perry’s ships. Shōin distinguishes it from his nine essays on command."
+    },
+    {
+      "name": "Private Views on Receiving the Barbarians",
+      "native": "接夷私議",
+      "period": "Yoshida Shōin, 1853",
+      "note": "Shōin’s views on the treatment of foreign visitors. The title uses the same term for outsiders that he uses in his account of the negotiations."
+    },
+    {
+      "name": "Wild Man of Twenty-One Turns",
+      "native": "二十一回猛士",
+      "period": "Yoshida Shōin",
+      "note": "A signature built from a visual play on his family name Sugi. The components of 杉 can be read as 十, 八 and three strokes, adding up to twenty-one. Shōin also signs his Ryūkonroku this way."
+    },
+    {
+      "name": "Yamaga school",
+      "native": "山鹿",
+      "period": "Military learning",
+      "note": "The tradition associated with Yamaga Sokō. Shōin’s adoptive family taught this school of military studies in Chōshū.",
+      "en": "Yamaga"
+    },
+    {
+      "name": "Hōjō school",
+      "native": "北條",
+      "period": "Military learning",
+      "note": "The military tradition of Hōjō Ujinaga, known for his work on the design and defence of castles. Here Hōjō identifies a school of strategy.",
+      "en": "Hōjō"
+    },
+    {
+      "name": "Azuchi",
+      "native": "安土",
+      "period": "Ōmi Province",
+      "note": "Oda Nobunaga built his castle on a height by Lake Biwa in the 1570s. Shōin views it as a turning point in Japanese fortification."
+    },
+    {
+      "name": "Attendance at court",
+      "native": "朝覲",
+      "period": "Political vocabulary",
+      "note": "A classical term for lords presenting themselves to a ruler. Shōin envisages voyages to pay respects to the emperor and attend the shogun.",
+      "en": "attendance at court|attend court"
+    },
+    {
+      "name": "The Korean kingdoms",
+      "native": "三韓諸國",
+      "period": "Historical terminology",
+      "note": "Shōin often describes relations between the Yamato court and the Korean peninsula in the language of political subjection used in Japanese chronicles. The status of these relations is disputed.",
+      "en": "Korean kingdoms|men from Korea",
+      "ja": "諸韓人?"
+    },
+    {
+      "name": "Baekje",
+      "native": "百濟",
+      "period": "Korean peninsula, to 660",
+      "note": "Kingdom in the southwest of the Korean peninsula, called Kudara in Japanese. Its court sent scholars, monks, books and craftspeople to the Japanese archipelago."
+    },
+    {
+      "name": "Silla",
+      "native": "新羅",
+      "period": "Korean peninsula, to 935",
+      "note": "Kingdom centred on Gyeongju in the southeast, called Shiragi in Japanese. Shōin follows the Japanese court chronicles in describing its relations with Yamato."
+    },
+    {
+      "name": "Goguryeo",
+      "native": "高麗",
+      "period": "Northeast Asia, to 668",
+      "note": "The kingdom extending across northern Korea and parts of Manchuria, called Koguryŏ or Kōkuri. The same characters later designated the Goryeo dynasty founded in 918."
+    },
+    {
+      "name": "Wu",
+      "native": "吳國",
+      "period": "Southern China",
+      "note": "In these court accounts Wu refers broadly to southern China, a source of skilled artisans, textiles and music. Its use continued long after the third-century state of Wu fell.",
+      "en": "Wu",
+      "ja": "[吳呉](?!織)"
+    },
+    {
+      "name": "Takujun",
+      "native": "卓淳",
+      "period": "Southern Korean peninsula",
+      "note": "A polity named in the Nihon shoki accounts of contact between the Yamato court, Baekje and Silla. Its precise location is debated.",
+      "en": "Takujun",
+      "ja": "卓淳國?"
+    },
+    {
+      "name": "Emperor Kōan",
+      "native": "孝安",
+      "period": "Early court tradition",
+      "note": "Sixth sovereign in the traditional succession. The story about the search for immortality belongs to legendary chronology.",
+      "en": "(?:Emperor )?Kōan",
+      "ja": "孝安天皇"
+    },
+    {
+      "name": "Emperor Sujin",
+      "native": "崇神",
+      "period": "Early court tradition",
+      "note": "Tenth sovereign in the traditional succession. Shōin takes the story of an envoy from Mimana from the Nihon shoki.",
+      "en": "Sujin",
+      "ja": "崇神天皇"
+    },
+    {
+      "name": "Emperor Suinin",
+      "native": "垂仁",
+      "period": "Early court tradition",
+      "note": "Sovereign placed between Sujin and Keikō. His reign frames the accounts of gifts to Mimana and the mission to Tokoyo.",
+      "en": "Suinin",
+      "ja": "垂仁天皇"
+    },
+    {
+      "name": "Emperor Keikō",
+      "native": "景行",
+      "period": "Early court tradition",
+      "note": "The father of Yamato Takeru in the chronicles. The son’s eastern campaigns figure in Shōin’s argument about rulers commanding in person.",
+      "en": "Keikō",
+      "ja": "景行天皇"
+    },
+    {
+      "name": "Emperor Chūai",
+      "native": "仲哀",
+      "period": "Early court tradition",
+      "note": "Husband of Jingū. The chronicles place his death in Kyushu immediately before her legendary expedition to Korea.",
+      "en": "Chūai",
+      "ja": "仲哀天皇"
+    },
+    {
+      "name": "Emperor Ōjin",
+      "native": "應神",
+      "period": "Early court tradition",
+      "note": "Son of Jingū in the chronicles. Many accounts of the arrival of writing, crafts and immigrant groups in Japan are assigned to his reign.",
+      "en": "Ōjin",
+      "ja": "應神(?:天皇)?"
+    },
+    {
+      "name": "Emperor Nintoku",
+      "native": "仁德",
+      "period": "Early court tradition",
+      "note": "Sovereign associated in the chronicles with the palace at Naniwa and extensive waterworks on the Osaka plain.",
+      "en": "Nintoku",
+      "ja": "仁德天皇"
+    },
+    {
+      "name": "Emperor Ingyō",
+      "native": "允恭",
+      "period": "Fifth century",
+      "note": "The chronicles tell of a physician from Silla treating the sovereign’s illness. Shōin treats the episode as evidence of the value of foreign expertise.",
+      "en": "Ingyō",
+      "ja": "允恭天皇"
+    },
+    {
+      "name": "Emperor Yūryaku",
+      "native": "雄略",
+      "period": "Fifth century",
+      "note": "A Yamato ruler associated with the name Wakatakeru. The Nihon shoki places several embassies to southern China in his reign.",
+      "en": "Yūryaku",
+      "ja": "雄略天皇"
+    },
+    {
+      "name": "Emperor Keitai",
+      "native": "継体",
+      "period": "Early sixth century",
+      "note": "Sovereign in the disputed story of four districts transferred to Baekje. Shōin uses the account to criticise the officials who recommended the transfer.",
+      "en": "Keitai",
+      "ja": "継体天皇"
+    },
+    {
+      "name": "Emperor Kinmei",
+      "native": "欽明",
+      "period": "Sixth century",
+      "note": "The Nihon shoki places the formal presentation of Buddhist images and scriptures from Baekje in his reign. Other texts give a different year.",
+      "en": "Kinmei",
+      "ja": "欽明天皇"
+    },
+    {
+      "name": "Emperor Bidatsu",
+      "native": "敏達",
+      "period": "Reigned 572–585",
+      "note": "The sovereign who summoned Nichira from Baekje for advice. Shōin first tells us how he reacted to the story and later quotes the advice itself.",
+      "en": "(?:Emperor )?Bidatsu",
+      "ja": "敏達(?:天皇|帝)"
+    },
+    {
+      "name": "Empress Suiko",
+      "native": "推古",
+      "period": "Reigned 592–628",
+      "note": "The court sent envoys and students to Sui China during her reign. Shōin also notes the arrival of books and technical knowledge from the Korean peninsula.",
+      "en": "Suiko",
+      "ja": "推古天皇"
+    },
+    {
+      "name": "Emperor Jomei",
+      "native": "舒明",
+      "period": "Reigned 629–641",
+      "note": "The first official Japanese mission to Tang China departed in 630, the second year of his reign.",
+      "en": "Jomei",
+      "ja": "舒明天皇"
+    },
+    {
+      "name": "Empress Kōgyoku",
+      "native": "皇極",
+      "period": "Reigned 642–645",
+      "note": "The sovereign who later reigned again as Saimei. Shōin cites the ranks her court granted foreign visitors.",
+      "en": "Kōgyoku",
+      "ja": "皇極天皇"
+    },
+    {
+      "name": "Emperor Kōtoku",
+      "native": "孝德",
+      "period": "Reigned 645–654",
+      "note": "The sovereign under whom the Taika reforms began. His reign spans the era names Taika and Hakuchi.",
+      "en": "Kōtoku",
+      "ja": "孝德天皇"
+    },
+    {
+      "name": "Hakuchi",
+      "native": "白雉",
+      "period": "650–654",
+      "note": "The era name means “white pheasant.” Its second year is 651 and its fifth is 654."
+    },
+    {
+      "name": "Sonakashichi",
+      "native": "蘇那曷叱知",
+      "period": "Nihon shoki",
+      "note": "Envoy of Mimana in the accounts of Sujin and Suinin. His journey carries the narrative across the change of reign."
+    },
+    {
+      "name": "Ame no Hiboko",
+      "native": "天日槍",
+      "period": "Migration legend",
+      "note": "A prince of Silla in the chronicles. Traditions concerning him are particularly associated with the province of Tajima."
+    },
+    {
+      "name": "Tajimamori",
+      "native": "田道間守",
+      "period": "Court legend",
+      "note": "The envoy sent to the distant land of Tokoyo for a fragrant fruit, traditionally identified as the tachibana citrus. He returned after Suinin’s death."
+    },
+    {
+      "name": "Tokoyo",
+      "native": "常世國",
+      "period": "Mythical geography",
+      "note": "An otherworld beyond the sea associated with enduring life. The tale of Tajimamori makes it the home of an evergreen fruit."
+    },
+    {
+      "name": "Yamato Takeru",
+      "native": "日本武尊",
+      "period": "Court legend",
+      "note": "Prince celebrated in the Kojiki and Nihon shoki for his campaigns in the east and west. Shōin presents the prince as a model of personal command.",
+      "en": "Yamato Takeru",
+      "ja": "日本武尊?"
+    },
+    {
+      "name": "Saeki groups",
+      "native": "佐伯部",
+      "period": "Early Japan",
+      "note": "Service groups which the court chronicle traces to captives taken during the eastern campaigns.",
+      "en": "Saeki(?: groups)?"
+    },
+    {
+      "name": "Mishikochi",
+      "native": "微叱己知",
+      "period": "Silla prince",
+      "note": "Known in Korean tradition as Misaheun. The Japanese account tells of his detention at the Yamato court and his escape with the help of a Silla mission."
+    },
+    {
+      "name": "Katsuragi no Sotsuhiko",
+      "native": "葛城襲津彥",
+      "period": "Early court tradition",
+      "note": "An envoy and commander in the accounts of the Yamato court’s dealings with Silla. The short form Sotsuhiko refers to the same figure.",
+      "en": "(?:Katsuragi no )?Sotsuhiko",
+      "ja": "(?:葛城)?襲津[彥彦]"
+    },
+    {
+      "name": "Sora",
+      "native": "草羅城",
+      "period": "Fortress in Silla",
+      "note": "Fortress the chronicles say Sotsuhiko took after Mishikochi escaped. Its name is given here in the Japanese reading."
+    },
+    {
+      "name": "Shima no Sukune",
+      "native": "斯摩宿禰",
+      "period": "Nihon shoki",
+      "note": "The envoy who travelled to Takujun under Jingū’s regency. Sukune is a hereditary title."
+    },
+    {
+      "name": "Chikuma Nagahiko",
+      "native": "千熊長彦",
+      "period": "Nihon shoki",
+      "note": "An envoy sent to protest Silla’s alleged appropriation of goods from Baekje. The episode forms part of the chronicle’s account of Jingū.",
+      "en": "Chikuma Nagahiko",
+      "ja": "千熊長[彦彥]"
+    },
+    {
+      "name": "Aratawake",
+      "native": "荒田別",
+      "period": "Nihon shoki",
+      "note": "One of the two commanders named in the chronicle’s account of the campaign with troops from Baekje and Takujun."
+    },
+    {
+      "name": "Kagawake",
+      "native": "鹿我別",
+      "period": "Nihon shoki",
+      "note": "Aratawake’s fellow commander in the account assigned to the forty-ninth year of Jingū’s regency."
+    },
+    {
+      "name": "King Jinsa",
+      "native": "辰斯王",
+      "period": "Baekje, reigned 385–392",
+      "note": "Ruler of Baekje who was succeeded by his nephew Asin. Shōin repeats the Japanese chronicle’s explanation of his death.",
+      "en": "(?:King )?Jinsa"
+    },
+    {
+      "name": "Asin",
+      "native": "阿花",
+      "period": "Baekje, reigned 392–405",
+      "note": "Baekje king known in the Japanese chronicles as Ahwa. The claim that Yamato installed him is the chronicle’s account."
+    },
+    {
+      "name": "Ki no Tsuno no Sukune",
+      "native": "紀角宿禰",
+      "period": "Early court tradition",
+      "note": "A member of the Ki lineage. Shōin cites two missions to Baekje attributed to him, one diplomatic and one concerned with boundaries."
+    },
+    {
+      "name": "Takenouchi no Sukune",
+      "native": "武内宿禰",
+      "period": "Court legend",
+      "note": "Long-lived counsellor credited with serving several sovereigns. Here he directs the digging of a reservoir."
+    },
+    {
+      "name": "Uji no Wakiiratsuko",
+      "native": "菟道稚郞子",
+      "period": "Early court tradition",
+      "note": "Son of Ōjin described as a pupil of the scholar Achiki. His story exemplifies the court’s early study of Chinese writing."
+    },
+    {
+      "name": "Thousand Character Classic",
+      "native": "千字文",
+      "period": "Chinese primer",
+      "note": "A rhymed text of a thousand different characters. The familiar version dates from the sixth century, later than the reign to which the Wani story is assigned."
+    },
+    {
+      "name": "Achi no Omi",
+      "native": "阿知使主",
+      "period": "Early court tradition",
+      "note": "Ancestor of the Yamato no Aya lineage in Japanese genealogical tradition. The chronicles also make him the envoy sent to obtain women artisans."
+    },
+    {
+      "name": "Ehime",
+      "native": "兄媛",
+      "period": "Court tradition",
+      "note": "The first of the four women artisans brought back by Achi no Omi. Her name here means “elder sister.”"
+    },
+    {
+      "name": "Otohime",
+      "native": "弟媛",
+      "period": "Court tradition",
+      "note": "The second woman in the list of four artisans. Her name here means “younger sister.”"
+    },
+    {
+      "name": "Kurehatori",
+      "native": "吳織",
+      "period": "Weaving traditions",
+      "note": "One of the weavers whom the chronicles trace to southern China. The name recalls the weaving techniques associated with Wu."
+    },
+    {
+      "name": "Anahatori",
+      "native": "穴織",
+      "period": "Weaving traditions",
+      "note": "A weaver paired with Kurehatori in accounts of the transmission of textile skills to Japan."
+    },
+    {
+      "name": "Manda embankment",
+      "native": "茨田堤",
+      "period": "Kawachi Province",
+      "note": "Ancient flood defences on the Yodo River, traditionally associated with Nintoku. The chronicle describes labour supplied by arrivals from Silla.",
+      "en": "Manda(?: embankment)?"
+    },
+    {
+      "name": "Konki",
+      "native": "軍君",
+      "period": "Baekje, fifth century",
+      "note": "A prince of the Baekje royal family who came to the Yamato court. The name is also rendered Gonji."
+    },
+    {
+      "name": "Kibi no Kamitsumichi no Omi Tasa",
+      "native": "吉備上道臣田狹",
+      "period": "Fifth-century court tradition",
+      "note": "A member of the Kibi lineage sent to Mimana in the account of Yūryaku’s reign. Omi is his hereditary title.",
+      "en": "(?:Kibi no Kamitsumichi no Omi )?Tasa",
+      "ja": "(?:吉備上道臣)?田狹"
+    },
+    {
+      "name": "Musa no Suguri Ao",
+      "native": "身狹村主靑",
+      "period": "Mission to Wu",
+      "note": "Envoy named in two accounts of missions to southern China. The second occurrence omits his title Suguri.",
+      "en": "Musa no (?:Suguri )?Ao",
+      "ja": "身狹(?:村主)?靑"
+    },
+    {
+      "name": "Hinokuma no Hakatoko",
+      "native": "檜隈民使博德",
+      "period": "Mission to Wu",
+      "note": "Ao’s fellow envoy. The longer form of the name includes the designation Tami no Tsukai.",
+      "en": "Hinokuma no (?:Tami no Tsukai )?Hakatoko",
+      "ja": "檜隈(?:民使)?博德"
+    },
+    {
+      "name": "Tari",
+      "native": "哆唎",
+      "period": "Southern Korean peninsula",
+      "note": "Upper and Lower Tari are two of the four districts in the Nihon shoki account of Baekje’s petition.",
+      "en": "(?:(?:Upper|Lower) )?Tari",
+      "ja": "[上下]?哆唎"
+    },
+    {
+      "name": "Hada",
+      "native": "婆陀",
+      "period": "Southern Korean peninsula",
+      "note": "One of the four districts claimed by Baekje in the account assigned to Keitai’s sixth year."
+    },
+    {
+      "name": "Muro",
+      "native": "牟婁",
+      "period": "Southern Korean peninsula",
+      "note": "The fourth district listed in Baekje’s petition. Its location is disputed."
+    },
+    {
+      "name": "Hozumi no Omi Oshiyama",
+      "native": "穗積臣押山",
+      "period": "Sixth-century court tradition",
+      "note": "Official who advised the court to yield the four districts to Baekje on the grounds that they were hard to defend."
+    },
+    {
+      "name": "Ōtomo no Kanamura",
+      "native": "大伴大連金村",
+      "period": "Sixth century",
+      "note": "A powerful minister who supported Oshiyama’s advice about the four districts. Ōmuraji was his court title.",
+      "en": "Ōtomo no (?:Ōmuraji )?Kanamura"
+    },
+    {
+      "name": "Dan Yangni",
+      "native": "段楊爾",
+      "period": "Sixth century",
+      "note": "A scholar of the Five Classics sent by Baekje. His replacement after several years illustrates the practice of rotating scholars at court."
+    },
+    {
+      "name": "Go Anmu",
+      "native": "高安茂",
+      "period": "Sixth century",
+      "note": "Scholar sent from Baekje to replace Dan Yangni as an instructor in the Five Classics."
+    },
+    {
+      "name": "Wang Yugwi",
+      "native": "王柳貴",
+      "period": "Sixth century",
+      "note": "A scholar of the Five Classics who came from Baekje in a group that included specialists in medicine and calendrical science."
+    },
+    {
+      "name": "Damhye",
+      "native": "曇惠",
+      "period": "Sixth century",
+      "note": "A Buddhist monk from Baekje named alongside the scholar Wang Yugwi."
+    },
+    {
+      "name": "Arishito",
+      "native": "阿利斯登",
+      "period": "Sixth-century tradition",
+      "note": "Nichira’s father, described as the local ruler of Ashikita in Kyushu. His son served at the court of Baekje."
+    },
+    {
+      "name": "Ashikita",
+      "native": "葦北",
+      "period": "Kyushu",
+      "note": "District in the south of present-day Kumamoto. Shōin identifies it as the home of Nichira’s father."
+    },
+    {
+      "name": "Kamata",
+      "native": "迦摩多",
+      "period": "Silla, seventh century",
+      "note": "The Silla agent whom the Nihon shoki describes as captured on Tsushima and exiled to Kōzuke."
+    },
+    {
+      "name": "Pei Shiqing",
+      "native": "裴世清",
+      "period": "Sui envoy, 608",
+      "note": "Chinese diplomat who accompanied Ono no Imoko back to Japan. Shōin draws attention to the students who left for China with the returning mission.",
+      "en": "(?:Pei )?Shiqing",
+      "ja": "裴?世清"
+    },
+    {
+      "name": "Yaku",
+      "native": "掖玖",
+      "period": "Southern islands",
+      "note": "The island now known as Yakushima, south of Kyushu. The court record describes settlers from the island and a subsequent expedition."
+    },
+    {
+      "name": "Enoi",
+      "native": "朴井",
+      "period": "Yamato court",
+      "note": "Settlement to which the chronicle assigns thirty people from Yaku in Suiko’s twenty-fourth year."
+    },
+    {
+      "name": "Tanabe no Muraji",
+      "native": "田部連",
+      "period": "Seventh century",
+      "note": "Envoy sent to Yaku at the beginning of Jomei’s reign. Muraji is a hereditary title."
+    },
+    {
+      "name": "Mitasuki",
+      "native": "三田耜",
+      "period": "Embassy of 630",
+      "note": "Inukami no Mitasuki, who led the first Japanese mission to the Tang. He returned with the Tang envoy Gao Biaoren."
+    },
+    {
+      "name": "Gao Biaoren",
+      "native": "高表仁",
+      "period": "Tang envoy, 632",
+      "note": "The Tang diplomat who accompanied the returning Japanese embassy and students to Japan."
+    },
+    {
+      "name": "Changbok",
+      "native": "長福",
+      "period": "Baekje, seventh century",
+      "note": "A Baekje hostage granted court rank under Kōgyoku. Dalsol, written 達率 before his name, was a Baekje rank."
+    },
+    {
+      "name": "Chiman",
+      "native": "知萬",
+      "period": "Silla, seventh century",
+      "note": "A Silla envoy whose Chinese-style dress provoked a protest from the Japanese court. The following characters denote his rank."
+    },
+    {
+      "name": "Kishi no Nagani",
+      "native": "吉士長丹",
+      "period": "Embassy to Tang China",
+      "note": "Envoy rewarded on his return in 654 for acquiring books and prized objects abroad."
+    },
+    {
+      "name": "Bureau of Music",
+      "native": "雅樂寮",
+      "period": "Ritsuryō government",
+      "note": "The Gagakuryō trained performers in court music and dance. Its teachers specialised in repertoires from different parts of East Asia."
+    },
+    {
+      "name": "Bureau of Foreign Affairs",
+      "native": "玄蕃寮",
+      "period": "Ritsuryō government",
+      "note": "The Genbaryō managed the reception, lodging and escort of foreign envoys. It also supervised Buddhist clergy."
+    },
+    {
+      "name": "Treasury Ministry",
+      "native": "大藏省",
+      "period": "Ritsuryō government",
+      "note": "The Ōkurashō administered the court’s stores and workshops, including the artisans described here."
+    },
+    {
+      "name": "Bureau of the Inner Treasury",
+      "native": "内藏寮",
+      "period": "Ritsuryō government",
+      "note": "The Kuraryō managed stores for the sovereign’s household. Its responsibilities included work by specialist artisans."
+    },
+    {
+      "name": "Koma group",
+      "native": "狛部",
+      "period": "Early Japan",
+      "note": "An occupational group associated here with dressing and dyeing leather.",
+      "en": "Koma(?: group)?"
+    },
+    {
+      "name": "Ministry of Ceremonial",
+      "native": "治部省",
+      "period": "Ritsuryō government",
+      "note": "The Jibushō supervised diplomatic protocol. The Bureau of Foreign Affairs was one of its subordinate offices."
+    },
+    {
+      "name": "Taihō code",
+      "native": "大宝令",
+      "period": "Promulgated in 701",
+      "note": "A foundation of Japan’s early system of government on the Chinese model. The administrative provisions dealt with offices, taxation, households and ritual.",
+      "en": "Taihō(?: code)?",
+      "ja": "大[宝寶]令"
+    },
+    {
+      "name": "Amaterasu",
+      "native": "天照大御神",
+      "period": "Ise shrine",
+      "note": "The solar deity enshrined at the Inner Shrine of Ise and regarded by the imperial house as its ancestral deity."
+    },
+    {
+      "name": "Taira and Minamoto",
+      "native": "平源",
+      "period": "Warrior lineages",
+      "note": "The two lineages that fought the Genpei War of 1180–1185. Shōin uses their rivalry to mark the rise of warrior government."
+    },
+    {
+      "name": "Hata",
+      "native": "秦氏",
+      "period": "Early Japan",
+      "note": "A group of immigrant lineages associated with weaving, land development and the service of the court. The chronicle gives a household count for this group.",
+      "en": "Hata",
+      "ja": "秦(?=漢|人|伴造)"
+    },
+    {
+      "name": "Aya",
+      "native": "漢氏",
+      "period": "Early Japan",
+      "note": "Immigrant lineages associated with scribal service and craft production. Here 漢 is a group name, read Aya.",
+      "en": "Aya",
+      "ja": "(?<=秦)漢"
+    },
+    {
+      "name": "Hata no Ōtsuchi",
+      "native": "秦大津父",
+      "period": "Sixth-century tradition",
+      "note": "Named by the court annals as the head appointed to organise the Hata households."
+    },
+    {
+      "name": "Inabe",
+      "native": "猪名部",
+      "period": "Early Japan",
+      "note": "Hereditary group of artisans, especially associated with woodworking. The narrative traces their ancestry to craftsmen arriving from Silla."
+    },
+    {
+      "name": "The Pu Controversy",
+      "native": "濮議",
+      "period": "Northern Song",
+      "note": "Ouyang Xiu’s account of the debate over the honours owed to Emperor Yingzong’s birth father. Shōzan invokes it to defend writing down an argument even after it failed to prevail."
+    },
+    {
+      "name": "Prince of Pu",
+      "native": "濮園",
+      "period": "Northern Song",
+      "note": "Zhao Yunrang, the birth father of Emperor Yingzong. The emperor succeeded by adoption, raising a question about how to honour his birth father.",
+      "en": "prince of Pu"
+    },
+    {
+      "name": "China",
+      "native": "漢土",
+      "period": "Nineteenth-century geography",
+      "note": "Shōin uses an older name for China while discussing the Qing empire and the danger of foreign powers gaining a foothold there.",
+      "en": "China"
+    },
+    {
+      "name": "Sakurada",
+      "native": "櫻埒",
+      "period": "Edo",
+      "note": "Area by the Sakurada Gate of Edo Castle where the shogunate arranged for cannon to be cast."
+    },
+    {
+      "name": "South Kara",
+      "native": "南加羅",
+      "period": "Gaya polities",
+      "note": "Name used in the Nihon shoki for a polity in the lower Nakdong region, generally identified with Geumgwan Gaya."
+    },
+    {
+      "name": "Ara",
+      "native": "安羅",
+      "period": "Gaya polities",
+      "note": "Polity centred near present-day Haman in southeastern Korea. The Japanese chronicles call it Ara."
+    },
+    {
+      "name": "Tara",
+      "native": "多羅",
+      "period": "Gaya polities",
+      "note": "A polity on the southern Korean peninsula in the chronicle’s account of the campaign associated with Jingū."
+    },
+    {
+      "name": "Kara",
+      "native": "加羅",
+      "period": "Gaya polities",
+      "note": "Name used both for the Gaya confederacies of southern Korea and for individual polities. Here the chronicle lists it separately from South Kara.",
+      "en": "(?<!South )Kara",
+      "ja": "(?<!南)加羅"
+    },
+    {
+      "name": "Hishihotsu",
+      "native": "比自㶱",
+      "period": "Southern Korean peninsula",
+      "note": "First in a list of seven places that the Nihon shoki describes as subdued in a campaign. The identification of the ancient name is uncertain."
+    },
+    {
+      "name": "Toku",
+      "native": "㖨國",
+      "period": "Southern Korean peninsula",
+      "note": "A polity mentioned alongside Ara and South Kara in the Nihon shoki. Its precise location is uncertain."
+    },
+    {
+      "name": "Umayasaka road",
+      "native": "厩坂道",
+      "period": "Ancient Yamato",
+      "note": "A road in the capital region. In the chronicle the court put the Emishi who arrived with tribute to work on its construction.",
+      "en": "Umayasaka(?: road)?"
+    },
+    {
+      "name": "Korean Pond",
+      "native": "韓人池",
+      "period": "Ancient Yamato",
+      "note": "A reservoir named in the chronicle for the people from the Korean peninsula who dug it."
+    },
+    {
+      "name": "Household code",
+      "native": "戶令",
+      "period": "Ritsuryō law",
+      "note": "Provisions for registration and household membership. The extract concerns returning travellers, immigrants and their assignment to local registers."
+    },
+    {
+      "name": "Tax and service code",
+      "native": "賦役令",
+      "period": "Ritsuryō law",
+      "note": "Rules for taxes and compulsory labour. The quoted exemptions vary with the circumstances of arrival or return."
+    },
+    {
+      "name": "Palace guard code",
+      "native": "宮衞令",
+      "period": "Ritsuryō law",
+      "note": "Rules for the security of the palace and ceremonial displays of arms at diplomatic audiences."
+    },
+    {
+      "name": "Administrative forms code",
+      "native": "公式令",
+      "period": "Ritsuryō law",
+      "note": "Rules for official documents and procedures. Here the court requires reports on foreign visitors, including drawings of their appearance and dress."
+    },
+    {
+      "name": "Barriers and markets code",
+      "native": "関市令",
+      "period": "Ritsuryō law",
+      "note": "Rules governing checkpoints, markets and restricted trade. Weapons are singled out in Shōin’s extract."
+    },
+    {
+      "name": "Miscellaneous code",
+      "native": "雜令",
+      "period": "Ritsuryō law",
+      "note": "Provisions outside the specialised codes. Shōin selects rules limiting contact between envoys and people from their home regions."
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸都]|江(?=邸)"
+    },
+    {
+      "name": "Kyoto",
+      "native": "京都",
+      "period": "Imperial capital",
+      "note": "Seat of the imperial court during the Tokugawa period. In political writing the place name can also stand for the court.",
+      "en": "Kyoto",
+      "ja": "京都|京師|皇京|京[都師]?"
+    },
+    {
+      "name": "Nagasaki",
+      "native": "長崎",
+      "period": "Western Kyushu",
+      "note": "Port where the shogunate supervised Chinese and Dutch trade and received reports of events overseas."
+    },
+    {
+      "name": "Uraga",
+      "native": "浦賀",
+      "period": "Miura Peninsula",
+      "note": "Harbour near the entrance to Edo Bay. The shogunate’s magistrates here dealt with the arrival of Perry’s squadron in 1853."
+    },
+    {
+      "name": "Yokohama",
+      "native": "橫濱",
+      "period": "Edo Bay",
+      "note": "The village across the inlet from Kanagawa where American and Japanese officials negotiated in 1854. The treaty port opened in 1859.",
+      "en": "Yokohama",
+      "ja": "[橫横][濱浜]"
+    },
+    {
+      "name": "Shinagawa",
+      "native": "品川",
+      "period": "Edo Bay",
+      "note": "First post town on the Tōkaidō out of Edo. In the 1850s the shogunate built offshore batteries here to protect the city.",
+      "en": "Shinagawa",
+      "ja": "品川|品海"
+    },
+    {
+      "name": "Nagaoka",
+      "native": "長岡",
+      "period": "Echigo Province",
+      "note": "Castle town and seat of the Makino domain in present-day Niigata. Kobayashi Torasaburō served this domain."
+    },
+    {
+      "name": "Matsushiro",
+      "native": "松代",
+      "period": "Shinano Province",
+      "note": "Domain of the Sanada house in present-day Nagano. Sakuma Shōzan was a retainer and military adviser of the domain.",
+      "en": "Matsushiro",
+      "ja": "松代|松城"
+    },
+    {
+      "name": "Kokura",
+      "native": "小倉",
+      "period": "Buzen Province",
+      "note": "Castle town at the Kyushu end of the Kanmon Strait. The Ogasawara domain based here supplied guards for the negotiations in 1854."
+    },
+    {
+      "name": "Hagi",
+      "native": "萩",
+      "period": "Nagato Province",
+      "note": "Castle town of the Mōri rulers of Chōshū and the home of Yoshida Shōin. Noyama Prison and the Shōka Sonjuku school were both here."
+    },
+    {
+      "name": "Nagato",
+      "native": "長門",
+      "period": "Western Honshu",
+      "note": "Province at the western tip of Honshu. Together with Suō it formed the core of the Chōshū domain.",
+      "en": "Nagato",
+      "ja": "長門|長州"
+    },
+    {
+      "name": "Echizen",
+      "native": "越前",
+      "period": "Hokuriku",
+      "note": "Province on the Sea of Japan, now the northern part of Fukui Prefecture. Tsuruga was one of its principal ports."
+    },
+    {
+      "name": "Wakasa",
+      "native": "若狹",
+      "period": "Hokuriku",
+      "note": "Province on the indented coast of Wakasa Bay, connected to Kyoto by mountain roads.",
+      "en": "Wakasa",
+      "ja": "若[狹狭]"
+    },
+    {
+      "name": "Dewa",
+      "native": "出羽",
+      "period": "Northern Honshu",
+      "note": "Province along the Sea of Japan corresponding roughly to modern Yamagata and Akita."
+    },
+    {
+      "name": "Mutsu",
+      "native": "陸奧",
+      "period": "Northern Honshu",
+      "note": "The large northeastern province also called Ōshū. Its boundaries changed substantially over time.",
+      "en": "Mutsu",
+      "ja": "陸[奧奥]"
+    },
+    {
+      "name": "Ise",
+      "native": "伊勢",
+      "period": "Eastern Sea Circuit",
+      "note": "Province along the western shore of Ise Bay in present-day Mie. Its great shrine is dedicated to Amaterasu."
+    },
+    {
+      "name": "Owari",
+      "native": "尾張",
+      "period": "Eastern Sea Circuit",
+      "note": "Province around present-day Nagoya, facing Ise Bay. It commanded sea approaches to central Honshu."
+    },
+    {
+      "name": "Settsu",
+      "native": "攝津",
+      "period": "Home provinces",
+      "note": "Province around the northern shore of Osaka Bay, including Osaka and much of present-day Kobe.",
+      "en": "Settsu",
+      "ja": "[攝摂]津"
+    },
+    {
+      "name": "Izumi",
+      "native": "和泉",
+      "period": "Home provinces",
+      "note": "Province along the southeastern coast of Osaka Bay, south of Settsu."
+    },
+    {
+      "name": "Tsushima",
+      "native": "對馬",
+      "period": "Korea Strait",
+      "note": "Islands between Kyushu and the Korean peninsula. The Sō house of Tsushima managed Tokugawa relations with Korea.",
+      "en": "Tsushima",
+      "ja": "[對対]馬"
+    },
+    {
+      "name": "Ryūkyū",
+      "native": "琉球",
+      "period": "Island kingdom",
+      "note": "Kingdom centred on Okinawa. It maintained tributary relations with China while under the control of Satsuma from 1609.",
+      "en": "Ryūkyū",
+      "ja": "流求|琉球"
+    },
+    {
+      "name": "Satsuma",
+      "native": "薩摩",
+      "period": "Southern Kyushu",
+      "note": "Province and domain ruled by the Shimazu. Its capital was Kagoshima."
+    },
+    {
+      "name": "Iki",
+      "native": "壹岐",
+      "period": "Kyushu",
+      "note": "Island between northern Kyushu and Tsushima on the crossing to the Korean peninsula.",
+      "en": "Iki",
+      "ja": "[壹壱]岐"
+    },
+    {
+      "name": "Hyūga",
+      "native": "日向",
+      "period": "Southern Kyushu",
+      "note": "Province on the Pacific side of Kyushu, chiefly in present-day Miyazaki."
+    },
+    {
+      "name": "Ōsumi",
+      "native": "大隅",
+      "period": "Southern Kyushu",
+      "note": "Province east of Kagoshima Bay, including the Ōsumi Peninsula."
+    },
+    {
+      "name": "Tsukushi",
+      "native": "筑紫",
+      "period": "Kyushu",
+      "note": "An old name for northern Kyushu and sometimes for the whole island. The region received missions arriving from the continent."
+    },
+    {
+      "name": "Tajima",
+      "native": "但馬",
+      "period": "San’in circuit",
+      "note": "Province on the Sea of Japan in northern Hyōgo. Local traditions connect the region with the arrival of Ame no Hiboko."
+    },
+    {
+      "name": "Harima",
+      "native": "播磨",
+      "period": "San’yō circuit",
+      "note": "Province facing the Inland Sea, in the southern part of present-day Hyōgo."
+    },
+    {
+      "name": "Sanuki",
+      "native": "讃岐",
+      "period": "Shikoku",
+      "note": "Province on the northern shore of Shikoku, now Kagawa Prefecture.",
+      "en": "Sanuki",
+      "ja": "[讃讚]岐"
+    },
+    {
+      "name": "Aki",
+      "native": "安藝",
+      "period": "San’yō circuit",
+      "note": "Province on the Inland Sea in western Hiroshima Prefecture.",
+      "en": "Aki",
+      "ja": "安[藝芸]"
+    },
+    {
+      "name": "Awa",
+      "native": "阿波",
+      "period": "Shikoku",
+      "note": "Province in eastern Shikoku corresponding to present-day Tokushima."
+    },
+    {
+      "name": "Izu",
+      "native": "伊豆",
+      "period": "Eastern Sea Circuit",
+      "note": "Province including the peninsula between Suruga and Sagami bays. Shimoda lies near its southern tip."
+    },
+    {
+      "name": "Amagi",
+      "native": "天城",
+      "period": "Izu Peninsula",
+      "note": "The mountain range crossed by the road to Shimoda. The steep pass mattered to the defence and supply of the port."
+    },
+    {
+      "name": "Musashi",
+      "native": "武藏",
+      "period": "Eastern Japan",
+      "note": "Province that included Edo, the surrounding plain and much of the western shore of Edo Bay.",
+      "en": "Musashi",
+      "ja": "武[藏蔵]"
+    },
+    {
+      "name": "Ueno and Kōzuke",
+      "native": "上野",
+      "period": "Eastern Mountain Circuit",
+      "note": "In the plan for receiving visitors, Ueno is the district of Edo where the Tokugawa temple Kan’eiji stood. In the account of a spy’s banishment, the same characters name Kōzuke province, now Gunma.",
+      "en": "Kōzuke|Ueno"
+    },
+    {
+      "name": "Shinano",
+      "native": "信濃",
+      "period": "Central Honshu",
+      "note": "Mountain province corresponding to present-day Nagano. Its domains included Matsushiro.",
+      "en": "Shinano",
+      "ja": "信濃|信州|信中|(?<=龍水從)信"
+    },
+    {
+      "name": "Matsumae",
+      "native": "松前",
+      "period": "Southern Ezo",
+      "note": "The Matsumae house controlled trade with Ainu communities and guarded the northern maritime frontier."
+    },
+    {
+      "name": "Tosa",
+      "native": "土佐",
+      "period": "Shikoku",
+      "note": "Province in southern Shikoku, now Kōchi. Its domain was ruled by the Yamauchi."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era name at the time of Perry’s arrival. The Japanese calendar changed to Ansei late in 1854."
+    },
+    {
+      "name": "Cape of Good Hope",
+      "native": "喜望峰",
+      "period": "Southern Africa",
+      "note": "Headland near the southern end of Africa on the sea route between Europe and Asia. Ships could replenish their supplies at nearby Cape Town.",
+      "en": "Cape of Good Hope",
+      "ja": "喜望[峯峰]"
+    },
+    {
+      "name": "Manchuria",
+      "native": "滿洲",
+      "period": "Northeast Asia",
+      "note": "Historical regional name for the Manchu homeland northeast of the Great Wall. It formed part of the Qing empire.",
+      "en": "Manchuria",
+      "ja": "[滿満][洲州]"
+    },
+    {
+      "name": "Luzon",
+      "native": "呂宋",
+      "period": "Philippines",
+      "note": "The largest island of the Philippines, including Manila. At the time of Shōin’s proposal it was under Spanish rule."
+    },
+    {
+      "name": "Taiwan",
+      "native": "台灣",
+      "period": "Qing empire",
+      "note": "Island off the coast of Fujian, under Qing rule when Shōin wrote. His proposal to seize it dates from the 1850s.",
+      "en": "Taiwan",
+      "ja": "[台臺][灣湾]"
+    },
+    {
+      "name": "Korea",
+      "native": "朝鮮",
+      "period": "Joseon dynasty",
+      "note": "The kingdom across the strait from Tsushima. Under the Tokugawa shogunate diplomatic exchanges passed through the Sō house. Claims of ancient subjection in Shōin’s argument reflect his reading of Japanese court chronicles.",
+      "en": "Korea(?:n)?",
+      "ja": "朝鮮|韓地|征韓"
+    },
+    {
+      "name": "The Netherlands",
+      "native": "荷蘭",
+      "period": "Tokugawa foreign relations",
+      "note": "Dutch merchants at Dejima in Nagasaki provided books, instruments and reports on overseas events. The texts also use 蘭 as a short form for the Netherlands.",
+      "en": "Dutch(?:man|men)?|Holland|Netherlands",
+      "ja": "荷蘭|阿蘭陀|和蘭|蘭(?=夷|人|舶|船|書|學|学)"
+    },
+    {
+      "name": "United States",
+      "native": "米利堅",
+      "period": "Mid-nineteenth century",
+      "note": "The phonetic spelling 米利堅 and the rendering 合衆國 both refer to the United States. The American squadron under Perry visited Japan in 1853 and 1854.",
+      "en": "United States|Americans?|America",
+      "ja": "米利堅|彌利堅|合衆國?|米國"
+    },
+    {
+      "name": "Russia",
+      "native": "魯西亞",
+      "period": "Mid-nineteenth century",
+      "note": "The Russian Empire approached Japan through the North Pacific and sent Putiatin to Nagasaki in 1853 to negotiate a treaty.",
+      "en": "Russia(?:ns?)?",
+      "ja": "魯西亞|魯西亜|露西亞|露國|魯夷"
+    },
+    {
+      "name": "Britain",
+      "native": "英吉利",
+      "period": "Nineteenth century",
+      "note": "A phonetic spelling of England, used here for the British state. Accounts of British operations in Qing China informed Japanese discussions of coastal defence.",
+      "en": "Britain|England|British|English",
+      "ja": "英吉利|英夷|英國|イ[ギキ]リス"
+    },
+    {
+      "name": "Australia",
+      "native": "濠斯多辣利",
+      "period": "Nineteenth-century geography",
+      "note": "A phonetic spelling of Australia. The British colonies along its coasts figure in Japanese accounts of European expansion in the Pacific."
+    },
+    {
+      "name": "Portugal",
+      "native": "葡萄牙",
+      "period": "Iberian Peninsula",
+      "note": "Portuguese merchants reached Japan in the sixteenth century. The shogunate prohibited their ships from coming to Japan in 1639."
+    },
+    {
+      "name": "Spain",
+      "native": "西班雅",
+      "period": "Iberian Peninsula",
+      "note": "The Spanish empire ruled the Philippines from Manila. Shōin mentions Spain among the naval powers that reached East Asia."
+    },
+    {
+      "name": "France",
+      "native": "拂郞察",
+      "period": "Western Europe",
+      "note": "A phonetic spelling of France. Shōin includes it among the powers that could reach Japanese waters as navigation improved."
+    },
+    {
+      "name": "Canton",
+      "native": "廣東",
+      "period": "South China",
+      "note": "Guangzhou, the principal port for European trade with Qing China before the treaty ports opened. The same characters can denote the surrounding province.",
+      "en": "Canton|Guangdong"
+    },
+    {
+      "name": "Analects",
+      "native": "論語",
+      "period": "Confucian classics",
+      "note": "Conversations and sayings attributed to Confucius and his pupils. The work is one of the Four Books.",
+      "link": [
+        "Read the Analects",
+        "../four-books/#analects"
+      ]
+    },
+    {
+      "name": "Five Classics",
+      "native": "五經",
+      "period": "Classical learning",
+      "note": "The Changes, Documents, Odes, Rites and Spring and Autumn Annals. Teachers specialising in these texts held official posts in several East Asian courts.",
+      "en": "Five Classics",
+      "ja": "五[經経]"
+    },
+    {
+      "name": "Sui dynasty",
+      "native": "隋",
+      "period": "581–618",
+      "note": "The dynasty that reunited China after centuries of division. The Japanese court sent envoys and students to its capital.",
+      "en": "Sui"
+    },
+    {
+      "name": "Tang dynasty",
+      "native": "唐",
+      "period": "618–907",
+      "note": "The Chinese dynasty centred on Chang’an. Its court, laws and learning provided models for institutions in Japan.",
+      "en": "Tang",
+      "ja": "唐(?!山|人山)"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Ming dynasty",
+      "native": "明代",
+      "period": "1368–1644",
+      "note": "Chinese dynasty founded by Zhu Yuanzhang. The fall of the Ming and the conduct of its loyalists recur in Japanese political writing.",
+      "en": "Ming",
+      "ja": "明(?=代|朝|末|季|裔|人|國|儒|時|太祖|之|史|室|亡)"
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "China, to 206 BCE",
+      "note": "The western state that conquered its rivals and unified the Chinese empire in 221 BCE. Its imperial dynasty collapsed soon after the First Emperor’s death.",
+      "en": "Qin",
+      "ja": "秦(?!人|漢等|大津|伴造)"
+    },
+    {
+      "name": "Nirayama",
+      "native": "韮山",
+      "period": "Izu province",
+      "note": "Administrative centre of the Egawa family of shogunal intendants. Egawa Tarōzaemon began building reverberatory furnaces here to cast cannon."
+    },
+    {
+      "name": "Cao Wei",
+      "native": "魏",
+      "period": "220–265",
+      "note": "The northern Chinese kingdom in the Three Kingdoms period. These notices concern diplomatic exchanges with the court of Wa recorded under the regency of Jingū.",
+      "en": "Wei"
+    },
+    {
+      "name": "Kuwabara",
+      "native": "桑原",
+      "period": "Early Japan",
+      "note": "First of four settlements whose residents the Nihon shoki traces to captives brought from the Korean peninsula."
+    },
+    {
+      "name": "Sami",
+      "native": "佐糜",
+      "period": "Early Japan",
+      "note": "A settlement in the chronicle’s account of the ancestry of four communities of continental descent."
+    },
+    {
+      "name": "Takamiya",
+      "native": "高宮",
+      "period": "Early Japan",
+      "note": "One of four settlements linked in the Nihon shoki to captives brought back from the Korean peninsula."
+    },
+    {
+      "name": "Oshimi",
+      "native": "忍海",
+      "period": "Yamato province",
+      "note": "Settlement near present-day Katsuragi in Nara. The chronicle associates the district with families of continental origin."
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Historical spelling",
+      "note": "A phonetic rendering of Europe. In Japanese accounts of foreign affairs it also occurs shortened to 歐.",
+      "en": "Europe(?:an)?",
+      "ja": "歐羅巴(?:洲)?|歐洲"
+    },
+    {
+      "name": "Kashiwade no Omi Ikaruga",
+      "native": "膳臣斑鳩",
+      "period": "Sixth-century court tradition",
+      "note": "Commander whom the Nihon shoki credits with coming to Silla’s aid. Kashiwade is the clan name, Omi the title and Ikaruga the personal name."
+    },
+    {
+      "name": "Koshi",
+      "native": "越",
+      "period": "Ancient Japan",
+      "note": "A region on the Sea of Japan coast later divided into Echizen, Etchū and Echigo. In the account quoted here it identifies the Emishi who came to court.",
+      "en": "Koshi",
+      "ja": "越(?=蝦夷)"
+    },
+    {
+      "name": "Image of the Buddha",
+      "native": "佛像",
+      "period": "Traditional account of the introduction of Buddhism",
+      "note": "The Nihon shoki places the gift of an image and scriptures by the king of Baekje in 552. Other traditions give 538. These dates concern the formal presentation at court.",
+      "en": "image of the Buddha"
     }
   ]
 }

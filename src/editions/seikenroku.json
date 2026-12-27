@@ -2594,7 +2594,7 @@
               111,
               [
                 [
-                  "The plan of the Dutchman I call An’yaku’er gives us a precedent.",
+                  "We can take the plan of the Dutch author cited here as our model.",
                   "荷蘭諳厄兒之策。可據也。"
                 ],
                 [
@@ -2828,7 +2828,11 @@
       "name": "King Wen",
       "native": "文王",
       "period": "Early Zhou",
-      "note": "The exemplary ruler whose virtue drew the small states. Shōzan insists that strength also belonged to his reputation."
+      "note": "The exemplary ruler whose virtue drew the small states. Shōzan insists that strength also belonged to his reputation.",
+      "link": [
+        "Compare Mencius 1A.2",
+        "../four-books/#mencius-1A-2-3"
+      ]
     },
     {
       "name": "Sunzi",
@@ -2841,13 +2845,16 @@
       "native": "郭汾陽",
       "period": "697–781",
       "note": "Tang general enfeoffed as Prince of Fenyang. He famously rode out to negotiate with the Uyghurs.",
-      "en": "Guo Ziyi"
+      "en": "Guo(?: Ziyi)?",
+      "ja": "郭?汾陽"
     },
     {
       "name": "Fu Bi",
       "native": "富文忠",
       "period": "1004–1083",
-      "note": "Song envoy who resisted language implying that payments made to the Liao were tribute from a subordinate. Wenzhong was his posthumous title."
+      "note": "Song envoy who resisted language implying that payments made to the Liao were tribute from a subordinate. Wenzhong was his posthumous title.",
+      "ja": "富?文忠",
+      "en": "Fu(?: Bi)?"
     },
     {
       "name": "Sanada Yukitsura",
@@ -2928,7 +2935,305 @@
       "native": "吉田生",
       "period": "1830–1859",
       "note": "Shōzan’s pupil. His attempt to leave Japan on an American ship in 1854 led to the arrest of both men.",
-      "en": "Yoshida"
+      "en": "Yoshida",
+      "link": [
+        "Read Shōin’s account",
+        "../kaikoroku/#part-3"
+      ]
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸都]|(?<=[還近])都"
+    },
+    {
+      "name": "Kanagawa",
+      "native": "神奈川",
+      "period": "Musashi Province",
+      "note": "A post town on the Tōkaidō facing Yokohama. Its name is attached to the agreement of 1854 between Japan and the United States.",
+      "en": "Kanagawa",
+      "ja": "神奈川|金川"
+    },
+    {
+      "name": "Nagaoka",
+      "native": "長岡",
+      "period": "Echigo Province",
+      "note": "Castle town and seat of the Makino domain in present-day Niigata. Kobayashi Torasaburō served this domain."
+    },
+    {
+      "name": "Matsushiro",
+      "native": "松代",
+      "period": "Shinano Province",
+      "note": "Domain of the Sanada house in present-day Nagano. Sakuma Shōzan was a retainer and military adviser of the domain.",
+      "en": "Matsushiro",
+      "ja": "松代|松城"
+    },
+    {
+      "name": "Kokura",
+      "native": "小倉",
+      "period": "Buzen Province",
+      "note": "Castle town at the Kyushu end of the Kanmon Strait. The Ogasawara domain based here supplied guards for the negotiations in 1854."
+    },
+    {
+      "name": "Izu",
+      "native": "伊豆",
+      "period": "Eastern Sea Circuit",
+      "note": "Province including the peninsula between Suruga and Sagami bays. Shimoda lies near its southern tip."
+    },
+    {
+      "name": "Amagi",
+      "native": "天城",
+      "period": "Izu Peninsula",
+      "note": "The mountain range crossed by the road to Shimoda. The steep pass mattered to the defence and supply of the port."
+    },
+    {
+      "name": "Shinano",
+      "native": "信濃",
+      "period": "Central Honshu",
+      "note": "Mountain province corresponding to present-day Nagano. Its domains included Matsushiro.",
+      "en": "Shinano",
+      "ja": "信濃|信州|信中"
+    },
+    {
+      "name": "Osaka",
+      "native": "大坂",
+      "period": "Settsu Province",
+      "note": "Port and commercial centre at the eastern end of the Inland Sea. Domain warehouses here handled rice shipped from across Japan.",
+      "en": "Osaka|Ōsaka",
+      "ja": "大[坂阪]"
+    },
+    {
+      "name": "Kamakura",
+      "native": "鎌倉",
+      "period": "Sagami Province",
+      "note": "Seat of the warrior government founded by Minamoto no Yoritomo. Its shrines and temples remained landmarks for travellers."
+    },
+    {
+      "name": "Odawara",
+      "native": "小田原",
+      "period": "Sagami Province",
+      "note": "Castle town and Tōkaidō post station on the eastern approach to the Hakone pass."
+    },
+    {
+      "name": "Honmoku",
+      "native": "本牧",
+      "period": "Edo Bay",
+      "note": "Headland on the western shore of Edo Bay, southeast of the old village of Yokohama."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era name at the time of Perry’s arrival. The Japanese calendar changed to Ansei late in 1854."
+    },
+    {
+      "name": "Cape of Good Hope",
+      "native": "喜望峰",
+      "period": "Southern Africa",
+      "note": "Headland near the southern end of Africa on the sea route between Europe and Asia. Ships could replenish their supplies at nearby Cape Town.",
+      "en": "Cape of Good Hope",
+      "ja": "喜望[峯峰]"
+    },
+    {
+      "name": "The Netherlands",
+      "native": "荷蘭",
+      "period": "Tokugawa foreign relations",
+      "note": "Dutch merchants at Dejima in Nagasaki provided books, instruments and reports on overseas events. The texts also use 蘭 as a short form for the Netherlands.",
+      "en": "Dutch(?:man|men)?|Holland|Netherlands",
+      "ja": "荷蘭|阿蘭陀|和蘭|蘭(?=夷|人|舶|船|書|學|学)"
+    },
+    {
+      "name": "United States",
+      "native": "米利堅",
+      "period": "Mid-nineteenth century",
+      "note": "Shōzan uses a phonetic spelling of America and the disparaging terms 墨虜 and 墨夷. These passages concern Perry’s visits in 1853 and 1854.",
+      "en": "United States|Americans?|America",
+      "ja": "米利堅|彌利堅|合衆國?|米國|墨[虜夷]"
+    },
+    {
+      "name": "Britain",
+      "native": "英吉利",
+      "period": "Nineteenth century",
+      "note": "A phonetic spelling of England, used here for the British state. Accounts of British operations in Qing China informed Japanese discussions of coastal defence.",
+      "en": "Britain|England|British|English",
+      "ja": "英吉利|英夷|英國|イ[ギキ]リス"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Qing dynasty",
+      "native": "清朝",
+      "period": "1644–1912",
+      "note": "Manchu dynasty ruling China when the Opium War prompted renewed debate over coastal defences in Japan.",
+      "en": "Qing",
+      "ja": "[清淸](?:朝|國)?"
+    },
+    {
+      "name": "Sagami and Bōsō",
+      "native": "相房",
+      "period": "Approaches to Edo",
+      "note": "The abbreviation combines the first character of Sagami with 房 for the Bōsō Peninsula. They face each other across the entrance to Edo Bay."
+    },
+    {
+      "name": "Mochizuki",
+      "native": "望月貫恕",
+      "period": "Matsushiro domain, 1854",
+      "note": "Senior retainer leading the Matsushiro detachment assigned to guard the negotiations at Yokohama. Shōzan consults him about the order to withdraw the guns.",
+      "en": "Mochizuki",
+      "ja": "望月(?:貫恕)?"
+    },
+    {
+      "name": "Kobayashi Torasaburō",
+      "native": "小林虎",
+      "period": "1828–1877",
+      "note": "A pupil of Shōzan from Nagaoka. At Shōzan’s urging he addressed a memorial to his lord in Nagaoka.",
+      "en": "Kobayashi",
+      "ja": "小林[虎生]"
+    },
+    {
+      "name": "Comparative Lexicon for Imperial Japan",
+      "native": "皇國同文鑑",
+      "period": "Late Tokugawa period",
+      "note": "Shōzan’s proposed multilingual dictionary. Access to Dutch books and interpreters made Dutch a starting point for acquiring other European languages."
+    },
+    {
+      "name": "Hōka",
+      "native": "砲卦",
+      "period": "Gunnery",
+      "note": "Title Shōzan gives his work on artillery. The first character means a cannon. He presents the work as a contribution to both military education and coastal defence."
+    },
+    {
+      "name": "Sakuma Shōzan",
+      "native": "象山平大星",
+      "period": "1811–1864",
+      "note": "Shōzan signs in literary Chinese style. He gives his scholarly name, the clan name Taira, his personal names and finally his courtesy name, Shimei.",
+      "en": "Shōzan, Taira no Taisei, also named Hiraku, courtesy name Shimei",
+      "ja": "象山平大星、又名啓、子明"
+    },
+    {
+      "name": "Ise and Iga",
+      "native": "勢賀",
+      "period": "1854",
+      "note": "The last characters of 伊勢 and 伊賀 stand for two adjoining provinces in modern Mie. The destructive Iga-Ueno earthquake struck in July 1854."
+    },
+    {
+      "name": "Shaanxi",
+      "native": "陝西",
+      "period": "Northern Song",
+      "note": "Northwestern frontier region of the Song empire. Cao Wei served on this border facing the Tangut power later known as Western Xia."
+    },
+    {
+      "name": "Futtsu",
+      "native": "富津",
+      "period": "Kazusa province",
+      "note": "Promontory on the eastern side of the narrow channel into Edo Bay, opposite the Miura Peninsula."
+    },
+    {
+      "name": "Cape Ara",
+      "native": "荒岬",
+      "period": "Miura Peninsula",
+      "note": "Rocky headland on the western coast of the peninsula on the way south to Jōgashima."
+    },
+    {
+      "name": "Jōgashima",
+      "native": "城島",
+      "period": "Sagami province",
+      "note": "Island off the southern tip of the Miura Peninsula. A narrow channel separates it from Misaki."
+    },
+    {
+      "name": "Misaki",
+      "native": "三崎",
+      "period": "Miura Peninsula",
+      "note": "Harbour sheltered by Jōgashima, where Shōzan came ashore while inspecting the coast."
+    },
+    {
+      "name": "Matsuwa",
+      "native": "松輪",
+      "period": "Miura Peninsula",
+      "note": "Village east of Misaki on Shōzan’s route toward the Edo Bay coast."
+    },
+    {
+      "name": "Miyata",
+      "native": "宮田",
+      "period": "Miura Peninsula",
+      "note": "Overnight stop on the overland stretch of Shōzan’s coastal inspection from Misaki to Uraga."
+    },
+    {
+      "name": "Sarushima",
+      "native": "猿嶼",
+      "period": "Edo Bay",
+      "note": "Island off Yokosuka overlooking the sea route to Edo. The shogunate placed a battery on the island."
+    },
+    {
+      "name": "Kanazawa",
+      "native": "金澤",
+      "period": "Musashi province",
+      "note": "Coastal district south of Yokohama, now Kanazawa Ward. The name here refers to the shores of Edo Bay, far from the castle town of Kaga.",
+      "en": "Kanazawa",
+      "ja": "金[澤沢]"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書)"
+    },
+    {
+      "name": "Dutch writer on coastal defence",
+      "native": "諳厄兒",
+      "period": "Nineteenth century",
+      "note": "Shōzan cites a Dutch plan for coordinating shore batteries and gunboats. The characters transcribe a name. J. M. Engelberts’s 1839 treatise circulated in Japan under the longer spelling 袁厄爾白而都. The identification remains uncertain.",
+      "en": "Dutch author",
+      "link": [
+        "Compare the NDL’s account of Engelberts",
+        "https://www.ndl.go.jp/nichiran/s2/s2_5.html#h5_3"
+      ]
+    },
+    {
+      "name": "The Three Dynasties",
+      "native": "三代",
+      "period": "Classical antiquity",
+      "note": "Xia, Shang and Zhou. Confucian writers looked to the founders of these dynasties as models of good government.",
+      "en": "Three Dynasties",
+      "link": [
+        "Compare Mencius 3A.3",
+        "../four-books/#mencius-3A-3-10"
+      ]
+    },
+    {
+      "native": "堯",
+      "name": "Yao",
+      "period": "Legendary sage ruler",
+      "note": "A sage king celebrated for choosing Shun over his own son. His example became central to debates about whether a ruler can choose a successor. Mencius insists that even Yao could only recommend Shun. Heaven and the people had to accept him.",
+      "en": "Yao",
+      "ja": "唐堯|帝堯|堯",
+      "link": [
+        "Compare Mencius 5A.5",
+        "../four-books/#mencius-5A-5"
+      ]
+    },
+    {
+      "native": "舜",
+      "name": "Shun",
+      "period": "Legendary sage ruler",
+      "note": "A sage king said to have risen from the fields to succeed Yao. His devotion to a family that tried to kill him made him the great exemplar of filial piety. Mencius devotes much of Book 5A to the difficulties of that example.",
+      "en": "Shun",
+      "ja": "帝舜|虞舜|舜",
+      "link": [
+        "Compare Mencius 5A.1",
+        "../four-books/#mencius-5A-1"
+      ]
     }
   ]
 }
