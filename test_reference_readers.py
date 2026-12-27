@@ -123,6 +123,8 @@ class ReferenceReadersTest(unittest.TestCase):
         subprocess.run(["node"], input=code + """
             const assert = require('node:assert/strict');
             for (const forms of [['學問','学問','学问'],['専㆓門㆒','專門','专门'],
+                                 ['呂覽上農篇','呂覧上農篇','吕览上农篇'],
+                                 ['王禎','王祯'],['賈誼','贾谊'],['蘇格蘭','苏格兰'],
                                  ['経済','經濟'],['哲學','哲学'],['せんもん','センモン']]) {
               assert.equal(new Set(forms.map(foldJapanese)).size, 1);
             }

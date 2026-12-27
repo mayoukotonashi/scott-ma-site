@@ -2,6 +2,7 @@
 // Based on kyujipy 0.6.8 (see chisetsu/kyujipy-LICENSE.txt), with additional print variants.
 // NFKD already resolves the compatibility ideographs before lookup.
 const readerForms = {
+  吕:'呂',览:'覧',农:'農',祯:'禎',贾:'賈',谊:'誼',苏:'蘇',兰:'蘭',
   乘:'乗',亂:'乱',亙:'亘',亞:'亜',佛:'仏',來:'来',倂:'併',假:'仮',傳:'伝',僞:'偽',價:'価',儉:'倹',
   儘:'侭',兒:'児',內:'内',兩:'両',冰:'氷',凜:'凛',剩:'剰',劍:'剣',劑:'剤',勞:'労',勳:'勲',勵:'励',
   勸:'勧',區:'区',卷:'巻',卽:'即',參:'参',吳:'呉',吿:'告',啞:'唖',啟:'啓',單:'単',噓:'嘘',嚙:'噛',
