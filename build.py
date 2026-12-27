@@ -30,7 +30,8 @@ GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.e
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
 MEIJI_READERS = (
     "hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "seidan", "keizairoku",
-    "jukusei", "gakusei-ikensho", "gakko-mondo", "shoka-sonjuku",
+    "jukusei", "gakusei-ikensho", "yazawa-kenmotsu", "gakko-mondo", "bunbu-ichizu-no-setsu",
+    "shiki-shichisoku", "shoka-sonjuku", "nogyoshi",
 )
 AGRICULTURAL_READERS = ("nogyo-zensho", "nosei-honron", "nogyo-honron")
 PUBLIC_REFERENCE_ROUTES = (
@@ -692,11 +693,39 @@ def write_glossary_index():
     (OUTPUT / "reference/glossaries.js").write_text(f"const glossaries = {index};\n", encoding="utf-8")
 
 
+# Preserve links and local bookmarks made when each pair shared one reader.
+MOVED_WORKS = {
+    "shoka-sonjuku": "shiki-shichisoku",
+    "gakko-mondo": "bunbu-ichizu-no-setsu",
+    "gakusei-ikensho": "yazawa-kenmotsu",
+}
+
+
+def reader_history(slug, edition):
+    if slug in MOVED_WORKS:
+        target = MOVED_WORKS[slug]
+        moved = json.loads((SOURCE / "editions" / f"{target}.json").read_text(encoding="utf-8"))
+        names = {entry["native"] for entry in edition["names"]}
+        links = {
+            "target": target,
+            "parts": [p.get("linkNumber", i) for i, p in enumerate(moved["parts"], 1)],
+            "scopes": [p["name"] for p in moved["parts"]],
+            "terms": sorted(moved["glossary"].keys() - edition["glossary"].keys()),
+            "names": [entry["native"] for entry in moved["names"] if entry["native"] not in names],
+        }
+        return f"const movedWork = {json.dumps(links, ensure_ascii=False)};\n"
+    for old, new in MOVED_WORKS.items():
+        if slug == new:
+            return f"const formerReader = {json.dumps(old)};\n"
+    return ""
+
+
 def write_meiji_readers():
     layout = Template((SOURCE / "templates/meiji.html").read_text(encoding="utf-8"))
     for slug in (*MEIJI_READERS, "chisetsu"):
         edition = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
         parts = edition["parts"]
+        targets = {slug: {p.get("linkNumber", i): len(p["sections"]) for i, p in enumerate(parts, 1)}}
         notes = edition.get("notebooks", [])
         if slug == "hyakugaku-renkan" and not notes:
             raise ValueError("Nishi’s notebooks are missing")
@@ -730,9 +759,14 @@ def write_meiji_readers():
                 for row, links in section.get("related", {}).items():
                     if not 1 <= int(row) <= len(rows):
                         raise ValueError(f"Missing cross-reference origin in {slug}")
-                    for part_no, section_no, label in links:
-                        if not (1 <= part_no <= len(parts) and label.strip()
-                                and 1 <= section_no <= len(parts[part_no - 1]["sections"])):
+                    for part_no, section_no, label, *other in links:
+                        target, = other or [slug]
+                        if target not in targets and target in MEIJI_READERS:
+                            path = SOURCE / "editions" / f"{target}.json"
+                            book = json.loads(path.read_text(encoding="utf-8"))
+                            targets[target] = {p.get("linkNumber", i): len(p["sections"])
+                                               for i, p in enumerate(book["parts"], 1)}
+                        if not label.strip() or not 1 <= section_no <= targets.get(target, {}).get(part_no, 0):
                             raise ValueError(f"Broken cross-reference in {slug}")
                 paragraphs = section["paragraphs"] = []
                 for page, phrases in rows:
@@ -782,6 +816,7 @@ def write_meiji_readers():
         destination.mkdir(exist_ok=True)
         cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
         (destination / "text.js").write_text(
+            reader_history(slug, edition) +
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
             f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
             f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"

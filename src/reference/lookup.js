@@ -97,5 +97,36 @@
   input.value=new URLSearchParams(location.search).get('q')?.slice(0,100)||'';
   render();
   pane.hidden=false;
+  pane.open=!!input.value || location.hash==='#lookup';
+  addEventListener('hashchange',()=>{if(location.hash==='#lookup')pane.open=true;});
   if(location.hash==='#lookup')pane.scrollIntoView();
+}
+
+{
+  const filter=document.getElementById('by-title');
+  const empty=document.getElementById('no-titles');
+  const groups=document.querySelectorAll('.catalog-list section');
+  const normalize=s=>foldJapanese(s).replace(/[·&.-]/g,'');
+  function filterTitles() {
+    const words=filter.value.trim().split(/\s+/).map(normalize);
+    let any=false;
+    for(const group of groups) {
+      const author=group.querySelector('h3').textContent;
+      for(const link of group.querySelectorAll('a')) {
+        const title=normalize(author+link.textContent);
+        link.hidden=!words.every(word=>title.includes(word));
+      }
+      group.hidden=!group.querySelector('a:not([hidden])');
+      if(!group.hidden)any=true;
+    }
+    empty.hidden=any;
+  }
+  filter.hidden=false;
+  filter.oninput=filterTitles;
+  empty.querySelector('button').onclick=()=>{
+    filter.value='';
+    filterTitles();
+    filter.focus();
+  };
+  addEventListener('pageshow',filterTitles);
 }
