@@ -27,14 +27,21 @@ Nishi’s working OCR uses the 1945 edition of [西周全集, volume 1](https://
 
 For editions with an `ndl` identifier, use the NDL image where a passage begins. Seidan follows the four books of the [1894 printing](https://dl.ndl.go.jp/pid/783370/1/9). Keizairoku starts with the [preface and notes](https://dl.ndl.go.jp/pid/799312/1/4) in part 1, followed by books I–X in parts 2–11. Its `ordinal` fields keep the contents numbers aligned with the printed books. Seidan images 121 and 122 show the same spread, as do Keizairoku images 194 and 195. Include each only once.
 
-The four school readers under `/reference/` use the following NDL images. Keep the edited transcription and translation in the edition JSON. Link to the scans and keep both the images and raw OCR out of the site.
+The seven school readers under `/reference/` use the following NDL images. Keep the edited transcription and translation in the edition JSON. Link to the scans and keep both the images and raw OCR out of the site.
 
 | Route | Contents in source order | NDL images |
 | --- | --- | --- |
 | `jukusei/` | Baien’s 塾制 with both additions after the signature | [164–168](https://dl.ndl.go.jp/pid/949195/1/164) |
-| `gakusei-ikensho/` | Shōzan’s 學政意見書, including policy, study hall rules and the accompanying letter | [126–132](https://dl.ndl.go.jp/pid/949396/1/126) |
-| `gakko-mondo/` | Shōnan’s 學校問答 and 文武一途の說, which share p. 10 | [35–40](https://dl.ndl.go.jp/pid/993507/1/35) and [40–42](https://dl.ndl.go.jp/pid/993507/1/40) |
-| `shoka-sonjuku/` | Shōin’s 士規七則 and 松下村塾記 in the printed kanbun order | [200–201](https://dl.ndl.go.jp/pid/754748/1/200) and [246–247](https://dl.ndl.go.jp/pid/754748/1/246) |
+| `gakusei-ikensho/` | Shōzan’s 學政意見書 with policy and study hall rules | [126–131](https://dl.ndl.go.jp/pid/949396/1/126) |
+| `yazawa-kenmotsu/` | Shōzan’s accompanying letter to Yazawa | [131–132](https://dl.ndl.go.jp/pid/949396/1/131) |
+| `gakko-mondo/` | Shōnan’s 學校問答 | [35–40](https://dl.ndl.go.jp/pid/993507/1/35) |
+| `bunbu-ichizu-no-setsu/` | Shōnan’s 文武一途の說 | [40–42](https://dl.ndl.go.jp/pid/993507/1/40) |
+| `shiki-shichisoku/` | Shōin’s 士規七則 | [200–201](https://dl.ndl.go.jp/pid/754748/1/200) |
+| `shoka-sonjuku/` | Shōin’s 松下村塾記 | [246–247](https://dl.ndl.go.jp/pid/754748/1/246) |
+
+Preserve `linkNumber` for the original part and phrase URLs. The `MOVED_WORKS` mapping in `build.py` connects former addresses to their new readers, including scoped glossary links. Links between editions use an optional fourth item in a related passage, the destination slug. Keep the Yakugen texts together.
+
+Satō Shōsuke’s `nogyoshi/` is a selection. The American section has its own printed pagination. Chapters II and III share p. 22 (images 187–203 in the printed volume, pp. 14–30). The German selections are on pp. 24 and 46 of the European section (images 27 and 49) and manuscript images 45–46. The two opening excerpts are print p. 1 and manuscript image 2. The source photographs are private. Use the part’s `pageLabel` to display printed references without attaching a scan URL.
 
 The kanbun questions span parts 3–9 of the Yakugen reader. Part 10 is the distinct Japanese 約言或問（國文）. Its own `ndl` value selects scan 1913222, whose image numbers run two ahead of 971007. Preserve passage order for shared links. Tansō’s kanbun uses Unicode return marks (U+3190–319F) after the base character. In a section, `related` maps one-based row numbers to lists of `[part number, section number, label]` links, also one-based. The additional characters in `edition-jp.woff2` come from Noto Serif CJK JP under the same license as the main subset.
 

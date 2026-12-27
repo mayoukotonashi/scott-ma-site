@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Schools, Letters and Arms",
+    "title": "Questions and Answers on Schools",
     "short": "Gakkō mondō",
-    "japanese": "學校問答・文武一途の說",
-    "series": "Gakkō mondō · Bunbu ichizu no setsu",
+    "japanese": "學校問答",
+    "series": "Gakkō mondō",
     "author": "Yokoi Shōnan",
     "author_ja": "横井小楠",
-    "dates": "1852–1853",
+    "dates": "1852",
     "image": "agriculture-and-sericulture.webp",
     "image_alt": "Hand-colored Chinese woodblock illustration of agricultural work with a poem above the scene",
     "image_credit": "<a href=\"https://viewer.cbl.ie/viewer/image/C_1717_1/6/LOG_0002/\">Agricultural work illustrated in the Imperially Commissioned Illustrations of Agriculture and Sericulture 御製耕織圖, 1696.</a> Cut by Zhu Gui 朱圭 after designs by Jiao Bingzhen 焦秉貞. Chester Beatty, Dublin, C 1717.1. <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> Detail.",
@@ -18,11 +18,11 @@
     "rail_note": "",
     "scan_title": "Open this passage in the National Diet Library scan",
     "library": "the spread where the passage begins at the National Diet Library",
-    "description": "Read Yokoi Shōnan’s Gakkō mondō · Bunbu ichizu no setsu (1852–1853) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
-    "intro": "Eight thousand students and not one man of talent. What went wrong? Shōnan asks who should run a school, then considers how Zhu Xi might have fared in command of an army. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "description": "Read Yokoi Shōnan’s Gakkō mondō (1852) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "Eight thousand students and no one fit for office. What went wrong? In answering a question from Echizen, Shōnan asks what the ruler himself must learn. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
     "search_hint": "Try “學校”, “学校” or “gakkō”.",
-    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1-4\">The race to be useful</a><a href=\"#part-1-10\">Choosing a teacher</a><a href=\"#part-2\">Letters and arms</a><a href=\"#part-2-7\">Zhu Xi in command</a></nav>",
-    "notes": "<h3>Two separate works</h3>\n<p>In the <a href=\"#part-1\">school dialogue</a> of 1852, Yokoi Shōnan (1809–1869) answers an inquiry from Echizen. In the <a href=\"#part-2\">essay on letters and arms</a> of 1853, he addresses fellow students. Each has its own date and signature, 橫井時存. The brief introductions in katakana belong to the collected edition. They appear here under the label [Editor]. The labels Question and Answer in the dialogue are supplied where the print changes speakers without identifying them.</p>\n<p>The reader follows the first two works in 雜著 in <i>Shōnan ikō</i> 小楠遺稿, edited by 横井時雄 (民友社, second edition, 1899), National Diet Library <a href=\"https://dl.ndl.go.jp/pid/993507/1/35\">images 35</a>–<a href=\"https://dl.ndl.go.jp/pid/993507/1/42\">42</a>. <i>Gakkō mondō</i> 學校問答 occupies pp. 1–10. <i>Bunbu ichizu no setsu</i> 文武一途の說 begins on <a href=\"https://dl.ndl.go.jp/pid/993507/1/40\">the same p. 10</a> and ends on p. 14. The following work, 夷虜應接大意, begins on p. 15. These are the complete texts of the two pieces, with the small double-column notes on staffing and buildings set off by 〔 〕 in Japanese.</p>\n<h3>How far should duties be divided?</h3>\n<p>Shōnan would have <a href=\"#part-1-11\">one man fill three offices</a> and still make room for <a href=\"#part-1-12\">separate instructors in each martial art</a>. Compare <a href=\"/reference/gakusei-ikensho/#part-2-5\">Shōzan’s timetable</a>, <a href=\"/reference/seidan/#part-4-66\">Sorai’s proposed fields</a> and <a href=\"/reference/keizairoku/#part-7-18\">Shundai on transmitting a specialty</a>. The second essay asks what every Confucian must be able to do, even in peacetime.</p>\n<h3>Voices and examples</h3>\n<p>The claim about eight thousand students is Shōnan’s. His imagined appointment of Zhu Xi to command an army is a counterfactual. The short reference 韓兵 near the end on <a href=\"https://dl.ndl.go.jp/pid/993507/1/42\">image 42</a> is left as “Han’s troops” because the intended comparison is uncertain. The opening quotation on civil and military preparedness recalls the meeting at Jiagu in the account of Confucius in the <i>Records of the Historian</i>.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/993507\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related work\"><a href=\"#part-1-4\">The race to be useful</a><a href=\"#part-1-10\">Choosing a teacher</a><a href=\"#part-1-11\">Three offices</a><a href=\"../bunbu-ichizu-no-setsu/\">Bunbu ichizu no setsu →</a></nav>",
+    "notes": "<h3>An inquiry from Echizen</h3>\n<p>Yokoi Shōnan (1809–1869) signs this dialogue 橫井時存 and dates it to the third month of Kaei 5 (1852). The brief introduction in katakana belongs to the collected edition and appears here under the label [Editor]. The labels Question and Answer identify changes of speaker. The claim about eight thousand students is Shōnan’s.</p>\n<p>學校問答 occupies pp. 1–10 in 雜著 in <i>Shōnan ikō</i> 小楠遺稿, edited by 横井時雄 (民友社, second edition, 1899). See National Diet Library <a href=\"https://dl.ndl.go.jp/pid/993507/1/35\">images 35</a>–<a href=\"https://dl.ndl.go.jp/pid/993507/1/40\">40</a>. Brackets 〔 〕 set off the small double-column notes on staffing and buildings. <a href=\"../bunbu-ichizu-no-setsu/\">文武一途の說</a> begins on the same page as the signature.</p>\n<h3>How far should duties be divided?</h3>\n<p>Shōnan would have <a href=\"#part-1-11\">one man fill three offices</a> and still make room for <a href=\"#part-1-12\">separate instructors in each martial art</a>. Compare <a href=\"/reference/gakusei-ikensho/#part-2-5\">Shōzan’s timetable</a>, <a href=\"/reference/seidan/#part-4-66\">Sorai’s proposed fields</a> and <a href=\"/reference/keizairoku/#part-7-18\">Shundai on transmitting a specialty</a>.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/993507\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
   },
   "glossary": {
     "學校": {
@@ -49,7 +49,7 @@
     "文武": {
       "reading": "bunbu",
       "kana": "ぶんぶ",
-      "definition": "Letters and arms. The pairing covers civil learning and military training as well as the conduct of public affairs. The same graphs also stand for Kings Wen and Wu in one passage of the second essay.",
+      "definition": "Letters and arms. The pairing covers civil learning and military training as well as the conduct of public affairs.",
       "cue": "letters and arms|civil and (?:martial|military)|arms|letters"
     },
     "經濟": {
@@ -187,7 +187,7 @@
     "儒者": {
       "reading": "jusha",
       "kana": "じゅしゃ",
-      "definition": "A Confucian scholar. The second essay contests the idea that such a person can neglect military matters.",
+      "definition": "A Confucian scholar. Shōnan asks what duties such a scholar can undertake in government.",
       "cue": "Confucians?"
     },
     "學者": {
@@ -228,42 +228,6 @@
       "kana": "ぶぎょう",
       "definition": "Magistrate or commissioner entrusted with a branch of administration.",
       "cue": "magistrate"
-    },
-    "一途": {
-      "reading": "ichizu",
-      "kana": "いちず",
-      "definition": "A single course. It can mean an exclusive pursuit of arms or the joint path of letters and arms.",
-      "cue": "single|alone|way|path"
-    },
-    "武事": {
-      "reading": "buji",
-      "kana": "ぶじ",
-      "definition": "Military affairs, including the work required to preserve peace.",
-      "cue": "military"
-    },
-    "士氣": {
-      "reading": "shiki",
-      "kana": "しき",
-      "definition": "The morale or fighting spirit of the warrior class.",
-      "cue": "morale|warriors’ spirit[s]?"
-    },
-    "英雄": {
-      "reading": "eiyū",
-      "kana": "えいゆう",
-      "definition": "A hero. Shōnan tests the category against the deeds of sages.",
-      "cue": "hero(?:es|ic)?"
-    },
-    "豪傑": {
-      "reading": "gōketsu",
-      "kana": "ごうけつ",
-      "definition": "A person of exceptional mettle. A sage must have this quality, though the converse need not follow.",
-      "cue": "mettle|hero(?:es|ic)?"
-    },
-    "治亂": {
-      "reading": "chiran",
-      "kana": "ちらん",
-      "definition": "Order and disorder as contrasting conditions that a single discipline must address.",
-      "cue": "peace|disorder"
     },
     "一心": {
       "reading": "isshin",
@@ -1153,7 +1117,8 @@
               [
                 2,
                 1,
-                "The division of scholars and warriors"
+                "The division of scholars and warriors",
+                "bunbu-ichizu-no-setsu"
               ]
             ]
           }
@@ -1335,7 +1300,8 @@
               [
                 2,
                 6,
-                "Military training"
+                "Military training",
+                "bunbu-ichizu-no-setsu"
               ]
             ]
           }
@@ -1385,565 +1351,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Civil and martial arts",
-      "title": "One path for letters and arms",
-      "info": "Kaei 6 (1853) · What makes a hero?",
-      "jpTitle": "文武一途の說",
-      "sections": [
-        {
-          "title": "The division of scholars and warriors",
-          "heading": "嘉永六年著",
-          "rows": [
-            [
-              40,
-              [
-                [
-                  "[Editor] In Japan and China alike, past and present, Confucian scholars and warriors have drawn a sharp boundary between their domains,",
-                  "和漢古今儒者ト武人ト全ク區域ヲ別ニシ"
-                ],
-                [
-                  "putting limits on the intelligence of the human mind. This essay calls attention to that common ailment.",
-                  "人心ノ聰明ヲ畫ギルノ通病ヲ醒悟シタル書ナリ。"
-                ],
-                [
-                  "Read it alongside the letter to Murata Ujihisa of Echizen.",
-                  "越藩村田氏壽氏ニ贈ルノ書翰參看スヘシ。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "What the sages could do",
-          "heading": "",
-          "rows": [
-            [
-              40,
-              [
-                [
-                  "“Whoever makes civil preparations must also make military preparations,” goes the saying.",
-                  "有文備者必有武備と申して"
-                ],
-                [
-                  "The sages and worthies of old were great heroes, men of extraordinary mettle.",
-                  "古の聖賢は大英雄大豪傑にて在ましけり。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "When Yu brought the flood under control, he labored so hard his hands and feet grew calluses.",
-                  "禹の洪水を治め玉ふに手足たこを生する程に自ら働き"
-                ],
-                [
-                  "Tang, Yi Yin, Kings Wen and Wu and the Duke of Zhou bathed in the rain and combed their hair in the wind,",
-                  "成湯伊尹文武周公は雨に浴し風に櫛り"
-                ],
-                [
-                  "taking up shield and spear themselves to put down disorder under heaven.",
-                  "自干戈を執天下の亂を鎭玉ひしは"
-                ],
-                [
-                  "What heroic exploits these were!",
-                  "如何なる英雄豪傑の業なるそや。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "Had Confucius and Mencius found employment in their day,",
-                  "孔子孟子の時に用られ玉はゝ"
-                ],
-                [
-                  "what awe-inspiring deeds we can imagine, punishing rebellious ministers and traitorous sons and pacifying revolt within the four seas.",
-                  "天下の亂臣賊子を誅し四海の叛亂を平けいかめしき業思やられ侍る。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "Zhu Xi said, “There are men of extraordinary mettle who are no sages or worthies.",
-                  "朱子曰、有豪傑而不聖賢者、"
-                ],
-                [
-                  "There has never been a sage or worthy who lacked extraordinary mettle.”",
-                  "未有聖賢而不豪傑也。"
-                ],
-                [
-                  "These words say everything about the cast of the sages’ minds.",
-                  "此言聖賢の心術を盡し"
-                ],
-                [
-                  "What boundless feeling lies in them too!",
-                  "又限りなき感慨の心を寓しぬ。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "Two mistakes about military skill",
-          "heading": "",
-          "rows": [
-            [
-              40,
-              [
-                [
-                  "In later ages letters and arms split in two.",
-                  "抑後の世に成りては文武兩端に分れ"
-                ],
-                [
-                  "Even men known as true Confucians and gentlemen have so little acquaintance with military affairs",
-                  "眞儒君子と稱せらるゝ人も武事に疎く"
-                ],
-                [
-                  "that they cannot perform the great task of putting down disorder and restoring what is right.",
-                  "撥亂反正の大事を成すこと能はす。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "So when the four seas rise in turmoil, it falls to a different set of men to take up arms, command the armies and quell disorder.",
-                  "去れは四海波立ぬる時そ干戈を執り三軍を指揮し天下の亂を鎭は別に其人ありて"
-                ],
-                [
-                  "That becomes the business of heroes.",
-                  "英雄豪傑のなす業となりて"
-                ],
-                [
-                  "The Way of the Confucians of our day can scarcely be called a Way useful to the world in peace and turmoil, in ordinary times and in emergencies alike.",
-                  "世の儒者の道は治亂常變に通し天下有用の道とは云ふ可からす。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "Besides, even in a well-ordered world, if military skill weakens and morale declines, how can order last?",
-                  "其上治れる世なれとも武事弱り士氣衰て何を以て其治を保んや。"
-                ],
-                [
-                  "The drift toward disorder is certain.",
-                  "是必亂に趣く勢にて"
-                ],
-                [
-                  "The fall of states in Japan and China throughout history makes this plain.",
-                  "和漢古今亡國のためし歷々として明白なれは"
-                ],
-                [
-                  "Is it not very foolish to think arms serve only to quell disorder?",
-                  "武は唯亂を鎭の道と思ふは甚た愚かなる事ならすや。"
-                ]
-              ]
-            ],
-            [
-              40,
-              [
-                [
-                  "Yet take the military path alone for the human Way and try to govern a country by it in peace and turmoil alike,",
-                  "しかはあれ共武の一途を以て人の道と心得治にも亂にも是を以て國を治めんと欲するは"
-                ],
-                [
-                  "and the evils will be worse still. Calamities beyond words must surely follow.",
-                  "其弊更に甚しく云ふ可からさるの禍を生する事必定なり。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "Zhu Xi’s needle to the crown of the head",
-          "heading": "",
-          "rows": [
-            [
-              40,
-              [
-                [
-                  "Zhu Xi told Chen Longchuan,",
-                  "朱子陳龍川に告る言に云、"
-                ],
-                [
-                  "“A truly great hero emerges precisely from trembling and taking care, as if standing over an abyss or treading on thin ice.",
-                  "眞正大英雄人却從戰々兢々臨深履薄處做將出來。"
-                ],
-                [
-                  "The rough daring of hot blood is of no use whatever.”",
-                  "若是氣血麁豪却一點使不著也。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Longchuan had seen the weakness of his age and the ingrained inability of scholars to get anything done.",
-                  "是は龍川が其世の衰弱學者の事を成に足らさる弊習を見て"
-                ],
-                [
-                  "He took it on himself to emulate the great heroes of the Han, Tang and later days,",
-                  "漢唐以來の英雄豪傑を以て自ら任し"
-                ],
-                [
-                  "and wrote off Zhu Xi’s learning as impractical and useless.",
-                  "却て朱子の學を迂濶無用に付しより"
-                ],
-                [
-                  "Hence this warning, like a needle driven straight into the crown of his head.",
-                  "角く頂門の一鍼を下し戒られたる言なり。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "A dangerous remedy for low morale",
-          "heading": "",
-          "rows": [
-            [
-              41,
-              [
-                [
-                  "Look closely at the state of the realm today.",
-                  "熟々當今天下の勢を見るに"
-                ],
-                [
-                  "Peace has lasted nearly three hundred years.",
-                  "太平殆んと三百年に垂として"
-                ],
-                [
-                  "It hardly needs saying that discipline has slackened and popular customs have decayed.",
-                  "綱紀の陵夷民俗の傾廢は申も愚かなれ"
-                ],
-                [
-                  "As for the collapse of the warriors’ spirit, our country has never seen its like.",
-                  "士氣の衰弊に至りては我邦往古以來今日より甚しきは無之。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "We might pity the enfeebled Southern Song as fellow sufferers.",
-                  "彼南宋の衰弱は同病相憐とも云ふへけれ。"
-                ],
-                [
-                  "And the threat pressing on us from the unfathomable malice of the Western barbarians",
-                  "况又洋夷の惡氣計り難きの憂ひ迫りたるは"
-                ],
-                [
-                  "is much like the formidable power of the Jin invaders then.",
-                  "又彼の金虜の勢强大なると同し。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Yet scholars have no ambition to follow a single Way of letters and arms.",
-                  "然るに學者たる者文武一途の道に志さす"
-                ],
-                [
-                  "They lack the discernment and ability to take a hard look at the times and come to the rescue.",
-                  "熟々時勢の有樣をなかめやりて是を救ふの見識力量なし。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "When an outstanding man concerned for the world then appears,",
-                  "是に於て世を憂るの人傑出る時は"
-                ],
-                [
-                  "he dismisses all scholars as impractical and useless and wants to raise the country up by arms alone.",
-                  "一切學者を以て迂濶無用と押片付專ら武の一途を以て國を起さんと欲するは"
-                ],
-                [
-                  "His view fits Longchuan’s as neatly as the two halves of a tally, without anyone putting them together.",
-                  "龍川か見と符節を合せすして同し。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Put this doctrine into practice and it is like attacking the poison of a disease with a violent drug.",
-                  "此說行はるゝ時は譬は激劑を以て病毒を討つか如し。"
-                ],
-                [
-                  "It is bound to rouse the warriors’ spirits for a time and even win a spectacular success.",
-                  "一旦に士氣を張り一旦に奇功奏るの勢あるは必定なれ共"
-                ],
-                [
-                  "But unless it springs from cultivating humanity, righteousness, loyalty and good faith,",
-                  "元來仁義忠誠の心術を磨く"
-                ],
-                [
-                  "from rectifying the heart and making the will sincere,",
-                  "正心誠意の上より推し本き來らされは"
-                ],
-                [
-                  "the evils will appear at once.",
-                  "其弊忽ちに生し"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "It will turn either into a brutal fashion for bluster and violence",
-                  "或は客氣麁暴の手荒き風とも成り"
-                ],
-                [
-                  "or into crude tricks of expediency and self-interest.",
-                  "或は權變功利の拙き術とも流れて"
-                ],
-                [
-                  "That it will finally leave us in a situation beyond remedy is as plain as a reflection in a mirror.",
-                  "其末終に如何とも成し難き勢に落入るは鏡に懸て見るか如し。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "From the bow to Western weapons",
-          "heading": "",
-          "rows": [
-            [
-              41,
-              [
-                [
-                  "Hence we cannot call it the true Way unless substance and function, root and branch, letters and arms all proceed along a single path.",
-                  "去れは道は體用本末文武一途に行るゝに非れは眞の道とは云ふ可からす。"
-                ],
-                [
-                  "One who truly studies the Way and carries in his breast the great cares of the realm and the state",
-                  "苟も眞正の道を學ひ天下國家の大憂を抱くものは"
-                ],
-                [
-                  "must cultivate a mind of humanity, righteousness, loyalty and good faith.",
-                  "仁義忠誠の心術を磨き"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "He must never let hot blood drive him to violence,",
-                  "一點氣血の麁暴に馳せす"
-                ],
-                [
-                  "but with care and reverence think matters through and seek the principle that is balanced, right and exactly fitting.",
-                  "小心謹畏深く事を慮り必ず中正至當の理を得んと欲するは"
-                ],
-                [
-                  "That goes without saying.",
-                  "固より申にも不及。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "The sword, spear, gun and horse are the proper business of a warrior like me. Train with all your might.",
-                  "釼鎗炮馬の業は此の武士の身の職分なれは力を極て習鍊し"
-                ],
-                [
-                  "Hunt in the hills and fields, fish in rivers and at sea.",
-                  "或は山野に狩りし或は川海に漁り"
-                ],
-                [
-                  "Bathe in the rain and comb your hair in the wind. Build up bone and muscle and make body and mind sound.",
-                  "雨に浴し風に櫛り筋骨を逞ふし心體を健になす業は"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Let no day pass in neglect of this, no month in forgetfulness.",
-                  "日として怠らす月として忘れす"
-                ],
-                [
-                  "Let your single-minded resolve, straight as an arrow shaft and strong enough to crush a demon, match the warriors of old.",
-                  "鬼取り拉く武夫の矢竹心の一筋なるは古の武士にも劣らす。"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Master the art of commanding armies and grinding foreign marauders to powder,",
-                  "又彼三軍を指揮し夷賊を韲粉にする兵の法を究て"
-                ],
-                [
-                  "find the way to victory in a hundred battles, quell disorder and bring about peace.",
-                  "百勝の道を得て亂を鎭め治を致す"
-                ],
-                [
-                  "These heroic undertakings are a matter of the first importance in our studies.",
-                  "英雄豪傑の事業は尤我か學術の一大事なれは"
-                ]
-              ]
-            ],
-            [
-              41,
-              [
-                [
-                  "Take as your foundation the way of the bow and arrow in the Genki and Tenshō eras.",
-                  "元龜天正の弓矢の道を本にして"
-                ],
-                [
-                  "Investigate the principles in detail, right down to the weapons and formations prized by those marauders from the West.",
-                  "彼の西洋の夷賊等かもてはやす兵器陣法に至るまて具に其理を究"
-                ],
-                [
-                  "Discard the weaknesses, adopt the strengths, practice until you understand.",
-                  "短を捨て長を取り習熟心得するに非されは"
-                ],
-                [
-                  "Only then can you call yourself a Confucian who studies the Way of the sages and worthies.",
-                  "聖賢の道を學ふの儒者とは云ふ可からす。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "Who understands the times?",
-          "heading": "",
-          "rows": [
-            [
-              42,
-              [
-                [
-                  "Sima Decao said, “What do bookish Confucians and ordinary men know of the needs of the hour?",
-                  "司馬德操の云、儒生俗士何識時務、"
-                ],
-                [
-                  "It takes an exceptional man to know the needs of the hour.”",
-                  "識時務在俊傑と。"
-                ],
-                [
-                  "It is precisely because scholars past and present have treated such men as outsiders",
-                  "此の俊傑なるものを古今學者か外樣に見なせはこそ"
-                ],
-                [
-                  "that people lump them together with ordinary fellows as impractical and useless.",
-                  "儒生俗士と並へ稱して迂濶無用とは識らるゝなれ。"
-                ]
-              ]
-            ],
-            [
-              42,
-              [
-                [
-                  "In his thatched cottage Zhuge Liang, Marquis of Wu, laid out the great plan for dividing the realm in three.",
-                  "諸葛武侯は草廬の中に在りて天下三分の大略を定て"
-                ],
-                [
-                  "When he entered service, his deeds bore out his words.",
-                  "用ひらるゝに及て果して其言に背かす。"
-                ]
-              ]
-            ],
-            [
-              42,
-              [
-                [
-                  "The righteous spirit of Zhu Xi’s whole life moved hearts throughout the realm.",
-                  "朱子平生の義氣天下の人心を感動し"
-                ],
-                [
-                  "His writings show how very clear his understanding of military affairs was.",
-                  "尤も兵事に分曉なるは其書を見て明かなり。"
-                ],
-                [
-                  "Had he been raised to command the armies, who could doubt his generalship would have rivaled that of Yue Yi and Zhuge Liang?",
-                  "擧て三軍の司命たらは樂毅諸葛の兵たるもの誰か疑を容る可けんや。"
-                ]
-              ]
-            ],
-            [
-              42,
-              [
-                [
-                  "How much less need be said of Han’s troops!",
-                  "况や韓兵は申にや及はん。"
-                ],
-                [
-                  "That he would have accomplished the great work of reviving the dynasty and recovering lost territory is clearer than a reflection in a mirror.",
-                  "中興恢復の大業鏡に懸て見よりも明かなり。"
-                ],
-                [
-                  "Such is the power of a lifetime of study and practice.",
-                  "是其平生習學の力にして"
-                ],
-                [
-                  "Who besides the Marquis of Wu and Zhu Xi could deserve the name of truly great hero?",
-                  "所謂眞正の大英雄人とは武侯朱子の外に又誰ありてそ稱す可きや。"
-                ]
-              ]
-            ],
-            [
-              42,
-              [
-                [
-                  "If a student of Zhu Xi is ignorant of military affairs and unable to meet the needs of peace and disorder, ordinary times and emergencies,",
-                  "然れは朱子を學ふものゝ武事に疎く治亂常變に通せさるは"
-                ],
-                [
-                  "he is a musty Confucian, a commonplace man, an impractical and useless scholar.",
-                  "腐儒なれ俗士なれ迂濶無用の學者にて"
-                ],
-                [
-                  "To make himself the laughingstock of a Decao of our day, is that not a terrible disgrace to this learning?",
-                  "今の德操たらん人の笑ひを取るは此學の大なる恥ならすや。"
-                ]
-              ]
-            ],
-            [
-              42,
-              [
-                [
-                  "I set this down simply to put it to my fellow students.",
-                  "記して同學の諸君子に告くと云爾。"
-                ],
-                [
-                  "First month, Kaei 6 [1853].",
-                  "嘉永六年正月"
-                ],
-                [
-                  "Respectfully, Yokoi Shōnan.",
-                  "橫井時存拜。"
-                ]
-              ]
-            ]
-          ]
-        }
-      ]
     }
   ],
   "names": [
@@ -1951,7 +1358,7 @@
       "name": "Three Dynasties",
       "native": "三代",
       "period": "Ancient models",
-      "note": "Xia, Shang and Zhou. Their institutions provide an ideal against which both writers judge domain schools."
+      "note": "Xia, Shang and Zhou. Their institutions provide an ideal against which the author judges domain schools."
     },
     {
       "name": "Matsudaira Shungaku",
@@ -2000,111 +1407,6 @@
       "native": "橫井時存",
       "period": "1809–1869",
       "note": "Confucian scholar from Kumamoto, later an adviser in Fukui. Both texts bear his personal name 時存."
-    },
-    {
-      "name": "Murata Ujihisa",
-      "native": "村田氏壽",
-      "period": "1821–1899",
-      "note": "Fukui retainer also known as Murata Hikotarō. The collected edition directs readers to Shōnan’s letter to him."
-    },
-    {
-      "name": "Yu",
-      "native": "禹",
-      "period": "Sage kings",
-      "note": "Remembered for bringing the great flood under control through years of physical labor and for founding the Xia dynasty."
-    },
-    {
-      "name": "Tang",
-      "native": "成湯",
-      "period": "Early Shang",
-      "note": "The conqueror of Xia and founding king of Shang. Distinct from the much later Tang dynasty."
-    },
-    {
-      "name": "Yi Yin",
-      "native": "伊尹",
-      "period": "Early Shang",
-      "note": "Minister who helped Tang establish the Shang dynasty and instructed his successors."
-    },
-    {
-      "name": "Kings Wen and Wu",
-      "native": "文王・武王",
-      "period": "Founders of Zhou",
-      "note": "Father and son credited with founding the Zhou order. Here 文武 names two kings. Elsewhere in the essay it usually means letters and arms.",
-      "en": "Kings Wen and Wu",
-      "ja": "文武(?=周公)"
-    },
-    {
-      "name": "Duke of Zhou",
-      "native": "周公",
-      "period": "Early Zhou",
-      "note": "Brother of King Wu, remembered as regent and architect of Zhou institutions."
-    },
-    {
-      "name": "Confucius",
-      "native": "孔子",
-      "period": "551–479 BCE",
-      "note": "Teacher from Lu. Shōnan asks what political and military deeds he might have performed if given the opportunity."
-    },
-    {
-      "name": "Mencius",
-      "native": "孟子",
-      "period": "Fourth century BCE",
-      "note": "Itinerant teacher of rulers, paired here with Confucius as a man capable of restoring political order."
-    },
-    {
-      "name": "Zhu Xi",
-      "native": "朱子",
-      "period": "1130–1200",
-      "note": "Southern Song scholar known for his commentaries on the Four Books. Shōnan imagines him commanding armies against the Jin."
-    },
-    {
-      "name": "Chen Longchuan",
-      "native": "陳龍川",
-      "period": "1143–1194",
-      "note": "Chen Liang, a Southern Song writer and advocate of recovering the north. He debated Zhu Xi on moral cultivation and political achievement.",
-      "en": "(?:Chen )?Longchuan",
-      "ja": "(?:陳)?龍川"
-    },
-    {
-      "name": "Southern Song",
-      "native": "南宋",
-      "period": "1127–1279",
-      "note": "The Song court south of the Yangzi after the loss of the northern capital to the Jin."
-    },
-    {
-      "name": "Jin",
-      "native": "金虜",
-      "period": "1115–1234",
-      "note": "The Jurchen dynasty that conquered northern China. The second character in Shōnan’s term is derogatory.",
-      "en": "Jin invaders"
-    },
-    {
-      "name": "Genki and Tenshō",
-      "native": "元龜天正",
-      "period": "1570–1592",
-      "note": "Successive Japanese eras associated with the campaigns of Oda Nobunaga and Toyotomi Hideyoshi."
-    },
-    {
-      "name": "Sima Decao",
-      "native": "司馬德操",
-      "period": "Late Eastern Han",
-      "note": "Sima Hui, courtesy name Decao, a scholar known for identifying talent. Tradition credits him with recommending Zhuge Liang to Liu Bei.",
-      "en": "(?:Sima )?Decao",
-      "ja": "(?:司馬)?德操"
-    },
-    {
-      "name": "Zhuge Liang",
-      "native": "諸葛武侯",
-      "period": "181–234",
-      "note": "Strategist and chief minister of Shu Han. Wuhou, Marquis of Wu, is a shortened form of his posthumous title.",
-      "en": "Zhuge Liang(?:, Marquis of Wu)?|Marquis of Wu",
-      "ja": "諸葛武侯|諸葛|武侯"
-    },
-    {
-      "name": "Yue Yi",
-      "native": "樂毅",
-      "period": "Third century BCE",
-      "note": "General of Yan who led a coalition against Qi. Zhuge Liang was said to have compared himself with him."
     }
   ]
 }

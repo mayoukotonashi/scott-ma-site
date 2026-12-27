@@ -8,7 +8,7 @@ const isEdition = work !== 'chisetsu';
 const illustrated = document.body.dataset.edition === 'agriculture';
 const pageRefs = new Map();
 const byPage = work === 'hyakugaku-renkan';
-const schoolTexts = ['jukusei', 'gakusei-ikensho', 'gakko-mondo', 'shoka-sonjuku'].includes(work);
+const schoolTexts = work==='jukusei' || typeof movedWork!=='undefined' || typeof formerReader!=='undefined';
 const byBook = work === 'seidan' || work === 'keizairoku';
 const installmentsView = work === 'gakumon-no-susume' || !isEdition;
 const escapeText = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -44,7 +44,11 @@ async function copyUrl(url) {
 }
 
 function read(key, fallback) {
-  try { return JSON.parse(localStorage.getItem(work+'.'+key)) ?? fallback; }
+  try {
+    let raw=localStorage.getItem(work+'.'+key);
+    if(raw===null && typeof formerReader!=='undefined') raw=localStorage.getItem(formerReader+'.'+key);
+    return JSON.parse(raw) ?? fallback;
+  }
   catch { return fallback; }
 }
 function store(key, value) {
@@ -66,6 +70,9 @@ const bracket = /\[([^|\]]+)\|([^\]]+)\]/g;
 const marks = /[㆐-㆟]/g;
 const clean = text => text.replace(marks, '').replace(bracket, '$1').replaceAll('|', '').replace(/《(.*?)》/g,'$1');
 const fold=foldJapanese;
+// Satō uses both spellings for colonization. Only equate the whole word
+// in full-text search, keeping 植 and 殖 distinct in other contexts.
+const searchFold=work==='nogyoshi' ? s=>fold(s).replaceAll('植民','殖民') : fold;
 const concepts=createConcepts();
 // Match and count only base text. Format a ruby, gloss, or emphasis once,
 // even when it falls inside an annotated name or contains several terms.
@@ -160,7 +167,7 @@ function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, head
   const names=enNames?.map(([, ,i])=>i);
   const keywords=names?.flatMap(i=>nameNotes[i].slice(0,2)) || [];
   keywords.push(...links.keywords);
-  const pair = {ref,label,page,ndl,names,section,en:clean(en),ja:plain,index:fold([en,ja,clean(en),plain,...keywords].join(' / '))};
+  const pair = {ref,label,page,ndl,names,section,en:clean(en),ja:plain,index:searchFold([en,ja,clean(en),plain,...keywords].join(' / '))};
   pairs.set(ref,pair);
   if(!isEdition) scans[page].ref ||= ref;
   if (!isEdition && jp.includes('class="break"')) scans[page+1].ref ||= ref;
@@ -223,7 +230,8 @@ if(library) {
   scroll.querySelector('.rail-note').remove();
 }
 function renderPart(part,i,text) {
-  const partId = (text==='notes'?'notes-':'')+'part-'+(i+1);
+  const number = part.linkNumber || i+1;
+  const partId = (text==='notes'?'notes-':'')+'part-'+number;
   if(part.collection) {
     const [title,jp]=part.collection;
     collection=partId;
@@ -260,8 +268,8 @@ function renderPart(part,i,text) {
       const slots=passages.map(p=>illustrated ? p[2] : Array.isArray(p[0]) ? p : [p]);
       const group=slots.flat();
       const num = byPage ? group[0][2] : String(++count).padStart(2,'0');
-      const id = byPage ? 'page-'+num : 'p'+(i+1)+'-'+num;
-      let folio = '';
+      const id = byPage ? 'page-'+num : 'p'+number+'-'+num;
+      let folio = part.pageLabel ? part.pageLabel+group[0][2] : '';
       if(illustrated && passages[0][0]) {
         const first=passages[0][0], last=passages.at(-1)[1];
         folio=first===last ? 'p. '+first : 'pp. '+first+'–'+last;
@@ -279,9 +287,9 @@ function renderPart(part,i,text) {
       const excerpt=clean(group.map(p=>p[0]).join(' '));
       paragraphs.set(id,{label,excerpt});
       const run=refs.map(ref=>pairs.get(ref));
-      searchRows.push({run,en:fold(excerpt),ja:fold(run.map(p=>p.ja).join(''))});
-      const see = related?.[row+1]?.map(([p,s,text]) =>
-        `<a href="#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
+      searchRows.push({run,en:searchFold(excerpt),ja:searchFold(run.map(p=>p.ja).join(''))});
+      const see = related?.[row+1]?.map(([p,s,text,other]) =>
+        `<a href="${other ? '../'+other+'/' : ''}#part-${p}-${s}">${escapeText(text)}</a>`).join(' · ');
       return `<div class="row" id="${id}">
         <div class="actions">
           <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${num}</span>${icon('save')}</button>
@@ -304,7 +312,7 @@ function renderPart(part,i,text) {
   const navTitle = !illustrated ? `<span class="ordinal">${ordinal}</span>${part.navTitle || part.title}`
     : `${name} <span lang="ja">${jpTitle}</span>`;
   const topics = !!links;
-  const flat=library && !part.division;
+  const flat=(library && !part.division) || (schoolTexts && installments.length===1);
   const menu=flat ? links : `
     <div><a href="#${partId}">${navTitle}</a>
     ${topics?`<button aria-label="Topics for ${name}" aria-controls="links-${partId}" aria-expanded="false" class="square">${icon('down')}</button>`:''}</div>
@@ -389,7 +397,7 @@ if ($('names')) toggles.push('names');
 toggles.push('concept-links');
 if(!isEdition) toggles.push('inline-glosses');
 const prefs = {'inline-glosses':true,size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true,...read('settings',{})};
-if (schoolTexts || work==='seiyo-jijo') $('ruby').closest('label').hidden=true;
+if (schoolTexts || work==='seiyo-jijo' || work==='nogyoshi') $('ruby').closest('label').hidden=true;
 // In the original Chisetsu build, “glosses” hid just the parenthetical terms.
 if(!isEdition && !Object.hasOwn(read('settings',{}),'inline-glosses')) {
   prefs['inline-glosses']=prefs.glosses;
@@ -537,6 +545,17 @@ function refresh() {
 addEventListener('scroll',refresh,{passive:true});
 new ResizeObserver(refresh).observe(book);
 function jump(id,scroll=true) {
+  if(typeof movedWork!=='undefined') {
+    const part=/^(?:part-|p)(\d+)(?:-|$)/.exec(id);
+    const params=new URLSearchParams(id);
+    if((part && movedWork.parts.includes(Number(part[1]))) ||
+       movedWork.scopes.includes(params.get('scope')) ||
+       movedWork.terms.includes(params.get('term')) ||
+       movedWork.names.includes(params.get('name'))) {
+      location.replace(`../${movedWork.target}/${location.search}#${id}`);
+      return;
+    }
+  }
   if(id.startsWith('search=')) {
     $('query').value=new URLSearchParams(id).get('search');
     scopePicker.value='';
@@ -612,7 +631,7 @@ applyPrefs();
 
 function snippet(text,value) {
   // Keep the original spelling when a normalized query matches historical forms.
-  const start=fold(text).indexOf(value);
+  const start=searchFold(text).indexOf(value);
   if(start<0) return escapeText(text);
   const chars=Array.from(text);
   let offset=0, first=0, last=0;
@@ -648,7 +667,7 @@ function matchCount(n,unit) {
   return n+' '+unit+(n===1?'':'s')+hint;
 }
 // The same divisions are available in full-text and glossary searches.
-const scopeTitle=installmentsView ? 'All installments' : schoolTexts ? 'All parts' :
+const scopeTitle=installmentsView ? 'All installments' : schoolTexts || work==='nogyoshi' ? 'All parts' :
   library || byPage ? 'All texts' : byBook ? 'All books' :
   work==='nogyo-honron' ? 'All chapters' : work==='nosei-honron' ? 'All scrolls' : 'All volumes';
 const scopeLabel=s=>byPage ? (s.text==='notes'?'Nishi’s notes':'Lecture record') : s.collectionName || s.name;
@@ -667,7 +686,7 @@ $('query').before(filters);
 filters.append($('query'),scopePicker);
 function search(nameIndex) {
   selectedName=nameIndex;
-  const value=fold($('query').value);
+  const value=searchFold($('query').value);
   const includes=section=>!scopePicker.value || scopeLabel(section)===scopePicker.value;
   let matches=[];
   if(nameIndex!=null) matches=[...pairs.values()].filter(p=>p.names?.includes(nameIndex)&&includes(p.section));
@@ -683,7 +702,7 @@ function search(nameIndex) {
   if(!matches.length && value && nameIndex==null) {
     for(const {sectionId,name,title,heading} of sections.filter(includes)) {
       const ja=clean(heading || '');
-      if(fold(title).includes(value) || fold(ja).includes(value))
+      if(searchFold(title).includes(value) || searchFold(ja).includes(value))
         matches.push({ref:sectionId,label:name,en:title,ja});
     }
   }

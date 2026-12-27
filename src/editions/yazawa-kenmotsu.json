@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "title": "Letter to Yazawa Kenmotsu",
+    "short": "Letter to Yazawa",
+    "japanese": "藩老矢澤監物に呈する書",
+    "series": "Yazawa Kenmotsu ni teisuru sho",
+    "author": "Sakuma Shōzan",
+    "author_ja": "佐久間象山",
+    "dates": "1837",
+    "image": "flora-japonica-hydrangea.webp",
+    "image_alt": "Blue hydrangea with green leaves",
+    "image_credit": "Philipp Franz von Siebold and Joseph Gerhard Zuccarini, <a href=\"https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_SZ52.png\"><i>Hydrangea otaksa</i></a>, plate 52 of <i>Flora Japonica</i> (Leiden, 1835–1870). Public domain. Detail.",
+    "ndl": "949396",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Sakuma Shōzan’s Yazawa Kenmotsu ni teisuru sho (1837) in Japanese and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "Shōzan has been teaching so much that he has no time left for his own studies. He asks a domain elder to help him return to Edo. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “修行”, “素讀” or “Edo”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related work\"><a href=\"#part-4-1\">A teacher’s day</a><a href=\"#part-4-2\">One teacher’s reach</a><a href=\"#part-4-3\">Time in Edo</a><a href=\"../gakusei-ikensho/\">Gakusei ikensho →</a></nav>",
+    "notes": "<h3>A private request</h3>\n<p>Sakuma Shōzan (1811–1864) signed this letter 佐久間啓之助 and dated it to the twenty-seventh day of the fifth month of Tenpō 8 (1837). The address abbreviates Yazawa’s surname to 矢.</p>\n<p>The source is <i>Shōzan zenshū</i> 象山全集, upper volume, edited by 信濃教育會 (尚文館, 1913), pp. 67–79, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/949396/1/126\">images 126</a>–<a href=\"https://dl.ndl.go.jp/pid/949396/1/132\">132</a>. The editors print the letter with the <a href=\"../gakusei-ikensho/\">school proposal</a> under 學政意見書並に藩老矢澤監物に呈する書. The letter begins after the rules on <a href=\"https://dl.ndl.go.jp/pid/949396/1/131\">image 131</a> and ends on <a href=\"https://dl.ndl.go.jp/pid/949396/1/132\">image 132</a>. A proposal on the duties of magistrates follows on the same page.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/949396\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+  },
+  "glossary": {
+    "文學": {
+      "reading": "bungaku",
+      "kana": "ぶんがく",
+      "definition": "Learning through books and letters, including classical study.",
+      "cue": "letters|literary"
+    },
+    "子弟": {
+      "reading": "shitei",
+      "kana": "してい",
+      "definition": "The younger generation of a household, especially its sons and younger brothers.",
+      "cue": "boys|sons|youth"
+    },
+    "學政": {
+      "reading": "gakusei",
+      "kana": "がくせい",
+      "definition": "The governance of education. Shōzan includes rules, appointments, incentives and the organization of time.",
+      "cue": "education(?:al policy)?|policy"
+    },
+    "御家中": {
+      "reading": "go-kachū",
+      "kana": "ごかちゅう",
+      "definition": "The body of retainers serving the lord of the domain, including their households.",
+      "cue": "retainers?|retainer houses"
+    },
+    "御上": {
+      "reading": "o-kami",
+      "kana": "おかみ",
+      "definition": "The authority above the petitioner, especially the domain lord.",
+      "cue": "lord|those above"
+    },
+    "修行": {
+      "reading": "shugyō",
+      "kana": "しゅぎょう",
+      "definition": "Sustained personal training. The word covers the teacher’s own unfinished education.",
+      "cue": "training|studies|study"
+    },
+    "素讀": {
+      "reading": "sodoku",
+      "kana": "そどく",
+      "definition": "Learning to read a classical text aloud before undertaking full interpretation.",
+      "cue": "recit(?:ation|e|ing)"
+    },
+    "質問": {
+      "reading": "shitsumon",
+      "kana": "しつもん",
+      "definition": "Questions addressed to a teacher, assigned their own time alongside recitation.",
+      "cue": "questions"
+    },
+    "會讀": {
+      "reading": "kaidoku",
+      "kana": "かいどく",
+      "definition": "A meeting for reading and discussing a text in company.",
+      "cue": "group readings|reading meetings"
+    }
+  },
+  "parts": [
+    {
+      "name": "Letter",
+      "title": "A teacher asks for time to study",
+      "info": "To Yazawa Kenmotsu, domain elder",
+      "jpTitle": "矢澤監物に呈す",
+      "sections": [
+        {
+          "title": "No time left after teaching",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "I write in confidence.",
+                  "御內々申上候。"
+                ],
+                [
+                  "With your kind permission I had gone up to Edo in the winter of the Snake year to pursue literary studies.",
+                  "私義難有以御厚恩蒙御許容巳の冬より爲文學修行出府仕罷在候所"
+                ],
+                [
+                  "Appointed to assist with the monthly lectures at the castle, I returned here in the second month of the past Monkey year.",
+                  "御城月次講釋助被仰付去申二月中此表へ罷歸候。"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "Being by nature a slow learner, even after two or three years of single-minded training",
+                  "然る處私義從來性質駑才に御座候故兩三年之間專一に修行仕候得共"
+                ],
+                [
+                  "I had made little progress. I was mortified to find myself still far from being of service.",
+                  "學業果敢々々敷も不相進中々御用立所へも難參恐入候義故"
+                ],
+                [
+                  "Even after my return I resolved to leave no opportunity unused to advance my studies.",
+                  "歸着後も無油斷自己の學業上達仕候樣心掛候得ども"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "But my pupils have gradually grown so numerous that there is no hope of finishing their instruction before the morning bell of five.",
+                  "次第に門人相增し朝五時前杯には兎ても教授濟兼候に付"
+                ],
+                [
+                  "So every morning I have them recite until noon.",
+                  "日々晝前之內素讀爲仕"
+                ],
+                [
+                  "I have set afternoons for questions and arranged group readings too.",
+                  "晝後にも質問日を定め又會讀等立置"
+                ]
+              ]
+            ],
+            [
+              131,
+              [
+                [
+                  "On top of that I attend reading meetings at three or four other places.",
+                  "其上他にも三四ヶ所會讀に出席仕候所御座候仕合故"
+                ],
+                [
+                  "To my distress, much as I wish to pursue my own training I have no time for it.",
+                  "自己の修行は乍存其暇無御座迷惑仕候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What one teacher can achieve",
+          "heading": "",
+          "rows": [
+            [
+              131,
+              [
+                [
+                  "If this arrangement were of great benefit to the domain and the retainers,",
+                  "併右にて御國家之御利益御家中の爲にも多分相成筋に御座候者"
+                ],
+                [
+                  "I would have no complaint about wearing myself out as I am. I would devote my last ounce of strength to it.",
+                  "只今之儘にて朽果候共少も怨無御座如何樣にも死力を盡し可申候得共"
+                ],
+                [
+                  "But in the present absence of an educational policy, even a Confucian of world renown",
+                  "只今之御學政無御座候處にては假令名世の大儒御座候共"
+                ],
+                [
+                  "could do only what lay within one man’s power and could hardly accomplish anything very great.",
+                  "唯々一己之力及候所のみ左迄大功は有御座間敷。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "How much less could my shallow learning possibly benefit the very foundations of government in this domain?",
+                  "又況私輩之淺學にて中々御國家御治本之御利益に相成候事存じも不寄義と奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Yet if our lord would only establish a policy and we could act under its regulations,",
+                  "乍去御上之御學政さへ相立候て其御法制に因て事を計ひ候はゞ"
+                ],
+                [
+                  "even with my meager learning I would have the precedents of earlier worthies to follow.",
+                  "私之淺陋にても先賢の成規も御座候義"
+                ],
+                [
+                  "With our lord’s authority and virtue and the energy of the officials in charge, within a few years",
+                  "御上之御威德御掛り等之御精力を以數年を不出"
+                ],
+                [
+                  "every son of a retainer could grasp at least the broad meaning of the Four Books and Five Classics.",
+                  "御家中子弟銘々四書五經之大意位は致會得"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I would see to it that they really looked the part of retainers of a domain of a hundred thousand koku.",
+                  "成程十萬石御家來らしく相成候樣仕"
+                ],
+                [
+                  "I would show definite results.",
+                  "屹と其効驗を顯し可申候。"
+                ],
+                [
+                  "That is why I have just put my humble plan for educational policy in writing.",
+                  "右に付此度御學政之義愚計書取申上候。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Five or seven more years in Edo",
+          "heading": "",
+          "rows": [
+            [
+              132,
+              [
+                [
+                  "Still, given my scant virtue and learning and my lack of public standing,",
+                  "併私之菲德淺學衆人之信仰を得ざる所にては"
+                ],
+                [
+                  "it would be entirely understandable if you thought it difficult to adopt my plan at once and proceed with the work.",
+                  "容易に御取用御學政之義御取計難被成被思召候半も御尤至極之義奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "If for that reason there is no prospect of an early start,",
+                  "右之思召にて早速御學政之御手始も無御座御樣子に御座候はゞ"
+                ],
+                [
+                  "then, as I said, exerting my slight powers to the utmost here will do little particular good.",
+                  "前條申上候通り當節之場私之微力を極め候迚格別之益も無御座"
+                ],
+                [
+                  "Nor will my withdrawal cost much. Anyone can manage monthly lectures and lessons in recitation.",
+                  "又私の退き候とて左のみ損も無御座月次講義並に素讀指南等は誰にても事濟候義にも可有御座候得ば"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I therefore ask permission to go up to Edo again and give myself wholly to my own training for another five or seven years.",
+                  "又々出府仕今五七年自己の修行專一に仕候義を御許容被成下候樣奉願候。"
+                ],
+                [
+                  "Even a man of my natural endowments should acquire a reasonable command of learning after five or seven more years of undivided study.",
+                  "私之生質に御座候ても今五七年も專一に修行を加へ候はゞ如何さま學術も大抵には相成可申候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "By then I shall also be a little older and may have won people’s confidence.",
+                  "年齡も稍長じ候得ば人之信向も付き可申候。"
+                ],
+                [
+                  "If you would employ me then I would count myself most fortunate.",
+                  "其上にて御用に御使ひ被成下候はゞ難有仕合奉存候。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Having happened to be born a human being between heaven and earth,",
+                  "天地間たま〳〵人と乍生出"
+                ],
+                [
+                  "what a bitter disappointment to rot away like a stick or stone without accomplishing anything in the world.",
+                  "世に功も無之木石と同じく朽果候半も餘りに殘念に奉存候得ば"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "I beg your kindness that I may come to count for something in the eyes of the world,",
+                  "迚もの事御情を以て天下の人にも數まへられ候樣罷成"
+                ],
+                [
+                  "be of service and repay one ten-thousandth of the great favors I have received.",
+                  "御用にも相立御厚恩之萬一を奉報度奉願候間"
+                ],
+                [
+                  "I privately entreat you to intercede for me so that I may be granted leave to study. Respectfully submitted.",
+                  "何分も修行御暇被下置候樣可然御執成之程御內々奉願候。以上。"
+                ]
+              ]
+            ],
+            [
+              132,
+              [
+                [
+                  "Sakuma Keinosuke, fifth month, twenty-seventh day.",
+                  "佐久間啓之助　五月廿七日"
+                ],
+                [
+                  "To Lord Ya[zawa] Kenmotsu.",
+                  "矢　監物樣"
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "linkNumber": 4
+    }
+  ],
+  "names": [
+    {
+      "name": "Four Books",
+      "native": "四書",
+      "period": "Confucian curriculum",
+      "note": "The Great Learning, Analects, Mencius and Doctrine of the Mean, studied together with Zhu Xi’s commentaries."
+    },
+    {
+      "name": "Five Classics",
+      "native": "五經",
+      "period": "Confucian curriculum",
+      "note": "The Changes, Documents, Odes, Rites and Spring and Autumn Annals."
+    },
+    {
+      "name": "Sakuma Shōzan",
+      "native": "佐久間啓之助",
+      "period": "1811–1864",
+      "note": "Matsushiro retainer, Confucian teacher and later student of Western science. Here he signs as Keinosuke.",
+      "en": "Sakuma Keinosuke"
+    },
+    {
+      "name": "Yazawa Kenmotsu",
+      "native": "矢澤監物",
+      "period": "Matsushiro",
+      "note": "Senior retainer to whom Shōzan appeals for leave to resume his studies. The address abbreviates the surname to its first character.",
+      "en": "Ya\\[zawa\\] Kenmotsu",
+      "ja": "矢(?:澤|　)監物"
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Musashi",
+      "note": "Seat of the shogunate, now Tokyo. Shōzan wants leave from his teaching duties to return there.",
+      "en": "Edo",
+      "ja": "江戶|出府"
+    }
+  ]
+}

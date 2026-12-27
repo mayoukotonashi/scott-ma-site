@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Warriors and a Village School",
-    "short": "Shōka Sonjuku",
-    "japanese": "士規七則・松下村塾記",
-    "series": "Shiki shichisoku · Shōka Sonjuku ki",
+    "title": "A Record of the Shōka Sonjuku",
+    "short": "Shōka Sonjuku ki",
+    "japanese": "松下村塾記",
+    "series": "Shōka Sonjuku ki",
     "author": "Yoshida Shōin",
     "author_ja": "吉田松陰",
-    "dates": "1855–1856",
+    "dates": "1856",
     "image": "rice-fields-sarashina.webp",
     "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
     "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
@@ -18,11 +18,11 @@
     "rail_note": "",
     "scan_title": "Open this passage in the National Diet Library scan",
     "library": "the spread where the passage begins at the National Diet Library",
-    "description": "Read Yoshida Shōin’s Shiki shichisoku · Shōka Sonjuku ki (1855–1856) in kanbun and English, with phrase links, a glossary, name notes and links to the printed source.",
-    "intro": "What should a young warrior do with all the fine sayings he reads? Shōin offers his cousin seven rules. A year later, an uncle asks him for something the boys of their village can use. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
-    "search_hint": "Try “讀書”, “読書” or “dokusho”.",
-    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1\">Seven rules</a><a href=\"#part-2\">Hagi</a><a href=\"#part-2-5\">Two uncles</a><a href=\"#part-2-8\">Ranking pupils</a></nav>",
-    "notes": "<h3>A gift and a village history</h3>\n<p>Yoshida Shōin (1830–1859) wrote <a href=\"#part-1\">士規七則</a> for his cousin’s coming of age in 1855. The seven articles each begin with 一 in the print. The preamble and three-point conclusion are part of the work. <a href=\"#part-2\">松下村塾記</a>, dated 1856 and signed 吉田矩方, is a separate piece. At his maternal uncle’s request, Shōin recounts how the school got its name.</p>\n<p>The source is <i>Shōin sensei icho</i> 松陰先生遺著, vol. 1, edited by 吉田庫三 (民友社, NDL catalogue record for 1908–09). The complete <i>Shiki shichisoku</i> is in 野山文稿, pp. 5–6, National Diet Library <a href=\"https://dl.ndl.go.jp/pid/754748/1/200\">images 200</a>–<a href=\"https://dl.ndl.go.jp/pid/754748/1/201\">201</a>. The preceding essay explains the name 毅甫. The complete <i>Shōka Sonjuku ki</i> is in 幽室文稿, pp. 43–44, <a href=\"https://dl.ndl.go.jp/pid/754748/1/246\">images 246</a>–<a href=\"https://dl.ndl.go.jp/pid/754748/1/247\">247</a>. Other writings in between are separate entries in the collection.</p>\n<h3>Which Matsumoto?</h3>\n<p>松下 names the village of Matsumoto (松本) by Hagi. The two graphs are read <i>Shōka</i> in the name of the school. <a href=\"#part-2-5\">Two uncles</a> play different parts. 家叔 is Shōin’s paternal uncle Tamaki, who named the school. 外叔 is his maternal uncle Kubo, who used that name again. Some local names and readings are uncertain.</p>\n<p>Shōin proposes <a href=\"#part-2-8\">three grades and six categories</a> in a conversation. The passage alone cannot tell us how the school operated. 專心 here means concentration. Compare the different term 專門 in <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō’s discussion of specialization</a> and the role of rank in <a href=\"/reference/jukusei/#part-1-10\">Baien’s school</a>.</p>\n<h3>Reading Japanese kanbun</h3>\n<p>The left-to-right transcription keeps the kanbun in its original word order. The printing supplies no systematic return marks here. None have been added. The English reads the text in its Japanese historical setting. In particular, the opposition 華夷 in Shōin’s argument places imperial Japan at the center of civilization. The language of hierarchy and exclusion is his.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/754748\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
+    "description": "Read Yoshida Shōin’s Shōka Sonjuku ki (1856) in kanbun and English, with phrase links, a glossary, name notes and links to the printed source.",
+    "intro": "How did a village outside Hagi give its name to a school? At his uncle’s request, Shōin traces the village’s history and suggests a way to judge each pupil’s progress. Tap or hover to compare phrases. Teal terms open the glossary. Dotted names open notes.",
+    "search_hint": "Try “專心”, “専心” or “senshin”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related work\"><a href=\"#part-2-1\">Hagi</a><a href=\"#part-2-5\">Two uncles</a><a href=\"#part-2-8\">Ranking pupils</a><a href=\"../shiki-shichisoku/\">Shiki shichisoku →</a></nav>",
+    "notes": "<h3>The village school</h3>\n<p>Yoshida Shōin (1830–1859) signed this record 吉田矩方 and dated it to the ninth month of Ansei 3 (1856). He wrote <a href=\"../shiki-shichisoku/\">士規七則</a> a year earlier.</p>\n<p>The source is <i>Shōin sensei icho</i> 松陰先生遺著, vol. 1, edited by 吉田庫三 (民友社, NDL catalogue record for 1908–09). The complete <i>Shōka Sonjuku ki</i> is in 幽室文稿, pp. 43–44, <a href=\"https://dl.ndl.go.jp/pid/754748/1/246\">images 246</a>–<a href=\"https://dl.ndl.go.jp/pid/754748/1/247\">247</a>.</p>\n<h3>Which Matsumoto?</h3>\n<p>松下 names the village of Matsumoto (松本) by Hagi. The two graphs are read <i>Shōka</i> in the name of the school. <a href=\"#part-2-5\">Two uncles</a> play different parts. 家叔 is Shōin’s paternal uncle Tamaki, who named the school. 外叔 is his maternal uncle Kubo, who used that name again. Some local names and readings are uncertain.</p>\n<p>Shōin proposes <a href=\"#part-2-8\">three grades and six categories</a> in a conversation. The passage alone cannot tell us how the school operated. 專心 here means concentration. Compare the different term 專門 in <a href=\"/reference/yakugen-wakumon/#part-10-23\">Tansō’s discussion of specialization</a> and the role of rank in <a href=\"/reference/jukusei/#part-1-10\">Baien’s school</a>.</p>\n<h3>Reading Japanese kanbun</h3>\n<p>The left-to-right transcription keeps the kanbun in its original word order. The printing supplies no systematic return marks here. None have been added. The English reads the text in its Japanese historical setting. In particular, the opposition 華夷 in Shōin’s argument places imperial Japan at the center of civilization. The language of hierarchy and exclusion is his.</p>\n<h3>Text and translation</h3>\n<p>This is a working transcription from the scanned print, checked with the <a href=\"https://lab.ndl.go.jp/dl/book/754748\">National Diet Library OCR</a>. Punctuation, paragraph breaks and English topic headings are editorial. Some character forms have been regularized. The English is an AI working translation from the source and awaits independent scholarly review. Readings, names, figures and phrase divisions may need correction. Use <b>View scan</b> to check the image where a paragraph begins. It may continue onto the following image.</p>\n<p>The glossary counts distinct phrases containing a written form, including modern character variants. Check the context for other senses. The Names index gathers the passages identified by each note. English highlights mark selected equivalents.</p>"
   },
   "glossary": {
     "爲人": {
@@ -36,30 +36,6 @@
       "kana": "くんしん",
       "definition": "Ruler and minister. For Shōin the relationship also raises the question of allegiance to the imperial house.",
       "cue": "ruler"
-    },
-    "忠孝": {
-      "reading": "chūkō",
-      "kana": "ちゅうこう",
-      "definition": "Loyalty to one’s lord and devotion to parents. Shōin claims that in Japan the two coincide.",
-      "cue": "loyalty|filial devotion"
-    },
-    "讀書": {
-      "reading": "dokusho",
-      "kana": "どくしょ",
-      "definition": "Reading books as a way of finding teachers and friends in the past.",
-      "cue": "read(?:ing)?"
-    },
-    "君子": {
-      "reading": "kunshi",
-      "kana": "くんし",
-      "definition": "A gentleman who cultivates character and chooses his company carefully.",
-      "cue": "gentleman"
-    },
-    "聖賢": {
-      "reading": "seiken",
-      "kana": "せいけん",
-      "definition": "Sages and worthies taken as teachers through their writings.",
-      "cue": "sages|worthies"
     },
     "志": {
       "reading": "kokorozashi",
@@ -147,318 +123,6 @@
     }
   },
   "parts": [
-    {
-      "name": "Seven rules",
-      "title": "Seven rules for warriors",
-      "info": "1855 · A coming-of-age gift",
-      "jpTitle": "士規七則",
-      "sections": [
-        {
-          "title": "What is left to say?",
-          "heading": "贈毅甫加冠",
-          "rows": [
-            [
-              200,
-              [
-                [
-                  "Presented to Kiho on his capping. First month, fifth day.",
-                  "贈毅甫加冠。正月五日。"
-                ]
-              ]
-            ],
-            [
-              200,
-              [
-                [
-                  "Open a book. Fine sayings stand as thick as trees in a forest,",
-                  "披繙册子、嘉言如林、"
-                ],
-                [
-                  "springing off the page and pressing in on you.",
-                  "躍々迫人。"
-                ],
-                [
-                  "Yet people do not read. Even if they read, they do not act.",
-                  "顧人不讀、即讀不行。"
-                ],
-                [
-                  "If only we read and acted on what we read,",
-                  "苟讀而行之、"
-                ],
-                [
-                  "a thousand or ten thousand generations could never exhaust it.",
-                  "則雖千萬世、不可得盡。"
-                ]
-              ]
-            ],
-            [
-              200,
-              [
-                [
-                  "Ah, what more is there to say?",
-                  "噫、復何言。"
-                ],
-                [
-                  "And yet, to know something and be unable to keep from saying it",
-                  "雖然、有所知矣、不能不言、"
-                ],
-                [
-                  "is the most natural of human feelings.",
-                  "人之至情也。"
-                ],
-                [
-                  "The ancients said it in their day. Today I say it in mine.",
-                  "古人言諸古、今我言諸今、"
-                ],
-                [
-                  "What harm can there be in that? I write these seven rules for warriors.",
-                  "亦詎傷焉。作士規七則。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "1. What distinguishes us from animals",
-          "heading": "",
-          "rows": [
-            [
-              200,
-              [
-                [
-                  "Everyone born human ought to know what sets human beings apart from birds and beasts.",
-                  "一、凡生爲人、宜知人所以異於禽獸。"
-                ],
-                [
-                  "We have the five relationships.",
-                  "蓋人有五倫、"
-                ],
-                [
-                  "Of these, ruler and minister, father and son, are paramount.",
-                  "而君臣父子爲最大。"
-                ],
-                [
-                  "So loyalty and filial devotion are at the root of what makes us human.",
-                  "故人之所以爲人、忠孝爲本。"
-                ]
-              ]
-            ]
-          ],
-          "related": {
-            "1": [
-              [
-                2,
-                6,
-                "What makes us human?"
-              ]
-            ]
-          }
-        },
-        {
-          "title": "2. Serving ruler and father",
-          "heading": "",
-          "rows": [
-            [
-              200,
-              [
-                [
-                  "Everyone born in the imperial land ought to know what gives us our preeminence in the world.",
-                  "一、凡生皇國、宜知吾所以尊於宇內。"
-                ],
-                [
-                  "Our imperial house is a single line through ten thousand generations.",
-                  "蓋皇朝萬葉一統、"
-                ],
-                [
-                  "The warriors of the domains inherit stipends and rank from one generation to the next.",
-                  "邦國士夫、世襲祿位。"
-                ]
-              ]
-            ],
-            [
-              200,
-              [
-                [
-                  "The ruler nurtures the people to carry on the work of his ancestors.",
-                  "人君養民、以續祖業。"
-                ],
-                [
-                  "Subjects are loyal to their lord to fulfill their fathers’ intentions.",
-                  "臣民忠君、以繼父志。"
-                ],
-                [
-                  "Ruler and minister form one body, loyalty and filial devotion are one.",
-                  "君臣一體、忠孝一致。"
-                ],
-                [
-                  "In our country alone is this so.",
-                  "唯吾國爲然。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "3. Courage and right",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "In the warrior’s Way nothing surpasses doing what is right.",
-                  "一、士道、莫大於義。"
-                ],
-                [
-                  "Courage puts right into action.",
-                  "義因勇行、"
-                ],
-                [
-                  "Right makes courage grow.",
-                  "勇因義長。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "4. The shame of covering up",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "The essentials of a warrior’s conduct are plain honesty and freedom from deceit.",
-                  "一、士行、以質實不欺爲要、"
-                ],
-                [
-                  "Let him be ashamed of clever tricks and of dressing up his faults.",
-                  "以巧詐文過爲恥。"
-                ],
-                [
-                  "Everything bright, open, upright and true comes from this.",
-                  "光明正大、皆由是出。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "5. Friends among the ancients",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "A man ignorant of past and present who fails to take the sages and worthies as teachers",
-                  "一、人不通古今、不師聖賢、"
-                ],
-                [
-                  "is a mere boor.",
-                  "則鄙夫耳。"
-                ],
-                [
-                  "Reading and seeking friends among the ancients are the business of a gentleman.",
-                  "讀書尙友、君子之事也。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "6. Choosing companions",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "In bringing virtue to maturity and talent to full expression,",
-                  "一、成德達材、"
-                ],
-                [
-                  "we owe much to the kindness of teachers and the help of friends.",
-                  "師恩友益、居多焉。"
-                ],
-                [
-                  "So the gentleman takes care in choosing his companions.",
-                  "故君子愼交游。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "7. Stop only at death",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "Four characters, “Stop only at death.”",
-                  "一、死而後已四字、"
-                ],
-                [
-                  "Few words, immense meaning.",
-                  "言簡而義廣。"
-                ],
-                [
-                  "For endurance and resolution, for a firmness no one can shake,",
-                  "堅忍果決、確乎不可拔者、"
-                ],
-                [
-                  "there is no other method.",
-                  "舍是無術也。"
-                ]
-              ]
-            ]
-          ]
-        },
-        {
-          "title": "Seven rules in three points",
-          "heading": "",
-          "rows": [
-            [
-              201,
-              [
-                [
-                  "The seven rules above come down to three points.",
-                  "右士規七則、約爲三端。"
-                ],
-                [
-                  "Set your purpose as the wellspring of everything you do.",
-                  "曰、立志以爲萬事之源、"
-                ],
-                [
-                  "Choose your companions to help you practice humanity and right.",
-                  "擇交以輔仁義之行、"
-                ],
-                [
-                  "Read to examine the teachings of sages and worthies.",
-                  "讀書以稽聖賢之訓。"
-                ],
-                [
-                  "If a warrior gains something here, he too can become a complete human being.",
-                  "士苟有得於此、亦可以成人矣。"
-                ]
-              ]
-            ]
-          ],
-          "related": {
-            "1": [
-              [
-                2,
-                8,
-                "Three grades, six categories"
-              ]
-            ]
-          }
-        }
-      ]
-    },
     {
       "name": "School record",
       "title": "A record of the Shōka Sonjuku",
@@ -1000,16 +664,11 @@
             ]
           ]
         }
-      ]
+      ],
+      "linkNumber": 2
     }
   ],
   "names": [
-    {
-      "name": "Kiho",
-      "native": "毅甫",
-      "period": "Tamaki Hikosuke",
-      "note": "Shōin’s younger cousin. The preceding essay explains the choice of his courtesy name for the ceremony of taking the adult cap."
-    },
     {
       "name": "Nagato",
       "native": "長門",
@@ -1115,7 +774,7 @@
       "name": "Yoshida Norikata",
       "native": "吉田矩方",
       "period": "1830–1859",
-      "note": "Yoshida Shōin signs the school record with his personal name, Norikata. He wrote the two pieces in different periods of confinement."
+      "note": "Yoshida Shōin signs the school record with his personal name, Norikata."
     }
   ]
 }

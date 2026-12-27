@@ -1,91 +1,97 @@
 <div class="wrap">
-  <article class="brief reference-links">
-    <h1>Resources</h1>
-    <p class="standfirst">Recent advances in programming, optical character recognition (OCR), and translation have made AI a formidable tool for historical research. I’ve used it to help prepare these digital editions of historical works. I’m sharing them here in case they’re useful to others.</p>
-    <div id="lookup" role="search" aria-label="Reference works" hidden>
-      <div class="filters">
-        <label>Search the Japanese glossaries
-          <input id="lookup-query" type="search" placeholder="Term, name, reading or meaning" maxlength="100" autocomplete="off">
-        </label>
-        <label>Search the full text
-          <select id="lookup-work" disabled>
-            <option value="">Choose a work…</option>
-            <option value="dictionaries">Dictionaries</option>
-            <option value="four-books">Four Books</option>
-          </select>
-        </label>
-      </div>
-      <div id="lookup-hint">Try <button lang="ja">專門</button> <button lang="ja">學問</button> <button lang="ja">孔子</button> <button>political economy</button></div>
-      <div id="lookup-count" role="status"></div>
-      <div id="lookup-results"></div>
+  <article class="catalog">
+    <div class="catalog-head">
+      <h1>Resources</h1>
+      <details id="lookup" hidden>
+        <summary>Search glossaries and full texts</summary>
+        <div role="search" aria-label="Reference works">
+          <div class="filters">
+            <label>Search the Japanese glossaries
+              <input id="lookup-query" type="search" placeholder="Term, name, reading or meaning" maxlength="100" autocomplete="off">
+            </label>
+            <label>Search the full text
+              <select id="lookup-work" disabled>
+                <option value="">Choose a work…</option>
+                <option value="dictionaries">Dictionaries</option>
+                <option value="four-books">Four Books</option>
+              </select>
+            </label>
+          </div>
+          <div id="lookup-hint">Try <button lang="ja">專門</button> <button lang="ja">學問</button> <button lang="ja">孔子</button> <button>political economy</button></div>
+          <div id="lookup-count" role="status"></div>
+          <div id="lookup-results"></div>
+        </div>
+      </details>
     </div>
-    <section>
-      <h2><a href="../reference/dictionaries/">Japanese–European Language Dictionaries, 1857–1892</a></h2>
-      <p>Search historical dictionaries pairing Japanese with English, French, German, Italian, and Dutch. Compare how a word was translated across editions and find it on the source page.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/four-books/">The Four Books <span lang="zh">四書</span>: Bilingual Reader and Commentaries</a></h2>
-      <p>Read the <i>Analects</i>, <i>Mencius</i>, <i>Great Learning</i>, and <i>Doctrine of the Mean</i> in Chinese and English. Compare translations, read the classical commentaries in parallel, and follow starred passages through their later interpretations.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/chunqiu/">The Spring and Autumn Annals <span lang="zh">春秋</span></a></h2>
-      <p>Read the chronicle of Lu in Chinese and English alongside the Zuo, Gongyang, and Guliang commentaries. Follow corresponding passages, look up people and places, and explore how later readers understood the text.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/seidan/">Ogyū Sorai’s <i>Seidan</i> <span lang="ja">政談</span> (<i>Discourses on Government</i>)</a></h2>
-      <p>Read all four books in Japanese and English. Sorai asks why warriors live in debt, how a ruler can judge talent and what it would take to govern Edo.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/keizairoku/">Dazai Shundai’s <i>Keizairoku</i> <span lang="ja">經濟錄</span> (<i>Record of Statecraft</i>)</a></h2>
-      <p>Read Shundai’s preface, notes and ten books in Japanese and English. Follow his account of statecraft from rites and music to taxation, education and criminal law.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/jukusei/">Miura Baien’s <i>Jukusei</i> <span lang="ja">塾制</span> (<i>School Rules</i>)</a></h2>
-      <p>Who takes the first seat, who draws the water and who teaches whom? Read the rules of Baien’s school, dated 1766, with the later additions.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/yakugen-wakumon/">Hirose Tansō’s <i>Yakugen</i> and <i>Yakugen wakumon</i> <span lang="ja">約言・約言或問</span> (<i>Words in Brief</i> and <i>Questions on Words in Brief</i>)</a></h2>
-      <p>Read the 36 entries of <i>Yakugen</i>, the 13-entry supplement and both sets of questions with English translations. The 1926 collection prints the <a href="../reference/yakugen-wakumon/#part-3">kanbun</a> and <a href="../reference/yakugen-wakumon/#part-10">Japanese</a> texts separately.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/gakusei-ikensho/">Sakuma Shōzan’s <i>Gakusei ikensho</i> <span lang="ja">學政意見書</span> (<i>A Proposal for Education</i>)</a></h2>
-      <p>Read Shōzan’s 1837 plan for a school in Matsushiro, its rules and his <a href="../reference/gakusei-ikensho/#part-4">letter to a domain elder</a> asking for time to study in Edo.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/gakko-mondo/">Yokoi Shōnan’s <i>Gakkō mondō</i> and <i>Bunbu ichizu no setsu</i> <span lang="ja">學校問答・文武一途の說</span></a></h2>
-      <p>Why do schools fail to produce capable officials? Read <i>Questions and Answers on Schools</i> (1852) alongside <a href="../reference/gakko-mondo/#part-2"><i>One Path for Letters and Arms</i></a> (1853).</p>
-    </section>
-    <section>
-      <h2><a href="../reference/shoka-sonjuku/">Yoshida Shōin’s <i>Shiki shichisoku</i> and <i>Shōka Sonjuku ki</i> <span lang="ja">士規七則・松下村塾記</span></a></h2>
-      <p>Read <i>Seven Rules for Warriors</i> (1855) and <a href="../reference/shoka-sonjuku/#part-2"><i>A Record of the Shōka Sonjuku</i></a> (1856) in kanbun and English. Shōin traces the history of his village and proposes a way to judge each pupil’s progress.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/seiyo-jijo/">Fukuzawa Yukichi’s <i>Seiyō jijō</i> <span lang="ja">西洋事情</span> (<i>Conditions in the West</i>, 1866–1870)</a></h2>
-      <p>Read all ten volumes in Japanese alongside a working English translation. Search across the three series, look up terms, and open the corresponding National Diet Library scans.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/nogyo-zensho/">Miyazaki Yasusada’s <i>Nōgyō zensho</i> <span lang="ja">農業全書</span> (<i>The Complete Book of Agriculture</i>, 1697)</a></h2>
-      <p>Read Miyazaki’s ten volumes and Kaibara Rakken’s supplement in Japanese and English. Browse the instructions for growing <a href="../reference/nogyo-zensho/#part-4">garden crops</a> or look up plant names in the glossary.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/nosei-honron/">Satō Nobuhiro’s <i>Nōsei honron</i> <span lang="ja">農政本論</span> (<i>Principles of Agricultural Government</i>, 1829–1832)</a></h2>
-      <p>Follow Satō’s account of how officials measured fields, inspected harvests and assessed taxes. Compare the original with the English translation and enlarge the <a href="../reference/nosei-honron/#part-5">land survey diagrams</a>.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/nogyo-honron/">Nitobe Inazō’s <i>Nōgyō honron</i> <span lang="ja">農業本論</span> (<i>Principles of Agriculture</i>, 1898)</a></h2>
-      <p>Read all ten chapters in Japanese and English. Drawing on his lectures at Sapporo Agricultural College, Nitobe compares farming systems and examines their effects on <a href="../reference/nogyo-honron/#part-6">public health</a>, population and political life.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/hyakugaku-renkan/">Nishi Amane’s <i>Hyakugaku renkan</i> <span lang="ja">百学連環</span> (<i>The Circle of Learning</i>, c. 1870–1871)</a></h2>
-      <p>Compare the record of Nishi’s lectures with excerpts from his own notes, <a href="../reference/hyakugaku-renkan/#notes"><i>Hyakugaku renkan oboegaki</i> <span lang="ja">百學連環覺書</span></a>. Switch between the two texts and follow the working English translation alongside the original.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/gakumon-no-susume/">Fukuzawa Yukichi’s <i>Gakumon no susume</i> <span lang="ja">学問のすすめ</span> (<i>An Encouragement of Learning</i>, 1872–1876)</a></h2>
-      <p>Read all seventeen installments with a working English translation. Compare individual phrases, trace terms and names across installments, or open the corresponding section in Aozora Bunko.</p>
-    </section>
-    <section>
-      <h2><a href="../reference/chisetsu/">Nishi Amane’s <i>Chisetsu</i> <span lang="ja">知説</span> (<i>On Knowledge</i>, 1874)</a></h2>
-      <p>Read all five installments alongside a working English translation. Follow Nishi’s use of a term across the series, look up people and places, or compare a passage with the printed page in <i>Meiroku zasshi</i>.</p>
-    </section>
+    <nav class="collections" aria-label="Dictionaries and classics">
+      <a href="../reference/dictionaries/">Japanese–European dictionaries <small>1857–1892</small></a>
+      <a href="../reference/four-books/">Four Books <span lang="zh">四書</span></a>
+      <a href="../reference/chunqiu/">Spring and Autumn Annals <span lang="zh">春秋</span></a>
+    </nav>
+    <div class="catalog-heading">
+      <h2>Japanese works by author</h2>
+      <input type="search" id="by-title" aria-label="Filter Japanese works by author or title" placeholder="Filter by author or title" hidden>
+    </div>
+    <div class="catalog-list">
+      <section>
+        <h3>Dazai Shundai <span lang="ja">太宰春臺</span></h3>
+        <a href="../reference/keizairoku/"><i>Keizairoku</i> <span lang="ja">經濟錄</span> <small>Record of Statecraft</small></a>
+      </section>
+      <section>
+        <h3>Fukuzawa Yukichi <span lang="ja">福沢諭吉</span></h3>
+        <a href="../reference/gakumon-no-susume/"><i>Gakumon no susume</i> <span lang="ja">学問のすすめ</span> <small>An Encouragement of Learning</small></a>
+        <a href="../reference/seiyo-jijo/"><i>Seiyō jijō</i> <span lang="ja">西洋事情</span> <small>Conditions in the West</small></a>
+      </section>
+      <section>
+        <h3>Hirose Tansō <span lang="ja">廣瀨淡窓</span></h3>
+        <a href="../reference/yakugen-wakumon/"><i>Yakugen &amp; Yakugen wakumon</i> <span lang="ja">約言・約言補・約言或問</span> <small>Words in Brief and Questions on Words in Brief</small></a>
+      </section>
+      <section>
+        <h3>Miura Baien <span lang="ja">三浦梅園</span></h3>
+        <a href="../reference/jukusei/"><i>Jukusei</i> <span lang="ja">塾制</span> <small>School Rules</small></a>
+      </section>
+      <section>
+        <h3>Miyazaki Yasusada <span lang="ja">宮崎安貞</span></h3>
+        <a href="../reference/nogyo-zensho/"><i>Nōgyō zensho</i> <span lang="ja">農業全書</span> <small>The Complete Book of Agriculture</small></a>
+      </section>
+      <section>
+        <h3>Nishi Amane <span lang="ja">西周</span></h3>
+        <a href="../reference/chisetsu/"><i>Chisetsu</i> <span lang="ja">知説</span> <small>On Knowledge</small></a>
+        <a href="../reference/hyakugaku-renkan/"><i>Hyakugaku renkan</i> <span lang="ja">百学連環</span> <small>The Circle of Learning and notebooks</small></a>
+      </section>
+      <section>
+        <h3>Nitobe Inazō <span lang="ja">新渡戸稲造</span></h3>
+        <a href="../reference/nogyo-honron/"><i>Nōgyō honron</i> <span lang="ja">農業本論</span> <small>Principles of Agriculture</small></a>
+      </section>
+      <section>
+        <h3>Ogyū Sorai <span lang="ja">荻生徂徠</span></h3>
+        <a href="../reference/seidan/"><i>Seidan</i> <span lang="ja">政談</span> <small>Discourses on Government</small></a>
+      </section>
+      <section>
+        <h3>Sakuma Shōzan <span lang="ja">佐久間象山</span></h3>
+        <a href="../reference/gakusei-ikensho/"><i>Gakusei ikensho</i> <span lang="ja">學政意見書</span> <small>A Proposal for Education</small></a>
+        <a href="../reference/yazawa-kenmotsu/"><i>Yazawa Kenmotsu ni teisuru sho</i> <span lang="ja">藩老矢澤監物に呈する書</span> <small>Letter to Yazawa Kenmotsu</small></a>
+      </section>
+      <section>
+        <h3>Satō Nobuhiro <span lang="ja">佐藤信淵</span></h3>
+        <a href="../reference/nosei-honron/"><i>Nōsei honron</i> <span lang="ja">農政本論</span> <small>Principles of Agricultural Government</small></a>
+      </section>
+      <section>
+        <h3>Satō Shōsuke <span lang="ja">佐藤昌介</span></h3>
+        <a href="../reference/nogyoshi/"><i>Nōgyōshi</i> <span lang="ja">農業史</span> <small>History of Agriculture · Selections</small></a>
+      </section>
+      <section>
+        <h3>Yokoi Shōnan <span lang="ja">横井小楠</span></h3>
+        <a href="../reference/bunbu-ichizu-no-setsu/"><i>Bunbu ichizu no setsu</i> <span lang="ja">文武一途の說</span> <small>One Path for Letters and Arms</small></a>
+        <a href="../reference/gakko-mondo/"><i>Gakkō mondō</i> <span lang="ja">學校問答</span> <small>Questions and Answers on Schools</small></a>
+      </section>
+      <section>
+        <h3>Yoshida Shōin <span lang="ja">吉田松陰</span></h3>
+        <a href="../reference/shiki-shichisoku/"><i>Shiki shichisoku</i> <span lang="ja">士規七則</span> <small>Seven Rules for Warriors</small></a>
+        <a href="../reference/shoka-sonjuku/"><i>Shōka Sonjuku ki</i> <span lang="ja">松下村塾記</span> <small>A Record of the Shōka Sonjuku</small></a>
+      </section>
+    </div>
+    <p id="no-titles" role="status" hidden>No matching works. <button type="button">Clear filter</button></p>
+    <p class="catalog-note">I used AI to help prepare these working editions and translations. Each reader includes sources and editorial notes.</p>
   </article>
 </div>

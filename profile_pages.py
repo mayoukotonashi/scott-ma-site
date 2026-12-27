@@ -16,7 +16,7 @@ PROFILE_PAGES = {
     "research/new-work": ("Science, Nature, and the Meiji Restoration",
                          "Work in progress on Confucian statecraft and scientific authority in modern Japan."),
     "publications": ("Publications", "Peer-reviewed articles by Scott Ma, with full-text readers and citations."),
-    "resources": ("Resources", "Historical dictionaries, the Four Books, the Spring and Autumn Annals, and Japanese readers for works by Nishi Amane and Fukuzawa Yukichi."),
+    "resources": ("Resources", "Browse historical dictionaries, the Four Books, the Spring and Autumn Annals and bilingual Japanese editions by author. Search terms and names across the collection."),
     "cv": ("CV", "Scott Ma’s research fields, education, visiting appointments, and publications."),
     "privacy": ("Privacy", "Privacy and external links."),
 }
@@ -57,8 +57,8 @@ def page_metadata(site, route, title, description):
     if route == "resources":
         base = f"{site.local_url(route)}reference/"
         files = ("characters", "result-keys", "glossaries", "lookup")
-        return (f'<link rel="stylesheet" href="{base}lookup.css?v=1">' +
-                "".join(f'<script defer src="{base}{file}.js?v=1"></script>' for file in files))
+        return (f'<link rel="stylesheet" href="{base}lookup.css?v=2">' +
+                "".join(f'<script defer src="{base}{file}.js?v=2"></script>' for file in files))
     if route == "publications":
         return f'<script src="{site.local_url(route)}assets/publications.js" defer></script>'
     return ""

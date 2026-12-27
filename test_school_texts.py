@@ -10,9 +10,12 @@ from edition_names import annotate, patterns
 # The two Shōin pieces are in different collections within a single volume.
 SOURCES = {
     "jukusei": ("949195", {164, 165, 166, 167, 168}),
-    "gakusei-ikensho": ("949396", set(range(126, 133))),
-    "gakko-mondo": ("993507", set(range(35, 43))),
-    "shoka-sonjuku": ("754748", {200, 201, 246, 247}),
+    "gakusei-ikensho": ("949396", set(range(126, 132))),
+    "gakko-mondo": ("993507", set(range(35, 41))),
+    "yazawa-kenmotsu": ("949396", {131, 132}),
+    "bunbu-ichizu-no-setsu": ("993507", {40, 41, 42}),
+    "shiki-shichisoku": ("754748", {200, 201}),
+    "shoka-sonjuku": ("754748", {246, 247}),
 }
 
 
@@ -38,7 +41,7 @@ class SchoolTextsTest(unittest.TestCase):
         for slug, book in self.books.items():
             with self.subTest(slug=slug):
                 self.assertIn(f"reference/{slug}", build.PUBLIC_REFERENCE_ROUTES)
-                self.assertIn(f'<h2><a href="../reference/{slug}/">', resources)
+                self.assertIn(f'href="../reference/{slug}/"', resources)
                 pid, spreads = SOURCES[slug]
                 self.assertEqual(book["meta"]["ndl"], pid)
                 images = [img for part in book["parts"] for img, _ in rows(part)]
@@ -57,7 +60,8 @@ class SchoolTextsTest(unittest.TestCase):
         self.assertTrue(additions.endswith("一錢も其身たづさへ申間敷事。"))
 
     def test_shozan_policy_and_rules_are_separate(self):
-        _, policy, rules, letter = self.books["gakusei-ikensho"]["parts"]
+        letter, = self.books["yazawa-kenmotsu"]["parts"]
+        _, policy, rules = self.books["gakusei-ikensho"]["parts"]
         for part in (policy, rules):
             self.assertEqual(text(part).count("一、"), 10)
         self.assertIn("天元術は幾月", text(policy))
@@ -65,8 +69,9 @@ class SchoolTextsTest(unittest.TestCase):
         self.assertIn("自己の修行專一", text(letter))
 
     def test_shonan_two_senses_of_bunbu(self):
-        book = self.books["gakko-mondo"]
-        dialogue, essay = book["parts"]
+        book = self.books["bunbu-ichizu-no-setsu"]
+        dialogue, = self.books["gakko-mondo"]["parts"]
+        essay, = book["parts"]
         self.assertIn("文武", book["glossary"])
         self.assertIn("三職", text(dialogue))
         self.assertTrue(text(dialogue).endswith("橫井時存書。"))
@@ -84,7 +89,8 @@ class SchoolTextsTest(unittest.TestCase):
 
     def test_shoin_seven_rules_and_monthly_grades(self):
         book = self.books["shoka-sonjuku"]
-        rules, school = book["parts"]
+        rules, = self.books["shiki-shichisoku"]["parts"]
+        school, = book["parts"]
         self.assertEqual(book["meta"]["jp_label"], "漢文")
         self.assertEqual(text(rules).count("一、"), 7)
         self.assertIn("約爲三端", text(rules))

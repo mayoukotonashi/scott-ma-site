@@ -241,3 +241,8 @@ body[data-work=chisetsu]{--jp:Mincho,GuideMincho,EditionMincho,"Yu Mincho",serif
 }
 .term-note .compare-term{display:inline-flex;align-items:center;color:var(--teal);font:600 14px/1.6 var(--sans);margin-top:4px}
 .compare-term svg{width:16px;height:16px}
+
+.row .folio {grid-column:1/-1;justify-self:end;color:var(--light);font:12px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.witnesses {width:100%;table-layout:fixed;border-collapse:collapse;text-align:left}
+.witnesses th, .witnesses td {padding:.5em .7em .5em 0;vertical-align:top;border-bottom:1px solid var(--line)}
+.witnesses th {font:600 .8em var(--sans)}

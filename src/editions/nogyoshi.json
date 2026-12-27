@@ -1,0 +1,3637 @@
+{
+  "meta": {
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "title": "History of Agriculture",
+    "series": "Nōgyōshi",
+    "short": "Nōgyōshi",
+    "japanese": "農業史（抄）",
+    "dates": "c. 1913 · Selections",
+    "author": "Satō Shōsuke",
+    "author_ja": "佐藤昌介",
+    "description": "Satō Shōsuke on colonial America, public land, Prussian settlement and German overseas colonies. Compare the Japanese print and manuscript with an English translation.",
+    "intro": "What did the king of England give away when he granted American land to a company? Two chapters follow the land from royal charters to homesteads and railroad grants. In the German lectures Satō asks why a country would establish colonies at home and seek them overseas. Compare the print and manuscript on Prussia and at the opening of the course.",
+    "search_hint": "Try “殖民”, “国領地” or “homestead”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages\"><a href=\"#part-1-5\">Whose land?</a><a href=\"#part-2-17\">Homesteads</a><a href=\"#part-3-1\">Prussian settlement</a><a href=\"#part-3-3\">Overseas colonies</a><a href=\"#part-4\">The two openings</a></nav>",
+    "notes": "<h3>What is included</h3>\n<p>Satō Shōsuke <span lang=\"ja\">佐藤昌介</span> (1856–1939) is named as lecturer. <i>Nōgyōshi</i> is a course in agricultural history. Colonization comes up within the course. The printed volume covers Europe, Japan, China and the United States. The date <span lang=\"ja\">大正二年正月</span> (January 1913) at the end of the China section gives an approximate date for the volume.</p>\n<p>In the American section the pagination starts again. This selection gives all of <a href=\"#part-1\">chapter II</a> (pp. 14–22) and <a href=\"#part-2\">chapter III</a> (pp. 22–30), from the heading after the tables on p. 14 to the college grants at the foot of p. 30. Chapter IV starts on p. 31. The smaller topic headings, paragraph breaks and links are editorial. A phrase crossing a page turn is kept together.</p>\n<h3>Print and manuscript</h3>\n<p>The same list of incentives for settlers appears in the <a href=\"#part-3-1\">print, European section, p. 24</a> and the <a href=\"#part-3-2\">manuscript, images 45–46</a>. Both give about 300,000 migrants. The sums spent differ by a factor of a thousand.</p>\n<table class=\"witnesses\"><thead><tr><th>Print · p. 24</th><th>Manuscript · image 46</th></tr></thead><tbody>\n<tr><td lang=\"ja\">貴族及豪族</td><td lang=\"ja\">貴族及ヒ豪農</td></tr>\n<tr><td lang=\"ja\">二百五十億「ターレル」</td><td>25,000,000 Thaler</td></tr>\n<tr><td lang=\"ja\">約卅万人</td><td lang=\"ja\">約三十万人</td></tr>\n</tbody></table>\n<p>The print names “powerful families” where the manuscript appears to say “wealthy farmers.” I read the handwritten sum as 25 million thalers. The printed figure, 25 billion, looks like an error. Both readings stand in the translation. The <a href=\"#part-3-3\">final paragraph on German colonies</a> comes from p. 46 of the European section and includes the lecturer’s date for Jiaozhou Bay. See the name note there for the chronology.</p>\n<p>The two versions of <a href=\"#part-4\">the opening</a> follow the same argument from the need for food to international trade. Compare the endings of the clauses about labor and the widening scope of trade.</p>\n<table class=\"witnesses\"><thead><tr><th>Print · p. 1</th><th>Manuscript · image 2</th></tr></thead><tbody lang=\"ja\">\n<tr><td>勞働にして</td><td>勞働ナリ</td></tr>\n<tr><td>國家的より國際的となれり</td><td>國的ヨリ國際的トナル</td></tr>\n</tbody></table>\n<p>The print joins the definition to the preceding clause. The manuscript closes the sentence with <span lang=\"ja\">ナリ</span>. Both describe trade growing from a local to an international exchange. The two openings are transcribed separately through that sentence. These parallels establish that the two copies share material. The surviving manuscript photographs end in a discussion of agricultural credit. I have not identified a manuscript counterpart to the American chapters.</p>\n<p>The sources are photographs of a printed volume (215 images, German excerpts on images 27 and 49, American chapters on images 187–203) and a manuscript (93 images, Hokkaido Imperial University Library stamp 153682). The stamp dates from 1939. It does not establish the date or hand of the manuscript. This is a working transcription and translation. Some handwritten readings are tentative. Lineation, emphasis marks and variant glyphs have been regularized.</p>\n<h3>Reading the account</h3>\n<p>On <a href=\"#part-1-5\">p. 16</a> Satō says the colonists recognized no rights in the prior inhabitants, then makes an exception for Penn. On <a href=\"#part-1-16\">pp. 20–21</a> he describes a right of residence and the purchase of rights. Compare his use of <a href=\"#term=現住者\" lang=\"ja\">現住者</a> for Indigenous inhabitants with the same word for settlers claiming preemption.</p>\n<p>The account preserves the lecturer’s judgments, period language and figures. Some claims are problematic. The <a href=\"#part-2-6\">Louisiana Purchase</a> did not reach the Pacific. The <a href=\"#part-2-12\">survey passage</a> prints <span lang=\"ja\">太西洋</span> (Atlantic) where a westward description would suggest the Pacific. “Today” refers to the lecturer’s time.</p>"
+  },
+  "glossary": {
+    "殖民": {
+      "reading": "shokumin",
+      "kana": "しょくみん",
+      "definition": "Transplanting a population to settle land. Satō repeatedly connects the project to agriculture and to the distribution of land. The spelling 植民 is also searchable.",
+      "cue": "colonization|colonizing|settlement|colonial",
+      "forms": [
+        "植民"
+      ]
+    },
+    "殖民地": {
+      "reading": "shokuminchi",
+      "kana": "しょくみんち",
+      "definition": "A colony. The same term can refer to a farming settlement, the territory in a grant or a political community.",
+      "cue": "colon(?:y|ies)|settlements?|colonial",
+      "forms": [
+        "植民地"
+      ]
+    },
+    "殖民者": {
+      "reading": "shokuminsha",
+      "kana": "しょくみんしゃ",
+      "definition": "A colonist. In the rules for distributing land a shareholder could send colonists in his place.",
+      "cue": "settlers?|colonists?",
+      "forms": [
+        "植民者"
+      ]
+    },
+    "移住者": {
+      "reading": "ijūsha",
+      "kana": "いじゅうしゃ",
+      "definition": "People who move to settle elsewhere, including migration within the United States.",
+      "cue": "settlers?|immigrants?",
+      "forms": [
+        "移住民"
+      ]
+    },
+    "先住者": {
+      "reading": "senjūsha",
+      "kana": "せんじゅうしゃ",
+      "definition": "Those who lived there first. The example of Penn turns on whether he had to acquire their rights before settling the land.",
+      "cue": "prior inhabitants"
+    },
+    "現住者": {
+      "reading": "genjūsha",
+      "kana": "げんじゅうしゃ",
+      "definition": "Who lives on the land now? In the colonial chapter these are Indigenous inhabitants. In the discussion of preemption the occupant is a settler who has arrived ahead of the survey.",
+      "cue": "existing inhabitants|existing occupant|occupant"
+    },
+    "土人": {
+      "reading": "dojin",
+      "kana": "どじん",
+      "definition": "A derogatory term in modern Japanese. Satō uses it for Indigenous peoples of North America without identifying their distinct nations.",
+      "cue": "Indigenous people|Indigenous|Indians"
+    },
+    "居住權": {
+      "reading": "kyojūken",
+      "kana": "きょじゅうけん",
+      "definition": "A right to live on land. Satō distinguishes it from title to the land itself.",
+      "cue": "right of residence"
+    },
+    "所有權": {
+      "reading": "shoyūken",
+      "kana": "しょゆうけん",
+      "definition": "Legal ownership. Follow the change from a charter issued by a king to a title acquired by residence.",
+      "cue": "ownership|title"
+    },
+    "權利": {
+      "reading": "kenri",
+      "kana": "けんり",
+      "definition": "A right or entitlement. Satō speaks of discovery, prior residence, conquest and purchase as competing sources of rights.",
+      "cue": "rights?|claim"
+    },
+    "田制": {
+      "reading": "densei",
+      "kana": "でんせい",
+      "definition": "Rules governing the possession and distribution of farmland.",
+      "cue": "land system|land tenure"
+    },
+    "土地": {
+      "reading": "tochi",
+      "kana": "とち",
+      "definition": "Land as a place to farm, as property and as a resource governments can distribute.",
+      "cue": "land|soil|lands"
+    },
+    "王領地": {
+      "reading": "ōryōchi",
+      "kana": "おうりょうち",
+      "definition": "Land under the British Crown. Its boundaries and those of earlier grants could conflict.",
+      "cue": "Crown lands?"
+    },
+    "國領地": {
+      "reading": "kokuryōchi",
+      "kana": "こくりょうち",
+      "definition": "The public domain held by the federal government. Satō traces how it was acquired, surveyed and made available for settlement.",
+      "cue": "public (?:domain|lands?)|federal lands?"
+    },
+    "讓與": {
+      "reading": "jōyo",
+      "kana": "じょうよ",
+      "definition": "A transfer of territory or rights from one holder to another.",
+      "cue": "ceded|cession|cessions|cede|transfer"
+    },
+    "附與": {
+      "reading": "fuyo",
+      "kana": "ふよ",
+      "definition": "A grant of land, rights or powers by a government or a company.",
+      "cue": "grants?|granted|granting|conveyed"
+    },
+    "特許會社": {
+      "reading": "tokkyo gaisha",
+      "kana": "とっきょがいしゃ",
+      "definition": "A company given particular powers by charter, such as the authority to settle land.",
+      "cue": "chartered companies|chartered company"
+    },
+    "會社": {
+      "reading": "kaisha",
+      "kana": "かいしゃ",
+      "definition": "A company could recruit settlers, divide land and sometimes exercise powers of government.",
+      "cue": "company|companies"
+    },
+    "株主": {
+      "reading": "kabunushi",
+      "kana": "かぶぬし",
+      "definition": "An investor whose stake could entitle him to an allotment of land.",
+      "cue": "shareholders?"
+    },
+    "英町": {
+      "reading": "eichō",
+      "kana": "えいちょう",
+      "definition": "The acre, about 0.405 hectare. The Japanese chō (町 or 町步) elsewhere in the lecture is about 0.992 hectare.",
+      "cue": "acres?|acreage"
+    },
+    "自治": {
+      "reading": "jichi",
+      "kana": "じち",
+      "definition": "Local self-government. Satō connects its practical operation to the design of the survey grid.",
+      "cue": "self-government|self-governing"
+    },
+    "農業": {
+      "reading": "nōgyō",
+      "kana": "のうぎょう",
+      "definition": "Agriculture. Settlers’ cultivation of the land is central to the account of colonization.",
+      "cue": "agriculture|agricultural|farming|farmers"
+    },
+    "開墾": {
+      "reading": "kaikon",
+      "kana": "かいこん",
+      "definition": "Breaking ground for cultivation. In the western territories it often preceded the survey.",
+      "cue": "opening up|opened up|cultivation|settlement"
+    },
+    "未開地": {
+      "reading": "mikaichi",
+      "kana": "みかいち",
+      "definition": "Land classified as undeveloped. The designation says little about its prior use or occupants.",
+      "cue": "undeveloped lands?|undeveloped"
+    },
+    "測量": {
+      "reading": "sokuryō",
+      "kana": "そくりょう",
+      "definition": "Surveying land to fix boundaries. Satō separates this task from deciding who receives each lot.",
+      "cue": "survey(?:ing|s|ors?)?"
+    },
+    "區劃": {
+      "reading": "kukaku",
+      "kana": "くかく",
+      "definition": "Division into plots. The image Satō gives is the lattice of a go board.",
+      "cue": "subdivision|lots?|surveyed|marked out"
+    },
+    "土地總務局": {
+      "reading": "tochi sōmukyoku",
+      "kana": "とちそうむきょく",
+      "definition": "The U.S. General Land Office, established in 1812 in the Treasury Department. It moved to the Department of the Interior in 1849.",
+      "cue": "General Land Office|Land Office"
+    },
+    "無願開墾者": {
+      "reading": "mugan kaikonsha",
+      "kana": "むがんかいこんしゃ",
+      "definition": "Settlers who began cultivating land without applying to the government first.",
+      "cue": "unauthorized settlers"
+    },
+    "先占權": {
+      "reading": "sensenken",
+      "kana": "せんせんけん",
+      "definition": "Preemption. An eligible occupant could buy the land at the prescribed price before it went to competitive sale.",
+      "cue": "right of preemption|preemption"
+    },
+    "宅田法": {
+      "reading": "takudenhō",
+      "kana": "たくでんほう",
+      "definition": "The U.S. Homestead Act of 1862. The account here condenses the conditions for obtaining a patent, including residence and cultivation.",
+      "cue": "Homestead Act"
+    },
+    "植樹法": {
+      "reading": "shokujuhō",
+      "kana": "しょくじゅほう",
+      "definition": "The Timber Culture Act of 1873 offered land in exchange for growing trees. Its original maximum grant was 160 acres. Satō gives a larger upper figure.",
+      "cue": "Timber Culture Act|tree planting"
+    },
+    "荒地附與法": {
+      "reading": "arechi fuyohō",
+      "kana": "あれちふよほう",
+      "definition": "The Desert Land Act of 1877. Satō describes how acquiring the land by a stream could block irrigation elsewhere.",
+      "cue": "Desert Land Act|grants of arid land"
+    },
+    "農科大學": {
+      "reading": "nōka daigaku",
+      "kana": "のうかだいがく",
+      "definition": "Agricultural colleges. The 30,000 acres per member of Congress refers to the formula for state grants under the Morrill Act of 1862.",
+      "cue": "agricultural colleges"
+    },
+    "職業": {
+      "reading": "shokugyō",
+      "kana": "しょくぎょう",
+      "definition": "A way of earning a living. Hunting, fishing and cultivation stand together at the start of the lectures.",
+      "cue": "occupations?"
+    },
+    "勞働": {
+      "reading": "rōdō",
+      "kana": "ろうどう",
+      "definition": "The work people do to sustain themselves. In both openings this leads to an account of economic life.",
+      "cue": "labor"
+    },
+    "經濟的生活": {
+      "reading": "keizaiteki seikatsu",
+      "kana": "けいざいてきせいかつ",
+      "definition": "The name Satō gives to the activity of providing for human needs in both versions of the opening.",
+      "cue": "economic life"
+    },
+    "內國植民": {
+      "reading": "naikoku shokumin",
+      "kana": "ないこくしょくみん",
+      "definition": "Settling people within a state’s own territory. Compare the distinction later in the German section between starting colonies at home and acquiring them abroad.",
+      "cue": "internal colonization",
+      "forms": [
+        "內國殖民"
+      ]
+    },
+    "保護": {
+      "reading": "hogo",
+      "kana": "ほご",
+      "definition": "Protection. In the Prussian passage it includes financial help, privileges and exemptions for incoming settlers.",
+      "cue": "protection|protecting|protect|support"
+    },
+    "開拓": {
+      "reading": "kaitaku",
+      "kana": "かいたく",
+      "definition": "Bringing land into cultivation. The Prussian passage pairs the movement of people with physical work on the land.",
+      "cue": "opening up"
+    },
+    "國庫": {
+      "reading": "kokko",
+      "kana": "こっこ",
+      "definition": "The state treasury. The print and manuscript disagree on how many thalers it spent encouraging colonization.",
+      "cue": "treasury"
+    },
+    "農政": {
+      "reading": "nōsei",
+      "kana": "のうせい",
+      "definition": "Agricultural policy. In the Prussian example this includes recruiting people to settle and work the land.",
+      "cue": "agriculture|agricultural policy"
+    },
+    "專業": {
+      "reading": "sengyō",
+      "kana": "せんぎょう",
+      "definition": "A person’s principal occupation. Satō assumes that most settlers make their living from agriculture.",
+      "cue": "occupation"
+    }
+  },
+  "parts": [
+    {
+      "name": "America II",
+      "ordinal": "II",
+      "title": "Land tenure and agriculture in the colonial period",
+      "jpTitle": "殖民時代の田制と農業",
+      "info": "American agriculture · pp. 14–22",
+      "sections": [
+        {
+          "title": "The land as Satō imagines it",
+          "heading": "",
+          "rows": [
+            [
+              14,
+              [
+                [
+                  "Today the United States ranks among the great agricultural countries of the world.",
+                  "米國は現今に於て世界の大農國にして"
+                ],
+                [
+                  "The abundance of its produce, the wealth of its farmers,",
+                  "其農產物の生產の多額なる、農民の富有なる、"
+                ],
+                [
+                  "the advances it has made in cultivation and stock raising,",
+                  "栽培飼畜の進步せる"
+                ],
+                [
+                  "the vast acreage under crops and the enormous strides it makes year by year",
+                  "又作付面積の廣大なる、其年々の進步の巨大なることは"
+                ],
+                [
+                  "are facts known the world over.",
+                  "世界に於て著明なる事實なり、"
+                ],
+                [
+                  "Yet if we look back to",
+                  "然れども溯つて之を"
+                ]
+              ]
+            ],
+            [
+              15,
+              [
+                [
+                  "the colonial period, we find that over almost the whole of the vast New World",
+                  "殖民時代に顧みるときは廣大なる新大陸の殆んど全部に亙つて"
+                ],
+                [
+                  "there were only scattered hamlets of the people called Indians.",
+                  "僅に印度土蕃の小部落が點々存在するのみにて"
+                ],
+                [
+                  "Natural forests and great expanses of fertile open country",
+                  "天然の森林地も廣大なる肥沃の原野も"
+                ],
+                [
+                  "lay wholly abandoned to nature.",
+                  "空しく自然の儘に放棄せられつゝありき、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Exploration and permanent settlement",
+          "heading": "",
+          "rows": [
+            [
+              15,
+              [
+                [
+                  "When Columbus first discovered the New World in 1492,",
+                  "千四百九十二年は「コロンブス」の新大陸を始めて發見したる時にして"
+                ],
+                [
+                  "a new phase opened in world history.",
+                  "世界の歷史は之より新生面を開くに至れり。"
+                ],
+                [
+                  "The next hundred years were an age of exploration.",
+                  "爾來百年間は探險時代にして"
+                ],
+                [
+                  "Spurred on by Columbus’s discovery of the New World,",
+                  "各國の冒險者が「コロンブス」の新大陸發見に刺戟せられ"
+                ],
+                [
+                  "adventurers from many countries sailed the seas east and west,",
+                  "東西の海路を航海して"
+                ],
+                [
+                  "extending the bounds of discovery and gradually making the geography of the new continent known.",
+                  "益々發見を擴張し漸次新大陸の地勢を明にせり。"
+                ]
+              ]
+            ],
+            [
+              15,
+              [
+                [
+                  "Colonization followed these ventures in navigation and discovery",
+                  "而して冒險的航海及び發見に次ぐに殖民事業を以てせることは"
+                ],
+                [
+                  "around the middle of the sixteenth century.",
+                  "十六世紀の半頃に始まれり、"
+                ],
+                [
+                  "Yet the sixteenth century saw no lasting success in colonization.",
+                  "然れども十六世紀は未だ殖民事業に成功を齎らさゞりき。"
+                ],
+                [
+                  "The pioneers of colonization failed repeatedly in their undertakings",
+                  "殖民事業の先驅者たる人々は屢々其の事業に失敗を爲して"
+                ],
+                [
+                  "and left later generations the valuable experience of how to avoid repeating their mistakes.",
+                  "後代の人をして其覆轍を踏ましめざるために善き經驗を後世に殘せり。"
+                ]
+              ]
+            ],
+            [
+              15,
+              [
+                [
+                  "Only at the beginning of the seventeenth century",
+                  "而して十七世紀の初に當り"
+                ],
+                [
+                  "did people gradually establish permanent settlements in the New World",
+                  "漸く永久的の殖民を新大陸に於て建設し"
+                ],
+                [
+                  "and set about farming.",
+                  "以て農業の經營を爲すに着手せり、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "From Nova Scotia to Pennsylvania",
+          "heading": "",
+          "rows": [
+            [
+              15,
+              [
+                [
+                  "In the seventeenth century different nations undertook colonization in different places.",
+                  "十七世紀に於ける米國の殖民事業は各國民に依て各所に起されたるものにして"
+                ],
+                [
+                  "At different times, in different places and by different means,",
+                  "時代を異にし場所及び方法を異にし"
+                ],
+                [
+                  "they followed one another in developing the new continent.",
+                  "相互に續きて新大陸に於ける開發を努めたるなり。"
+                ]
+              ]
+            ],
+            [
+              15,
+              [
+                [
+                  "In 1604 the French established Nova Scotia in the north of America.",
+                  "千六百〇四年に於て佛國民は米國の北部に於て「ノバスコチア」を建設せるを最初とし、"
+                ],
+                [
+                  "In 1607 the English founded Jamestown in Virginia to the south,",
+                  "英國民は千六百〇七年に南方「バージニア」に「ゼームスタウン」を建設せり、"
+                ],
+                [
+                  "and in New York, between the two, the Dutch settled in 1609.",
+                  "兩者の中間にある「ニューヨーク」州には千六百〇九年に和蘭陀國民が殖民せり、"
+                ]
+              ]
+            ],
+            [
+              15,
+              [
+                [
+                  "Settlement in Maryland to the south began in 1632.",
+                  "其南「メリーランド」州には千六百三十二年に殖民を企てられ、"
+                ],
+                [
+                  "In Delaware to the northeast, a Swedish colony arose in 1638.",
+                  "其北に當る「デラウェア」州には「スウェーデン」の殖民地が千六百三十八年に起れり。"
+                ],
+                [
+                  "Farther south in Carolina, Charleston was founded in 1670.",
+                  "更に南して「カロライナ」州にては千六百七十年に「チャーレスタウン」が建設せられ、"
+                ],
+                [
+                  "Still farther south, colonization began in Louisiana in 1682.",
+                  "更に南なる「ルイジアナ」州にては千六百八十二年に殖民が開始せられ、"
+                ],
+                [
+                  "At almost the same time, in 1681, Pennsylvania came into being.",
+                  "之と殆んど同時即ち千六百八十一年には「ペンシルニア」州が建設せらるゝに至れり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Farming as the colonists’ occupation",
+          "heading": "",
+          "rows": [
+            [
+              16,
+              [
+                [
+                  "Thus in the space of a century, from northern Canada as we know it today",
+                  "斯くの如く一世紀間に北は現今の「カナダ」の北部より、"
+                ],
+                [
+                  "south to Louisiana on the Gulf of Mexico,",
+                  "南は「メキシコ」灣に臨せる「ルイジアナ」州に至る迄"
+                ],
+                [
+                  "along the Atlantic seaboard and the shores of the Gulf of Mexico,",
+                  "大西洋及び「メキシコ」灣の沿岸地方は"
+                ],
+                [
+                  "the English, French, Dutch, Swedes and Spaniards undertook colonization.",
+                  "英、佛、蘭、瑞典又は西班牙人に依て殖民事業が起されたるものなり"
+                ]
+              ]
+            ],
+            [
+              16,
+              [
+                [
+                  "In these enterprises the settlers made farming their principal occupation.",
+                  "而して其殖民事業たるや、專ら農業を以て殖民者の主たる職業となし、"
+                ],
+                [
+                  "By putting their energies into opening up the land,",
+                  "之に依て土地の開發に力を勉め"
+                ],
+                [
+                  "they meant to tap the sources of wealth of the new continent.",
+                  "以て新大陸の富源を起さんとせるものなり、"
+                ],
+                [
+                  "The enterprise thus differed in character from the ventures of the previous century.",
+                  "されば前世紀の冒險的事業と其性質を異にし、"
+                ],
+                [
+                  "In the seventeenth century they moved farmers onto the land and took up farming in earnest,",
+                  "十七世紀には着實に農民を移し農業を經營し"
+                ],
+                [
+                  "competing to establish flourishing colonies on the new continent.",
+                  "以て新大陸に各繁榮なる殖民地を開發することを競うに努めたり、"
+                ],
+                [
+                  "The methods of colonization, however, each had their own character and followed no single pattern.",
+                  "然るに殖民の方法たるや各々特色あつて同一の形式には出でず。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                3,
+                3,
+                "Germany’s overseas colonies"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Whose land was it?",
+          "heading": "",
+          "rows": [
+            [
+              16,
+              [
+                [
+                  "Let us now confine ourselves to agriculture in the English colonial enterprises.",
+                  "今專ら英國民のなせる殖民事業にして其農業に關する事に就て述ぶれば、"
+                ],
+                [
+                  "First, how did they conceive of the ownership of land?",
+                  "先づ其土地の所有權なるものに對する觀念は如何と云に、"
+                ],
+                [
+                  "They held that the right of discovery and settlement gave them ownership.",
+                  "發見及び殖民の權利に依て土地の所有權が獲得せらるゝものとす。"
+                ]
+              ]
+            ],
+            [
+              16,
+              [
+                [
+                  "In the sixteenth and seventeenth centuries, however,",
+                  "然し當時即ち十六、七世紀頃は"
+                ],
+                [
+                  "the European countries had yet to see constitutional government.",
+                  "未だ歐洲諸國に立憲政體を見るに至らずして"
+                ],
+                [
+                  "It was the feudal age.",
+                  "封建時代なりき、"
+                ],
+                [
+                  "Hence they held that rights in the soil of the New World belonged to the sovereign,",
+                  "故に新大陸に於ける土地所有の權利も君主にあるものとして"
+                ],
+                [
+                  "and recognized the sovereign as the source of title.",
+                  "君主を以て所有權の源泉と認めたり"
+                ],
+                [
+                  "They recognized no rights whatever in the prior inhabitants.",
+                  "而して先住者の權利は毫も認められざりしものなり。"
+                ]
+              ]
+            ],
+            [
+              16,
+              [
+                [
+                  "William Penn, the great landowner of Pennsylvania, was an exception.",
+                  "只「ペンシルバニア」州の大地主なる「ウイリアム、ペン」の如きは"
+                ],
+                [
+                  "He concluded peaceful treaties with the prior inhabitants",
+                  "先住者と平和なる條約を結び"
+                ],
+                [
+                  "and secured a transfer of rights from them,",
+                  "先住者より其權利の讓與を受け"
+                ],
+                [
+                  "thereby laying the foundation of the colony’s system of land tenure.",
+                  "以て殖民地の田制の根本を確立せり"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                1,
+                16,
+                "The right of residence"
+              ],
+              [
+                1,
+                17,
+                "Purchase and conquest"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "What a charter conveyed",
+          "heading": "",
+          "rows": [
+            [
+              16,
+              [
+                [
+                  "Given this conception, the first thing needed to launch a colonial enterprise",
+                  "斯かる觀念の下に殖民事業を起すに當つては第一に必要なるは"
+                ],
+                [
+                  "was authorization from the government at home.",
+                  "本國政府の許可をうくることなり、"
+                ],
+                [
+                  "Yet a grant extended far beyond the ownership of land.",
+                  "然るに其許可を與ふるに至つては啻に土地の所有權に關するものゝみならず"
+                ],
+                [
+                  "It came close to granting the right to found an independent country,",
+                  "殆んど一個の獨立國を建設し得るの權利を附與し、"
+                ],
+                [
+                  "conferring extensive powers to organize a new government, set up a legislature,",
+                  "新政府を組織し、立法機關を起し、"
+                ],
+                [
+                  "levy taxes, mint money and in some cases even raise armed forces.",
+                  "徵稅し、貨幣を造り、場合に依ては軍備迄もなし得るが如き廣大なる權利を附與し"
+                ],
+                [
+                  "In return they need only present the home government with a share of the minerals extracted in the colony",
+                  "其報酬としては或は殖民地に於ける鑛物の採掘高に應じて之を本國政府に獻上するか"
+                ]
+              ]
+            ],
+            [
+              17,
+              [
+                [
+                  "or make some nominal offering.",
+                  "又は名義丈けの貢物を本國政府に出すことを定めたるに過ぎざりき、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Proprietors and companies",
+          "heading": "",
+          "rows": [
+            [
+              17,
+              [
+                [
+                  "The grant might go to an individual,",
+                  "而して其許可を與ふるには或は個人に"
+                ],
+                [
+                  "as in the case of William Penn or Lord Baltimore.",
+                  "例へば「ウイリアム、ペン」「ロード、バルティモーア」等に與へたるものゝ如き、"
+                ],
+                [
+                  "A colony founded by such a person was called a proprietary colony,",
+                  "（此等の人々に依て建設せられたる殖民地は之を「プロプライトリー、コロニー」と稱し、"
+                ],
+                [
+                  "and its government a proprietary government.",
+                  "其政府を「プロプライトリー、ガバーメント」と稱す）"
+                ]
+              ]
+            ],
+            [
+              17,
+              [
+                [
+                  "Or the grant might go to a company made up of shareholders,",
+                  "或は會社に例へば株主より成立せる會社にして"
+                ],
+                [
+                  "such as the Virginia Company, which settled Jamestown,",
+                  "「ゼームス、タウン」に殖民せる「バージニア」の會社、"
+                ],
+                [
+                  "or the Plymouth Company, which settled Massachusetts.",
+                  "又「マサチューセッツ」に殖民せる「プリマウス、コンパニー」の如き"
+                ],
+                [
+                  "All these received extensive powers.",
+                  "皆大なる權限を附與せられたり、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Who chose the governor?",
+          "heading": "",
+          "rows": [
+            [
+              17,
+              [
+                [
+                  "Companies of this kind enjoyed almost complete self-government.",
+                  "以上の會社の如きは殆んど自治制を許されたるものにして"
+                ],
+                [
+                  "They elected the governor and other officials of the colony, as well as the members of its assembly.",
+                  "其殖民地の知事以下殖民地議會の議員は之を選擧せるものにて"
+                ],
+                [
+                  "The government at home made no such appointments.",
+                  "本國政府の任命にはあらざりき、"
+                ],
+                [
+                  "In the case of the Plymouth Company,",
+                  "されば「プリマウス、コンパニー」の如きは"
+                ],
+                [
+                  "they even elected their colonial officials on board ship before they landed.",
+                  "未だ上陸せざる先に船內にて知事以下殖民地の官吏を選擧したる程なりき、"
+                ]
+              ]
+            ],
+            [
+              17,
+              [
+                [
+                  "Thus the colonies enjoyed the right of self-government almost from the outset,",
+                  "而して其殖民地は殆んど自治自由の權利を本國政府より與へられ、"
+                ],
+                [
+                  "managing their own affairs without interference.",
+                  "何等の干涉を受くることなく自力にて經營せるものなり。"
+                ],
+                [
+                  "The landholders, too,",
+                  "茲を以て土地の所有者も、"
+                ],
+                [
+                  "acquired full rights of ownership in the land granted them by the company.",
+                  "會社より附與せられたる土地に對しては自由の所有者として其權利を獲得せるものにして"
+                ],
+                [
+                  "As this was an age of exchange in goods,",
+                  "其會社に對しては土地物品經濟の時代なりしが故に"
+                ],
+                [
+                  "they sometimes paid the company a tenth of their produce in kind.",
+                  "場合により物品にて生產の十分の一の貢獻をなして會社に酬ゆる所ありき、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Thirteen colonies",
+          "heading": "",
+          "rows": [
+            [
+              17,
+              [
+                [
+                  "Whether companies, associations of nobles or wealthy individuals founded them,",
+                  "其會社により、或は貴族の團體により、或は富豪に依て起されたるが如き種々の相違はあるも、"
+                ],
+                [
+                  "the colonies were agricultural settlements established on the new continent with farming as their foundation.",
+                  "農業を基礎として農業殖民地を新大陸に建設し、"
+                ],
+                [
+                  "The settlement of Georgia in 1733 marked the last act of colonization on the Atlantic coast.",
+                  "千七百三十三年に「ジョージア」州が殖民せられたるを以て大西洋沿岸に於ける最後の殖民とし、"
+                ],
+                [
+                  "By the time of American independence these states made up thirteen self-governing bodies,",
+                  "此等の諸州は米國獨立の時には十三州の自治體を形成して"
+                ],
+                [
+                  "and in some two centuries their population had grown to about three million.",
+                  "凡ろ三百萬の人口を約二百年の間に增殖するに至れり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Indigenous crops and tools",
+          "heading": "",
+          "rows": [
+            [
+              17,
+              [
+                [
+                  "What was farming like then? It was extremely rudimentary.",
+                  "然らば當時の農業の經營狀態は如何と云ふに、極めて幼稚なるものにして"
+                ],
+                [
+                  "Before white people came to the New World,",
+                  "白人が新大陸に移住せざる以前には"
+                ]
+              ]
+            ],
+            [
+              18,
+              [
+                [
+                  "Indigenous people lived by farming or hunting.",
+                  "印度土人は農業又は狩獵に依つて生活せるものなるが"
+                ],
+                [
+                  "America had crops of its own.",
+                  "米國に固有なる作物は敢て無きにあらず、"
+                ],
+                [
+                  "The principal crop of the Indigenous people was maize.",
+                  "即ち土人の第一の作物は玉蜀黍なりき、"
+                ],
+                [
+                  "Tobacco was grown in the south, where Indigenous people already knew its uses.",
+                  "又南方には煙草の栽培ありて土人は旣に其用を知れり、"
+                ],
+                [
+                  "They tilled the soil with very simple implements and the plow was little used.",
+                  "而して耕作は極めて無造作の農具を以て行はれ「プラウ」の用途は廣まらざり、"
+                ],
+                [
+                  "They used a hoe or a spade, rather like small farmers in our own country.",
+                  "而して「ホウ」又は「スペード」を用ゐて耕作をなせるは我國に於ける小農者に似たり。"
+                ],
+                [
+                  "They grew the same crop in succession",
+                  "作物の栽培は連作にして"
+                ],
+                [
+                  "and when the soil lost its strength they generally turned animals out on it to restore its fertility.",
+                  "若し地力を消耗すれば動物を放つて其回復を計るを常とせり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Indenture, slavery and household labor",
+          "heading": "",
+          "rows": [
+            [
+              18,
+              [
+                [
+                  "For labor in colonial times, workers were brought in from Europe under contract,",
+                  "勞働は殖民時代には歐羅巴より契約的勞働者を入れ、"
+                ],
+                [
+                  "the so-called indentured servants.",
+                  "之を「インデンチャード、サーバント」と稱せり"
+                ],
+                [
+                  "People were also brought from Africa, enslaved and put to work in large numbers in the south.",
+                  "又亞弗利加より黑奴を輸入し之を奴隷となして南方に廣く使用せり、"
+                ],
+                [
+                  "As groups of nobles or wealthy men had settled the south,",
+                  "南方は貴族團體又は富豪に依て殖民せられたるために"
+                ],
+                [
+                  "plantations were common there.",
+                  "「プランテーション」となるものが多く、"
+                ],
+                [
+                  "These commercial settlements grew chiefly tobacco, rice and cotton",
+                  "主として煙草、米、棉花等を栽培する企業的殖民の場所にして"
+                ],
+                [
+                  "and employed many such laborers.",
+                  "此等の勞働者を多く使用せり。"
+                ]
+              ]
+            ],
+            [
+              18,
+              [
+                [
+                  "In the middle and northern regions, however, the settlers were largely “freemen,”",
+                  "之に反し中部より北部に至つては「フリー、メン」"
+                ],
+                [
+                  "immigrants of middling or lesser means, most of whom had come with the permission of chartered companies.",
+                  "（中流以下の移住者にして多くは特許會社の許可に依て移住したる者）"
+                ],
+                [
+                  "In other words, many of the immigrants were farmers.",
+                  "即ち農業的移住民が多かりき。"
+                ],
+                [
+                  "Even so, during the colonial period their economic circumstances were very modest.",
+                  "然れども殖民地時代に於ては其經濟は極めて程度低くして"
+                ],
+                [
+                  "Farmers lived in exceedingly small huts,",
+                  "農業者の住居する所は甚だ狹隘なる小屋なりき、"
+                ],
+                [
+                  "and farming generally meant hand labor.",
+                  "農業の方法は凡て人力を要する手作農業にして"
+                ],
+                [
+                  "Even where they employed cattle or horses, they used horses to tread out the grain at threshing time.",
+                  "牛馬を使役しても脫禾の如きは馬の力を借りて踏落せり、"
+                ]
+              ]
+            ],
+            [
+              18,
+              [
+                [
+                  "They went on cultivating crops without manure",
+                  "從つて作物栽培の如きも無肥料の耕作を續け、"
+                ],
+                [
+                  "and took it as the farmer’s proper task to support himself.",
+                  "農業は自給自立を以て本分となし、"
+                ],
+                [
+                  "Those who lived in village settlements provided their own food and clothing through a common economy.",
+                  "農村の部落に住むものは共通經濟にして衣食共に自給するを農業の本職とせり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Introducing crops from Europe",
+          "heading": "",
+          "rows": [
+            [
+              18,
+              [
+                [
+                  "If we trace the history of agriculture, much of its progress has come",
+                  "凡ろ農業の進步は其歷史を尋ぬれば"
+                ],
+                [
+                  "from the introduction of new crops or the raising of new breeds of animals.",
+                  "或は新作物の輸入或は動物の新種類の飼育等に基因するもの多し、"
+                ],
+                [
+                  "Agriculture in the American colonies advanced on this same principle.",
+                  "米國の殖民時代の農業も亦此原則を追つて進步せるものなり、"
+                ],
+                [
+                  "The agriculture of the existing inhabitants was so rudimentary",
+                  "現住者の農業は極めて幼稚にして"
+                ],
+                [
+                  "that it offered the newcomers little to draw on.",
+                  "新移住者の採つて以て據るべきもの殆なし、"
+                ],
+                [
+                  "If they found a new crop still unknown to cultivation in Europe, they could readily add it",
+                  "只歐羅巴に於て未だ栽培せられざる新作物ありとせば直に移住者の栽培作物中"
+                ]
+              ]
+            ],
+            [
+              19,
+              [
+                [
+                  "to the crops grown by the immigrants.",
+                  "に入るべきものにして"
+                ],
+                [
+                  "They therefore set about introducing, first one and then another, the crops cultivated in Europe.",
+                  "夫より漸次に歐羅巴に於て栽培せる作物を殖民地に入るゝことを力めたるものなり、"
+                ]
+              ]
+            ],
+            [
+              19,
+              [
+                [
+                  "Maize was an indigenous crop. Settlers first cultivated it in Virginia in 1609.",
+                  "玉蜀黍の如きは在來の作物にて移住者が千六百〇九年に之を「バージニア」州に於て始めて栽培せり。"
+                ],
+                [
+                  "Wheat had already been grown in America. It reached Massachusetts in 1602.",
+                  "小麥は曾て米國に於て栽培せられたる作物なるが千六百〇二年に「マサチューセッツ」州に入りたるものなり。"
+                ],
+                [
+                  "Settlers in New England grew rye in 1648.",
+                  "「ライ」麥は千六百四十八年に「ニューイングランド」州の殖民地に之を栽培せり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Buckwheat, tobacco, cotton and rice",
+          "heading": "",
+          "rows": [
+            [
+              19,
+              [
+                [
+                  "In the course of the century from the beginning of the seventeenth,",
+                  "殖民事業は十七世紀の初より一世紀の間、"
+                ],
+                [
+                  "different peoples and associations undertook colonization at many points along the Atlantic coast.",
+                  "太西洋沿岸の各所にて各國民及び各種團體に依て爲されたるが"
+                ],
+                [
+                  "The origins of crop growing consequently varied a great deal from place to place.",
+                  "故に作物栽培の起源の如き斯くの如く區々に亙れる次第なり。"
+                ]
+              ]
+            ],
+            [
+              19,
+              [
+                [
+                  "Buckwheat reached Manhattan Island in New York in 1625,",
+                  "蕎麥は千六百二十五年に「ニューヨーク」州の「マンハッタン」島に入れられ、"
+                ],
+                [
+                  "and beans came to Manhattan in 1644.",
+                  "千六百四十四年には菜豆類を「マンハタン」島に入れたり。"
+                ],
+                [
+                  "Potatoes were grown at Plymouth in 1629,",
+                  "馬鈴薯は千六百二十九年に「プリマウス」の殖民地に之を栽培し、"
+                ],
+                [
+                  "and cultivation of apples began near Boston in 1639.",
+                  "苹果は千六百三十九年に「ボストン」附近に始めて之を栽培せり、"
+                ]
+              ]
+            ],
+            [
+              19,
+              [
+                [
+                  "Seeing the Indigenous people use tobacco, the settlers began growing it.",
+                  "煙草は土人の之を用ふることを見て栽培を始めたるものにして"
+                ],
+                [
+                  "In 1646 the Dutch settlers introduced it into New York.",
+                  "千六百四十六年に和蘭陀の殖民者が「ニューヨーク」州に之を入れたり、"
+                ],
+                [
+                  "The same settlers had introduced flax in 1626.",
+                  "亞麻も同國殖民者に依て千六百二十六年に入れられたり。"
+                ],
+                [
+                  "Hemp was tried in Virginia around 1648,",
+                  "大麻は「バージニア」州に千六百四十八年前後に試みられ、"
+                ],
+                [
+                  "and indigo in Louisiana in 1718.",
+                  "蓼藍は「ルイジアナ」州に千七百十八年に試みられたり。"
+                ]
+              ]
+            ],
+            [
+              19,
+              [
+                [
+                  "Cultivation of sugar cane began in Louisiana in 1751.",
+                  "甘蔗の栽培は千七百五十一年に「ルイジアナ」州に始められ、"
+                ],
+                [
+                  "Rice was brought from the island of Madagascar and grown in Carolina in 1694,",
+                  "米は千六百九十四年に「カロライナ」州に「マダカスカル」島より入れて栽培し、"
+                ],
+                [
+                  "and experiments with cotton took place in Virginia in 1621.",
+                  "棉花は千六百二十一年に「バージニア」州に其試驗を施せり、"
+                ],
+                [
+                  "Thus over the course of a century,",
+                  "斯く一世紀間に亙り"
+                ],
+                [
+                  "the various colonies came to farm with cereals, fruit trees and fiber crops previously unknown in the New World.",
+                  "各所の殖民地は新大陸に從來なき穀類、果樹、纖維作物等を入れて農業を經營するに至れり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Cattle, horses, sheep and pigs",
+          "heading": "",
+          "rows": [
+            [
+              19,
+              [
+                [
+                  "Just as the new settlements had few cultivated crops,",
+                  "新殖民地に於ては斯く栽培作物の種類の少なかりしと同樣に"
+                ],
+                [
+                  "so too they had exceedingly few useful species of animals.",
+                  "有用動物の種類乏しく、"
+                ],
+                [
+                  "The settlers tried raising new kinds themselves.",
+                  "其新種類の飼育が殖民者に依て試みられたり、"
+                ],
+                [
+                  "The Plymouth Company, for instance, brought cows from England.",
+                  "即ち牝牛は「プリマウス」會社に於て之を英國より入れたり、"
+                ],
+                [
+                  "Their price in 1636",
+                  "其價は千六百三十六年"
+                ]
+              ]
+            ],
+            [
+              20,
+              [
+                [
+                  "was $125 to $150 a head, a considerable sum for the time.",
+                  "に於て一頭百二十五弗乃至百五十弗にして其當時は餘程高價のものと認められしものなり。"
+                ]
+              ]
+            ],
+            [
+              20,
+              [
+                [
+                  "Horses had already come from Europe in the fifteenth century at the time of Columbus’s discovery.",
+                  "馬は十五世紀に於て「コロンブス」の發見當時旣に歐羅巴より入れられたるものにして"
+                ],
+                [
+                  "In the sixteenth century Spanish settlers brought them to Florida,",
+                  "十六世紀にも西班牙の殖民者が「フロリダ」州に之を入れ、"
+                ],
+                [
+                  "and in 1609 the Virginia settlers imported them.",
+                  "又千六百〇九年には「バージニア」の殖民者が之を輸入せり。"
+                ],
+                [
+                  "Sheep, too, reached Virginia in 1609.",
+                  "羊も亦千六百〇九年に「バージニア」州に入れられたり。"
+                ],
+                [
+                  "Pigs were brought to Cuba and raised there at the time of Columbus’s discovery.",
+                  "豚は「コロンブス」の發見當時に持ち來りて「キュバ」島に飼育し、"
+                ],
+                [
+                  "As early as 1538, de Soto brought them to America.",
+                  "千五百三十八年には早くも「デ、ソト」氏が之を米國に輸入せり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Three centuries of change",
+          "heading": "",
+          "rows": [
+            [
+              20,
+              [
+                [
+                  "Agriculture takes years to develop.",
+                  "農業の進步發展は歲月を要するものにして"
+                ],
+                [
+                  "In the American colonies, as we have seen, year after year",
+                  "米國の殖民地時代の農業は斯くの如く年月を追ふて"
+                ],
+                [
+                  "they transplanted the agricultural practices of the more advanced countries of Europe,",
+                  "或は動物飼育に或は植物栽培に歐羅巴の先進國の農業を此處に移して"
+                ],
+                [
+                  "now in animal husbandry, now in crop cultivation, and so made gradual progress.",
+                  "其發展を徐々に進むることゝなり、"
+                ],
+                [
+                  "Today nearly a hundred million people live there,",
+                  "今は一億に近き人口を有し、"
+                ],
+                [
+                  "and crops are sown on over 120 million chō of farmland (1910 statistics).",
+                  "一億二千萬町步以上の農業地に（千九百十年の統計）作物を播種し、"
+                ],
+                [
+                  "Gross output has reached nearly ten billion dollars,",
+                  "殆んど百億弗の全產額を擧るに至れり"
+                ],
+                [
+                  "or twenty yen per tan.",
+                  "（之を一反當に換算するときは二十圓となる）"
+                ],
+                [
+                  "All this has come about in the space of just three centuries.",
+                  "之僅に三百年の星霜の間に現出せる現象なり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Crown title and the rights of prior inhabitants",
+          "heading": "",
+          "rows": [
+            [
+              20,
+              [
+                [
+                  "Let me add a word here about the land system.",
+                  "今其田制に就て尙一言せんに、"
+                ],
+                [
+                  "As I said above, the thirteen colonies had different origins.",
+                  "曩に述べたる如く十三州の殖民地は殖民の起源を異にし、"
+                ],
+                [
+                  "Some were undertakings of companies, some of great individual landowners,",
+                  "或は會社に依て企業され、或は個人の大地主に依て企てられたるもの、"
+                ],
+                [
+                  "others the work of individuals acting separately.",
+                  "或は全く個々人に依てなされたるもの等ありと雖も"
+                ],
+                [
+                  "Yet as English colonies all recognized the king’s paramount right over the land,",
+                  "其英國の殖民地でありては凡て皆國王の土地に對する最大の權利を承認せるものなり"
+                ],
+                [
+                  "on grounds of discovery, acquisition or prior possession.",
+                  "之れ發見、或は獲得、或は占有等の權利に基因するものなり。"
+                ]
+              ]
+            ],
+            [
+              20,
+              [
+                [
+                  "In granting land rights to his subjects, the king, as was then the feudal custom,",
+                  "而して國王は國民に其土地の權利を附與するに當り當時は封建時代なりしため、"
+                ],
+                [
+                  "allowed them to establish manors in the new colonies",
+                  "新殖民地に莊園を設くることを許可せり、"
+                ],
+                [
+                  "and granted them local self-government as well.",
+                  "又之に伴ふて地方の自治制を許可せり、"
+                ],
+                [
+                  "This was a prerogative of the Crown, and all private rights derived from it.",
+                  "而してこれは國王の有する特權にして、凡ての私權は之より出づるものなり。"
+                ]
+              ]
+            ],
+            [
+              20,
+              [
+                [
+                  "How far, then, did they recognize the rights of the existing inhabitants?",
+                  "然らば現住者の權利は如何なる程度迄認められたるかと云ふに、"
+                ],
+                [
+                  "Even then they recognized the Indigenous people’s right of residence.",
+                  "土人の居住權は當時にありても認められたりき、"
+                ],
+                [
+                  "Even though the king’s right was absolute and unlimited,",
+                  "王の權利は絕對無限なりしも"
+                ]
+              ]
+            ],
+            [
+              21,
+              [
+                [
+                  "it was held that one had to acquire title to land with due recognition of the Indigenous right of residence.",
+                  "土地の所有權は土人の居住權を認めたる上に獲得すべきものとせられたり、"
+                ],
+                [
+                  "In other words, they recognized the rights of the Indigenous people as natural rights,",
+                  "即ち土人の權利は自然の權利と認められるものにして"
+                ],
+                [
+                  "and it fell to the king or the authorities to protect them.",
+                  "此權利は國王か當局者が保護すべきものとせり。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "4": [
+              [
+                1,
+                5,
+                "The exception for Penn"
+              ],
+              [
+                2,
+                16,
+                "Who is a 現住者?"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Purchase and conquest",
+          "heading": "",
+          "rows": [
+            [
+              21,
+              [
+                [
+                  "To acquire those rights one therefore had to buy them or, if there were no alternative, conquer the land.",
+                  "故に之を獲得せんには買收によるか又は餘義なき場合には征服に依るべきものにして"
+                ],
+                [
+                  "The king might carry out the purchase or conquest directly,",
+                  "其買取又は征服は國王直接のこともあれど"
+                ],
+                [
+                  "or others might do so with his permission.",
+                  "國王の許可を受けたるものが之を爲すことゝせり。"
+                ],
+                [
+                  "The Indigenous people, however, were forbidden to sell land to outsiders unconnected with the colony.",
+                  "而して土人は其殖民地の關係者以外の者に土地を賣ることを禁ぜられたり。"
+                ]
+              ]
+            ],
+            [
+              21,
+              [
+                [
+                  "A royal grant of land implied the purchase of the rights of its Indigenous inhabitants.",
+                  "國王よりの土地の交附は土人の權利の買收を意味せり、"
+                ],
+                [
+                  "Of course communications were poor at the time,",
+                  "勿論當時は交通不便にて"
+                ],
+                [
+                  "and the home government could not always exercise supervision in the new colonies.",
+                  "本國政府の監督が新殖民地に行はれざることもありたるを以て"
+                ],
+                [
+                  "The governments established in the colonies therefore enjoyed virtually independent powers.",
+                  "殖民地に建設せる政府は殆んど獨立の權能を有せり。"
+                ],
+                [
+                  "Some settlers also emigrated without permission from home",
+                  "亦移住者も本國の許可なくして移住し"
+                ],
+                [
+                  "and obtained land by purchasing it directly from the Indigenous people.",
+                  "直接土人より買收して土地を得たるものあり、"
+                ],
+                [
+                  "Connecticut is one example.",
+                  "例へば「コンネクチカット」の如きは之なり。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                1,
+                5,
+                "Prior rights"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Two companies and an overlapping grant",
+          "heading": "",
+          "rows": [
+            [
+              21,
+              [
+                [
+                  "At the outset of colonization in the seventeenth century, however,",
+                  "然し乍ら十七世紀に殖民事業を起すに當り"
+                ],
+                [
+                  "the British government’s policy was to grant land to powerful colonizing companies",
+                  "英國政府の採れる方針は有力なる殖民會社に其土地を交附して"
+                ],
+                [
+                  "and put them directly in charge of colonization.",
+                  "會社をして直接に殖民事業に當らしむるにあり、"
+                ],
+                [
+                  "In 1606, for instance, in the colonization of New England,",
+                  "即ち千六百〇六年に於て「ニュー、イングランド」地方の殖民地の如きは"
+                ],
+                [
+                  "they divided it in two.",
+                  "之を二分して、"
+                ],
+                [
+                  "They granted the territory from 34 to 38 degrees north to the London Company",
+                  "北緯三十四度乃至三十八度迄の殖民地は之を倫敦會社に附與し、"
+                ],
+                [
+                  "and that from 41 to 45 degrees to the Plymouth Company.",
+                  "四十一度乃至四十五度の殖民地は之を「プリマウス」會社に附與し、"
+                ],
+                [
+                  "The intervening territory was open to both companies for settlement.",
+                  "其中間の殖民地は兩會社が共用して殖民することを許せり。"
+                ]
+              ]
+            ],
+            [
+              21,
+              [
+                [
+                  "These companies lasted little more than a decade.",
+                  "此等の會社は存立期限が僅に十數年に過ぎざりしも"
+                ],
+                [
+                  "Settlers in turn received land from the companies,",
+                  "殖民者は更に會社より其土地を交附して"
+                ],
+                [
+                  "on which they set out to establish agricultural settlements.",
+                  "農業殖民地を起すことを企てたり、"
+                ],
+                [
+                  "The grants of land carried completely free ownership.",
+                  "其土地に對する條件は全く自由の所有權を與へたるものにして"
+                ],
+                [
+                  "They conveyed a right known as free and common tenure, that is, ownership,",
+                  "自由共通の權利即ち所有權を交附し、"
+                ],
+                [
+                  "with none of the personal service attached to land under feudal tenure",
+                  "當時の封建制の人身上の服役を土地と連關せしめず"
+                ],
+                [
+                  "and no exaction of knight service.",
+                  "又騎士の服役を徵集せざるを意味するものなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Four rules for allotting land",
+          "heading": "",
+          "rows": [
+            [
+              21,
+              [
+                [
+                  "Each company sought out shareholders",
+                  "而して各會社は株主を募つて"
+                ],
+                [
+                  "and laid down rules for allotting farmland to them or to the settlers they sent out.",
+                  "株主又は株主の送る殖民者に對して農耕地の割渡法を定めたり、"
+                ],
+                [
+                  "Here is one example.",
+                  "其一例を示せば左の如し、"
+                ]
+              ]
+            ],
+            [
+              22,
+              [
+                [
+                  "1. A shareholder holding £50 has a right to 200 acres.",
+                  "（一）五十磅を有する株主は二百英町を有する權利を有す。"
+                ]
+              ]
+            ],
+            [
+              22,
+              [
+                [
+                  "2. When a shareholder requests an allotment of land in the colony",
+                  "（二）株主は殖民地に於て土地の割渡の請求をなしたる場合に"
+                ],
+                [
+                  "and the company cannot meet the request immediately,",
+                  "會社が直に之に應じ得ざるときは"
+                ],
+                [
+                  "he may occupy half his share at a site of his choosing on undeveloped land within the colony.",
+                  "殖民地內の未開地に於て其持ち分の半を隨意に占有することを許せり。"
+                ]
+              ]
+            ],
+            [
+              22,
+              [
+                [
+                  "3. Where a site within the colony has been designated as a town,",
+                  "（三）殖民地中に市街地として選定せられたるものあるときは"
+                ],
+                [
+                  "settlers must build there and nowhere else.",
+                  "殖民者は他の場所に建築をなすべからざることゝせり、"
+                ],
+                [
+                  "If, however, no town lot can be allotted within ten days of arrival,",
+                  "然し移住後十日間に市街の割渡不可能の時は"
+                ],
+                [
+                  "a shareholder with £50 may choose half an acre to improve for himself.",
+                  "五十磅の株主は半英町を改良することを任意に選定し得る樣に定めたり。"
+                ]
+              ]
+            ],
+            [
+              22,
+              [
+                [
+                  "4. When a shareholder sends settlers to a colony,",
+                  "（四）株主は殖民地に向つて殖民者を送る時には"
+                ],
+                [
+                  "he assigns them 50 acres.",
+                  "五十英町を割渡し、"
+                ],
+                [
+                  "When settlers other than shareholders make the crossing,",
+                  "株主以外のものゝして移住者が渡航したる時は"
+                ],
+                [
+                  "the company grants the head of the household 50 acres,",
+                  "戶主に對し五十英町を會社が附與し、"
+                ],
+                [
+                  "and in every case the company issues the deed certifying ownership.",
+                  "土地の所有を證明する地券は凡て會社より之を與ふ"
+                ]
+              ]
+            ],
+            [
+              22,
+              [
+                [
+                  "On these terms settlers moved to New England",
+                  "斯かる條件の下に移住せる殖民者が「ニュー、イングランド」を始め"
+                ],
+                [
+                  "and elsewhere and began developing agricultural settlements.",
+                  "各所に移住し以て農業殖民地の開發を爲すに至れり。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "6": [
+              [
+                2,
+                17,
+                "The homestead allotment"
+              ]
+            ]
+          }
+        }
+      ],
+      "pageLabel": "p. ",
+      "navTitle": "Colonial land tenure"
+    },
+    {
+      "name": "America III",
+      "ordinal": "III",
+      "title": "The public domain and its relation to land tenure and agriculture",
+      "jpTitle": "國領地の管理及び其田制と農業關係",
+      "info": "American agriculture · pp. 22–30",
+      "sections": [
+        {
+          "title": "Thirteen states and the western lands",
+          "heading": "",
+          "rows": [
+            [
+              22,
+              [
+                [
+                  "With the American Declaration of Independence in 1776,",
+                  "米國の獨立は千七百七十六年の獨立宣言によりて"
+                ],
+                [
+                  "the thirteen Atlantic states, from Maine in the north to Georgia in the south,",
+                  "太西洋沿岸の十三州、即ち北は「メーン」州より南は「ジョージア」州に至るまでの地方を"
+                ],
+                [
+                  "joined together to form the United States of North America.",
+                  "聯合して以て北米合衆國を建設するに至りたるものなり。"
+                ],
+                [
+                  "An issue facing the new government after the War of Independence",
+                  "獨立戰爭後に新政府に起れる問題は"
+                ],
+                [
+                  "was the disposition of the public lands west of the thirteen states.",
+                  "十三州の西方にある國領地の處分に關する問題なりき。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Conflicting claims and ratification",
+          "heading": "",
+          "rows": [
+            [
+              22,
+              [
+                [
+                  "The Paris treaty of 1763 between Britain, France and the other powers",
+                  "此王領地なるものは千七百六十三年の巴里條約に依つて英佛及び其他の關係國の間に締結せられ、"
+                ]
+              ]
+            ],
+            [
+              23,
+              [
+                [
+                  "had established these Crown lands,",
+                  "之に依りて王領地が構成せらるゝことなりしと雖も"
+                ],
+                [
+                  "but their boundaries often overlapped lands previously granted by the Crown to individual colonial companies or governments.",
+                  "然も其領域は曾て各殖民會社又は政府に國王より許可を與へたる土地と重複をなせるもの多かりき、"
+                ],
+                [
+                  "The colonies therefore lodged protests.",
+                  "されば各殖民地よりは之に對して抗議を申出でたり、"
+                ]
+              ]
+            ],
+            [
+              23,
+              [
+                [
+                  "Before the matter could be settled, however, the Revolution broke out.",
+                  "然るに其解決を告げざる內に革命の戰爭起り"
+                ],
+                [
+                  "The colonies occupied the territory by force and seemed to have regained their rights.",
+                  "兵力を以て各殖民地は之を占有するに至つて其權利を回復せるの觀あり。"
+                ],
+                [
+                  "Yet the lands that had belonged to the Crown overlapped even in the records of the colonies themselves.",
+                  "然れども其王領地なるものは各殖民地の記錄に於ても相互に重複せる土地尠なからざりき、"
+                ],
+                [
+                  "These boundary disputes threatened at times to break up the Union",
+                  "此境界爭論は或は聯邦の結合を破壞するに至る迄に"
+                ],
+                [
+                  "and greatly complicated negotiations.",
+                  "其約議を複雜ならしむるに至り、"
+                ],
+                [
+                  "Things reached the point where states were prepared to refuse to ratify the United States Constitution.",
+                  "之れがために遂に米國の憲法を各州に於て批准することを拒むの情勢となれり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Cessions to the federal government",
+          "heading": "",
+          "rows": [
+            [
+              23,
+              [
+                [
+                  "People gradually came to see that prolonging such disputes at the nation’s founding was against the national interest.",
+                  "如斯き政爭を建國の初に長く繼續するは國家の利益にあらざることを國民が認むるに至り"
+                ],
+                [
+                  "One after another the states gave up their claims in favor of the central government,",
+                  "遂に各州其中央政府の爲めに其主張せる權利を犧牲に供し"
+                ],
+                [
+                  "thus creating the public domain.",
+                  "以て國領地なるものを造成するに至れり。"
+                ],
+                [
+                  "Meanwhile, in part of Virginia, centrally placed among the thirteen states,",
+                  "而して一方には十三州の中央なる「バージニア」の一小區域を"
+                ],
+                [
+                  "they established the District of Columbia as a politically neutral district",
+                  "政治上の中區域となし「ディストリクト、オブ、コロンビア」を造り"
+                ],
+                [
+                  "and made it the seat of the central government.",
+                  "以て中央政府の所在地と定め"
+                ],
+                [
+                  "Only then did the United States lay firm foundations and secure the substance of independence.",
+                  "茲に始めて米國の基礎堅固となり獨立の實をあげ得るに至れり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The Ohio country",
+          "heading": "",
+          "rows": [
+            [
+              23,
+              [
+                [
+                  "The first public lands under the central government were those west of the Alleghenies that the states had ceded to it.",
+                  "中央政府の支配する國領地の第一は即ち各州より中央政府に讓與せる「アレゲニー」以西の土地にして"
+                ],
+                [
+                  "They included lands northwest of the Ohio River",
+                  "「オハイオ」河の北西部にあるものと、"
+                ],
+                [
+                  "and lands extending southwest of the river.",
+                  "此河の西南部に亙れるものとを含有せるものにして"
+                ],
+                [
+                  "East of the Mississippi and west of the Alleghenies,",
+                  "「ミシシッピー」の東、「アレゲニー」の西なり"
+                ],
+                [
+                  "these were the most fertile lands in the United States, with a great agricultural future.",
+                  "米國の最も肥沃なる土地を有する將來有力なる農業地となるべき地方なりき、"
+                ],
+                [
+                  "Their area was 704,955.91 square miles, about twice the area of Japan.",
+                  "而して其面積は七十萬四千九百五十五、九一平方哩にして日本の面積の約二倍に相當す。"
+                ]
+              ]
+            ],
+            [
+              23,
+              [
+                [
+                  "The formation of the public domain had momentous consequences",
+                  "國領地の構成は"
+                ],
+                [
+                  "for the development of American agriculture as well as its politics and economy.",
+                  "米國の政治上のみならず經濟上殊に農業の發展に對して重大なる關係を有するものなり、"
+                ],
+                [
+                  "To open up this land, settle it and expand the resources of the republic",
+                  "之を開發し人民を植ゑ以て共和國の實力を擴張するは最も重要なることに屬し、"
+                ],
+                [
+                  "was of the first importance. In this way the foundations of the new nation could be secured.",
+                  "之が確定は新國家の基礎を建設せるものと稱することを得、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The Mississippi and New Orleans",
+          "heading": "",
+          "rows": [
+            [
+              23,
+              [
+                [
+                  "After these cessions by the states, the American government adopted a continental policy.",
+                  "此各州の讓與あつて以來、米國政府は益々大陸的政策を採り、"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "It aimed beyond the founding of a new nation east of the Mississippi.",
+                  "獨り「ミシシッピー」河以東に新合衆國を建設するのみならず"
+                ],
+                [
+                  "Developing the west required free navigation of the Mississippi",
+                  "西部地方の開發には「ミシシッピー」河の自由航行と"
+                ],
+                [
+                  "and above all possession of New Orleans at its mouth.",
+                  "其咽喉たる「ニューオルレアン」の占有とは極めて重要なるものと見做され、"
+                ],
+                [
+                  "Acquisition of this region seemed indispensable to developing America’s resources",
+                  "此等地方の獲得は米國の富源の開發上、"
+                ],
+                [
+                  "and extending its influence west of the Mississippi.",
+                  "又「ミシシッピー」以西の西部地方に迄其權力を及ぼす上に於て必要欠くべからざるものとせられたり、"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "Many statesmen on both sides saw this coming, whether they favored centralization",
+                  "此は啻に中央集權の主義を取れる政治家のみならず"
+                ],
+                [
+                  "or local autonomy.",
+                  "地方分權の主義を取れる政治家も此等先見の明を有せるもの尠なからずして"
+                ],
+                [
+                  "All alike awaited their opportunity.",
+                  "等しく其機會の到來を俟ちつゝありしなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The Louisiana Purchase",
+          "heading": "",
+          "rows": [
+            [
+              24,
+              [
+                [
+                  "The vast territory west of the Mississippi had long lain within Spain’s sphere of influence,",
+                  "然るに「ミシシッピー」以西の大陸地は從來西班牙の勢力範圍に屬せるものが"
+                ],
+                [
+                  "but after the French Revolution, Spain ceded it to France.",
+                  "佛國革命後西班牙より之を佛國に讓與し、"
+                ],
+                [
+                  "As Napoleon asserted his supremacy in Europe,",
+                  "「ナポレオン」が歐羅巴に於き覇業を施すに當つて"
+                ],
+                [
+                  "the disposition of these new lands fell into his hands.",
+                  "「ナポレオン」の手に依つて此新大陸の處分が爲さるゝことゝなれり。"
+                ],
+                [
+                  "Napoleon wished to cede them to the American government for 225 million francs.",
+                  "「ナポレオン」は二億二千五百萬フランの價額を以て米國政府に之を讓與せんことを望めり、"
+                ],
+                [
+                  "Presumably he felt the need at the time to raise money for his wars.",
+                  "蓋し其當時「ナポレオン」は戰爭に對する軍備の調達上其必要を感じ居りし爲めなり。"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "This vast territory thus came into the possession of the United States government.",
+                  "此廣漠たる土地は遂に米國政府の領有する所となり"
+                ],
+                [
+                  "Starting at the mouth of the Mississippi it stretched ever farther northwest to the Pacific,",
+                  "「ミシシッピー」の河口より始まり益々西北に進み遂に太平洋岸に達し"
+                ],
+                [
+                  "covering an area larger even than the original thirteen states and the existing public lands together.",
+                  "從來の十三州及び國領地よりは更に大なる面積を有せり。"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "The American diplomats stationed in Europe felt they must seize the opportunity.",
+                  "歐羅巴駐在の米國外交官は此好機逸すべからずとなし"
+                ],
+                [
+                  "They secured from Napoleon a further cession of vast undeveloped lands known as Louisiana,",
+                  "「ナポレオン」より更に「ルイジアナ」州なる名稱を以て知られたる未開の大國の割讓を受けて"
+                ],
+                [
+                  "adding 1,182,751 square miles.",
+                  "百十八萬二千七百五十一平方哩の大面積を加へたり、"
+                ],
+                [
+                  "The cost came to just over $27,267,621,",
+                  "之がために支出せる費用は二千七百二十六萬七千六百二十一弗餘にして"
+                ],
+                [
+                  "and the year was 1803.",
+                  "千八百〇三年のことなり。"
+                ],
+                [
+                  "This acquisition, known as the Louisiana Purchase,",
+                  "而して此新領土の獲得は「ルイジアナ、パーチェース」と呼ばるゝものにて"
+                ],
+                [
+                  "accounted for nearly half the total area of the public domain.",
+                  "其面積は總國領地の殆んど半に達す。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Expansion from Florida to Alaska",
+          "heading": "",
+          "rows": [
+            [
+              24,
+              [
+                [
+                  "The creation of the public domain began with the cessions by the states",
+                  "國領地の構成は各州の讓與を初として"
+                ],
+                [
+                  "and ended with the purchase of Alaska.",
+                  "「アラスカ」の購買を以て終りとなし"
+                ],
+                [
+                  "Nearly eighty years elapsed between the two.",
+                  "其間殆んど八十年を經過せり、"
+                ]
+              ]
+            ],
+            [
+              25,
+              [
+                [
+                  "The states began ceding land in 1781 and Alaska was purchased in 1867.",
+                  "即ち各州の讓與は千七百八十一年に始まり「アラスカ」の購買は千八百六十七年を以て行はれたり。"
+                ],
+                [
+                  "The total area came to more than 2,784,000 square miles,",
+                  "其總面積は二百七十八萬四千平方哩以上にして"
+                ],
+                [
+                  "and the cost to over $88 million,",
+                  "其費用は八千八百萬弗餘なり"
+                ],
+                [
+                  "or 4.75 cents an acre.",
+                  "之を一英町に換算するときは四、七五仙に該當す。"
+                ]
+              ]
+            ],
+            [
+              25,
+              [
+                [
+                  "Alaska was ceded by Russia, and the purchase price was $7.2 million.",
+                  "「アラスカ」は露國より割讓を受けたるものにして其購買費用を償却せること七百二十萬弗なり。"
+                ],
+                [
+                  "Other acquisitions included Florida from Spain,",
+                  "其他西班牙よりは「フロリダ」を求め、"
+                ],
+                [
+                  "the cession of New Mexico from Mexico,",
+                  "「メキシキ」よりは「ニュー、メキシコ」の讓與を受け、"
+                ],
+                [
+                  "and the annexation of Texas.",
+                  "「テキサス」州は之を合併したるものなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A question of administration",
+          "heading": "",
+          "rows": [
+            [
+              25,
+              [
+                [
+                  "The expansion of the United States over those eighty years was so great",
+                  "以上八十年間に於ける米領土の擴張は頗る廣大にして"
+                ],
+                [
+                  "that the original thirteen states accounted for barely a fifth of the total.",
+                  "獨立十三州の面積の如き僅に其五分の一に過ぎざるの現象を呈し"
+                ],
+                [
+                  "American territory came to stretch from the Atlantic in the east to the Pacific in the west.",
+                  "東は大西洋沿岸より西は太平洋沿岸に至る迄其領土を擴めたるものなり。"
+                ]
+              ]
+            ],
+            [
+              25,
+              [
+                [
+                  "At the time, great stretches of this vast public domain showed scarcely a trace of human presence.",
+                  "斯くの如き廣大なる國領地は當時殆んど人跡を見ざる土地多く、"
+                ],
+                [
+                  "The statistics for 1800 put its population at only a little over 50,000.",
+                  "千八百年の統計によれば國領地には僅に五萬人餘の人口を有するに過ぎざりき。"
+                ],
+                [
+                  "Of the lands ceded by the states, some 400,000 square miles,",
+                  "其各州より讓與せる國領地は四十萬平方哩を算し"
+                ],
+                [
+                  "those west of the Alleghenies, north of the Ohio and in the southern states",
+                  "「アレゲニー」山の西、「オハイオ」の北及び南の諸州にて"
+                ],
+                [
+                  "were exceptionally fertile farmland.",
+                  "農地として最も肥沃なる所なり。"
+                ]
+              ]
+            ],
+            [
+              25,
+              [
+                [
+                  "After the War of Independence, settlers in adjacent regions",
+                  "茲を以て獨立戰爭の結了せる後に於て之に接近せる地方の殖民者は"
+                ],
+                [
+                  "wanted to establish new settlements in these lands.",
+                  "更に新殖民を此等の地方に起さんと欲し"
+                ],
+                [
+                  "The new government therefore saw the need to dispose of the land",
+                  "此處に新政府に於て土地を處分して"
+                ],
+                [
+                  "by leasing it or selling it to the immigrants.",
+                  "移住者のために貸下又は賣拂を爲す必要を認めたり、"
+                ],
+                [
+                  "Otherwise people would inevitably enter at will, occupy unopened land,",
+                  "然らずるときは任意に此等の地方に入つて未開地を占有し"
+                ],
+                [
+                  "and take up farming in increasing numbers until order became impossible to maintain.",
+                  "農業を起す者が增加して秩序を立つるに至らざるは明白なる事實となれり。"
+                ]
+              ]
+            ],
+            [
+              25,
+              [
+                [
+                  "Thus the proper management of the public lands",
+                  "茲に於てか國領地の適當なる管理法なるものは"
+                ],
+                [
+                  "became an important political question at the founding of the United States.",
+                  "米國の建國の初に於て重要なる政治問題となれり。"
+                ],
+                [
+                  "There were two sides to putting these lands in order,",
+                  "之を管理するに當つて其行政に當ること、"
+                ],
+                [
+                  "their administration and the adoption of an appropriate method for disposing of the land itself.",
+                  "其土地の處分に亙ることゝは之を兩樣に分けて適當の方法を取るの必要起れり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How a territory became a state",
+          "heading": "",
+          "rows": [
+            [
+              26,
+              [
+                [
+                  "Each state had its own territory and constitution under which it governed itself.",
+                  "各州は各々一定の土地を有し、各々其憲法を以て州內の政治を行ふために"
+                ],
+                [
+                  "After ceding these public lands to the central government, the states had no further part in their affairs.",
+                  "此等の國領地に對しては、中央政府に讓與せる後は何等の關係をも有せざるが"
+                ],
+                [
+                  "The central government could, however, retain the power to administer them directly",
+                  "故に中央政府は此等國領地に對して行政權を保留して直轄するか"
+                ],
+                [
+                  "or establish a territorial government before admission to the Union.",
+                  "或は未入州地として地方政廳を建設し"
+                ],
+                [
+                  "It could allow self-government in administration, justice, finance and the like,",
+                  "之をして行政、司法、財政等殆ど自治を許して"
+                ],
+                [
+                  "so that the territory could govern itself as a republic or something very much like one.",
+                  "共和政治の或形式を備へたる政治を行はしむることを以て可となす。"
+                ],
+                [
+                  "It did not yet qualify, however, to send representatives to Congress.",
+                  "但し未だ米國國會には代表者を送るの資格を有せざるものとせり。"
+                ]
+              ]
+            ],
+            [
+              26,
+              [
+                [
+                  "The central government appointed a governor",
+                  "而して知事は中央政府に於て之を任命することゝなし"
+                ],
+                [
+                  "and set up a local assembly, giving government a representative form.",
+                  "地方の議會を置きて代議政體の形式を取らしめ、"
+                ],
+                [
+                  "It entrusted all the work of administration to this government and guaranteed the rights of the local population.",
+                  "凡ての行政機關の運用を許し其地方の人民の權利を保證し、"
+                ],
+                [
+                  "It upheld liberty to the fullest extent, gave the people equal rights before the courts,",
+                  "自由を最も尊重し平等の權利を法庭に有せしめ、"
+                ],
+                [
+                  "and allowed the same freedom of publication as in the states.",
+                  "其他出版の自由等何等他州と異なるなく、"
+                ],
+                [
+                  "When the territory reached a certain stage of development,",
+                  "其發達が或程度に達すれば"
+                ],
+                [
+                  "that is, when its population equaled that of the least populous state,",
+                  "即ち其人口が州中の最も少なき人口を有するものと對等になりたるときは"
+                ],
+                [
+                  "the territorial government could join the Union.",
+                  "其地方政府は聯邦の中に加入し得ることゝせり。"
+                ]
+              ]
+            ],
+            [
+              26,
+              [
+                [
+                  "As the number of immigrants grew, local governments arose throughout the public lands.",
+                  "故に國領土に於ける地方政府は移民の增加するに從ひ遂には國領土の各所に之を設くるに至れり。"
+                ],
+                [
+                  "Each in turn entered the Union, creating many new states.",
+                  "而して漸次之を聯邦に加入せしめて幾多の新州を生じ、"
+                ],
+                [
+                  "These joined the original thirteen states in submitting to the Constitution of the United States,",
+                  "初めの十三州に加入して米國の憲法に從はしむることゝなし"
+                ],
+                [
+                  "bringing the number from thirteen to over forty.",
+                  "十三州は遂に四十餘州に增加せり。"
+                ],
+                [
+                  "This provision of the Ordinance of 1787",
+                  "此條令は千七百八十七年の條令として知らるゝものにして"
+                ],
+                [
+                  "occupies a place of the first importance in American political history.",
+                  "米國の政治史上最も重要なる位置を占むるものなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The General Land Office",
+          "heading": "",
+          "rows": [
+            [
+              26,
+              [
+                [
+                  "With this ordinance the political organization took shape.",
+                  "此條令を以て政治上の組織は其成立を見たるも"
+                ],
+                [
+                  "The central government kept the disposition of the land in its own hands, leaving none of it to the local governments.",
+                  "土地の處分法は全く地方政府に任せずして中央政府自ら其管理を司ることゝなれり。"
+                ],
+                [
+                  "Management of the land required an appropriate agency,",
+                  "此土地の管理を爲すためには相當の機關を要すものとし、"
+                ],
+                [
+                  "so the General Land Office was established in 1812.",
+                  "千八百十二年に土地總務局の設立を見るに至れり。"
+                ]
+              ]
+            ],
+            [
+              26,
+              [
+                [
+                  "Even after its establishment the General Land Office had no independent status.",
+                  "此土地總務局は獨立の機關にあらずして"
+                ],
+                [
+                  "At first it came under the Treasury, then passed to the Interior Department,",
+                  "初は大藏省に屬し、後に內務省の所屬に移り"
+                ],
+                [
+                  "where it remains a bureau to this day.",
+                  "現今も內務省の一部局を造る。"
+                ],
+                [
+                  "Local branches in the districts of the public domain",
+                  "國領地の或地方には分局を置き"
+                ]
+              ]
+            ],
+            [
+              27,
+              [
+                [
+                  "are called land offices.",
+                  "之を土地管理局と稱す。"
+                ],
+                [
+                  "The central General Land Office is headed by a commissioner.",
+                  "中央なる土地總務局の責任者は長官なり、"
+                ],
+                [
+                  "Within it is a division for surveying the public lands, headed by a chief surveyor.",
+                  "而して此土地總務局內に國領地を測量する一課を置き測量課長を其長となす。"
+                ],
+                [
+                  "In the field surveyors do the surveying.",
+                  "地方には測量事業に從事する測量技師あり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Surveying and disposing of the land",
+          "heading": "",
+          "rows": [
+            [
+              27,
+              [
+                [
+                  "In practice they follow a uniform method of survey, divide the area into lots,",
+                  "實際に事務をとるに當つては測量の方法を一定して區劃割となし"
+                ],
+                [
+                  "and lease the lots to farmers.",
+                  "之を農業者に貸附するものなり、"
+                ],
+                [
+                  "Separate laws govern the sale and lease of these lands.",
+                  "其他土地の賣拂又は貸附には別に法律を設け"
+                ],
+                [
+                  "Central and local authorities dispose of the land under those laws.",
+                  "之に依りて中央及び地方にて處分をなし、"
+                ],
+                [
+                  "Surveyors have no direct part in their disposition.",
+                  "測量者は直接其處分に關係なし。"
+                ],
+                [
+                  "Thus the methods of survey and of disposing of land are laid down quite separately,",
+                  "故に測量の方法と土地處分の方法とは全く別々に設定せられ"
+                ],
+                [
+                  "and different people carry out the laws and regulations.",
+                  "其人を異にして法律命令を執行するものとす。"
+                ]
+              ]
+            ],
+            [
+              27,
+              [
+                [
+                  "The method of survey was a major issue in the earliest days of the public domain.",
+                  "土地の測量法は最も初代に於ては國領地の處分上重要なる問題とせられ"
+                ],
+                [
+                  "After studying it, statesmen of the day finally adopted the rectangular survey,",
+                  "當時の政治家は種々之に就て研究せる結果遂に正角的測量法を設定せることは"
+                ],
+                [
+                  "a system of great importance in disposing of two million square miles of public land.",
+                  "實に二百萬平方哩の國領地處分上重要なる部分を占めたる方法なり。"
+                ],
+                [
+                  "It profoundly affected American agriculture and greatly aided its development.",
+                  "又米國の農業に對して至大の影響を及ぼし其進步發展を助けたる所極めて大なり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The grid and the school section",
+          "heading": "",
+          "rows": [
+            [
+              27,
+              [
+                [
+                  "In colonial times the natural lie of the land fixed boundaries.",
+                  "殖民地時代には土地自然の形勢により土地の境界を定めたるを以て"
+                ],
+                [
+                  "Boundary disputes were consequently endless,",
+                  "境界の論爭絕ゆることなく、"
+                ],
+                [
+                  "and in their constant anxiety people often went to court.",
+                  "常に不安の念を抱いて健訴訟の擧に出づるの風あり、"
+                ],
+                [
+                  "The adoption of the rectangular method of surveying the public domain, however,",
+                  "然るに國領地の測量に對して正角測量法を採用するに至り、"
+                ],
+                [
+                  "removed the grounds for boundary disputes.",
+                  "境界の爭を生ずる餘地なく、"
+                ],
+                [
+                  "In the newly opened country west of the Alleghenies,",
+                  "「アレゲニー」以西の新開の地は"
+                ],
+                [
+                  "every state, county, town and village, all the way to the Atlantic coast,",
+                  "太西洋沿岸の諸州に至る迄各州、各郡、各市町村內悉く"
+                ],
+                [
+                  "was marked out like a go board.",
+                  "碁盤の目の如く區劃せられ"
+                ],
+                [
+                  "Baselines and meridians made the boundaries easy to identify.",
+                  "基線及び縱線に依て容易に其境界を知り得るに至れり。"
+                ]
+              ]
+            ],
+            [
+              27,
+              [
+                [
+                  "For a country like the United States, with open plains extending for a thousand miles",
+                  "米國の如き千里の沃野廣原"
+                ],
+                [
+                  "and no natural obstacles to a survey,",
+                  "何等測量に對して自然の地形の不便を與ふることなき國土に於ては"
+                ],
+                [
+                  "this is the most suitable method.",
+                  "此測量法が最も適當なるものなり。"
+                ],
+                [
+                  "Besides ending boundary disputes, it makes town and village self-government exceedingly convenient.",
+                  "獨り境界の論爭を絕ちたるのみならず町村の自治上最も便宜の大なるものにして"
+                ],
+                [
+                  "Nearly all townships have the same area.",
+                  "各町村は殆んど一定の面積を有し、"
+                ],
+                [
+                  "They also reserve a fixed portion of land to provide the educational facilities a self-governing community needs,",
+                  "又自治體に必要なる教育上の施設のため一定の區分を保留し"
+                ],
+                [
+                  "giving the development of free education a material foundation.",
+                  "自由教育の發達のために物質的基礎をこゝにおけり、"
+                ],
+                [
+                  "A square six miles on a side makes up one township.",
+                  "即ち六哩四方の一劃を以て一町村の面積となし、"
+                ],
+                [
+                  "Of its thirty-six square miles, two sections are reserved as school sections.",
+                  "三十六平方哩中二區を「スクール、セクション」として保留せり。"
+                ]
+              ]
+            ],
+            [
+              27,
+              [
+                [
+                  "As to the origin of this survey,",
+                  "此測量法の起源は"
+                ]
+              ]
+            ],
+            [
+              28,
+              [
+                [
+                  "it is historically unclear what precedent the United States followed in adopting it.",
+                  "歷史的には如何なる先例に依て米國が之を用ふるに至れるものなるかは不明なり、"
+                ],
+                [
+                  "It was probably the result of investigations by the statesmen of the day.",
+                  "恐らく當時の政治家が研究の上之を採用するに至れるものなるべし。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Bounties for immigrants and soldiers",
+          "heading": "",
+          "rows": [
+            [
+              28,
+              [
+                [
+                  "For the management of the public domain the United States government enacted the survey law in 1785,",
+                  "如此國領地の管理に關して米國政府は千七百八十五年に測量法を制定し、"
+                ],
+                [
+                  "laid down the territorial ordinance in 1787",
+                  "千七百八十七年に國領地條例を定め、"
+                ],
+                [
+                  "and established the General Land Office in 1812,",
+                  "千八百十二年に至り土地總務局を新設し"
+                ],
+                [
+                  "thus completing the machinery of administration.",
+                  "以て國領地管理の機關を整ふるに至れり、"
+                ],
+                [
+                  "But the laws governing sales or leases to settlers and farmers",
+                  "而して其土地の移住農業者のために賣拂又貸下をなす法律規則に至つては"
+                ],
+                [
+                  "went through repeated changes from the very beginning of that administration.",
+                  "國領地の管理以來種々なる變遷沿革を經過せり。"
+                ],
+                [
+                  "Those changes owed much to shifts in American politics, social and economic development, and the ebb and flow of migration.",
+                  "其沿革は米國の政治上の變動と社會經濟の進步、人口移動の潮流等に依て大に影響を蒙れるものなり。"
+                ]
+              ]
+            ],
+            [
+              28,
+              [
+                [
+                  "Using the public lands was a matter of the utmost importance to the American government.",
+                  "國領地を利用することは米國政府に取つて極めて重要なることにて"
+                ],
+                [
+                  "Even before the War of Independence ended, it had begun to grant undeveloped lands",
+                  "未だ獨立戰爭の終結を生ぜざる以前に於て旣に未開地を交附して"
+                ],
+                [
+                  "to encourage immigration or reward soldiers.",
+                  "移住者の獎勵又は軍人の恩賞に之を用ゐたり。"
+                ],
+                [
+                  "After independence the principal reward for veterans was a grant of land in the new territories,",
+                  "獨立戰爭後、戰役に從事せる軍人に對して與へたる主なる恩賞は新領土に於ける未開地なりき、"
+                ],
+                [
+                  "and special sales of large tracts to settlement companies",
+                  "又特別拂下をなして移住開墾會社に大地積を交附せることも"
+                ],
+                [
+                  "also took place well before the Land Office was established.",
+                  "其未だ土地總務局の開設以前に屢々行はれたり、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Land sales as a source of revenue",
+          "heading": "",
+          "rows": [
+            [
+              28,
+              [
+                [
+                  "At its founding, one of the American government’s greatest difficulties concerned finance.",
+                  "又米國の新政府が其創業の際に最も困難を感じたるものは財政にして"
+                ],
+                [
+                  "Customs duties were its sole revenue and their yield was very small.",
+                  "海關稅を以て唯一の財源としたるも其收入は甚だ僅少なりき、"
+                ],
+                [
+                  "Each state had a virtually independent government,",
+                  "而して各州には殆んど獨立政權ありて"
+                ],
+                [
+                  "and it was quite impossible for the federal government to levy national taxes within them.",
+                  "其州內に於て國稅を課することは絕對に不可能なりき、"
+                ],
+                [
+                  "Thus the new government could find no substantial source of revenue at its disposal",
+                  "然らば新政府の手に依て財政上の財源に供し得べきものは"
+                ],
+                [
+                  "apart from the new territories the states had ceded.",
+                  "各州より讓與せられたる新領土の外別に有力なるものを發見し得ざりしなり。"
+                ]
+              ]
+            ],
+            [
+              28,
+              [
+                [
+                  "So at the founding of the nation they encouraged immigration to the public lands",
+                  "茲を以て國領地に向つて可成り移住者を獎勵し"
+                ],
+                [
+                  "and sought to raise revenue by selling land.",
+                  "土地の賣拂をなして其收入を財源となすに努めたり。"
+                ],
+                [
+                  "Hence at the outset the purpose of public land management was to raise money.",
+                  "故に國領地管理の當初に於ては財源の目的を以て"
+                ],
+                [
+                  "They even arranged to sell undeveloped land on credit as well as for cash.",
+                  "未開地を賣拂ひ殊に現金を以てせざるも信用を以て之を交附するの制度を設けたり、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Settlers who arrived before the survey",
+          "heading": "",
+          "rows": [
+            [
+              28,
+              [
+                [
+                  "Yet so many purchasers failed to pay that the credit system finally collapsed.",
+                  "然るに土地の信用賣拂は代金未納者多くして遂に失敗に歸せり、"
+                ],
+                [
+                  "Meanwhile the attraction of western farmland",
+                  "然れども西部地方に於ける農業"
+                ]
+              ]
+            ],
+            [
+              29,
+              [
+                [
+                  "became widely known.",
+                  "地の有望なるとは一般に認めらるゝところとなり"
+                ],
+                [
+                  "Many people moved west from the eastern states to settle undeveloped land without government permission.",
+                  "東部諸州より西部諸州に移住する者多く、政府の許可なくして未開地に移住する者を多く出し"
+                ],
+                [
+                  "In particular, many moved at will onto land that had yet to be surveyed and divided.",
+                  "殊に測量區劃をなさゞる未開地に隨意移住者多く、"
+                ],
+                [
+                  "This complicated the administration of the public domain",
+                  "ために國領地管理に困難を生じ"
+                ],
+                [
+                  "and ultimately made it necessary to establish the General Land Office.",
+                  "遂に土地總務局の新設を促すに至れるなり。"
+                ]
+              ]
+            ],
+            [
+              29,
+              [
+                [
+                  "For unauthorized settlers the government often arranged a compromise.",
+                  "而して無願開墾者たる移住者には屢々仲裁の方法を講じ"
+                ],
+                [
+                  "If they paid the official price,",
+                  "政府の定めたる土地代價を納むるときは"
+                ],
+                [
+                  "they could keep the land they had opened up without fear of confiscation.",
+                  "其開墾せる土地を沒收することなく之を所有し得ることを許可せり、"
+                ],
+                [
+                  "The progress of surveying and subdivision could scarcely keep up with the settlers’ demands.",
+                  "蓋し測量區劃の進行は移住民の要求を充たし得ざると同時に"
+                ],
+                [
+                  "With so much land in the country and so much fertile soil,",
+                  "國土の廣き、又肥沃なる農地の多き遂に"
+                ],
+                [
+                  "increasing numbers of settlers disregarded the regulations.",
+                  "法規に從はざる移住者を多く出すに至れるものなり。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The right of preemption",
+          "heading": "",
+          "rows": [
+            [
+              29,
+              [
+                [
+                  "Public opinion, too, held that opening up and using the public lands",
+                  "又輿論も國領地の未開地は開墾利用を以て"
+                ],
+                [
+                  "would add to the nation’s wealth.",
+                  "國家の富を增すものと認め"
+                ],
+                [
+                  "To use them for revenue was, in this view, a mistake in land policy.",
+                  "之を財政の目的に用ふるは土地管理の方針を誤れるものとなせり。"
+                ],
+                [
+                  "In the light of this experience the United States government finally enacted a law for the sale of undeveloped lands",
+                  "此等の經驗により米國政府は遂に未開地賣拂法を定め"
+                ],
+                [
+                  "and recognized the existing occupant’s right of preemption.",
+                  "現住者の先占權を認めたり、"
+                ],
+                [
+                  "That is, on paying the prescribed price,",
+                  "即ち現住者にて規定の地代を拂ふときは"
+                ],
+                [
+                  "the occupant could buy without competing against anyone else.",
+                  "他の競爭を免れて買取し得ることゝせり。"
+                ],
+                [
+                  "The announcement of this law did much to reassure the immigrants.",
+                  "此法律の發表は大に移住者に安心を與へたるものなり。"
+                ]
+              ]
+            ],
+            [
+              29,
+              [
+                [
+                  "From 1850 onward immigration from Europe continued to grow,",
+                  "其後千八百五十年以來歐洲よりの移住民が益々其數を增加し"
+                ],
+                [
+                  "and agriculture in the western states advanced greatly.",
+                  "西部諸州の農業は大に進步發展するに至れり。"
+                ],
+                [
+                  "They received the right of naturalization and became good citizens of the western states.",
+                  "彼等は歸化權を與へられて西部諸州に於ける善良なる國民となり、"
+                ],
+                [
+                  "As the population increased they were able to draw up state constitutions and enter the Union.",
+                  "人口の增加するに及んでは其州に憲法を制定して聯邦の一たることを得るなり、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                1,
+                16,
+                "The earlier use of 現住者"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "From land sales to homesteads",
+          "heading": "",
+          "rows": [
+            [
+              29,
+              [
+                [
+                  "People came increasingly to regard the public domain as the nation’s great store of wealth.",
+                  "故に國民は更に國領地なるものは國家の重要なる寶庫にして"
+                ],
+                [
+                  "To develop it and tap its resources,",
+                  "之を開發して其利源を開くためには"
+                ],
+                [
+                  "they permitted immigrants of any nationality to naturalize and become citizens.",
+                  "移住民は國籍の如何を問はず之に歸化を許して其國民たることを得せしめたり、"
+                ],
+                [
+                  "The government could then grant land for nothing without exhausting its revenues",
+                  "然るときは土地の如きは無償を以て交附するも何等米國政府の財源を枯渴せしむることなく"
+                ],
+                [
+                  "and still increase the nation’s wealth through development.",
+                  "開發に依て國家の富を增進すべきなり。"
+                ],
+                [
+                  "So they went a step beyond the law on sales of undeveloped land",
+                  "遂には未開地賣拂法を一歩進めて"
+                ],
+                [
+                  "and called for something more generous still, the Homestead Act.",
+                  "更に宅田法なるものを要求するに至れり。"
+                ]
+              ]
+            ],
+            [
+              29,
+              [
+                [
+                  "The Homestead Act was a law for granting undeveloped land free of charge.",
+                  "宅田法とは未開地の無償附與法にして"
+                ],
+                [
+                  "To U.S. citizens or immigrants who had declared their intention to naturalize,",
+                  "米國の國民又は歸化の意志を告白せる移住民に對し、"
+                ],
+                [
+                  "provided they were heads of households or men aged twenty-one or over,",
+                  "一家の家長又は二十一才以上の男子には"
+                ]
+              ]
+            ],
+            [
+              30,
+              [
+                [
+                  "it allotted 160 acres of surveyed, undeveloped land for farming,",
+                  "區劃地に於て百六十英町の未開地を農業のために交附し、"
+                ],
+                [
+                  "conveying title after five years’ residence.",
+                  "五ヶ年現住の後には其所有權を與ふることゝせり。"
+                ],
+                [
+                  "Thus settlers gained title without paying $1.25 per acre",
+                  "故に移住者は一英町一、二五弗"
+                ],
+                [
+                  "or twice that amount along railroad lines.",
+                  "或は鐵道沿路は其倍額を納むることなく所有權を得るなり。"
+                ],
+                [
+                  "Under this Homestead Act the settler paid only a small fee to acquire the land.",
+                  "如此宅田法に依て土地を得るには僅に少額の手數料を要するに過ぎず、"
+                ],
+                [
+                  "This is the soundest and most useful law for disposing of undeveloped federal lands,",
+                  "此法律は米國の國有未開地を處理するに當つて最も堅實且つ有益なる法律にして"
+                ],
+                [
+                  "and today practically the only one.",
+                  "現今にては殆んど唯一の法律なり。"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                1,
+                19,
+                "Company allotments"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Trees, irrigation and unintended consequences",
+          "heading": "",
+          "rows": [
+            [
+              30,
+              [
+                [
+                  "Under the Timber Culture Act, too, one could obtain from 160 acres up to a full section of 640 acres, free of charge.",
+                  "此以外に植樹法に依て百六十英町乃至一小劃たる六百四十英町迄無料にて拂下ぐるを得、"
+                ],
+                [
+                  "Under the Desert Land Act, too,",
+                  "又は荒地附與法に依り"
+                ],
+                [
+                  "they granted up to 640 acres to dispose of arid western land that required irrigation.",
+                  "西部地方に於て灌漑せざるべからざる乾燥地を處分する爲六百四十英町迄交附することゝせり。"
+                ]
+              ]
+            ],
+            [
+              30,
+              [
+                [
+                  "In such ways they enacted different laws to meet local needs,",
+                  "如斯種々の法律を設けて其地方に適切なる施設をなし"
+                ],
+                [
+                  "and sought to open up the vast public domain through the laws on tree planting, grants of arid land and sales of undeveloped land.",
+                  "或は植樹法或は荒地附與法或は未開地賣拂法を制定して此廣大なる國領地の開發を計れり、"
+                ],
+                [
+                  "Yet there were times when these measures did harm.",
+                  "然れども此等は時には弊害を釀すことありて"
+                ],
+                [
+                  "Under the Desert Land Act, for instance, only the land with running water might be leased out,",
+                  "荒地附與法の如きは單に水流地にのみ貸下げて"
+                ],
+                [
+                  "leaving no way to bring water onto the other lands.",
+                  "他の地方に其水を引くことを得ざらしめたるが如き弊害を伴へり。"
+                ]
+              ]
+            ],
+            [
+              30,
+              [
+                [
+                  "The laws now place the chief emphasis on the Homestead Act alone,",
+                  "現今の法律にては宅田法のみに重きを置かれ、"
+                ],
+                [
+                  "and to this day more than half the immigrants have gone to the western states,",
+                  "今日に至るまで移民の過半は西部諸州に行き"
+                ],
+                [
+                  "where many have made fortunes farming under that act.",
+                  "宅田法に依て農業を經營し財產を造れるもの多し。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Roads, railroads and colleges",
+          "heading": "",
+          "rows": [
+            [
+              30,
+              [
+                [
+                  "The public domain is vast.",
+                  "然れども國領地の面積は廣大なるものにして"
+                ],
+                [
+                  "For over a century the United States government has managed these lands,",
+                  "百數十年の間米國政府は之を管理するに當り"
+                ],
+                [
+                  "putting them first to military uses",
+                  "曩の軍事用に供し始めし以來、"
+                ],
+                [
+                  "and then granting land directly to settlers to promote its use",
+                  "又直接移住者に交附して以來特別に其用途を廣めて"
+                ],
+                [
+                  "and hasten the development of the United States to its present greatness.",
+                  "米國の開發を速ならしめ今日の大を來すに至れり。"
+                ]
+              ]
+            ],
+            [
+              30,
+              [
+                [
+                  "Among the most important uses were lands for opening roads,",
+                  "其重なる使用は道路の開發のために其土地を利用せるもの、"
+                ],
+                [
+                  "and the enormous acreage granted to encourage the formation of companies to build railroads.",
+                  "又鐵道を建設するために鐵道會社設立の獎勵上交附せるもの等廣大なる面積に達せり。"
+                ],
+                [
+                  "Railroad companies, for instance,",
+                  "鐵道會社に對して"
+                ],
+                [
+                  "received alternate townships along the railroad from Chicago to the Pacific coast.",
+                  "「シカゴ」以西太平洋沿岸に達する鐵道沿線に「アルターネート、タウンシップ」を與へたるが如き之なり。"
+                ],
+                [
+                  "There were also lands for agricultural experiment stations and agricultural colleges,",
+                  "此外農事試驗場用地及び農科大學學田地"
+                ],
+                [
+                  "with 30,000 acres granted for each member of Congress.",
+                  "（議員一名に付三萬英町）を附與したるが如きは著明のことなり。"
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "pageLabel": "p. ",
+      "navTitle": "The public domain"
+    },
+    {
+      "name": "Germany",
+      "ordinal": "§",
+      "title": "Colonization at home and abroad",
+      "jpTitle": "獨逸",
+      "info": "German agriculture · Selections",
+      "sections": [
+        {
+          "title": "Prussian settlers · Print, p. 24",
+          "heading": "",
+          "rows": [
+            [
+              24,
+              [
+                [
+                  "First, Frederick the Great made internal colonization an essential part of his policy for expanding agriculture.",
+                  "先づ內國植民を以て農政擴張の緊要なる政策となし"
+                ],
+                [
+                  "He gave the settlers special protection.",
+                  "植民者に對して特別の保護を與へ"
+                ],
+                [
+                  "He might pay their traveling expenses or advance them clothing and food,",
+                  "或は旅費を給し或は衣食を貸與し"
+                ],
+                [
+                  "exempt them from military service or remit their taxes.",
+                  "或は兵役を免じ或は租稅を免除し"
+                ],
+                [
+                  "He also gave them farmland,",
+                  "加ふるに農業地を給與し"
+                ],
+                [
+                  "and to those of especially slender means he gave subsidies.",
+                  "特に資力薄弱なる者には補助金を給與し"
+                ],
+                [
+                  "In this way he made generous provision for newcomers.",
+                  "以て厚く新來の移住民を待てり"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "The government itself pursued a policy of protecting settlers",
+                  "獨り政府は植民保護政策を布きたるのみならず"
+                ],
+                [
+                  "and encouraged the nobility and powerful families to undertake colonization as well.",
+                  "貴族及豪族に向ても植民政策を勸奬せり"
+                ],
+                [
+                  "During the great king’s reign the treasury spent fully 25 billion thalers on support for settlers.",
+                  "大王の在位中に植民保護の爲に國庫より支出せる金額は實に二百五十億「ターレル」にして"
+                ],
+                [
+                  "The total number of immigrants reached some 300,000.",
+                  "移住人の總計は約卅万人に達せり"
+                ],
+                [
+                  "They came in a steady stream from other German states and even from as far away as northern Europe.",
+                  "其移住民は他獨逸聯邦よりは勿論遠く北歐地方より續々として來れり"
+                ],
+                [
+                  "This policy of colonization greatly aided the progress of agriculture in Prussia.",
+                  "此植民政策は「プロイセン」の農業の發達進步に大なる助を與へたり"
+                ]
+              ]
+            ],
+            [
+              24,
+              [
+                [
+                  "There is one undertaking inseparable from this settlement of farmers, the opening up of land.",
+                  "此農民事業と共に離るべからざるは即開拓事業なり"
+                ],
+                [
+                  "Since most of the farmers made agriculture their occupation,",
+                  "農民者の多くは農業を以て專業とするものなれば"
+                ],
+                [
+                  "it was natural that as the number of colonists grew, more of the country came under development.",
+                  "殖民者の增加するに從つて國土の開發せられたることは當然なり"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                3,
+                2,
+                "The manuscript on Prussia"
+              ],
+              [
+                3,
+                3,
+                "Internal and overseas colonization"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Prussian settlers · Manuscript, images 45–46",
+          "heading": "",
+          "rows": [
+            [
+              45,
+              [
+                [
+                  "First, Frederick the Great made colonization an essential policy for expanding agriculture.",
+                  "先ヅ殖民ヲ以テ農政擴張ノ緊要ナル政策ト成シ"
+                ],
+                [
+                  "He gave the colonists special protection,",
+                  "殖民者ニ對シテ特別ノ保護ヲ與ヘ"
+                ],
+                [
+                  "paying for travel in some cases, advancing clothing and food in others,",
+                  "或ハ旅費ヲ給シ或ハ衣食ヲ貸與シ"
+                ],
+                [
+                  "or exempting them from military service or taxes.",
+                  "或ハ兵役ヲ免シ或ハ租稅ヲ免除シ"
+                ],
+                [
+                  "He gave them farmland",
+                  "而シテ彼等ニ對シテ農業地ヲ給與シ"
+                ],
+                [
+                  "and made a special grant to those who had little in the way of resources.",
+                  "特ニ資力ノ薄弱ナルモノニハ補助金トシテ給シ"
+                ],
+                [
+                  "He thus treated the newcomers generously.",
+                  "以テ新來ノ移住民ヲ厚ク待テリ"
+                ]
+              ]
+            ],
+            [
+              46,
+              [
+                [
+                  "The government, for its part, adopted a policy of protecting settlers",
+                  "獨リ政府ハ殖民保護政策ヲ布キタルノミナラズ"
+                ],
+                [
+                  "(see the outline of German agricultural policy)",
+                  "（獨乙農政策略參照）"
+                ],
+                [
+                  "and urged the nobility and wealthy farmers to adopt a policy of colonization as well.",
+                  "貴族及ヒ豪農ニ向テモ殖民政策ヲ勸奬セリ"
+                ],
+                [
+                  "During the great king’s reign the treasury spent a total of 25 million thalers to protect the settlers.",
+                  "大王ノ即位中ニ殖民保護ノ爲メ國庫ヨリ支出セル金額ハ凡テ25,000,000 Thaler"
+                ],
+                [
+                  "The immigrants numbered some 300,000 in all.",
+                  "移住ノ總計約三十万人ニ達セリ"
+                ],
+                [
+                  "Besides those from other German states,",
+                  "其移住民ハ他獨乙ノ聯邦ヨリハ勿論"
+                ],
+                [
+                  "people came from as far away as northern Europe, moving to Germany one after another.",
+                  "遠ク北歐地方ヨリ人民陸續トシ獨乙ニ移住セリ"
+                ],
+                [
+                  "This immigration policy greatly aided the development of agriculture in Prussia.",
+                  "此ノ移民政策ハPreusenノ農業ノ發達進步ニ大ナル助ヲ與ヘタリ"
+                ]
+              ]
+            ],
+            [
+              46,
+              [
+                [
+                  "The work of opening up land went hand in hand with the work of colonization.",
+                  "此ノ殖民事業ト共ニ離ルヘカラサル事業ハ即チ開拓事業ナリ"
+                ],
+                [
+                  "As most of the settlers made farming their occupation,",
+                  "殖民者ノ多クハ農業ヲ以テ專業トスルモノナレハ"
+                ],
+                [
+                  "it was natural that with the increase in their numbers the land should be developed.",
+                  "殖民者ノ增加スルニ從ヒテ國土ノ開發セルコトハ當然ナリ"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                3,
+                1,
+                "The printed account of Prussia"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Colonies at home and abroad · Print, p. 46",
+          "heading": "",
+          "rows": [
+            [
+              46,
+              [
+                [
+                  "In the past Germany had no colonies such as Britain, France and the other European countries possessed.",
+                  "從來獨逸は英佛其他の歐洲各國の如く殖民地を有することなかりしも"
+                ],
+                [
+                  "From 1884 to 1890 it worked to extend its territory on the African continent.",
+                  "千八百八十四年より千八百九十年に至る間亞弗利加大陸に於て其領土の擴張に勉め"
+                ],
+                [
+                  "Today its colonies cover 2,430,400 square kilometers",
+                  "今日にあつては其面積二百四十三万四百平方「キロメートル」"
+                ],
+                [
+                  "and have a population of 8.7 million.",
+                  "人口八百七十万の殖民地を有するに至れり"
+                ],
+                [
+                  "Further, since obtaining Jiaozhou Bay in China in 1895,",
+                  "又千八百九十五年膠州灣を支那に得て以來"
+                ],
+                [
+                  "its energetic pursuit of colonies has attracted the attention of the world.",
+                  "其殖民地を得るに汲々たること實に世の注目する所となれり"
+                ]
+              ]
+            ],
+            [
+              46,
+              [
+                [
+                  "In addition, the state has made remarkably thorough arrangements for colonization at home,",
+                  "加ふるに內國に於ける國家的殖民事業"
+                ],
+                [
+                  "including settlement of the peatlands in the northwest.",
+                  "及び西北地方に於ける泥炭地殖民に關する國家の施設は頗る完美せるものにして"
+                ],
+                [
+                  "There is much here for other countries to learn.",
+                  "各國共に學ぶべきもの多し"
+                ]
+              ]
+            ],
+            [
+              46,
+              [
+                [
+                  "Consider how much faster trade and industry have grown in Germany in recent years than agriculture.",
+                  "思ふに輓近獨逸に於ける商工業の發達は農業に比して遙かに大なるものあり"
+                ],
+                [
+                  "Why, then, does Germany seek to found colonies at home and acquire them abroad?",
+                  "而して內に殖民地を起し外に殖民地を獲得せんとする所以のもの"
+                ],
+                [
+                  "Can the reasons be political alone?",
+                  "豈に獨り其政治的理由より來るものゝみならんや"
+                ],
+                [
+                  "There must be an economic significance to it as well.",
+                  "此間必ず經濟的意味なくんばあらず"
+                ],
+                [
+                  "Now the development of colonies depends very largely on agriculture.",
+                  "然り而して殖民地の開發は農業に候たざるべからざるもの最も多しとなす"
+                ],
+                [
+                  "We may therefore say that agriculture in Germany has a promising future.",
+                  "獨逸に於ける農界の前途多望なりと云ふべし"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                3,
+                1,
+                "Settlement in Prussia"
+              ],
+              [
+                1,
+                4,
+                "Agriculture in the American colonies"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Openings",
+      "ordinal": "§",
+      "title": "Two openings of Nōgyōshi",
+      "jpTitle": "農業史",
+      "info": "Printed lectures and manuscript · Extracts",
+      "sections": [
+        {
+          "title": "Printed lectures · p. 1",
+          "heading": "",
+          "rows": [
+            [
+              1,
+              [
+                [
+                  "When human beings live in this world,",
+                  "人類の世に生存するや、"
+                ],
+                [
+                  "the one thing they cannot go a day without is food.",
+                  "一日も缺くべからざるものは食物なり"
+                ],
+                [
+                  "To meet this need people must take up all manner of occupations.",
+                  "此需用を充すが爲めに人は諸種の職業を取らざるべからず"
+                ],
+                [
+                  "Some hunt in the mountains, some fish in rivers, some till the fields.",
+                  "或は山に獵し或は河に漁し或は野に耕す"
+                ],
+                [
+                  "All this is labor that human beings undertake to support themselves.",
+                  "等皆是人類が其生存自活の爲にする處の勞働にして"
+                ],
+                [
+                  "We call it human economic life.",
+                  "之を呼び人類の經濟的生活と云ふ"
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                [
+                  "If we trace the course of this life, we find that people first lived very simply.",
+                  "而して其生活の狀態を尋ぬるに始めは極めて粗野なる生活をなせども"
+                ],
+                [
+                  "As they progressed they came to live a more refined life.",
+                  "漸々進步して遂に高尙なる生活をなすに至るものなり"
+                ],
+                [
+                  "Thus their mode of life underwent many changes and stages.",
+                  "故に其生活の狀態は諸種の變化と階段を經"
+                ],
+                [
+                  "With the passing years human knowledge gradually advanced",
+                  "年月の移るに從ひ人智は漸く"
+                ],
+                [
+                  "and people entered upon a life of culture.",
+                  "文化の域に進みたるものにして"
+                ],
+                [
+                  "How many years, how many turns of history, it took to form what we call civilized society!",
+                  "所謂文明の社會を構成するに至る迄は幾多の年月と幾多の歷史とを經ざるべからざるものなり"
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                [
+                  "As for the products of labor, their number and variety increase year by year.",
+                  "生產物の如きも年と共に其數量と其種類とを增加し"
+                ],
+                [
+                  "Trade in them gradually extends its range,",
+                  "從て其貿易の如きは愈其區域を擴張し"
+                ],
+                [
+                  "from local to national and from national to international.",
+                  "地方的より國家的となり國家的より國際的となれり"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                4,
+                2,
+                "Manuscript opening"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Manuscript · image 2",
+          "heading": "",
+          "rows": [
+            [
+              2,
+              [
+                [
+                  "As human beings live in this world,",
+                  "人類ノ世ニ生存スルヤ"
+                ],
+                [
+                  "the one thing they cannot go a day without is food.",
+                  "一日モ欠クベカラザルモノハ食物ナリ"
+                ],
+                [
+                  "To meet this need people must take up a variety of occupations.",
+                  "此需用ヲ充スガ爲メニ人ハ諸種ノ職業ヲ取ラザル可カラズ"
+                ],
+                [
+                  "Some hunt in the mountains, some fish in rivers, some till the fields.",
+                  "或ハ山ニ獵シ或ハ河ニ漁シ或ハ野ニ耕ス"
+                ],
+                [
+                  "All these are forms of labor by which people support themselves.",
+                  "之皆人類ガ其生存自活ノ爲メニナス処ノ勞働ナリ"
+                ],
+                [
+                  "We call this human economic life.",
+                  "之ヲ呼テ人類ノ經濟的生活ト云フ"
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  "When we ask how they lived, we find that at first their life was exceedingly simple.",
+                  "而シテ其生活ノ狀態ヲ尋ヌルトキハ始メハ甚ダ粗野ナル生活ヲナシテ"
+                ],
+                [
+                  "Gradually they advanced until they came to live a refined life.",
+                  "遂ニ進步シテ高尙ノ生活ヲナスニ至ル"
+                ],
+                [
+                  "Thus their way of life went through all sorts of changes.",
+                  "故ニ其生活ノ狀態ニハ諸種ノ變化ヲ經ルモノナリ"
+                ],
+                [
+                  "As the years passed, human knowledge advanced and the means of livelihood grew more refined.",
+                  "年月ノ移ルニ從ヒ人智ハ進ミ生計ハ高尙トナルニ至ル"
+                ],
+                [
+                  "The formation of what we call civilized society",
+                  "其所謂文明ノ社會ヲ構成スルニ至ル迄ハ"
+                ],
+                [
+                  "took many years and passed through many turns of history.",
+                  "幾多ノ年月ト幾多ノ歷史トヲ經ザル可カラザルナリ"
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  "With the passing years the products of labor increase in quantity and variety.",
+                  "生產物ノ如キモ年月ノ經ルニ從テ其數量ヲ增加シ其種類ヲ增シ"
+                ],
+                [
+                  "Trade, too, expands its range,",
+                  "貿易ノ如キモ其區域ヲ擴張シ"
+                ],
+                [
+                  "from local to national and from national to international.",
+                  "地方的ヨリ國的トナリ國的ヨリ國際的トナル"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "3": [
+              [
+                4,
+                1,
+                "Printed opening"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Columbus",
+      "native": "コロンブス",
+      "period": "1451–1506",
+      "note": "Christopher Columbus reached the Caribbean in 1492. “Discovery” is the European perspective that Satō later invokes in discussing title."
+    },
+    {
+      "name": "Nova Scotia",
+      "native": "ノバスコチア",
+      "period": "Acadia",
+      "note": "The French expedition of 1604 wintered on Saint Croix Island. It moved to Port-Royal in present-day Nova Scotia the following year."
+    },
+    {
+      "name": "Jamestown",
+      "native": "ゼームスタウン",
+      "period": "Virginia, 1607",
+      "note": "An English settlement on the James River financed by the Virginia Company of London. The print also separates the two halves of the name with a comma.",
+      "ja": "ゼームス、?タウン"
+    },
+    {
+      "name": "Virginia Company",
+      "native": "バージニア會社",
+      "period": "Chartered in 1606",
+      "note": "The London branch of the enterprise chartered by James I sponsored the settlement at Jamestown.",
+      "ja": "バージニア"
+    },
+    {
+      "name": "Plymouth Company",
+      "native": "プリマウス、コンパニー",
+      "period": "Virginia Company of Plymouth",
+      "note": "The northern company in the Virginia charter of 1606. Its short-lived settlement at Sagadahoc in Maine was distinct from the Plymouth colony founded in Massachusetts in 1620.",
+      "ja": "プリマウス(?:、コンパニー|(?=」會社))"
+    },
+    {
+      "name": "London Company",
+      "native": "倫敦會社",
+      "period": "Virginia Company of London",
+      "note": "The southern company in the Virginia charter of 1606. Its grant overlapped the Plymouth company’s in the middle latitudes."
+    },
+    {
+      "name": "Delaware",
+      "native": "デラウェア",
+      "period": "Delaware Valley",
+      "note": "The Swedish colony of New Sweden began in 1638 at Fort Christina, now in Wilmington, Delaware."
+    },
+    {
+      "name": "Charleston",
+      "native": "チャーレスタウン",
+      "period": "Carolina",
+      "note": "Charles Town was founded in 1670 at Albemarle Point and subsequently moved to the site of present-day Charleston."
+    },
+    {
+      "name": "Pennsylvania",
+      "native": "ペンシルバニア",
+      "period": "Proprietary colony",
+      "note": "The province granted to William Penn in 1681. The lecture also prints the name as ペンシルニア.",
+      "ja": "ペンシル(?:バ)?ニア"
+    },
+    {
+      "name": "William Penn",
+      "native": "ウイリアム、ペン",
+      "period": "1644–1718",
+      "note": "Quaker proprietor of Pennsylvania. Satō singles out his agreements with Indigenous communities. A royal charter and the purchase of rights from the Lenape were separate transactions."
+    },
+    {
+      "name": "Lord Baltimore",
+      "native": "ロード、バルティモーア",
+      "period": "Maryland charter, 1632",
+      "note": "Cecilius Calvert, second Baron Baltimore, received the Maryland charter after the death of his father George Calvert."
+    },
+    {
+      "name": "Manhattan",
+      "native": "マンハッタン",
+      "period": "New Netherland",
+      "note": "The island at the mouth of the Hudson. The discussion of crops uses two spellings, マンハッタン and マンハタン.",
+      "ja": "マンハッ?タン"
+    },
+    {
+      "name": "Madagascar",
+      "native": "マダカスカル",
+      "period": "Indian Ocean",
+      "note": "Satō repeats a traditional account of the origin of Carolina rice. Enslaved Africans also brought knowledge of rice cultivation to the region."
+    },
+    {
+      "name": "de Soto",
+      "native": "デ、ソト",
+      "period": "c. 1500–1542",
+      "note": "Hernando de Soto, Spanish expedition leader. He reached Cuba in 1538 and landed in Florida in 1539."
+    },
+    {
+      "name": "District of Columbia",
+      "native": "ディストリクト、オブ、コロンビア",
+      "period": "Federal capital",
+      "note": "Both Maryland and Virginia ceded land for the original district. Virginia’s portion was returned in the 1840s."
+    },
+    {
+      "name": "Alleghenies",
+      "native": "アレゲニー",
+      "period": "Appalachian Mountains",
+      "note": "Mountain ranges used in the lecture to mark the eastern limit of the western lands."
+    },
+    {
+      "name": "Ohio",
+      "native": "オハイオ",
+      "period": "Ohio River",
+      "note": "The river joins the Mississippi at Cairo, Illinois. The Northwest Territory lay north and west of the Ohio."
+    },
+    {
+      "name": "Mississippi",
+      "native": "ミシシッピー",
+      "period": "Mississippi River",
+      "note": "The boundary in the account of the early public domain and the route by which western produce could reach the Gulf of Mexico."
+    },
+    {
+      "name": "New Orleans",
+      "native": "ニューオルレアン",
+      "period": "Lower Mississippi",
+      "note": "Access to this port was the immediate object of the American negotiations with France in 1803."
+    },
+    {
+      "name": "Napoleon",
+      "native": "ナポレオン",
+      "period": "1769–1821",
+      "note": "Napoleon Bonaparte was First Consul of France at the time of the Louisiana Purchase."
+    },
+    {
+      "name": "Louisiana Purchase",
+      "native": "ルイジアナ、パーチェース",
+      "period": "1803",
+      "note": "The United States acquired France’s claim to Louisiana for $15 million. The territory extended to the Rocky Mountains. Satō’s account takes it to the Pacific."
+    },
+    {
+      "name": "Alaska",
+      "native": "アラスカ",
+      "period": "1867",
+      "note": "The United States purchased Alaska from the Russian Empire. Satō makes it the endpoint of his chronology of territorial acquisitions."
+    },
+    {
+      "name": "New Mexico",
+      "native": "ニュー、メキシコ",
+      "period": "Mexican Cession, 1848",
+      "note": "The territory ceded under the Treaty of Guadalupe Hidalgo included much of the present American Southwest."
+    },
+    {
+      "name": "Chicago",
+      "native": "シカゴ",
+      "period": "Illinois",
+      "note": "A hub of rail traffic between the Great Lakes and the West. Federal railroad grants generally consisted of alternating sections within townships."
+    },
+    {
+      "name": "the great king",
+      "native": "大王",
+      "period": "Frederick II of Prussia, 1712–1786",
+      "note": "Frederick the Great reigned from 1740 to 1786. Both accounts credit subsidies and exemptions with attracting settlers to Prussia."
+    },
+    {
+      "name": "Prussia",
+      "native": "プロイセン",
+      "period": "Kingdom in central Europe",
+      "note": "The manuscript writes the name in Latin letters. The printed passage uses katakana and calls the project internal colonization.",
+      "ja": "プロイセン|Preusen"
+    },
+    {
+      "name": "Jiaozhou Bay",
+      "native": "膠州灣",
+      "period": "Shandong, China",
+      "note": "The lecture gives 1895. German forces occupied the bay in November 1897, and the Qing government granted a lease in March 1898. Also called Kiaochow Bay."
+    }
+  ]
+}

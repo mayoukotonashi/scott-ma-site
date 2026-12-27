@@ -35,7 +35,7 @@ class AgricultureTest(unittest.TestCase):
                 with self.subTest(slug=slug):
                     route = f"reference/{slug}"
                     self.assertIn(route, build.PUBLIC_REFERENCE_ROUTES)
-                    self.assertIn(f'<h2><a href="../{route}/">', resources)
+                    self.assertIn(f'href="../{route}/"', resources)
                     self.assertIn(slug, redirect)
                     reader = reference / slug
                     html = (reader / "index.html").read_text(encoding="utf-8")
