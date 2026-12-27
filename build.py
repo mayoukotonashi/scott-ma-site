@@ -899,7 +899,15 @@ def write_agricultural_readers():
         for index, entry in enumerate(entries):
             if index not in used_names:
                 raise ValueError(f"Unmatched name in {slug}: {entry['name']}")
-        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
+        cards = []
+        for entry in entries:
+            card = [entry[k] for k in ("name", "native", "period", "note")]
+            if "link" in entry:
+                label, href = entry["link"]
+                if not re.fullmatch(r"#part-\d+|\.\./[a-z0-9-]+/", href):
+                    https_url(href)
+                card.append([label, href])
+            cards.append(card)
         if next(openings, None) is not None:
             raise ValueError(f"Extra opening spreads in {slug}")
         for start, end in edition["ranges"]:
