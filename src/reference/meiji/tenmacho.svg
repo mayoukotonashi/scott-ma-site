@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="706" viewBox="0 0 620 706" role="img" aria-labelledby="name">
+  <title id="name">Seating in the East Entrance ageya at Tenmachō jail, after Yoshida Shōin</title>
+  <style>
+    text { font: 21px Georgia, "Noto Serif CJK JP", serif; fill: #223334; text-anchor: middle }
+    .label { fill: #14615e; font-size: 24px }
+    .dimension { font: 18px Arial, sans-serif; fill: #5e6965 }
+  </style>
+  <text class="dimension" x="310" y="26">前　FRONT</text>
+  <path fill="#f9f6ee" d="M22 50h576v606H22z"/>
+  <path fill="#e5eeea" d="M222 50h176v400h200v206H460V550H222z"/>
+  <path fill="none" stroke="#63736d" stroke-width="1.8" d="M22 50h576v606H22zM222 50v606M398 50v400h200M222 202h176M22 130h200M22 210h200M22 310h200M22 390h200M22 550h438v106M398 136h200M398 212h200M398 296h200"/>
+  <g>
+    <text class="label" x="310" y="122">戶</text>
+    <text x="310" y="150">Door</text>
+    <text class="label" x="310" y="354">板間</text>
+    <text x="310" y="385">Wooden</text>
+    <text x="310" y="411">floor</text>
+    <text class="label" x="338" y="595">水流し</text>
+    <text x="338" y="624">Sink</text>
+    <text class="label" x="122" y="86">添役</text>
+    <text x="122" y="112">Assistant</text>
+    <text class="label" x="122" y="166">二番役</text>
+    <text x="122" y="192">Second officer</text>
+    <text class="label" x="122" y="240">本面</text>
+    <text x="122" y="268">Junior or</text>
+    <text x="122" y="293">provisional elder</text>
+    <text class="label" x="122" y="346">御客</text>
+    <text x="122" y="375">Guest</text>
+    <text class="label" x="122" y="458">向通り</text>
+    <text x="122" y="490">Opposite row</text>
+    <text class="label" x="122" y="596">同</text>
+    <text x="122" y="624">Same</text>
+    <text class="label" x="498" y="89">名主</text>
+    <text x="498" y="116">Head prisoner</text>
+    <text class="label" x="498" y="168">見張り</text>
+    <text x="498" y="196">Raised lookout</text>
+    <text class="label" x="498" y="249">角役或隱居</text>
+    <text x="498" y="277" style="font-size:19px">Corner officer / elder</text>
+    <text class="label" x="498" y="340">穴</text>
+    <text x="498" y="373">Junior or</text>
+    <text x="498" y="399">provisional elder</text>
+    <text x="498" y="425">and guest</text>
+  </g>
+  <text class="dimension" x="310" y="690">二間半 × 三間　2½ × 3 ken</text>
+</svg>

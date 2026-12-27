@@ -1,0 +1,3419 @@
+{
+  "meta": {
+    "title": "Record of Imprisonment",
+    "short": "Yūshūroku",
+    "japanese": "幽囚錄",
+    "series": "Yūshūroku",
+    "author": "Yoshida Shōin",
+    "author_ja": "吉田松陰",
+    "dates": "1854–1856",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "1155488",
+    "english_label": "Working translation",
+    "jp_label": "漢文",
+    "text_label": "Kanbun",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Yoshida Shōin’s Yūshūroku (幽囚錄) in kanbun and English, with an aligned translation, name notes, a glossary and links to the printed source.",
+    "intro": "What could a man learn at sea that he could never learn over a map? Shōin defends the voyage he tried to make at Shimoda. His teacher Sakuma Shōzan answers him in the margins. Tap or hover to follow a phrase across the columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “航海” or “kōkai”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-1-7\">Shōzan’s revision</a><a href=\"#part-3-16\">Territorial expansion</a><a href=\"#part-4-11\">Nichira’s advice</a><a href=\"#part-6-3\">Postscript</a><a href=\"../kaikoroku/\">Record of Retrospection →</a></nav>",
+    "notes": "<h3>A prison manuscript in several hands</h3>\n<p>The base text is <i>Yoshida Shōin zenshū</i>, vol. 1, edited by the Yamaguchi Prefectural Education Association (Iwanami, 1936). See the <a href=\"https://dl.ndl.go.jp/pid/1155488/1/335\" target=\"_blank\" rel=\"noopener\">editors’ account of the witnesses</a>, <a href=\"https://dl.ndl.go.jp/pid/1155488/1/337\" target=\"_blank\" rel=\"noopener\">Shōin’s preface</a> and <a href=\"https://dl.ndl.go.jp/pid/1155488/1/349\" target=\"_blank\" rel=\"noopener\">postscript from the pupils’ copies</a>. The selection of supplementary documents printed after the postscript is a separate appendix.</p>\n<p>Shōin wrote the main text after reaching Hagi in 1854. The printed text preserves <a href=\"https://dl.ndl.go.jp/pid/1155488/1/339\" target=\"_blank\" rel=\"noopener\">Shōzan’s alternative argument for Yokohama</a>, <a href=\"https://dl.ndl.go.jp/pid/1155488/1/344\" target=\"_blank\" rel=\"noopener\">his warning about resentment</a> and <a href=\"https://dl.ndl.go.jp/pid/1155488/1/348\" target=\"_blank\" rel=\"noopener\">his response dated to the eighth month of 1855</a>. That last note quotes his verse <i>Seikenfu</i>. The prose <a href=\"../seikenroku/\"><i>Seikenroku</i></a> is a different work. Shōin’s own postscript is dated to the twelfth month of 1856.</p>\n<h3>Chronicles and translations</h3>\n<p>Shōin extracts arguments about defense, conquest and learning from early chronicles, laws and prayers. The regnal chronology, accounts of subjection and reading of the Japanese court’s authority in Korea are his. The ancient entries include legends and disputed historical claims. “Barbarians” renders his political language. Names from the Korean peninsula follow Japanese chronicle forms or conventional Korean readings where identifiable.</p>\n<p>Compare <a href=\"https://dl.ndl.go.jp/pid/1213767/1/1\" target=\"_blank\" rel=\"noopener\">Andō Kiichi’s annotated printing (1933)</a> and the <a href=\"https://dl.ndl.go.jp/pid/754748/1/142\" target=\"_blank\" rel=\"noopener\">Min’yūsha edition</a>. At the comparison of knowledge of self and enemy the translation and text follow the pupils’ reading <span lang=\"ja\">不徒不知彼</span> recorded beside <a href=\"https://dl.ndl.go.jp/pid/1155488/1/343\" target=\"_blank\" rel=\"noopener\">the main text</a>.</p><h3>Reading this edition</h3>\n<p>The transcription was prepared with the help of National Diet Library text data and checked against the printed pages. Punctuation, voicing marks and some character forms have been regularized. The sequence of the source text is retained. Running heads, line breaks and small editorial variants are omitted. Dates follow the Japanese calendar of the text. Selected return marks are transcribed in the preface, the passage on expansion, the two comments by Shōzan and the postscript. Consult the printed pages for the full marking.</p>\n<p>The English is a working translation. The headings in English are editorial. Use the scan links to check individual passages and the glossary to trace a term through the work.</p>"
+  },
+  "glossary": {
+    "航海": {
+      "reading": "kōkai",
+      "kana": "こうかい",
+      "cue": "seafaring|sea|voyage|sail",
+      "definition": "Voyaging as a means of gaining knowledge firsthand, central to the defense of the Shimoda venture."
+    },
+    "海運": {
+      "reading": "kaiun",
+      "kana": "かいうん",
+      "cue": "sea transport|shipping",
+      "definition": "The coastal supply routes on which Edo depends."
+    },
+    "武備": {
+      "reading": "bubi",
+      "kana": "ぶび",
+      "cue": "arms|armaments|defenses",
+      "definition": "Military readiness in ships, fortifications and trained men."
+    },
+    "船艦": {
+      "reading": "senkan",
+      "kana": "せんかん",
+      "cue": "ships|warships|fleet",
+      "definition": "Ships equipped for service, imagined as a means of connecting the provinces to the center."
+    },
+    "軍艦": {
+      "reading": "gunkan",
+      "kana": "ぐんかん",
+      "cue": "warship",
+      "definition": "A warship. Shōin considers both construction and purchase abroad."
+    },
+    "通信": {
+      "reading": "tsūshin",
+      "kana": "つうしん",
+      "cue": "intercourse|diplomatic",
+      "definition": "Formal relations between governments. Shōin separates the exchange of letters and embassies from commerce."
+    },
+    "通市": {
+      "reading": "tsūshi",
+      "kana": "つうし",
+      "cue": "trade",
+      "definition": "Opening trade between countries, a separate question from diplomatic relations."
+    },
+    "用間": {
+      "reading": "yōkan",
+      "kana": "ようかん",
+      "cue": "spies|intelligence",
+      "definition": "Gathering intelligence by employing agents. The final chapter of Sunzi supplies Shōin’s vocabulary."
+    },
+    "皇國": {
+      "reading": "kōkoku",
+      "kana": "こうこく",
+      "cue": "imperial",
+      "definition": "Japan as a realm under the hereditary rule of the imperial line."
+    },
+    "神州": {
+      "reading": "shinshū",
+      "kana": "しんしゅう",
+      "cue": "divine|Japan|country",
+      "definition": "A reverential name for Japan, often the point of orientation in Shōin’s world geography."
+    },
+    "幕府": {
+      "reading": "bakufu",
+      "kana": "ばくふ",
+      "cue": "shogun",
+      "definition": "The warrior government based in Edo. Shōin would move it to Fushimi."
+    },
+    "諸道": {
+      "reading": "shodō",
+      "kana": "しょどう",
+      "cue": "circuit",
+      "definition": "The regional circuits, conceived here as sources of both ships and students."
+    },
+    "形勢": {
+      "reading": "keisei",
+      "kana": "けいせい",
+      "cue": "strength|power|circumstances",
+      "definition": "A configuration of forces and strategic advantages to be verified by observation."
+    },
+    "急務": {
+      "reading": "kyūmu",
+      "kana": "きゅうむ",
+      "cue": "urgent|pressing",
+      "definition": "A task that cannot be postponed. Each use identifies a particular priority."
+    },
+    "方言": {
+      "reading": "hōgen",
+      "kana": "ほうげん",
+      "cue": "language",
+      "definition": "Here the language of a country, including the language of its books."
+    },
+    "三韓": {
+      "reading": "Sankan",
+      "kana": "さんかん",
+      "cue": "Three Han",
+      "definition": "A traditional collective name here for polities on the Korean peninsula."
+    },
+    "朝貢": {
+      "reading": "chōkō",
+      "kana": "ちょうこう",
+      "cue": "tribute|court",
+      "definition": "Appearance at a ruler’s court with offerings. The chronicles present exchanges through the idiom of hierarchy."
+    },
+    "帰化": {
+      "reading": "kika",
+      "kana": "きか",
+      "cue": "settle|allegiance|submit",
+      "definition": "Coming under a ruler’s authority. In the codes this entails registration, material support and obligations.",
+      "forms": [
+        "歸化"
+      ]
+    },
+    "蕃客": {
+      "reading": "bankyaku",
+      "kana": "ばんきゃく",
+      "cue": "guest|visitor",
+      "definition": "Official visitors from abroad, received and supervised under the codes."
+    }
+  },
+  "parts": [
+    {
+      "name": "The foreign ships",
+      "jpTitle": "幽囚錄",
+      "title": "Why I had to sail",
+      "info": "In his preface and recollections of the negotiations of 1853 and 1854, Shōin explains what brought him to prison.",
+      "sections": [
+        {
+          "title": "An eclipse of the sun",
+          "heading": "自序",
+          "rows": [
+            [
+              337,
+              [
+                [
+                  "Our realm, I think, has passed through three changes.",
+                  "國朝之變、蓋有㆑三矣、"
+                ],
+                [
+                  "In ancient times, wherever there was anyone who withheld allegiance, at home or abroad,",
+                  "古昔有㆑所㆑不㆑臣、不㆑問㆓海內外㆒、"
+                ],
+                [
+                  "our forces marched east and west and never rested until they had rooted out resistance. Our power was then at its height.",
+                  "東征西伐、必鋤㆓强梗㆒而止、其勢極盛矣、"
+                ],
+                [
+                  "Later, when foreign barbarians brazenly invaded, we sent out troops and cut them down in battle.",
+                  "其後蕃夷悍然來侵、而我發㆑兵殲鏖、"
+                ],
+                [
+                  "We still had great strength, though less than in antiquity.",
+                  "雖㆑非㆑古也、亦盛矣、"
+                ],
+                [
+                  "Today we bend the knee and bow the head, letting the barbarians do as they please. Never has our country sunk so low.",
+                  "今則屈㆑膝低㆑首、任㆓夷所㆒㆑為、國之衰、自㆑古未㆓曾有㆒也、"
+                ],
+                [
+                  "Think of the sun. At first it shines so brilliantly that nothing can stand against it.",
+                  "譬㆓之大陽㆒、始者赫々耀々、物莫㆓能抗㆒㆑之、"
+                ],
+                [
+                  "Then the moon challenges it in vain and only brings eclipse upon itself.",
+                  "已而月抗㆑之不㆑克、適自取㆓蝕缺㆒耳、"
+                ],
+                [
+                  "At last the moon eclipses the sun itself and the sun can no longer shine. Here is change taken to the limit.",
+                  "終也遂為㆓月所㆒㆑蝕、不㆑能㆓自照㆒、是至変也、"
+                ],
+                [
+                  "Alas, as the ages go downhill so our country declines. If the decline continues, what awaits us but extinction?",
+                  "鳴呼世愈降、國愈衰、衰而不㆑已、不㆑滅何待、"
+                ]
+              ]
+            ],
+            [
+              337,
+              [
+                [
+                  "Order and disorder inevitably alternate in government. Every country has its rise and fall.",
+                  "蓋一治一乱、政之所㆑不㆑免、一盛一衰、國之所㆓必有㆒、"
+                ],
+                [
+                  "But at the very bottom of decline comes a new flowering, out of utter disorder a return to order. Such is the course of things.",
+                  "而衰極復盛、乱極又治、則物之常也、"
+                ],
+                [
+                  "How much more so in the imperial realm, which rules the four quarters and whose line, descended from the sun, will endure with heaven and earth.",
+                  "況皇國君㆓臨四方㆒、天日之嗣、永與㆓天壤㆒無㆑極者、"
+                ],
+                [
+                  "How could one decline leave it forever powerless?",
+                  "安有㆔一衰而不㆓復盛㆒哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The price of looking on",
+          "heading": "",
+          "rows": [
+            [
+              337,
+              [
+                [
+                  "In recent years Russia and the United States have pressed ever closer. Our officials meet them with one expedient after another.",
+                  "近年來、魯西亞、米利堅、駸々來逼、而官吏苟且、權宜處分、"
+                ],
+                [
+                  "Can things stay this way forever?",
+                  "是豈永世無㆑変哉、"
+                ],
+                [
+                  "Surely Heaven in its care for our land will bring forth a wise and able sovereign who in a single turn will restore our ancient strength.",
+                  "皇天眷㆓祐吾邦㆒、必將㆑有㆘生㆓英主哲辟㆒、一変而復㆓古之盛㆒者㆖、"
+                ],
+                [
+                  "When that day comes we must examine the conditions and relative strength of all the nations and lay our plans accordingly.",
+                  "方㆓是時㆒、察㆓観萬國之情態形勢㆒、為㆑之規画経緯、"
+                ],
+                [
+                  "Men who run their pens over maps and hold forth in lofty abstractions can have no part in this.",
+                  "按㆑圖弄㆑筆、空論高議者、固不㆑得㆑與㆓于此㆒也、"
+                ],
+                [
+                  "Lowly as I am, I too am a subject of the imperial realm. I understand well enough why things are as they are.",
+                  "吾雖㆓微賤㆒、亦皇國之民也、深知㆔理勢所㆓以然㆒、"
+                ],
+                [
+                  "How could I in conscience spare myself and my family and sit looking on in silence with no thought of repaying imperial favor?",
+                  "義不㆑忍㆘顧㆓惜身家㆒、默然坐視、不㆖㆑思㆑報㆓皇恩㆒也、"
+                ],
+                [
+                  "How, then, could I have refrained from going to sea?",
+                  "然則吾之航海、豈得㆑已哉、"
+                ]
+              ]
+            ],
+            [
+              337,
+              [
+                [
+                  "Now the venture has collapsed and my plans have failed. I have fallen back into the ranks of the men who flourish pens over maps and make fine speeches. What shame could be greater?",
+                  "今事蹶計敗、退與㆓按㆑圖弄㆑筆空論高議者㆒同㆑流、何羞恥尙㆑焉、"
+                ],
+                [
+                  "When I was reading the histories I came to Emperor Bidatsu’s recall of Nichira and leapt for joy. “Our country will flourish again!” I cried.",
+                  "昔吾讀㆑史、至㆔敏達帝召㆓還日羅㆒、欣躍謂、國復盛矣、"
+                ],
+                [
+                  "When his enemies murdered him I broke down and wept.",
+                  "及㆔其為㆓賊所㆒㆑害、不㆑覚慟哭、"
+                ],
+                [
+                  "Who knows whether some future reader of these pages may not leap for joy and weep as I did over Nichira?",
+                  "後之讀㆓此文㆒者、安知㆑無㆕其欣躍慟哭、如㆔吾之於㆓日羅㆒哉、"
+                ],
+                [
+                  "Written in the winter of 1854 by Tō In, the Wild Man of Twenty-One Turns.",
+                  "甲寅冬二十一回猛士藤寅撰"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Perry delivers a letter at Uraga",
+          "heading": "",
+          "rows": [
+            [
+              338,
+              [
+                [
+                  "The danger of foreign invasion is as old as our history. Each age had able commanders who swept the invaders away as the occasion demanded and averted great harm.",
+                  "外寇之患、自古有之、而代有能將、應機掃蕩、不至于為大害、"
+                ],
+                [
+                  "In recent times the barbarians of the West came again, seeking diplomatic intercourse and trade. Even then they could do us little harm.",
+                  "至近時、西洋諸夷更來、求通信通市、亦未能為大害、"
+                ],
+                [
+                  "In the sixth month of Kaei 6 [1853], four American ships came to Uraga and presented a letter of state to the shogunate.",
+                  "嘉永癸丑六月、合衆國船四隻來浦賀、呈國書于幕府、"
+                ],
+                [
+                  "They pressed a number of demands, again chiefly for intercourse and trade.",
+                  "切有所要求、大要亦在通信通市二事、"
+                ],
+                [
+                  "Under established practice foreign ships could anchor only at Nagasaki.",
+                  "故事、除長崎外、不許夷舶來泊、"
+                ],
+                [
+                  "When the magistrate of Uraga explained our law, the foreigners replied,",
+                  "浦賀奉行諭以國法、夷曰、"
+                ],
+                [
+                  "“All we know is that we must obey our own government. What do we know of the laws of Japan?” Their arrogance grew worse.",
+                  "我知奉吾國命耳、何知日本國法、倨傲益甚、"
+                ],
+                [
+                  "Fearing the consequences of pushing them too far, the senior ministers ordered the magistrate to accept the letter provisionally.",
+                  "執政慮過激生變、命奉行假受其書、"
+                ]
+              ]
+            ],
+            [
+              338,
+              [
+                [
+                  "The foreigners pressed so hard for an answer that our officials finally arranged for them to come again the next year and sent them off with assurances.",
+                  "夷求報甚迫、遂約明年更來、慰喩遣去、"
+                ],
+                [
+                  "Three or five years earlier Americans had come to Ezo in a small boat and roamed about on shore.",
+                  "先是三五年、合衆夷人乘脚船來蝦夷、徘徊陸地、"
+                ],
+                [
+                  "The lord of Matsumae shipped them in cages to Nagasaki. This happened twice.",
+                  "松前侯檻送之長崎、如是者凡二矣、"
+                ],
+                [
+                  "Several more times they came to Uraga and Nagasaki to return castaways and beg for fuel and water.",
+                  "來浦賀、來長崎、送還漂民、丐求薪水者、又数矣、"
+                ],
+                [
+                  "They had evidently been spying on us for quite some time.",
+                  "其間諜我、盖非一日、"
+                ],
+                [
+                  "Last year the Dutch reported the projected American voyage. The authorities kept it strictly secret, afraid to make it known at court or in the provinces.",
+                  "及去年、蘭夷報合衆國來航事、官深秘之、不敢宣視中外、"
+                ],
+                [
+                  "When it suddenly happened the public was in an uproar.",
+                  "至是事出倉卒、衆情甚騒、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Warships, batteries and an unanswered offer",
+          "heading": "",
+          "rows": [
+            [
+              338,
+              [
+                [
+                  "Just then the previous shogun died and a new shogun took office.",
+                  "是時先將軍薨、新將軍初立、"
+                ],
+                [
+                  "The retired lord of Mito was summoned to take part in deliberations on defense.",
+                  "起水戶老公、参與防寇議、"
+                ],
+                [
+                  "Petty men closed ranks against him. His proposals went nowhere and he repeatedly asked to be relieved.",
+                  "而小人比周、公議不行、公連請罷、"
+                ],
+                [
+                  "The shogunate set about a great expansion of armaments. First it lifted the ban on large ships and asked the Dutch to procure warships and steamers.",
+                  "幕府大修武備、先除大船之禁、命蘭夷致軍艦火輪舶、"
+                ],
+                [
+                  "It ordered Nakajima Saburōsuke, a subordinate officer at Uraga, to build a warship from Western books.",
+                  "命浦賀與力中島三郞助依洋書打造軍艦、"
+                ],
+                [
+                  "It built batteries in the waters off Shinagawa and cast heavy cannon at Sakurada.",
+                  "築礮臺于品海鑄巨礮于櫻埒、"
+                ],
+                [
+                  "It promoted Egawa Tarōzaemon, the intendant of Nirayama, released Takashima Shirōdayū from confinement and summoned Manjirō, the castaway from Tosa. Both men were placed under Egawa.",
+                  "擢用韮山代官江川太郞左衞門、免高島四郞太夫禁錮、召土佐漂民萬次郞、皆屬之江川、"
+                ],
+                [
+                  "In an exceptional step it circulated the foreigners’ letter to the lords and officials for advice on a reply.",
+                  "特下夷書于列侯群吏、議所以復答、"
+                ],
+                [
+                  "The country had grown used to peace. Everywhere, in office and out of it, men were content to temporize.",
+                  "時天下久慣治安、朝野多苟且之論、"
+                ]
+              ]
+            ],
+            [
+              338,
+              [
+                [
+                  "Some urged war and some peace. No one stepped forward to take responsibility.",
+                  "群議或言戰、或言和、而無有拔身任責者、"
+                ],
+                [
+                  "One lord boldly asked to carry the reply to the foreigners’ own country. He got no answer.",
+                  "某侯奮然請持復書到夷國、不報、"
+                ],
+                [
+                  "Commentators quoted Zhuge Liang’s Later Memorial on Dispatching the Army and lamented the state of affairs.",
+                  "論者引諸葛亮後出師表、痛惜時事云、"
+                ],
+                [
+                  "That year the Russians too delivered a letter at Nagasaki asking to discuss the northern boundary.",
+                  "是歲、魯西亞亦來長崎呈國書、請議北地境界、"
+                ],
+                [
+                  "Officials traveled west to confer with their commander. No one had full authority to settle the matter.",
+                  "官吏西下、與夷將商議、而委任不專、莫能決其議、"
+                ],
+                [
+                  "The Russians left with a promise to return.",
+                  "夷約再來而去、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Receiving the Americans in 1854",
+          "heading": "",
+          "rows": [
+            [
+              338,
+              [
+                [
+                  "In the first month of the next year nine American ships forced the sea gate at Uraga and sailed straight to Yokohama for their answer.",
+                  "明年正月、合衆國舶九隻、闖入浦賀海關、直來橫濱求前報、"
+                ],
+                [
+                  "We had yet to finish a single warship or battery.",
+                  "而軍艦礮臺無一成者、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "The shogunate’s one concern was to avoid an incident. It gave the foreigners free rein.",
+                  "幕府專懼生變、寬縱待夷、"
+                ],
+                [
+                  "They broke the law at will. Our officers and men made no attempt to stop or even rebuke them. Everyone ground his teeth.",
+                  "夷肆為不法事、而官兵不少禁訶、人皆切歯、"
+                ],
+                [
+                  "A reception hall of the roughest construction went up at Yokohama. Officials entertained the visitors in everyday clothes.",
+                  "起應接廠于橫濱、構造甚粗、官吏便服饗待、"
+                ],
+                [
+                  "Some argued that in receiving foreigners we ought to make a show of dignity.",
+                  "論者或謂、待夷人當示以莊重、"
+                ],
+                [
+                  "“Take them to Ueno or to the great castle, draw the troops up in full array, and let the shogun’s kinsmen and chief ministers receive them in robes of office.",
+                  "或引之上野、或引之大城、嚴兵備之、宗室大臣法服出接、"
+                ],
+                [
+                  "The foreigners will feel some awe and dare show no disrespect or mockery.",
+                  "則夷亦畏憚、不能有怠慢玩弄之態、"
+                ],
+                [
+                  "We do this out of regard for the dignity of our country. The honors are for Japan.”",
+                  "是非重夷人、乃重國体也、"
+                ],
+                [
+                  "In mid-third month the ships left Yokohama for Shimoda. The foreigners wandered through every street, hill and field before leaving in the sixth month.",
+                  "及三月之半、夷舶去橫濱至下田、市街山野、徘徊無不遍、至六月而去、"
+                ],
+                [
+                  "Everything was so secret that no one knew why.",
+                  "事甚隱祕、世莫識其故、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "Some said that intercourse and trade had been granted just as the foreigners asked, that Shimoda was to be a trading port and the visitors had leave to survey sites for a residence.",
+                  "或謂、通信通市一如夷所求、定以下田為互市場、縱夷人、相度置館之所、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shōzan’s case for Yokohama",
+          "heading": "",
+          "rows": [
+            [
+              339,
+              [
+                [
+                  "At the time, Taira Shōzan, a retainer of Matsushiro serving as military adviser, had gone with his domain’s forces to their camp at Yokohama.",
+                  "初平象山松代藩臣也、為軍議官、従藩軍壘橫濱、"
+                ],
+                [
+                  "When he heard of the settlement at Shimoda he said,",
+                  "聞下田議定、"
+                ],
+                [
+                  "“Shimoda is our Cape of Good Hope, a port through which ships must pass. If the foreigners occupy it they will choke off our sea route.",
+                  "謂下田我邦之喜望峯、而船舶必由之港、今為夷所占據、則海路梗塞、"
+                ],
+                [
+                  "The mountains of Izu are steep and the roads rough. Shimoda lies at its southernmost tip.",
+                  "伊豆之地、山峻道岨、下田為其最南斗出處、"
+                ],
+                [
+                  "In a crisis the terrain would block any troops we sent by land, and at sea we have no stout ships to match theirs.",
+                  "一旦事起、陸路出兵、則為峻岨所阻、而海路則我無堅艦相敵、"
+                ],
+                [
+                  "“Besides, if foreign ships lay constantly at Kanagawa, so close to Edo, the people of the capital would be forever sitting on brushwood and tasting gall.",
+                  "且使夷船常在金川、去江戶甚近、自令都人嘗膽坐薪、"
+                ],
+                [
+                  "Withdraw them to Shimoda and the people will relax, thinking the invaders farther away.",
+                  "今退下田則人心必弛、謂寇寢遠矣、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "They forget how fast these ships are. The threat to Edo is the same at Kanagawa and at Shimoda.",
+                  "殊不知夷舶迅速、在金川與退下田、其為江戶憂則一也、"
+                ],
+                [
+                  "We would do better to make Yokohama itself the port of trade.”",
+                  "不如以橫濱直為互市塲也、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                1,
+                7,
+                "Compare Shōzan’s revision"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Shōzan’s own revision",
+          "heading": "",
+          "rows": [
+            [
+              339,
+              [
+                [
+                  "Shōzan rewrote the passage from “Shimoda” to “port of trade” as follows.",
+                  "謂下田至互市塲也、象山改如左、"
+                ],
+                [
+                  "“Shimoda is our Cape of Good Hope, a port through which ships passing east or west must sail. The harm if the foreigners occupy it is beyond telling.",
+                  "謂下田我邦之喜望峰、而為東西船舶必由之港、今為夷所占據、其害不可言、"
+                ],
+                [
+                  "The great castle is at Edo. Its enormous population depends on sea transport for grain and cloth.",
+                  "且大城在江戶、而人口衆多、米穀布帛、皆資諸海運、"
+                ],
+                [
+                  "If trouble unfortunately closes the sea route, Edo will be the first to suffer.",
+                  "不幸有變、海路梗塞、江戶首受其禍、"
+                ],
+                [
+                  "“The steep pass of Amagi divides the province of Izu into north and south. Shimoda lies on the very southern tip.",
+                  "伊豆之為州、天城之險、隔絕其南北、而下田在其最南斗出處、"
+                ],
+                [
+                  "In a crisis, if we sent troops overland, our artillery could never get through the pass. At sea we have no stout ships.",
+                  "一旦事起、陸路出兵、砲隊為險所阻、不可以行、而海路則我無堅艦、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "Even if we build them later, the foreigners will have the advantage of the terrain both on land and at sea. We will have lost it. To reverse the positions of host and guest is poor strategy.",
+                  "他日縱得造作、夷有海陸之形勝、而我反喪之、主客易位、非計也、"
+                ],
+                [
+                  "“A good manager always keeps the advantage on his own side and the disadvantage on the other.",
+                  "夫善制事者、常令其利在我、其害在彼、"
+                ],
+                [
+                  "If we must lend our enemies ground, let us think ahead and choose a place we can reach with troops by sea and land.",
+                  "今不得已而假敵人地、宜為他日計、擇海陸得進兵之處、"
+                ],
+                [
+                  "From my own survey Yokohama fits the bill admirably.",
+                  "竊覽橫濱之地勢、甚稱之、"
+                ],
+                [
+                  "“Moreover, with foreign ships always here, so near Edo, no one could forget the lesson of tasting gall and sitting on brushwood. We would have every incentive to guard and defend ourselves rigorously.",
+                  "且使夷舶常在茲、去江戶甚近、則人々嘗膽坐薪之念、自不能已、警衞防禦之方、亦自不得不嚴、"
+                ],
+                [
+                  "Seeing their strengths at first hand would rapidly advance our own knowledge and skill. These are the advantages.",
+                  "且親觀彼所長、可以速進我之智巧、是其所以為利、"
+                ],
+                [
+                  "“Send them back to Shimoda and people will surely relax, supposing the invaders farther away.",
+                  "今退下田、則人心必弛、謂寇較遠矣、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "They little realize that with the speed of foreign ships the difference in danger to the very heart of Edo between staying at Yokohama and retiring to Shimoda is less than a hair’s breadth.",
+                  "殊不知夷舶迅疾、在橫濱與退下田、其為江戶腹心之憂、則間不能以髪、"
+                ],
+                [
+                  "We would do better to make Yokohama itself the port of trade.”",
+                  "不如以橫濱直為互市場之為愈也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A pupil pays for speaking out",
+          "heading": "",
+          "rows": [
+            [
+              339,
+              [
+                [
+                  "Shōzan hurried back to Edo and privately submitted a memorial.",
+                  "急歸江戶、竊有所建白、"
+                ],
+                [
+                  "His pupil Kobayashi Torasaburō, a Nagaoka retainer, heard his teacher’s views, thoroughly agreed and conveyed them to a retainer of one of the senior ministers.",
+                  "其門人長岡藩臣小林虎三郞、聞師所見、深然之、以師說語執政某侯臣、"
+                ],
+                [
+                  "For this he was punished on the charge that a mere student had discussed affairs of state. His domain sent him home.",
+                  "遂以諸生議天下事、罪、藩遣還就國、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Teacher and pupil",
+      "jpTitle": "象山と航海",
+      "title": "The plan to go overseas",
+      "info": "Poems, proposals and the sentence of confinement.",
+      "sections": [
+        {
+          "title": "Shōzan’s proposals for a navy",
+          "heading": "",
+          "rows": [
+            [
+              339,
+              [
+                [
+                  "My teacher Taira Shōzan had a deep and refined grasp of the classics. He took particular care to study the affairs of the day.",
+                  "吾師平象山經術深粹、尤留心時務、"
+                ],
+                [
+                  "Ten years ago, when his lord was a senior minister, Shōzan submitted a proposal on foreign invasion.",
+                  "十年前、藩侯為執政、上外寇議、"
+                ],
+                [
+                  "He argued for hiring shipwrights, gunners, seamen and technicians abroad to build ships, cast cannon, drill in naval warfare and practice artillery formations.",
+                  "論傭船匠礮工舟師技士於海外、造艦鑄礮、操水戰、習礮陣、"
+                ],
+                [
+                  "Nothing less, he said, would suffice to repel the barbarians and make our national might felt.",
+                  "謂不然不足以拒絕外夷、震耀國威也、"
+                ],
+                [
+                  "Thereafter he studied Western books extensively, specializing in gunnery. He always had something to say when events took a turn.",
+                  "其後遍講究洋書、專修礮学、遇事輙有所論說、"
+                ],
+                [
+                  "Sometimes he expressed it in verse. When the affair with Washington began and he heard the Dutch report, he wrote,",
+                  "或発之声詩、話聖東之事起、聞蘭夷所報則曰、"
+                ],
+                [
+                  "“As yet no batteries ring our shores. How the south wind of the fourth month weighs upon my heart!”",
+                  "未見礮臺環海潯、南風四月甚關心、"
+                ],
+                [
+                  "Of the batteries off Shinagawa he wrote,",
+                  "築礮臺于品海、則曰、"
+                ],
+                [
+                  "“The idle talk of former days had a document behind it. Our pressing need today is a commander.”",
+                  "疇昔戯談憑某牒、當今急務在元戎、"
+                ]
+              ]
+            ],
+            [
+              339,
+              [
+                [
+                  "Shōzan too wished to carry the reply to the foreign country. He wrote,",
+                  "象山亦欲持復書到夷國、則曰"
+                ],
+                [
+                  "“Your humble servant has another plan to thwart their schemes. How can I get a sailing ship to take me to Washington?”",
+                  "微臣別有伐謀策、安得風船下聖東、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                2,
+                1,
+                "The first of the eight policies",
+                "kaibo-hassaku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Buying a ship as a school of navigation",
+          "heading": "",
+          "rows": [
+            [
+              339,
+              [
+                [
+                  "He was delighted to hear the Dutch had orders to procure warships. “Still,” he said, “to leave everything to the Dutch falls short of the best course.",
+                  "聞命蘭夷致軍艦、大喜謂、徒託之蘭夷、未盡善、"
+                ],
+                [
+                  "Choose several dozen clever and inventive men. Put them aboard a Dutch ship, send them overseas and give them discretion to arrange a purchase.",
+                  "宜撰俊才巧思之士数十名、付蘭舶出海外令其便宜従事、以購艦、"
+                ],
+                [
+                  "“On the voyage out and back they could learn the ways of the sea, master the handling of a ship and discover conditions around the world. What a gain that would be!”",
+                  "則往返之間、識海勢、熟操舟、且得知萬國情形、其為益大矣、"
+                ]
+              ]
+            ],
+            [
+              340,
+              [
+                [
+                  "He made a private submission to this effect, but no official could bring himself to act on it.",
+                  "因竊有所建白、然官無能斷行之、"
+                ],
+                [
+                  "It was then that I made up my mind to go to sea.",
+                  "予航海之志、実決于此、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A treaty beneath the walls",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "When the American ships came to Kanagawa the two domains of Matsushiro and Kokura were ordered to guard the reception.",
+                  "及合衆國舶來金川、松代小倉二藩受應接警衞之命、"
+                ],
+                [
+                  "Shōzan went as military adviser. “At least we can give them a glimpse of our country’s strength,” he said happily.",
+                  "象山以軍議官従軍、喜曰、亦可以少示國威矣、"
+                ],
+                [
+                  "In discussions with shogunal officials about where to station the troops he met with disagreement at every turn.",
+                  "已而與幕府吏議設陣之處、論累不合、"
+                ],
+                [
+                  "The real purpose of those forces was to protect the foreigners against unforeseen dangers. They were never meant to restrain them from mischief.",
+                  "葢幕府用二藩之兵、非禁訶夷輩為非、實為夷輩警衞非常耳、"
+                ],
+                [
+                  "Shōzan often cited the judgment of the Spring and Autumn Annals that a covenant made beneath one’s own walls was a national disgrace.",
+                  "象山常引春秋之義、以城下盟為國大恥、"
+                ],
+                [
+                  "The news from Shimoda only deepened his anguish and indignation.",
+                  "聞下田之議、愈益憂憤、"
+                ],
+                [
+                  "When he was imprisoned on my account he made this poem.",
+                  "及坐予事下獄、作詩曰、"
+                ],
+                [
+                  "“They feel no shame at a pact beneath our walls, yet harbor suspicions of loyal men.",
+                  "不思城下為盟恥、却把忠貞抱忌疑、"
+                ],
+                [
+                  "Petersburg debates the border in Nagasaki harbor. Washington borrows ground by Shimoda’s shore.",
+                  "伯胅議疆長崎港、聖東假地下田湄、"
+                ]
+              ]
+            ],
+            [
+              340,
+              [
+                [
+                  "“To slight the foe was folly even then. Who now can hold him at bay?",
+                  "異時輕敵已非計、今日折衝知是誰、"
+                ],
+                [
+                  "There is no outlet for the rage that fills my breast. In prison I bleed these lines onto the page.”",
+                  "幽憤滿胸無所洩、獄中瀝血錄茲詩、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "My own petitions",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "In the sixth month of 1853, when the foreign ships came, I was staying in Edo.",
+                  "癸丑六月、夷舶之來、余遊寓于江戶、"
+                ],
+                [
+                  "At the alarm I rushed to Uraga. I witnessed their swaggering for myself and could hardly contain my anger.",
+                  "聞警馳至浦賀、親察陸梁之狀、不堪憤激、"
+                ],
+                [
+                  "Only a severe chastisement, I thought, could make them feel the strength of our country. Back in Edo my friends and I debated the matter again and again.",
+                  "謂非大加懲創、則不足以震耀國威也、及歸江戶、與同志反復論辨、"
+                ],
+                [
+                  "Earlier I had been struck off the rolls for an offense. Yet my lord had shown me special kindness.",
+                  "先是、余有過削籍、而官別有恩旨、"
+                ],
+                [
+                  "Deeply moved, I said, “The day to repay him has come.” I spoke quite beyond my station.",
+                  "深自感奮、謂、報恩之日至矣、頗作越分之言、"
+                ],
+                [
+                  "First I privately submitted nine essays called Personal Views on the Conduct of Commanders. Next I sent in Proposals on Urgent Affairs.",
+                  "先著將及私言九篇、竊上之、尋上急務條議、"
+                ],
+                [
+                  "Indignant at the foreigners’ many habitual offenses, I also wrote Private Views on Receiving the Barbarians.",
+                  "又悪夷人向多不法事、作接夷私議、"
+                ],
+                [
+                  "The shogunate had circulated the foreign letter and invited opinion.",
+                  "是時幕府下夷書、開言路、"
+                ]
+              ]
+            ],
+            [
+              340,
+              [
+                [
+                  "My friends and I reasoned that if even one or two distinguished lords joined forces to speak up for sound principles and counter commonplace views, opinion throughout the land would settle.",
+                  "余與同志議、苟有一二名侯協心戮力、發正議排俗說、則天下之論定矣、"
+                ],
+                [
+                  "We repeatedly put this to our domain government. After a close assessment it concluded that one domain alone could never save so vast a country.",
+                  "屢言之政府、政府深察時勢、謂天下之大、非一藩所能救也、"
+                ],
+                [
+                  "Our views seemed to them wild, impractical and ignorant of affairs.",
+                  "以吾黨之論、為狂疎不通事、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Making good a fault",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "As a pupil of Taira Shōzan I had the greatest respect for his judgment and took every question to him for decision.",
+                  "余師事平象山、深服其持論、每事取決、"
+                ],
+                [
+                  "He treated me kindly too. He often encouraged me with these words.",
+                  "象山亦善視、常勵曰、"
+                ],
+                [
+                  "“What counts in a man of service is his ability to correct his faults. Who is free of them?",
+                  "士不貴無過、改過為貴、"
+                ],
+                [
+                  "To correct them well is admirable. To make amends for them is better still.",
+                  "善改過固為貴、善償過尤為貴、"
+                ],
+                [
+                  "In troubled times, to undertake what few can undertake and accomplish what few can accomplish is the greatest reparation.”",
+                  "國家多事之際、能為難為之事、能立難立之功、償過之大者也、"
+                ],
+                [
+                  "When Shōzan proposed buying ships, I resolved to offer my services if the authorities undertook the project.",
+                  "及象山有購艦之說、余意期、官或有斯擧、自請從役、"
+                ],
+                [
+                  "To investigate the strength and actual circumstances of the nations would be one way to make amends and repay kindness.",
+                  "察観萬國之形勢情實、亦償過報恩之一端也、"
+                ],
+                [
+                  "But nothing came of Shōzan’s proposal.",
+                  "而象山之說遂不行、"
+                ],
+                [
+                  "On the eighteenth of the ninth month I left Edo for Nagasaki in the west. Matters went against my wishes. Late in the twelfth month I returned to Edo.",
+                  "九月十八日、去江戶、西到長崎、事不得如意、及十二月之季、復帰江戶、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shibuki joins the venture",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "The next year, while the foreign ships were at Shimoda, a young man of my domain named Shibuki and I secretly planned to sail abroad on one of them. Our plan was discovered and we were arrested.",
+                  "明年、夷舶之在下田、余與藩人澁木生、竊謀駕夷舶航海外、事覚見捕、"
+                ],
+                [
+                  "At first Shibuki had been on duty at the Edo residence. Sensing that I must have some purpose in going west, he slipped away from the residence intending to follow me.",
+                  "初澁木生役在江邸、意余西遊必有故、脫走去邸、欲蹤余、"
+                ],
+                [
+                  "On my return to Edo he called at my lodgings.",
+                  "及余帰江戶、來投余寓居、"
+                ],
+                [
+                  "He was slight, a frail little fellow. But his eyes blazed with an unconquerable spirit.",
+                  "生為人孱々小丈夫耳、然其眼彩爛々、有不屈之色、"
+                ],
+                [
+                  "I knew at once he was unusual and told him all I hoped to do. He was overjoyed.",
+                  "余固異之、悉以所志告之、生大喜、"
+                ],
+                [
+                  "From then on he drove the plans forward with such courage and zest that it was usually he who spurred me on.",
+                  "自是謀事、勇銳力前、率常起余、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                6,
+                2,
+                "Shōin’s account of the voyage",
+                "kaikoroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Three prisoners sentenced",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "Shōzan too had guessed the purpose of my journey west and sent me off with a poem.",
+                  "余之西遊、象山亦察其意、作詩送之、"
+                ],
+                [
+                  "When I was arrested the officials searched my luggage and found the poem. So they arrested and imprisoned Shōzan too.",
+                  "余就捕、官收其行裝、裝中有其詩、因併捕象山下獄、"
+                ],
+                [
+                  "Shibuki and I were taken to prison in Edo. All three of us faced interrogation.",
+                  "余與生亦送江戶、下獄、三人並對吏見鞫、"
+                ],
+                [
+                  "On the eighteenth of the ninth month the authorities passed sentence on the three of us.",
+                  "九月十八日、官裁三人罪曰、"
+                ],
+                [
+                  "“You profess to have acted for the country, but you have violated a grave prohibition. Your offense cannot be pardoned.”",
+                  "雖曰意為國、實犯重禁、罪不可恕、"
+                ],
+                [
+                  "All of us were sent back to our domains for confinement.",
+                  "因皆遣國禁錮、"
+                ],
+                [
+                  "Alas, what have my efforts since last year brought me? I have failed in loyalty to my country and earned no name for myself.",
+                  "嗚呼、余去年來所謀、上不忠於国、下無名於身、"
+                ],
+                [
+                  "In the disgrace of a convict I am a laughingstock to all. How sad to be born into these times a man of so little ability!",
+                  "辱為囚奴、人皆笑之、士以下才生斯世、悲夫、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A maritime strategy",
+      "jpTitle": "經國之略",
+      "title": "The center and the coasts",
+      "info": "The proposed seat of government, a military school, provincial fleets and the gathering of intelligence.",
+      "sections": [
+        {
+          "title": "The snake of Mount Chang",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "Sunzi says, “Shuairan is a snake of Mount Chang. Strike its head and its tail comes up. Strike its tail and its head comes up.",
+                  "孫子曰、率然者、常山之蛇也、擊其首則尾至、擊其尾則首至、"
+                ],
+                [
+                  "Strike its middle and head and tail come up together.”",
+                  "擊其中則首尾倶至、"
+                ],
+                [
+                  "Our divine land begins at Ezo in the northeast and winds like a serpent southwest to Tsushima and Ryūkyū.",
+                  "夫神州東北起蝦夷、蜿蜒委蛇、西南至對馬流求、"
+                ],
+                [
+                  "A thousand ri long and no more than a hundred across, is it not the very snake of Mount Chang?",
+                  "長亙千里、而廣不過百里、是非常山蛇乎、"
+                ],
+                [
+                  "Must there not be some art of bringing head and tail to the rescue?",
+                  "首至尾至、豈無其術乎、"
+                ],
+                [
+                  "The home provinces are what is called the center of the six directions, the place to which all nations look up. The site of our imperial capital will stand unchanged for ten thousand generations.",
+                  "蓋畿內所謂六合之中心、而萬國之所仰望、皇京之基、萬世無易、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A shogunal castle at Fushimi",
+          "heading": "",
+          "rows": [
+            [
+              340,
+              [
+                [
+                  "So I once devised the following plan. For convenience close to Kyoto no place equals Fushimi.",
+                  "故吾嘗為之策曰、去京近而為地便者、莫若伏見、"
+                ],
+                [
+                  "There we should build a great castle as the seat of the shogunate, to guard the imperial capital.",
+                  "宜起大城為幕府、以衞皇京也、"
+                ],
+                [
+                  "To the west lie Settsu and Izumi. Station warships there to command the San’yō, Nankai and Saikai circuits.",
+                  "西有攝津和泉、備之以船艦、以制山陽南海西海、"
+                ],
+                [
+                  "To the east, ships in Ise and Owari would command the Tōkai circuit and Mutsu.",
+                  "東有伊勢尾張、備之以船艦、以制東海陸奧、"
+                ],
+                [
+                  "To the north, ships in Wakasa and Echizen would command the San’in and Hokuriku circuits and Dewa.",
+                  "北有若狭越前、備之以船艦、以制山陰北陸出羽、"
+                ],
+                [
+                  "We would then have a base for controlling all the circuits. Equip the circuits in turn with ships, and we have the means of controlling all the barbarians.",
+                  "於是制諸道之本立矣、諸道又備以船艦、於是制諸夷之具張矣、"
+                ]
+              ]
+            ],
+            [
+              341,
+              [
+                [
+                  "Foreigners would come by way of the circuits to pay court at the imperial capital and have audience with the shogunate.",
+                  "諸夷從諸道朝皇京、而覲幕府、"
+                ],
+                [
+                  "Head and tail would respond at will. We could advance to attack or fall back to defend.",
+                  "首至尾至、唯意所欲、可以進攻矣、可以退守矣、"
+                ],
+                [
+                  "Think how different Musashi is. It faces the sea on one side alone with mountains on the other three. Once the enemy seized the seaward approach, shipping would cease.",
+                  "非若夫武藏專受海于一面、三面皆山、一為賊扼海、海運為絕也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How the eastern provinces came to seem central",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "Some recent geographers claim that no one can rule the country without the land east of the mountains.",
+                  "近世論輿地者、或曰、非山東無以制天下也、"
+                ],
+                [
+                  "They know only the traces of a declining age from the Taira and Minamoto onward. They miss the source of the great designs of the divine sovereigns of old.",
+                  "是徒知平源以還衰世之跡、而不知古昔神聖雄略之由也、"
+                ],
+                [
+                  "Those sovereigns always thought on a grand scale. They commanded the Three Han and opened up Ezo, bent on embracing the peoples of the four quarters and swallowing up the eight far reaches.",
+                  "古昔神聖常存雄略、驅使三韓、開墾蝦夷、固有包括四夷并呑八荒之志、"
+                ],
+                [
+                  "In those days they had to divine a site at the center of the world, build the capital and mark off the home provinces.",
+                  "方是時、非卜六合之中、建京定畿、不可也、"
+                ],
+                [
+                  "In a declining age men’s ambitions shrank and their plans dwindled. They aimed only at settling our sixty provinces.",
+                  "衰世則不然、其志小、其略微、僅定六十州而已、"
+                ],
+                [
+                  "They thought nothing could rival the eight eastern provinces with their thousand ri of fertile plain, a land of natural abundance.",
+                  "故以為山東八州、沃野千里、天府之國、莫是若也、"
+                ]
+              ]
+            ],
+            [
+              341,
+              [
+                [
+                  "Alas, later generations take the familiar for granted and shrink from anything unusual. How can we discuss governing the realm with men who fail to grasp the position of the snake Shuairan?",
+                  "噫後世常慣見聞、而駭非常、不審率然之勢、亦何足與講経國之略乎哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What foreign fortifications can teach",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "As to fortifications, ramparts of rice sheaves and palisades go back a very long way. In antiquity men dug ditches and heaped up earth for walls. The plan was crude.",
+                  "築城之制、稻城柵城尙矣、古昔堀地為溝、堆土為壘、其制甚粗、"
+                ],
+                [
+                  "When Oda Nobunaga built Azuchi he drew in part on Western methods. Walls grew higher and stronger. The provinces followed suit and the design of castles changed completely.",
+                  "及平信長築安土、参取西洋之法、寢為堅高、諸國摸傚、城制遂大變、"
+                ],
+                [
+                  "Then came the Hōjō and Yamaga schools with theories of yin and yang in fortification. The rules grew comprehensive.",
+                  "北條·山鹿諸家出、更論城郭陰陽之法、規矩又大備、"
+                ],
+                [
+                  "It was peacetime, though, and few put them to practical use.",
+                  "然時屬無事、施之実地者無幾、"
+                ],
+                [
+                  "In the West, where gun and cannon now dominate attack and defense, the design of fortresses has changed enormously. Books from Holland give precise information.",
+                  "近時西洋諸國、專以礮銃為攻守、於是築城之制大有變革、其書傳自荷蘭、鑿々可考、"
+                ],
+                [
+                  "Yet countries have their own methods and individuals their own new ideas.",
+                  "然吾謂、國有異制、人有新意固矣、"
+                ]
+              ]
+            ],
+            [
+              341,
+              [
+                [
+                  "Let clever, inventive men tour those countries, inspect famous castles and strongholds and argue things out with their specialists in fortification.",
+                  "苟有俊才巧思之人、周遊諸國、歴観名城堅砦、又與彼所謂築城家者辨論講究、"
+                ],
+                [
+                  "Have them master the subject. Then build the great castle at Fushimi as a model for all the circuits and let them rebuild theirs by degrees.",
+                  "必求至極、然後起伏見大城、以為諸道模範、使其稍々改築、斯可也、"
+                ],
+                [
+                  "How dangerous to trust solely to designs inherited from two hundred years ago in the face of a rain of shot!",
+                  "不然徒恃二百年前之遺制、以當夫彈丸雨集之衝、不亦危乎、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A school of arms and languages",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "At the foot of the castle we should found a military school for men of service from every circuit.",
+                  "大城之下、宜興兵學校、教諸道士、"
+                ],
+                [
+                  "Give it a drill ground for artillery, musketry, infantry and cavalry, and a department of languages for the study of books from China, Holland, Russia, America, England and elsewhere.",
+                  "學校中、置操演塲、習礮銃步騎之法、立方言科、講中荷蘭及魯西亞米利堅英吉利諸國之書、"
+                ],
+                [
+                  "Our own old methods of gunnery, infantry and cavalry have much that is useful. We should draw on the Dutch and others to make good their deficiencies.",
+                  "礮銃步騎、本邦古法固有可用、更求荷蘭諸國之法、補其所未備者、"
+                ],
+                [
+                  "Dutch studies flourish, but I have yet to hear of anyone proficient in Russian, American or English books.",
+                  "荷蘭之学、大行于世、而至魯西亞米利堅英吉利之書、未聞有善讀者、"
+                ],
+                [
+                  "With ships of every nation arriving in succession, can our people afford to remain ignorant of their languages?",
+                  "今諸國之舶、交至于吾邦、吾邦之人、乃不詳其方言而可乎、"
+                ]
+              ]
+            ],
+            [
+              341,
+              [
+                [
+                  "Every country has ingenious new methods in its crafts and in the construction of machinery. We get some idea of them through Dutch translations and compilations.",
+                  "且技藝之流、器械之制、諸國各有新法妙思、経荷蘭譯撰而來者、亦可以觀其槩矣、"
+                ],
+                [
+                  "How can that compare with studying each country’s own books?",
+                  "然何若各就其國書而求之哉、"
+                ],
+                [
+                  "We should send talented men to each country to buy its books and learn its arts and sciences. Then appoint them to teach in the school.",
+                  "今宜遣俊才于各國、購其國書、求其学術、因立其人為学校師員、"
+                ],
+                [
+                  "We should also seek out returning castaways and foreigners who have given us their allegiance and bring them into the school to tell what they have seen, heard and learned. This would broaden our resources.",
+                  "又求漂民歸國、夷人投化者、亦置之學校中、問其所聞見知識、則廣益之方也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "One student for every ten thousand koku",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "Machines and skills change year by year. They begin in thought and take shape through experiment.",
+                  "器械技藝、逐年變革、始于思慮、而成于試驗、"
+                ],
+                [
+                  "Here the distinction between civilized and barbarian has no place. How could there be one between town and country?",
+                  "素無華夷、何有都鄙、"
+                ],
+                [
+                  "Still, in distant corners we often encounter stubborn narrowness and blind adherence to old ways.",
+                  "然遠方遐陬、往々有執舊泥古、頑鈍固陋者、"
+                ],
+                [
+                  "So let the lords of every circuit send one talented man per ten thousand koku of assessed yield for three to five years of study.",
+                  "故使諸道侯伯、每萬石貢才士一人、留學三五年、"
+                ],
+                [
+                  "Anyone who has invented a clever new device should be sent over and above that quota, to spread knowledge of it far and wide.",
+                  "又有出巧思創新制者額外貢之、使遍廣其傳、"
+                ],
+                [
+                  "This too is a way to broaden our resources. What task is more urgent today?",
+                  "亦廣益之方也、今之急務、安有過于此者哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How to acquire ships",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "Ships are to a maritime nation what feet are to a beast or wings to a bird.",
+                  "船艦之於海國、譬之獸之有足、鳥之有翼、"
+                ],
+                [
+                  "Chastened by the events of 1853, the shogunate lifted the ban on large ships. In this it recognized an urgent need.",
+                  "幕府懲癸丑之變、除大船之禁、可謂知急務矣、"
+                ],
+                [
+                  "Yet it takes time to acquire Western methods. A ship built from Western books may look just right and behave quite differently in use.",
+                  "然西洋之制、未易遽得、依洋書制之、形雖恰似、施用則違、"
+                ],
+                [
+                  "We asked the Dutch to buy ships abroad. They have been slow to answer.",
+                  "命蘭夷、購之海外、而蘭夷未速報、"
+                ],
+                [
+                  "Taira Shōzan proposed hiring shipwrights abroad and sending men with a free hand to purchase warships overseas.",
+                  "平象山有傭船匠于海外之說、有遣人海外便宜従事、以購軍艦之說、"
+                ],
+                [
+                  "Both are urgent. Neither has been put into effect.",
+                  "二說並當今之急務、而未施行、"
+                ],
+                [
+                  "Suppose we first send one gifted man abroad to find out discreetly just where ships are built and sold. If we then act on both proposals we may hope to carry the business through without mishap.",
+                  "今或先遣一才俊于海外、廉知造船賣船之所處、然後行前二說、庶擧事無敗墜矣、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The lords’ journeys by sea",
+          "heading": "",
+          "rows": [
+            [
+              341,
+              [
+                [
+                  "If the lords of all the circuits traveled by ship to pay court at Kyoto and attend the shogunate, their officers and men would learn the ways of the sea.",
+                  "諸道侯伯朝京師、覲幕府、皆用船艦從海路、則將士習海勢、"
+                ],
+                [
+                  "There would be no equipment carried merely for show. Everything would be ready for an emergency.",
+                  "船具無虛套、緩急足為用矣、"
+                ]
+              ]
+            ],
+            [
+              342,
+              [
+                [
+                  "If the circuits build ships in large numbers, some may fear the tail will grow too big to wag.",
+                  "且諸道盛造船艦、則或有尾大不掉之慮、"
+                ],
+                [
+                  "But if ships are always used for attendance at court, half the ships of Tōkai and Mutsu will be in the waters of Ise and Owari,",
+                  "今朝覲之日皆用船艦、則東海陸奥之船、半在伊勢尾張海、"
+                ],
+                [
+                  "half those of San’in, Hokuriku and Dewa off Wakasa and Echizen,",
+                  "山陰北陸出羽之船、半在若狹越前海、"
+                ],
+                [
+                  "and half those of San’yō, Nankai and Saikai off Settsu and Izumi, guarding Kyoto and protecting the shogunate.",
+                  "山陽南海西海之船、半在攝津和泉海、以護京師、衞幕府、"
+                ],
+                [
+                  "On the outbreak of a foreign expedition dozens of warships could fit out at once in response to a summons. Nothing could be more convenient.",
+                  "一旦外征、則数十軍艦、應檄立艤、其便莫以尙焉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What will become of the post roads?",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "Some say, “The Tōkaidō and Tōsandō depend entirely on the income from the lords’ journeys.",
+                  "或謂、東海東山二道、專仰侯伯徃來之利、"
+                ],
+                [
+                  "If the lords all go by sea, the post stations, porters, inns and shops will lose their livelihood overnight.",
+                  "今侯伯皆從海路、驛馬遞夫、旅舍市廛、一旦失利、"
+                ],
+                [
+                  "If the people don’t take to robbery in bands they will scatter as beggars.”",
+                  "不群起為盜、則流亡為丐矣、"
+                ],
+                [
+                  "My reply is that a fleet takes months and years to prepare. We can hardly have one overnight.",
+                  "吾謂、船艦之備、必積以歲月、固非一旦可具也、"
+                ],
+                [
+                  "Give the people on these roads time to change occupations and they need never become robbers or beggars.",
+                  "若令二道之民漸移其業、則固不至為盜為丐也、"
+                ],
+                [
+                  "Besides, even with the ships ready, why should travel by land cease altogether?",
+                  "況船艦雖備、非陸路絕行乎、"
+                ],
+                [
+                  "A check of the Engishiki shows how goods were forwarded from the circuits.",
+                  "按延喜式、諸道運漕、"
+                ],
+                [
+                  "The home provinces and the Tōkai, Tōsan and San’in circuits sent them by land.",
+                  "畿内及東海東山山陰三道諸國運陸路、"
+                ],
+                [
+                  "From Hokuriku they went by boat to Tsuruga, overland to Shiotsu and again by boat to Ōtsu.",
+                  "北陸道諸國漕敦賀津、自敦賀運鹽津、自鹽津漕大津、"
+                ]
+              ]
+            ],
+            [
+              342,
+              [
+                [
+                  "San’yō and Nankai shipped to Yodo. Dazaifu shipped to Naniwa.",
+                  "山陽南海二道諸國漕與等津、太宰府漕難波津、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "When an ocean becomes a highway",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "Our imperial Japan lies in the great ocean. All the nations stand in a ring about it.",
+                  "皇和之為邦、位于大海中、而萬國拱之、"
+                ],
+                [
+                  "On any reckoning of geography, danger from nearby is pressing, danger from afar less so. This has been common doctrine in every age.",
+                  "凡地之勢、其近者為害切、而遠者次之、是古今之通論也、"
+                ],
+                [
+                  "When ships were clumsy we could rely on the sea as a barrier.",
+                  "古船艦未便、恃海為險、"
+                ],
+                [
+                  "As ships improved by the day and voyages reached farther, our old barrier became the very avenue of attack.",
+                  "後世船艦日巧、航海日廣、古之所恃以為險者、反為賊衝矣、"
+                ],
+                [
+                  "With steamships, more ingenious in construction and wider in range, lands ten thousand leagues across the sea have become next-door neighbors.",
+                  "及火輪之舶作、其制益巧、其行益廣、海外萬里、直為比隣、"
+                ],
+                [
+                  "It is now the country across the water that presents the immediate danger. Our land neighbors take second place.",
+                  "於是乎隔海者為患急、而接陸者反是、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "China and the ports of the west",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "West of our divine land lie China, the islands of the ocean and Africa’s Cape of Good Hope.",
+                  "神州之西為漢土、為海中諸島、及亞弗利加之喜望峯、"
+                ],
+                [
+                  "China, with its vast territory and multitude of people, lies close across the water.",
+                  "漢土土地廣大、人民衆多、其隔海而近者也、"
+                ],
+                [
+                  "Lately we have heard of British attacks and an uprising by supposed descendants of the Ming.",
+                  "近聞有英夷之寇、有明裔之變、"
+                ],
+                [
+                  "If Western raiders entrench themselves there the dangers will be beyond telling.",
+                  "若使洋賊蟠踞于其土、患害有不可勝言者矣、"
+                ],
+                [
+                  "I have yet to learn how it will turn out. We must investigate.",
+                  "而吾未詳其帰着焉、不可不察也、"
+                ],
+                [
+                  "The trading port of Canton, the islands and the Cape of Good Hope are all great meeting places of the nations where we could gather news from every direction.",
+                  "且其廣東互市、與諸嶋喜望峰、皆為萬國要會、可以得四方新聞也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Russia’s eastern frontier",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "East of our divine land lies America. To the northeast lie Kamchatka and Okhotsk.",
+                  "神州之東、為米利堅、東北為加摸察加、為隩都加、"
+                ],
+                [
+                  "What most threatens our country is Washington and Russia.",
+                  "神州之所以為深患大害者、話聖東也、魯西亞也、"
+                ],
+                [
+                  "Russia’s capital is across the ocean in the far northwest, ten thousand leagues away, very inconvenient for designs upon us.",
+                  "而魯西亞之國都、在海外萬里極西北之地、其於謀神州、勢甚不便、"
+                ],
+                [
+                  "But only a strip of water separates its eastern frontier from ours. Lately its people have come by steamship to discuss boundaries and seek relations. How can we call them distant?",
+                  "然其東邊與我隔一水耳、且近乘火輪船、來議界、求締交、安得謂之遠乎、"
+                ],
+                [
+                  "We have escaped trouble so far only because, close as those regions are, they are barren and cold, with few troops or ships.",
+                  "其無事至于今日者、其地雖近、以荒寒不毛、兵寡艦少耳、"
+                ],
+                [
+                  "I hear that Kamchatka and Okhotsk are gradually getting ships and garrisons and quietly becoming great strongholds.",
+                  "近聞加摸察加、隩都加、稍々備艦置兵、隱然為大鎭、"
+                ]
+              ]
+            ],
+            [
+              342,
+              [
+                [
+                  "Once they have men and ships enough, disaster will follow in the turn of a heel.",
+                  "若使其兵足艦具、其禍固不旋踵矣、"
+                ],
+                [
+                  "I still lack the essentials of the case. We must investigate.",
+                  "而吾未得其要領焉、不可不察也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Washington and the Pacific coast",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "Washington is the strongest power on the American continent. It gradually eats away at its neighbors and brings them into its union.",
+                  "話聖東則在彌利堅洲中、最張、漸蠶食比隣、列諸會盟、"
+                ],
+                [
+                  "Its territory was in the east of the continent, if anything farther from us than Russia.",
+                  "而其地在其洲之東幾與我相隔遠於魯西亞、"
+                ],
+                [
+                  "Today a good many members of the union are on the western frontier. California, for instance, faces us directly, close across the sea.",
+                  "今也列其會盟、而在其西邊者、徃々而有、如葛利火爾尼亞、正與我相對、隔海而近者也、"
+                ],
+                [
+                  "In the last few years they too have come repeatedly in steamships to press us. We ended by lending them land and admitting their offerings.",
+                  "數年來、亦乘火輪舶、屢來逼吾、吾卒至于假地容貢、"
+                ],
+                [
+                  "Their state is of recent foundation. I have yet to learn its full history.",
+                  "然其造邦不古、吾未得其詳焉、"
+                ],
+                [
+                  "The continent itself is vast, stretching between the poles. Who knows whether more powers like Washington may arise there?",
+                  "且其洲廣大、亙于南北極之間、安知無如話聖東者、更出于其間、"
+                ]
+              ]
+            ],
+            [
+              342,
+              [
+                [
+                  "Should they attack us by turns, coveting our lands and our wealth, the harm could exceed even that from Russia. We must investigate.",
+                  "若使其互來迭侵、貪我土地、利我貨財、則其禍將有加于魯西亞者、不可不察也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Australia, Korea and the near seas",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "Australia lies south of us across no very great stretch of sea. Its latitude falls squarely in the middle belt.",
+                  "濠斯多辣利之地、在神州之南、其地隔海而不甚遠、其天度正在中帶、"
+                ],
+                [
+                  "Plants and trees should flourish there, its population should thrive, and men should vie to seize it.",
+                  "宜草木暢茂、人民繁殷、為人之所爭取、"
+                ],
+                [
+                  "Yet the British have opened up and occupied barely a tenth of it. This has always puzzled me. If we secured it first there would be great profit.",
+                  "而英夷開墾而拠僅居其十一、吾常怪焉、苟吾先得之、當有大利、"
+                ],
+                [
+                  "Korea joins Manchuria to our northwest. Both are close across the sea.",
+                  "朝鮮與滿洲相連、在神州之西北、亦皆隔海而近者也、"
+                ],
+                [
+                  "Korea, once subject to us in antiquity, has grown steadily more overbearing. Above all we must learn its customs and teachings in detail and restore that relationship.",
+                  "而如朝鮮、古時臣屬于我、而今則寢倨、最不可不詳其風教而復之矣、"
+                ]
+              ]
+            ],
+            [
+              342,
+              [
+                [
+                  "This, then, is how the nations are ranged about us. Can it be safe for us to stand bewildered in their midst with folded arms, unable to ascertain the facts?",
+                  "凢萬國之環繞我者、其勢正如此、而我茫然拱手立于其中、莫之能察、不亦危乎、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The limits of hearsay",
+          "heading": "",
+          "rows": [
+            [
+              342,
+              [
+                [
+                  "Europe is very far from us. In antiquity we had no dealings with it.",
+                  "夫歐羅巴之為洲、去吾甚遠、古時與我不相通、"
+                ],
+                [
+                  "Once shipping improved, Portugal, Spain, England and France could cast covetous eyes on us and we too saw danger in them.",
+                  "及至船艦得便也、如葡萄牙·西班雅・英吉利·拂郞察、乃能朶顧于我、我亦以為患、"
+                ],
+                [
+                  "Today every country has steamships. Even distant Europe is like our next-door neighbor. How much more so the countries I have just named!",
+                  "近時火輪之舶、無國無之、遠如歐羅巴、猶如比隣、況前所稱之数者乎、"
+                ]
+              ]
+            ],
+            [
+              343,
+              [
+                [
+                  "And yet all this is only what I have gathered from hearsay and written accounts. Whether the facts bear it out I cannot tell.",
+                  "雖然是特傳聞之所得、文書之所記為然耳、其果然乎否乎、遂未可知也、"
+                ],
+                [
+                  "How much better to send able men overseas to examine for themselves the balance of power, its history and which sea lanes are open or blocked.",
+                  "安如得俊才遣海外、親察其形勢沿革船路通塞哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A program of territorial expansion",
+          "heading": "",
+          "rows": [
+            [
+              343,
+              [
+                [
+                  "If the sun does not climb it sinks. If the moon does not wax it wanes. If a country does not rise it declines.",
+                  "日不㆑升則昃、月不㆑盈則虧、國不㆑隆則替、"
+                ],
+                [
+                  "A good defender of his country holds on to what it has and adds to it what it lacks.",
+                  "故善保㆑國者、不㆓徒無㆒㆑失㆓其所㆒㆑有、又有㆑增㆓其所㆒㆑無、"
+                ],
+                [
+                  "We must hurry to put our defenses in order. Once we have a tolerable fleet and a fair supply of cannon,",
+                  "今急修㆓武備㆒、艦略具、礮略足、"
+                ],
+                [
+                  "we should open up Ezo and enfeoff lords there. Seize the opportunity to take Kamchatka and Okhotsk.",
+                  "則宜㆘開㆓墾蝦夷㆒、封㆓建諸侯㆒、乘㆑間奪㆓加摸察加·隩都加㆒、"
+                ],
+                [
+                  "Instruct Ryūkyū to attend court and the assemblies on the same terms as the lords at home.",
+                  "諭㆓琉球㆒、朝覲會同、比㆓内諸侯㆒、"
+                ],
+                [
+                  "Demand hostages and tribute from Korea as in the great days of old.",
+                  "責㆓朝鮮㆒、納㆑質奉㆑貢、如㆓古盛時㆒、"
+                ],
+                [
+                  "In the north carve territory out of Manchuria. In the south take Taiwan, Luzon and the other islands. Gradually show our resolve to advance and seize new ground.",
+                  "北割㆓滿州之地㆒、南收㆓台灣呂宋諸島㆒、漸示㆗進取之勢㆖、"
+                ],
+                [
+                  "Then cherish the people, foster men of service and carefully guard the frontiers. This would deserve to be called good defense of the country.",
+                  "然後愛㆑民養㆑士、愼守㆓邊圍㆒、則可㆑謂㆓善保㆒㆑國矣、"
+                ]
+              ]
+            ],
+            [
+              343,
+              [
+                [
+                  "Otherwise, sitting in the midst of contending barbarians, powerless to lift a hand or foot, what chance have we of escaping decline?",
+                  "不㆑然坐㆓于群夷爭聚之中㆒、無㆓能擧㆑足搖㆒㆑手、而國不㆑替者、其幾與、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                3,
+                12,
+                "Russia’s eastern frontier"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Sunzi’s test of what we know",
+          "heading": "",
+          "rows": [
+            [
+              343,
+              [
+                [
+                  "In discussing war, Sun Wu makes knowing the enemy and knowing ourselves the essential point.",
+                  "孫武論兵、專以知彼知己為要、"
+                ],
+                [
+                  "He begins with estimates. “Which ruler possesses the Way? Which commander has ability? Who enjoys the advantage of heaven and earth?",
+                  "始之以計、曰、主孰有道、將孰有能、天地孰得、"
+                ],
+                [
+                  "“Whose orders are carried out? Whose forces are stronger? Whose men are better trained? Where are rewards and punishments clearer?”",
+                  "法令孰行、兵衆孰强、士卒孰練、賞罰孰明、"
+                ],
+                [
+                  "He ends with spies. “What enables an enlightened ruler and a worthy commander to defeat others whenever they move and to achieve more than the multitude is prior knowledge.",
+                  "終之以間、曰、明君賢將所以動而勝人、成功出於衆者、"
+                ],
+                [
+                  "You cannot get it from spirits, infer it by analogy or verify it by calculations. You must get it from people who know the enemy’s circumstances.”",
+                  "先知也、先知者、不可取於鬼神、不可象於事、不可驗於度、必取於人、知敵之情者也、"
+                ],
+                [
+                  "Foreign ships have been racing one another to our shores in recent years. Do their rulers really possess the Way? Are their commanders able?",
+                  "近年來、諸夷之舶競至我邦、而其主果有道乎、將果有能乎、"
+                ]
+              ]
+            ],
+            [
+              343,
+              [
+                [
+                  "Do they have the advantage of heaven and earth? Are their orders obeyed? Are their forces strong and their troops trained? Are rewards and punishments carried out?",
+                  "天地果得乎、法令果行乎、兵衆果强乎、士卒果練乎、賞罰果行乎、"
+                ],
+                [
+                  "Or is the answer no on every count? No one knows in advance.",
+                  "抑皆非乎、無有先知者也、"
+                ],
+                [
+                  "We are ignorant of them and profoundly ignorant of ourselves.",
+                  "是不徒不知彼、亦不知己之甚者也、"
+                ],
+                [
+                  "In 1853 the United States sent Perry and Russia sent Putiatin to our country.",
+                  "癸丑歲、合衆國遣彼理、魯西亞國遣博姑丁、至于我邦、"
+                ],
+                [
+                  "Someone in Edo said, “Three men of outstanding ability have appeared overseas in our time. Perry and Putiatin are two of them.”",
+                  "時江都人或曰、近世海外有三傑、而彼理·博姑丁居其二、"
+                ],
+                [
+                  "Alas, utterly at sea about the world abroad, we start and cringe whenever anyone happens to call and pronounce each visitor a great man. How deplorable! How sad!",
+                  "鳴呼海外之事、茫然莫辨、適有來問者、錯愕畏縮、謂皆傑物、可慨哉、可悲哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The eyes and ears of an army",
+          "heading": "",
+          "rows": [
+            [
+              343,
+              [
+                [
+                  "Spies are to an army what eyes and ears are to a man. Without ears how can he hear? Without eyes how can he see?",
+                  "軍之用間、猶人之有耳目、無耳何以聽、無目何以視、"
+                ],
+                [
+                  "How is an army alone to see and hear without employing spies?",
+                  "軍不用間、何獨視聽、"
+                ],
+                [
+                  "We use them and so does the other side. This is ordinary military practice.",
+                  "我固用之、彼亦用之、軍之常也、"
+                ],
+                [
+                  "A good fighter worries that he has not made full use of his own spies. He has no fear of the enemy using theirs.",
+                  "故善戰者、憂我用之不至、而不恐彼用之、"
+                ],
+                [
+                  "Today things are otherwise. We ought to send spies among them but dare not for fear of disclosing our affairs.",
+                  "今則不然、宜用間于彼、而慮其洩國事而不敢、"
+                ],
+                [
+                  "When they send spies among us we should keep them as double agents. We refrain for fear that they may see into the state of our country.",
+                  "彼用間于我、我宜留以為反間、而懼其窺國情而不為、"
+                ],
+                [
+                  "What confusion!",
+                  "噫何其惑哉、"
+                ],
+                [
+                  "If we have real strength, what can a hundred spies do to us? What they see will shake their resolve and thwart their plans.",
+                  "我実與、彼雖有百間、亦如吾何、却足攻其心沮其謀也、"
+                ],
+                [
+                  "If we are hollow within, can we survive forever even if they have no spies at all?",
+                  "我虛與、彼雖無一間、我安能永存乎、"
+                ]
+              ]
+            ],
+            [
+              343,
+              [
+                [
+                  "Our own need is another matter. The strong without spies cannot tell where to advance. The weak without spies cannot tell what to avoid.",
+                  "在我不然、强者不用間、則不知所宜趨、弱者不用間、則不知所宜避、"
+                ],
+                [
+                  "What would people say of a man who felt no concern at being deaf and blind himself but feared the sight and hearing of others?",
+                  "今有人焉、不憂己之聾瞽、而恐人之視聽、人將謂之何、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Trade under duress",
+          "heading": "",
+          "rows": [
+            [
+              343,
+              [
+                [
+                  "Diplomatic intercourse and trade have existed since antiquity. In themselves they are no fault of government.",
+                  "通信通市、自古有之、固非國之秕政、"
+                ],
+                [
+                  "Yet there are circumstances today that compel me to attack the case for them with all my strength.",
+                  "但當今之勢、有不得不力破其說者、"
+                ],
+                [
+                  "The founders of states in antiquity planned both for holding their ground and for advancing to attack.",
+                  "古之建國者、不徒為退守、又有進攻、"
+                ],
+                [
+                  "To attack across another country drained their wealth and strength beyond what the treasury could bear.",
+                  "而越國攻之、財力疲弊、國用難支、"
+                ],
+                [
+                  "They had to feed their troops at the enemy’s expense and recover their outlay from others. Hence the idea of trade.",
+                  "故必因糧於敵、取償於人、於是有通市之說、"
+                ],
+                [
+                  "One cannot kill every inhabitant of an enemy country. They accepted those who surrendered and employed those who submitted.",
+                  "敵國之人、不可悉殺、降者納之、服者用之、"
+                ],
+                [
+                  "They made the lesser chiefs lords and the greater ones kings and had them bring tribute and pay taxes. Hence the idea of diplomatic intercourse.",
+                  "小者侯、大者王、使其奉貢致賦於我、於是有通信之說、"
+                ],
+                [
+                  "What successive sovereigns did from Jingū’s campaign in Korea onward is there for anyone to read in the histories.",
+                  "神功征韓以還、列聖所為、按史而可知也、"
+                ],
+                [
+                  "Things are different today. Foreign barbarians press us brazenly with a great show of force.",
+                  "今則異于是、外夷悍然來逼、赫然作威、"
+                ]
+              ]
+            ],
+            [
+              343,
+              [
+                [
+                  "We bow our heads, hold our breath and grant all they ask in intercourse and trade, afraid to oppose them.",
+                  "吾則俛首屏氣、通信通市、唯其所求、而無敢之違、"
+                ],
+                [
+                  "Some smooth-tongued flatterers even dress this up as the very principle our successive sovereigns followed. How could I let such perverse talk go unanswered?",
+                  "佞人利口、乃或附之列聖之義、如是者、吾豈得縱其邪說哉、"
+                ],
+                [
+                  "Water flows of itself. A tree stands by itself. A country exists by its own power. How could it depend on what lies outside?",
+                  "夫水之流也自流也、樹之立也自立也、國之存也自存也、豈有待于外哉、"
+                ],
+                [
+                  "If it has no need to depend on the outside, how could it be controlled from outside?",
+                  "無待于外、豈有制于外哉、"
+                ],
+                [
+                  "Free of outside control it can therefore control what lies beyond it.",
+                  "無制于外、故能制外、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shōzan’s marginal judgment",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "We may well leave our actions to the public judgment of the world and of later ages. Why take them so much to heart?",
+                  "吾黨之事、付㆓諸天下後世之公論㆒可也、何足㆔以深寘㆓於意㆒、"
+                ],
+                [
+                  "Reading this record I find that now and then words of resentment have slipped in. Can it be that the fierce ardor of youth has got the better of you? You must reflect on this.",
+                  "今觀㆓此錄㆒、間不㆑免㆑有㆓忿恨之言㆒、得㆑非㆓少壯銳烈之氣所㆒㆑乘耶、是不可㆑不㆑省、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reading the chronicles",
+      "jpTitle": "上世の史",
+      "title": "Foreign missions and the ancient court",
+      "info": "Shōin selects precedents from Japan’s chronicles. The accounts of early rulers and of the Korean peninsula follow the claims and chronology of those sources.",
+      "sections": [
+        {
+          "title": "What earlier rulers took from others",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "I respectfully submit that the holy sovereigns of antiquity overawed distant lands by their might and soothed other peoples with their kindness. Their bold designs shine down the ages.",
+                  "謹案、上世聖皇、威攝殊方、恩撫異類、英圖雄略、炳燿于萬世、"
+                ],
+                [
+                  "With open minds they admitted things from outside, adopting the strengths of others to make good their own weaknesses and bringing over what others possessed to supply what we lacked.",
+                  "而其虛己納物、採人長而補己短、遷彼有而贍我無、"
+                ],
+                [
+                  "Their breadth of mind and greatness of spirit too are surely models for later generations.",
+                  "曠懷偉度、蓋亦後世之所宜師法也、"
+                ],
+                [
+                  "Stirred by recent events, I once cast aside all concern for myself and my family and set out to achieve something extraordinary.",
+                  "余向感激時事、不顧身家、欲奮為非常功、"
+                ],
+                [
+                  "Heaven would not allow it and public law would not pardon it. I suffered the shame of fetters and the misery of prison.",
+                  "而天道所不容、公法所不恕、辱於繫縲、困於岸獄、"
+                ],
+                [
+                  "Of no use to my country in life, I shall go to my death with a stain on my name. A sad business indeed.",
+                  "不特生無益于國、又將死有垢于身、亦可悲已、"
+                ],
+                [
+                  "Yet the resolve of a lifetime has neither worn away nor broken. Every reading of the early histories fires me anew.",
+                  "但平生之志不磨不折、每讀古史、愈益慷慨、"
+                ]
+              ]
+            ],
+            [
+              344,
+              [
+                [
+                  "So I copy out some of those shining examples to show how the holy sovereigns of old acted. How far they were from the time-serving counsels of a declining age!",
+                  "於是摘錄其所謂炳燿可師法者、欲使人知上世聖皇所為如是、固非如衰季苟且論也、"
+                ],
+                [
+                  "I give only a handful out of hundreds and thousands. For a full account consult the histories themselves.",
+                  "然是特擧十一于千百耳、若求其詳且備、就史考之可也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Books in exchange for an elixir",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "In Emperor Kōan’s day Qin sought from us the drug of immortality. We in turn asked for the books of the Five Emperors and Three Kings. Qin sent them all.",
+                  "孝安天皇時、秦求長生不死藥于我、我因求五帝三王書于彼、彼皆送致焉、"
+                ],
+                [
+                  "This story occurs in the Jinnō shōtōki. It lacks firm evidence and presumably comes down from ancient tradition.",
+                  "按此事載神皇正統紀、雖無確據、蓋亦古來傳說然也、"
+                ],
+                [
+                  "Yet in it we can see the spirit in which the early sovereigns took what was good from others.",
+                  "而上世聖皇取於人為善之意、則可見矣、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Early crossings before Jingū",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "In Sujin’s sixty-fifth year Mimana sent Sonakashichi to bring tribute.",
+                  "崇神天皇六十五年、任那國遣蘇那曷叱知朝貢、"
+                ],
+                [
+                  "In Suinin’s second year, on Sonakashichi’s return, the emperor sent silk to his king.",
+                  "垂仁天皇二年、因蘇那曷叱知還、賜絹于其王、"
+                ],
+                [
+                  "In the third year Ame no Hiboko, prince of Silla, came over and was settled in Tajima.",
+                  "三年、新羅王子天日槍來歸、置之但馬國、"
+                ],
+                [
+                  "In the ninetieth year Tajimamori was sent to seek the fragrant fruit of Tokoyo. He returned in the first year of Keikō.",
+                  "九十年、遣田道間守求香菓于常世國、至景行天皇之元年而還、"
+                ],
+                [
+                  "From the stories of Sonakashichi, Ame no Hiboko and Tajimamori we can infer that Japan had long known of the Korean kingdoms. This goes back well before Jingū.",
+                  "以蘇那曷叱知天日槍田道間守之事推之、吾邦知有諸韓國久矣、固非始于神功時也、"
+                ],
+                [
+                  "In Keikō’s fortieth year Yamato Takeru was sent against the eastern peoples.",
+                  "景行天皇四十年、使日本武尊伐東夷、"
+                ],
+                [
+                  "The Emishi taken captive were presented to the Grand Shrine and later distributed outside the home provinces.",
+                  "以所俘蝦夷献於神宮、後分置諸畿外、"
+                ]
+              ]
+            ],
+            [
+              344,
+              [
+                [
+                  "They were the ancestors of the Saeki groups in Harima, Sanuki, Ise, Aki and Awa.",
+                  "是播磨讃岐伊勢安藝阿波佐伯部之祖也、"
+                ],
+                [
+                  "The ancients often settled foreign captives in different provinces.",
+                  "俘虜之夷分置諸國、古多有是事、"
+                ],
+                [
+                  "This both furnished knowledge of their ways and helped the population grow. One act brought two advantages.",
+                  "一以得夷人情態、一以資戶口繁殖、一擧而両利存焉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Jingū’s campaign as the chronicles tell it",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "In Chūai’s ninth year the emperor died. His empress led an expedition against Silla in person.",
+                  "仲哀天皇九年、天皇崩、皇后親征新羅、"
+                ],
+                [
+                  "Silla surrendered. She sealed the treasuries, took the maps, registers and documents and held Mishikochi as a hostage.",
+                  "新羅降、因封重寶府庫、收圖籍文書、以微叱己知為質、"
+                ],
+                [
+                  "Goguryeo and Baekje too acknowledged themselves subjects and offered tribute. Thus the inner royal domains were established.",
+                  "高麗百濟亦称臣奉貢、因以定內官家、"
+                ],
+                [
+                  "Yamato Takeru was an imperial prince, Jingū an empress. Yet they led armies on such distant campaigns. We can see why antiquity was strong.",
+                  "日本武者皇子也、神功者皇后也、而率師遠征如此、然則古之所以盛强可知也、"
+                ],
+                [
+                  "Maps, registers and documents were collected then. Japan clearly possessed writing before Ōjin.",
+                  "是時收圖籍文書、吾邦有書、固在應神前也、"
+                ],
+                [
+                  "Taking hostages and receiving tribute were the methods of dealing with foreigners.",
+                  "納質奉貢、待夷之法、"
+                ],
+                [
+                  "In the fifth year of Jingū’s regency Silla sent a tribute mission. Mishikochi escaped home.",
+                  "神功皇后攝政五年、新羅遣使朝貢、微叱己知逃歸、"
+                ],
+                [
+                  "Katsuragi no Sotsuhiko went to Silla, took the fortress of Sora and returned.",
+                  "葛城襲津彥詣新羅、拔草羅城還、"
+                ]
+              ]
+            ],
+            [
+              344,
+              [
+                [
+                  "His captives were the ancestors of the people of continental descent in four settlements, Kuwabara, Sami, Takamiya and Oshimi.",
+                  "是時所俘桑原、佐糜、高宮、忍海、四邑、漢人之祖也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Embassies to Wei and expeditions to Silla",
+          "heading": "",
+          "rows": [
+            [
+              344,
+              [
+                [
+                  "In year 39 an envoy went to Wei. In year 40 a Wei envoy came. In year 43 another mission went to Wei.",
+                  "三十九年、遣使于魏、四十年、魏使來、四十三年、遣使于魏、"
+                ],
+                [
+                  "In year 46 Shima no Sukune was sent to Takujun.",
+                  "四十六年、遣斯摩宿禰于卓淳國、"
+                ],
+                [
+                  "In year 47 Silla and Baekje sent tribute missions. Silla seized Baekje’s tribute and presented it in exchange for its own.",
+                  "四十七年、新羅百濟遣使來貢、時新羅奪百濟貢物、相易而献、"
+                ],
+                [
+                  "Chikuma Nagahiko was sent to Silla to rebuke it.",
+                  "遣千熊長彦于新羅責之、"
+                ]
+              ]
+            ],
+            [
+              345,
+              [
+                [
+                  "In year 49 Aratawake and Kagawake were sent with forces from Baekje and Takujun against Silla and defeated it.",
+                  "四十九年、遣荒田別、鹿我別、以百濟卓淳兵討新羅敗之、"
+                ],
+                [
+                  "Seven countries were then subdued, Hishihotsu, South Kara, Toku, Ara, Tara, Takujun and Kara.",
+                  "遂平定比自㶱、南加羅、㖨國、安羅、多羅、卓淳、加羅七國、"
+                ],
+                [
+                  "In year 50 Aratawake, Kagawake and Chikuma Nagahiko arrived home.",
+                  "五十年、荒田別、鹿我別、及千熊長彥至、"
+                ],
+                [
+                  "In year 62 Silla failed to attend court. Sotsuhiko was sent against it.",
+                  "六十二年、新羅不朝、遣襲津彥伐之、"
+                ],
+                [
+                  "The chronicles are full of expeditions to punish discourtesy in the Three Han. I need not record them all. How splendidly the power of the realm resounded overseas!",
+                  "興師討三韓無禮事、相望于册、今不悉錄、國威之震于海外、何其壯哉、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Ōjin’s court takes a tutor and artisans",
+          "heading": "",
+          "rows": [
+            [
+              345,
+              [
+                [
+                  "In Ōjin’s third year the eastern Emishi came with tribute and were put to work building the Umayasaka road.",
+                  "應神天皇三年、東蝦夷朝貢、役作厩坂道、"
+                ],
+                [
+                  "King Jinsa of Baekje offended us. We sent Ki no Tsuno no Sukune and others to rebuke him. Baekje killed its king by way of apology.",
+                  "百濟辰斯王失禮于我、我遣紀角宿禰等責之、百濟殺王謝之、"
+                ],
+                [
+                  "Our men installed Asin and returned. More than once or twice did we depose and enthrone kings of the Three Han.",
+                  "便立阿花而還、廢立三韓王亦不一二矣、"
+                ],
+                [
+                  "In the seventh year men of Goguryeo, Baekje, Mimana and Silla came to court.",
+                  "七年、高麗百濟任那新羅人來朝、"
+                ],
+                [
+                  "Takenouchi no Sukune was ordered to direct the men from Korea in digging what they called the Korean Pond.",
+                  "命武内宿禰、領諸韓人掘地、號韓人池、"
+                ],
+                [
+                  "In year 14 Baekje presented women skilled in sewing.",
+                  "十四年、百濟貢裁縫工女、"
+                ],
+                [
+                  "In year 15 Baekje sent Achiki with a gift of horses. He was told to care for them.",
+                  "十五年、百濟使阿直岐貢馬、因使飼養之、"
+                ],
+                [
+                  "Achiki could read the classics well. Crown Prince Uji no Wakiiratsuko studied under him.",
+                  "阿直岐善讀経典、太子菟道稚郞子師之、"
+                ]
+              ]
+            ],
+            [
+              345,
+              [
+                [
+                  "Achiki recommended Wani. In year 16 Wani came bearing ten scrolls of the Analects and one of the Thousand Character Classic.",
+                  "阿直岐薦王仁、十六年、王仁來、献論語十卷、千字文一卷、"
+                ],
+                [
+                  "They took the horse envoy for their teacher and received instruction in the classics. What eagerness to learn in those days!",
+                  "師貢馬之使、受經典之敎、古之求益亦切矣、"
+                ],
+                [
+                  "In year 20 Achi no Omi of Baekje and his son came over with the people of the seventeen districts under them.",
+                  "二十年、百濟阿知使主與其子以部下十七縣來帰、"
+                ],
+                [
+                  "In year 31 Silla sent skilled craftsmen, ancestors of the Inabe.",
+                  "三十一年、新羅貢能匠者、是猪名部之祖也、"
+                ],
+                [
+                  "In year 37 Achi no Omi and others went to Wu to seek women artisans.",
+                  "三十七年、遣阿知使主等于呉、求工女、"
+                ],
+                [
+                  "In year 41 they returned with four women, Ehime, Otohime, Kurehatori and Anahatori.",
+                  "四十一年、以兄媛、弟媛、吳織、穴織四工女還、"
+                ],
+                [
+                  "Men of Baekje were sent to China because they knew the affairs of that country so well. Hence the success of the enterprise.",
+                  "用百濟人遣于漢土、取其善通知彼國事也、是以擧事無敗矣、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Embankments, a survey and a physician",
+          "heading": "",
+          "rows": [
+            [
+              345,
+              [
+                [
+                  "In Nintoku’s eleventh year a canal was cut and the Manda embankment built. That year people of Silla came with tribute and worked on the project.",
+                  "仁德天皇十一年、開掘江、築茨田堤、是歲、新羅人朝貢、勞是役、"
+                ],
+                [
+                  "Were foreigners employed on roads, ponds and embankments simply to impress posterity with the scale of the works?",
+                  "役夷人作道、掘池、築堤、豈特示盛擧於後代哉、"
+                ],
+                [
+                  "Earthworks require technique. People elsewhere may have methods useful to us. Why not adopt them?",
+                  "蓋土功有法、異方人所爲、亦或有便于我者、取而用之、不亦可乎、"
+                ],
+                [
+                  "In year 41 Ki no Tsuno no Sukune went to Baekje to demarcate its provincial and district boundaries and record local products.",
+                  "四十一年、遣紀角宿禰於百濟、分其國郡疆場、錄土物、"
+                ],
+                [
+                  "In Ingyō’s third year, after a long and serious illness, the emperor sent to Silla for a physician. The physician arrived, treated him and soon cured him.",
+                  "允恭天皇三年、天皇久有篤疾、遣使于新羅求醫、醫至、治之、未幾而愈、"
+                ],
+                [
+                  "In year 42 the emperor died. The people of Silla came to the mortuary palace in mourning white.",
+                  "四十二年、天皇崩、新羅人素服會殯宮、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The office in Mimana and missions to Wu",
+          "heading": "",
+          "rows": [
+            [
+              345,
+              [
+                [
+                  "In Yūryaku’s fifth year the king of Baekje sent his younger brother Konki to serve at court.",
+                  "雄略天皇五年、百濟王遣其弟軍君入仕、"
+                ],
+                [
+                  "In year seven Kibi no Kamitsumichi no Omi Tasa was appointed governor of Mimana.",
+                  "七年、拜吉備上道臣田狹為任那國司、"
+                ],
+                [
+                  "We had territory under our administration in Mimana. Setting up an office, stationing troops and appointing a governor to secure it",
+                  "任那有吾管地、建府置兵、任司鎭之、"
+                ],
+                [
+                  "was an excellent way of watching and controlling the movements of the Three Han.",
+                  "所以察三韓動靜而控御之、甚得其術矣、"
+                ],
+                [
+                  "In year eight Musa no Suguri Ao and Hinokuma no Tami no Tsukai Hakatoko went as envoys to Wu. In year ten they returned with two fowl presented by Wu.",
+                  "八年、遣身狹村主靑、檜隈民使博德、使于吳、至十年得吳所献二鶏還、"
+                ],
+                [
+                  "Goguryeo attacked Silla. Silla appealed to the Japanese office in Mimana. Kashiwade no Omi Ikaruga and others relieved Silla and inflicted a heavy defeat on Goguryeo.",
+                  "高麗伐新羅、新羅請援于任那日本府、膳臣斑鳩等救新羅、大破高麗、"
+                ],
+                [
+                  "In year 12 Musa no Ao and Hinokuma no Hakatoko were sent to Wu. In year 14 they returned with the envoy of Wu and the women artisans he presented.",
+                  "十二年、遣身狹靑、檜隈博德使于吳、至十四年、與吳使以其所献工女還、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The price of giving up four districts",
+          "heading": "",
+          "rows": [
+            [
+              345,
+              [
+                [
+                  "In Keitai’s sixth year Baekje petitioned for four districts in Mimana, Upper Tari, Lower Tari, Hada and Muro.",
+                  "継体天皇六年、百濟表請任那國上哆唎、下哆唎、婆陀、牟婁四縣、"
+                ],
+                [
+                  "Hozumi no Omi Oshiyama, governor of Tari, advised that the four were hard to hold and it would be expedient to grant them.",
+                  "哆唎國守穗積臣押山奏、四縣難保、賜之為便、"
+                ],
+                [
+                  "The great minister Ōtomo no Kanamura supported the proposal and the districts were granted.",
+                  "大伴大連金村右其議、遂賜之、"
+                ],
+                [
+                  "Some say the two took bribes from Baekje.",
+                  "或曰、二人受百濟賂、"
+                ]
+              ]
+            ],
+            [
+              346,
+              [
+                [
+                  "Things are easily lost and hard to recover. Why hand them over so readily?",
+                  "物易失而難復、何輙擧而與人、"
+                ],
+                [
+                  "In the following years the court tried every means to recover them in vain. Eventually even the government office was destroyed.",
+                  "是後數年、朝廷百方欲復而不得、遂至官府亦滅、"
+                ],
+                [
+                  "Circumstances may have brought this about, but the guilt of those two men was great indeed.",
+                  "雖時勢令然、抑亦二人之罪大矣、"
+                ],
+                [
+                  "In year seven Baekje sent the professor of the Five Classics Dan Yangni. In year ten it sent Go Anmu to replace him.",
+                  "七年、百濟貢五経博士段楊爾、至十年、遣高安茂代之、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What should be accepted from abroad?",
+          "heading": "",
+          "rows": [
+            [
+              346,
+              [
+                [
+                  "In Kinmei’s first year people from abroad who had come over to us, including the Hata and Aya, were gathered, settled in provinces and districts and entered on household registers.",
+                  "欽明天皇元年、集秦漢等諸蕃投化者、安置國郡、編貫戶籍、"
+                ],
+                [
+                  "The Hata numbered 7,053 households. Hata no Ōtsuchi was appointed their head.",
+                  "秦人凡七千五十三戶、以秦大津父為秦伴造、"
+                ],
+                [
+                  "In year 13 Baekje presented an image of the Buddha, sutras and treatises.",
+                  "十三年、百濟献佛像經論、"
+                ],
+                [
+                  "Buddhism has certainly done us great harm. Yet the sutras and treatises as such should never have been thrown away.",
+                  "佛法之害我、固甚矣、然若経論、自不可棄、"
+                ],
+                [
+                  "My one regret is that discussion then lacked precision and selection lacked care.",
+                  "獨惜當時議論不精、擇取不審耳、"
+                ],
+                [
+                  "It would be wrong to blame intercourse with other countries for the delusion of the multitude by a false teaching.",
+                  "若以邪法惑衆、爲通外國之過則非也、"
+                ],
+                [
+                  "In year 14 a decree instructed Baekje to send scholars of medicine, divination and the calendar to serve by turns and to forward books of divination, calendars and drugs.",
+                  "十四年、勅百濟、宜令醫易曆諸博士更番入仕、卜書曆本藥物付送、"
+                ],
+                [
+                  "In year 15 Baekje sent the professor of the Five Classics Wang Yugwi, the monk Damhye and others as replacements.",
+                  "十五年、百濟遣五経博士王柳貴、僧曇惠等來代、"
+                ]
+              ]
+            ],
+            [
+              346,
+              [
+                [
+                  "It also sent scholars of medicine, divination and the calendar, a collector of medicinal herbs and musicians.",
+                  "又貢醫易曆諸博士、及探藥師樂師、"
+                ],
+                [
+                  "In year 23 Silla attacked Mimana and destroyed our government office. An expedition went against Silla.",
+                  "二十三年、新羅擊任那、滅我官府、討新羅、"
+                ],
+                [
+                  "In year 32 the emperor died. His last command to the crown prince was “You must chastise Silla and recover Mimana.”",
+                  "三十二年、天皇崩、遺詔皇太子、汝須討新羅復任那、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Nichira’s advice to Bidatsu",
+          "heading": "",
+          "rows": [
+            [
+              346,
+              [
+                [
+                  "In Bidatsu’s sixth year Baekje sent Buddhist scriptures, monks, makers of Buddhist images and temple builders with the returning envoy.",
+                  "敏達天皇六年、百濟付還使、献佛經僧徒佛工寺工、"
+                ],
+                [
+                  "In year 12 Nichira was recalled from Baekje. He was the son of Arishito, the local ruler of Ashikita in Hi.",
+                  "十二年、召還日羅于百濟、日羅火葦北國造阿利斯登之子也、"
+                ],
+                [
+                  "When he arrived the emperor sought his counsel. Nichira replied,",
+                  "日羅至、詔問策、日羅曰、"
+                ],
+                [
+                  "“The essence of governing the realm is to protect and nourish the common people. Why rush to raise an army?",
+                  "治天下、要護養黎民、何遽興師為、"
+                ],
+                [
+                  "See first to an ample supply of food and soldiers and to the prosperity of high and low.",
+                  "宜足食足兵、上下冨足、"
+                ],
+                [
+                  "“Then build ships in great numbers and line them up in the ports for foreign visitors to behold in fear.",
+                  "然後多造船舶、列置港津、使蕃客観以生恐懼、"
+                ],
+                [
+                  "Next have a capable envoy summon the king of Baekje or his chief minister to answer the charges.”",
+                  "乃以能使、召百濟王若大佐平問罪、"
+                ],
+                [
+                  "Shortly afterward Nichira was murdered.",
+                  "已而日羅為賊所害、"
+                ],
+                [
+                  "Nichira had lived a long time in Korea and knew conditions there intimately. For this the emperor specially summoned him for advice.",
+                  "日羅久在韓地、習知其情狀、故特召問策、"
+                ]
+              ]
+            ],
+            [
+              346,
+              [
+                [
+                  "As it turned out, his proposals suited the times admirably and bore directly on practical affairs.",
+                  "而其所陳、果善適時勢、切事務、"
+                ],
+                [
+                  "Had they been followed then, the recovery of Mimana would surely have been easy. That he should have been murdered! What words can express our loss?",
+                  "使其說行于當時、復任那、必不難矣、不幸為賊所害、可勝惜哉、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                1,
+                2,
+                "Nichira in the preface"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "A captured spy, scholars and artisans",
+          "heading": "",
+          "rows": [
+            [
+              346,
+              [
+                [
+                  "In Suiko’s eighth year an expedition went against Silla.",
+                  "推古天皇八年、討新羅、"
+                ],
+                [
+                  "In year nine Kamata, a spy from Silla, reached Tsushima. He was captured and exiled to Kōzuke.",
+                  "九年、新羅諜者迦摩多到對馬、捕流之上野、"
+                ],
+                [
+                  "They neither killed a foreign spy nor sent him home. The example of antiquity deserves to be followed.",
+                  "外國諜者、不殺、不返、上世之事可法也、"
+                ],
+                [
+                  "In year ten the Baekje monk Kanroku arrived with calendars and books on astronomy, geography, the art of concealment and other techniques.",
+                  "十年、百濟僧観勒來、貢曆本及天文地理遁甲方術之書、"
+                ],
+                [
+                  "Three students were chosen to study them. All mastered their subjects.",
+                  "選書生三人使學焉、皆學以成業、"
+                ],
+                [
+                  "In year 15 Ono no Imoko went to Sui. In year 16 he returned, escorted by the Sui envoy Pei Shiqing.",
+                  "十五年遣小野臣妹子于隋、十六年還、隋使裴世清送之、"
+                ],
+                [
+                  "When Shiqing went home, Imoko was again sent as his escort. Eight students went then.",
+                  "世清之還、復使妹子送之、時遣学生八人、"
+                ],
+                [
+                  "In year 18 Goguryeo sent the monk Damjing. He knew the Five Classics and also made pigments, paper, ink and a mill.",
+                  "十八年、高麗貢僧曇徵、曇徵知五経、且作彩色及紙墨、并造碾磑、"
+                ]
+              ]
+            ],
+            [
+              346,
+              [
+                [
+                  "In year 24 thirty people from Yaku transferred their allegiance and were settled at Enoi.",
+                  "二十四年、掖玖人三十口帰化、置之朴井、"
+                ],
+                [
+                  "In year 26 Goguryeo presented two Sui prisoners and ten items including wind and percussion instruments, crossbows and stone throwers, along with local products and a camel.",
+                  "二十六年、高麗献隋虜二人及鼓吹弩抛石之類十物並土物駱駝、"
+                ],
+                [
+                  "Specialists in divination, calendars, medicine, sewing and weaving, craftsmen of every kind, down to musical instruments, crossbows, stone throwers, pigments, paper, ink and mills,",
+                  "易曆醫藥縫織之工、工匠之流、至鼓吹弩弓抛石彩色紙墨碾磑之類、"
+                ],
+                [
+                  "all have practical value. To take such things from the outlying peoples, gather them and put them to use is the proper conduct of the central realm.",
+                  "皆有益于用、取之蕃夷、會聚供用、中國之體也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Study in Tang and honors at home",
+          "heading": "",
+          "rows": [
+            [
+              346,
+              [
+                [
+                  "In Jomei’s first year Tanabe no Muraji was sent to Yaku.",
+                  "舒明天皇元年、遣田部連于掖玖、"
+                ],
+                [
+                  "In year two Mitasuki and others went to Tang. In year four they returned, escorted by the Tang envoy Gao Biaoren. Monks who had been studying there returned with them.",
+                  "二年、遣三田耜等于唐、四年還、唐使高表仁送之、学問僧等従帰、"
+                ]
+              ]
+            ],
+            [
+              347,
+              [
+                [
+                  "In year 12 monks and students returned with the envoys from Baekje and Silla.",
+                  "十二年、学問僧学生、從百濟新羅使而還、"
+                ],
+                [
+                  "In Kōgyoku’s first year crown ranks were conferred on Changbok, a hostage of Baekje of the rank talsol, and others.",
+                  "皇極天皇元年、授百濟質達率長福等冠位、"
+                ],
+                [
+                  "The Emishi of Koshi submitted and were feasted at court.",
+                  "越蝦夷内附、饗之朝、"
+                ],
+                [
+                  "Foreigners often received ranks and banquets in antiquity. This was how the court won distant peoples over by the transforming influence of imperial rule.",
+                  "授冠位、賜饗宴于蕃夷人、古多有之、葢所以以皇化懷遠人也、"
+                ],
+                [
+                  "In Hakuchi 2 under Kōtoku the Silla tribute envoy Chiman, of the rank sach’an, and his party arrived in Tsukushi in Tang dress.",
+                  "孝德天皇白雉二年、新羅貢調使知萬沙飡等著唐服來筑紫、"
+                ],
+                [
+                  "Resenting this unauthorized change of custom, the court rebuked them and sent them back.",
+                  "朝廷悪其恣移俗、訶責追還、"
+                ],
+                [
+                  "In year five Kishi no Nagani returned from his mission to Tang. He was rewarded for the many documents and precious objects he had obtained.",
+                  "五年、遣唐使吉士長丹還、賞其多得文書寶物、"
+                ],
+                [
+                  "In the study of China our court began by having Baekje send scholars and books.",
+                  "國朝之於漢學、初也使百濟貢博士書籍、"
+                ]
+              ]
+            ],
+            [
+              347,
+              [
+                [
+                  "Next we established relations with Sui and Tang, exchanged embassies and sent students to study there.",
+                  "已而通於隋唐、使聘徃來、又遣書生留學焉、"
+                ],
+                [
+                  "Meanwhile we received all those who transferred their allegiance from the Korean kingdoms, turning none away. Is it any wonder our people mastered Chinese writing and understood Chinese learning?",
+                  "其間諸韓人帰化者、亦皆納之不拒、其善通彼文、明彼學、不亦宜乎、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Laws and rites",
+      "jpTitle": "令・式",
+      "title": "What the codes provided",
+      "info": "Excerpts on reception, registration, travel and ritual, selected by Shōin.",
+      "sections": [
+        {
+          "title": "Music, lodgings and the treasury",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Provisions of the codes.",
+                  "令"
+                ],
+                [
+                  "At the Bureau of Music the masters of Tang, Goguryeo, Baekje, Silla and Wu music each have their own pupils.",
+                  "雅樂寮、唐樂師、高麗樂師、百濟樂師、新羅樂師、吳樂師、各有樂生、"
+                ],
+                [
+                  "At the Bureau of Foreign Affairs the director is responsible for foreign guests’ departure and arrival audiences, banquets, escorts and receptions,",
+                  "玄蕃寮、頭所掌、有蕃客辞見讌饗送迎、"
+                ],
+                [
+                  "as well as foreigners in the capital and the supervision of guesthouses. The guesthouse is the Kōrokan.",
+                  "又在京夷狄、監當館舍事、館舍鴻臚館也、"
+                ],
+                [
+                  "In the Treasury Ministry the Baekje artisans handle miscellaneous sewing and manufacture. The Bureau of the Inner Treasury also has Baekje artisans with the same duties.",
+                  "大藏省、百濟手部、掌雜縫作事、内藏寮亦有百濟手所掌同之、"
+                ],
+                [
+                  "The Koma group handles the dyeing and working of leather.",
+                  "狛部掌雜革染作事、"
+                ],
+                [
+                  "At Dazaifu the governor-general has charge of foreign visitors, new arrivals who submit to the state and banquets.",
+                  "大宰府、帥所掌、有蕃客帰化饗讌事、"
+                ],
+                [
+                  "The governors of Iki, Tsushima, Hyūga, Satsuma, Ōsumi and other provinces also attend to foreign guests and new settlers.",
+                  "壹岐對馬日向薩摩大隅等國守、亦知蕃客帰化事、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Registers and the freedom of arrivals",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Household code. Whenever people lost abroad return, or outsiders come to give their allegiance,",
+                  "戶令、凡沒落外蕃得還、及化外人帰化者、"
+                ],
+                [
+                  "the province and district where they are found shall provide clothing and food and send a full report by express relay to the throne.",
+                  "所在國郡給衣糧、具狀發飛驛申奏、"
+                ],
+                [
+                  "Register and settle outsiders in provinces with land to spare. Restore returnees to their old registers or, where none survives, let them register with close relatives.",
+                  "化外人於寬國附貫安置、沒落人依旧貫、無旧貫、任於近親附貫、"
+                ],
+                [
+                  "Supply all with provisions and send them by stages to their destinations.",
+                  "並給粮遞送、使達前所、"
+                ],
+                [
+                  "Male and female slaves from beyond our authority who come here of their own accord shall all be freed and at once entered on the household registers.",
+                  "化外奴婢自來投國者、悉放為良、即附籍貫、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Exemption from levies",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Tax and service code. Returnees who have been lost abroad a year or more shall have three years’ exemption,",
+                  "賦役令、凡沒落外蕃得還者、一年以上、復三年、"
+                ],
+                [
+                  "those away two years or more four years, those away three years or more five.",
+                  "二年以上、復四年、三年以上、復五年、"
+                ],
+                [
+                  "People from foreign lands who come over to us receive ten years’ exemption. Dependents and slaves released and entered on the household registers receive three.",
+                  "外蕃之投化者、復十年、其家人奴被放附戶貫者、復三年、"
+                ],
+                [
+                  "If dependents or slaves lost abroad are freed on their return, their exemption shall not exceed three years.",
+                  "（家人奴沒落外蕃得還、卽放從良者、賜復之數、不可過三年、"
+                ],
+                [
+                  "Release from servile status into freedom is in itself an exceptionally great favor.",
+                  "以其放賤爲良、所優特多故也、）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Ceremonies and records of visitors",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Palace guard code. Set out the ceremonial guard for all banquets, farewell and reception audiences for foreign guests.",
+                  "宮衞令、蕃客宴會辞見、皆立儀仗、"
+                ],
+                [
+                  "Administrative forms code. Lodge and maintain foreigners who come to submit. Do not permit them to come and go at will.",
+                  "公式令、蕃人歸化者、置館供給、不得任來徃、"
+                ],
+                [
+                  "Whenever people of strange customs from afar come to court, the authorities in each locality shall make pictures showing their appearance and dress,",
+                  "凡遠方殊俗人來入朝者、所在官司各造圖、画其容狀衣服、"
+                ],
+                [
+                  "describe their names, titles, places of origin and customs in full and report to the throne as soon as this is done.",
+                  "具序名號處所并風俗、隨訖奏聞、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Weapons and border inspections",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Barriers and markets code. Bows, arrows and weapons of every kind may under no circumstances be traded to foreigners.",
+                  "関市令、凡弓箭兵器、並不得與諸蕃市易、"
+                ],
+                [
+                  "On the day foreign guests first cross a barrier the barrier officials and the officers in charge of the visitors shall make a complete inventory down to the smallest possession and report it to the responsible office.",
+                  "凡蕃客初入関日、所有一物以上、関司共當客官人、具錄申所司、"
+                ],
+                [
+                  "After one barrier has been crossed no further inspection is necessary. Where there is no barrier the first provincial office they pass shall do the same.",
+                  "入一関以後、更不須檢、若無關處、初經國司亦准此、"
+                ],
+                [
+                  "The officer in charge is the guest escort. The responsible office is the Ministry of Ceremonial.",
+                  "（當客官人者、領客使也、所司者、治部省也、）"
+                ],
+                [
+                  "Miscellaneous code. On the journeys of foreign envoys no people from the region in question may be settled near the main road, nor may slaves of the same origin be kept there.",
+                  "雜令、凡蕃使徃還、當大路近側、不得置當方蕃人、及畜同色奴婢、"
+                ],
+                [
+                  "They may not be used as relay horse attendants or porters. For example, no slaves from Silla may be kept in the western sea circuit.",
+                  "亦不得充傳馬子及援夫等、（假如西海道、不可畜新羅奴婢、）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The prayer for the crops",
+          "heading": "",
+          "rows": [
+            [
+              347,
+              [
+                [
+                  "Regulations. The prayer for the year’s harvest falls on the fourth of the second month, the monthly rites on the eleventh of the sixth and twelfth months.",
+                  "式祈年祭、二月四日、月次祭、六月十二月十一日、"
+                ],
+                [
+                  "At each the same deities are worshipped, occupying 3,132 seats. The liturgy too is the same.",
+                  "所祭之神並同、有三千一百三十二座、祝詞亦同、"
+                ]
+              ]
+            ],
+            [
+              348,
+              [
+                [
+                  "It includes these words. “Of the many islands over which the august gods hold sway, as far as the toad can creep and the salt foam come to rest,",
+                  "中有皇神能敷座嶋能八十島者、谷蟆能狹度極、鹽沫能留限、"
+                ],
+                [
+                  "make narrow lands broad and steep lands level. Let not one of the many islands fall away.”",
+                  "狹國者廣久、峻國者平久、嶋能八十嶋墜事無之語、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The prayer to Amaterasu at Ise",
+          "heading": "",
+          "rows": [
+            [
+              348,
+              [
+                [
+                  "Again, in the prayer addressed separately before the great goddess Amaterasu who dwells at Ise are these words.",
+                  "又辭別伊勢爾坐天照大御神能大前爾白祝詞中、"
+                ],
+                [
+                  "“As for the lands in the four directions over which the august deity looks out, to the very wall of heaven and the furthest bounds of earth,",
+                  "有皇神能見霽志坐四方國者、天能壁立極、國能退立限、"
+                ],
+                [
+                  "as far as the blue clouds spread and the white clouds fall and lie low,",
+                  "靑雲能靄極、白雲能墜坐向伏限、"
+                ],
+                [
+                  "“on the blue sea plain, as far as ships can go without drying pole or oar, let ships fill the ocean in an unbroken line.",
+                  "靑海原者桿枚不干舟艦能至留極、大海爾舟滿都々氣氏、"
+                ],
+                [
+                  "On the roads that go by land, with load cords tied tight, treading rock roots and tree roots flat, let them stand in file as far as horses’ hooves may reach, without a gap the length of the road.",
+                  "自陸徃道者、荷緒縛堅氏、磐根木根屋佐久彌氏、馬爪至留限、長道無間久、立都々氣氏、"
+                ],
+                [
+                  "“Make narrow lands broad and steep lands level. Bring the far lands near as if you cast eighty ropes about them and drew them in.”",
+                  "狹國者廣久、峻國者平久、遠國者、八十綱打掛氏引寄如事之語、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Travel under escort",
+          "heading": "",
+          "rows": [
+            [
+              348,
+              [
+                [
+                  "Regulations of the Bureau of Foreign Affairs. Whenever foreign envoys enter the capital, each province shall have one provincial officer lead a body of men to guard them across its borders.",
+                  "玄蕃寮式、凡諸蕃使人入京、令國別國司一人部領人夫防援過境、"
+                ],
+                [
+                  "On the road no one shall mingle with the guests. Nor may the guests be allowed to talk to people.",
+                  "其在路不得與客交雜、亦不得令客與人言語、"
+                ],
+                [
+                  "Officials of the provinces and districts they pass through shall likewise refrain from meeting them without official business. At their lodgings the guests shall not be allowed to wander in and out.",
+                  "所経國郡官人若無事、亦不須與客相見、停宿之處、勿聽客浪出入、"
+                ],
+                [
+                  "These few provisions copied from the Taihō code and the Engishiki are enough to give a glimpse of the bold designs and generous spirit of the ancient court.",
+                  "右大宝令延喜式所載、摘錄数條、亦足以窺古朝廷之雄略偉度、"
+                ],
+                [
+                  "Anyone who compares them carefully with affairs today will see where the gains and losses lie. I shall not attempt a full commentary here.",
+                  "若善参諸今事、自有知其得失者矣、今不悉賛述也、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Notes and poems",
+      "jpTitle": "評・詩・跋",
+      "title": "Two readings from confinement",
+      "info": "Shōzan’s dated response, Shōin’s road poems and the later postscript.",
+      "sections": [
+        {
+          "title": "Shōzan recognizes his own argument",
+          "heading": "",
+          "rows": [
+            [
+              348,
+              [
+                [
+                  "In the Rhapsody on Examining My Errors, written in prison, I said,",
+                  "余獄中所㆑作省諐賦云、"
+                ],
+                [
+                  "“The sacred sovereigns of old took delight in this. They set no bounds to friendship with the neighbors to the west.",
+                  "昔聖皇之樂㆑靈兮、暱㆓西隣㆒而不㆑畫、"
+                ],
+                [
+                  "It reached even to the brocade skills of the women of Wu. Did they gather only the books of the canon?",
+                  "曁㆓吳女之綺巧㆒兮、豈維鳩㆓夫典籍㆒、"
+                ],
+                [
+                  "“Successive rulers received the legacy with reverence. The multitude was transformed and lived in contentment.",
+                  "後后承而祇敬兮、庶丕變而熈恬、"
+                ],
+                [
+                  "Without the impartiality of the kingly Way, how could we behold the civilization of today?”",
+                  "非㆓王道之無㆒㆑偏兮、胡瞻㆓文明之而今㆒、"
+                ],
+                [
+                  "Gikei sent this record from far away. His views agree entirely with mine.",
+                  "義卿遠寄㆓此錄㆒、其所㆑見全然與㆑余同、"
+                ],
+                [
+                  "Ah, three thousand li away, without a word of arrangement he has written this learned commentary on my rhapsody. I never dreamed our communion of spirit would go so deep.",
+                  "嗚呼三千里外、不㆑期而爲㆓余賦㆒作㆓此疏證㆒、不㆑圖神交之深、終至㆓于此㆒也、"
+                ],
+                [
+                  "Eighth month of the wood-hare year [1855].",
+                  "旃蒙單閼之壯、"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                1,
+                1,
+                "Shōzan’s prose reflections",
+                "seikenroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Two poems on the road to Hagi",
+          "heading": "",
+          "rows": [
+            [
+              348,
+              [
+                [
+                  "On the eighteenth of the ninth month of 1854 I left the Edo prison in a cage cart bound for home.",
+                  "甲寅九月十八日、出江戶獄、檻車送國、"
+                ],
+                [
+                  "On the twenty-fourth of the tenth month I entered Hagi. On the way I composed fifty-seven short poems. Here are two.",
+                  "以十月廿四日入萩、其間得短句五十七章、今錄其二、"
+                ],
+                [
+                  "Last year a crane beyond the clouds, today a chicken in a cage.",
+                  "去年雲外鶴、今日籠中鷄、"
+                ],
+                [
+                  "When were human affairs ever settled? How uneven Heaven’s dealings!",
+                  "人事何嘗定、皇天甚不齊、"
+                ],
+                [
+                  "Written the day I left prison.",
+                  "右出獄日作"
+                ],
+                [
+                  "The dragon river comes from Shinano. Insensible, yet it seems to feel.",
+                  "龍水從信來、無情却有情、"
+                ],
+                [
+                  "I would ask it for news of an old friend. All it gives me is an angry roar.",
+                  "欲問故人事、只為激怒聲、"
+                ],
+                [
+                  "Written crossing the Tenryū River.",
+                  "右渡天龍川作"
+                ],
+                [
+                  "A prisoner of Nagato.",
+                  "長門囚奴"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The commission in Edo",
+          "heading": "跋",
+          "rows": [
+            [
+              349,
+              [
+                [
+                  "Postscript. In the ninth month of 1854, when I left the prison in Edo and parted from Master Shōzan, he turned to me and said,",
+                  "跋、甲寅九月、脫㆓江戶獄㆒、與㆓象山先生㆒別、先生時顧㆑余曰、"
+                ],
+                [
+                  "“When the Song court deliberated about posthumous honors for the prince of Pu, Ouyang Yongshu searched the classics and checked the histories. His argument was entirely sound,",
+                  "昔宋議㆘追㆓尊濮園㆒事㆖、歐陽永叔稽㆑經証㆑史、持論極正、"
+                ],
+                [
+                  "yet the ministers would not accept it and rival views sprang up in confusion. In his later years, they say, Yongshu wrote a book called The Pu Controversy.",
+                  "而執政不㆑從、異說紛興、永叔晩乃著㆓濮議一書㆒云、"
+                ],
+                [
+                  "“Now our plans have miscarried and we have fallen foul of the law. There is nothing more we can do.",
+                  "今吾徒謀敗坐㆑法、無㆓復可㆒㆑為、"
+                ],
+                [
+                  "But seafaring is the urgent business of the day. It will not wait even one day.",
+                  "然航海、今日之要務、不㆑可㆓一日緩㆒者、"
+                ],
+                [
+                  "Why don’t you put all your strength into a book explaining why we conceived this plan?”",
+                  "汝盍㆜力著㆓之書㆒、明㆛本謀之所㆚以然㆙、"
+                ],
+                [
+                  "I bowed twice and accepted the charge. Back in my domain, confined in Noyama Prison, the first thing I did was ask the jailer to find me a writing brush.",
+                  "余再拜受㆑命、已歸㆑國、囚㆓野山獄㆒、首請㆓獄吏㆒求㆓毫筆㆒、"
+                ],
+                [
+                  "I completed this record in haste. In doing so I was carrying out my teacher’s charge.",
+                  "急成㆓此錄㆒、實終㆓先生之命㆒也、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What changed within three years",
+          "heading": "",
+          "rows": [
+            [
+              349,
+              [
+                [
+                  "Less than three years have passed and the world has changed greatly.",
+                  "後未㆓三年㆒、世事蓋已大變、"
+                ],
+                [
+                  "The foreigners arrive one after another. The ban on trade has eased. The Dutch have presented a ship and sent technicians and workmen.",
+                  "群夷交至、通商禁弛、和蘭獻㆓其船㆒、又致㆓其技師工徒㆒、"
+                ],
+                [
+                  "Edo has newly established a military academy and some domains have warships. Only of the employment of spies have I heard nothing yet.",
+                  "而江戶新有㆓武學之設㆒、諸國或有㆓軍艦之備㆒、但至㆑用㆑間、未㆑有㆑聞耳、"
+                ],
+                [
+                  "Living in the disgrace of confinement, cut off from the world, how could I bear to offer this record to the ridicule of learned men?",
+                  "余居㆓幽辱㆒、與㆑世謝絕、寧勝㆘以㆓此錄㆒買㆗笑于大方㆖哉、"
+                ],
+                [
+                  "It is only that memories of the past have kept me from putting it to the fire.",
+                  "特追㆓感往昔㆒、未㆑忍㆑火㆑之耳、"
+                ],
+                [
+                  "Sunzi says, “Employ men of the highest intelligence as spies.” Here have I, the dullest of men, tried to devise the means. No wonder I went wrong.",
+                  "孫子曰、以㆓上智㆒為㆓間者㆒、今余下愚謀㆑之、宜其過也、"
+                ],
+                [
+                  "Postscript written on the fifth of the twelfth month of 1856.",
+                  "丙辰十二月五日跋、"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Sakuma Shōzan",
+      "native": "平象山",
+      "period": "1811–1864",
+      "note": "Shōin’s teacher. Taira is the lineage name used here. His proposals for coastal defense date from 1842. His own words enter this text several times.",
+      "en": "(?:Taira )?Shōzan",
+      "ja": "平?象山"
+    },
+    {
+      "name": "Tō In",
+      "native": "藤寅",
+      "period": "Yoshida Shōin",
+      "note": "Shōin signs with an abbreviated lineage and personal name. Twenty-One Turns is one of his self-designations.",
+      "en": "Tō In"
+    },
+    {
+      "name": "Nichira",
+      "native": "日羅",
+      "period": "Sixth century",
+      "note": "An official in Baekje recalled under Bidatsu according to the Nihon shoki. Shōin returns to his advice about ships near the end of the historical survey."
+    },
+    {
+      "name": "Matthew Calbraith Perry",
+      "native": "彼理",
+      "period": "1794–1858",
+      "note": "United States naval commander who delivered President Fillmore’s letter in 1853 and returned in 1854.",
+      "en": "Perry"
+    },
+    {
+      "name": "Yevfimiy Putiatin",
+      "native": "博姑丁",
+      "period": "1803–1883",
+      "note": "Russian vice admiral who came to Nagasaki in 1853 and negotiated the Treaty of Shimoda in 1855. Also written Putyatin.",
+      "en": "Putiatin"
+    },
+    {
+      "name": "Tokugawa Nariaki",
+      "native": "水戶老公",
+      "period": "1800–1860",
+      "note": "Former lord of Mito consulted on maritime defense after Perry’s arrival.",
+      "en": "retired lord of Mito"
+    },
+    {
+      "name": "Nakajima Saburōsuke",
+      "native": "中島三郞助",
+      "period": "1821–1869",
+      "note": "Officer at Uraga involved in building the Western-style vessel Hōō Maru."
+    },
+    {
+      "name": "Egawa Tarōzaemon",
+      "native": "江川太郞左衞門",
+      "period": "1801–1855",
+      "note": "Egawa Hidetatsu, intendant at Nirayama and organizer of the defenses of Edo Bay.",
+      "en": "Egawa(?: Tarōzaemon)?",
+      "ja": "江川(?:太郞左衞門)?"
+    },
+    {
+      "name": "Takashima Shirōdayū",
+      "native": "高島四郞太夫",
+      "period": "1798–1866",
+      "note": "Takashima Shūhan, a Nagasaki specialist in Western gunnery, released from confinement after Perry’s arrival."
+    },
+    {
+      "name": "Nakahama Manjirō",
+      "native": "萬次郞",
+      "period": "1827–1898",
+      "note": "Castaway rescued by an American whaler. He learned English and navigation before returning to Japan.",
+      "en": "Manjirō"
+    },
+    {
+      "name": "Zhuge Liang",
+      "native": "諸葛亮",
+      "period": "181–234",
+      "note": "Minister of Shu Han. The Later Memorial traditionally attributed to him argues against indefinite delay in taking military action."
+    },
+    {
+      "name": "Shimoda",
+      "native": "下田",
+      "period": "Izu Peninsula",
+      "note": "Port opened under the Convention of Kanagawa. It was here that Shōin and his companion tried to board an American ship."
+    },
+    {
+      "name": "Kanagawa",
+      "native": "金川",
+      "period": "Edo Bay",
+      "note": "An older spelling for the area by the post station opposite the village of Yokohama."
+    },
+    {
+      "name": "Kobayashi Torasaburō",
+      "native": "小林虎三郞",
+      "period": "1828–1877",
+      "note": "Shōzan’s pupil from Nagaoka, later known for supporting a school with the proceeds of relief rice."
+    },
+    {
+      "name": "Tasting gall",
+      "native": "嘗膽坐薪",
+      "period": "Classical allusion",
+      "note": "The story of rulers of Wu and Yue keeping the memory of defeat alive by embracing hardship. Shōzan wants proximity to the ships to keep Edo alert.",
+      "en": "(?:sitting on brushwood and tasting gall|tasting gall and sitting on brushwood)"
+    },
+    {
+      "name": "Spring and Autumn Annals",
+      "native": "春秋",
+      "period": "Chronicle of Lu",
+      "note": "The phrase for a covenant beneath the walls describes a coerced settlement. Compare the Zuo commentary under Duke Huan, year 12."
+    },
+    {
+      "name": "Petersburg",
+      "native": "伯胅",
+      "period": "St Petersburg",
+      "note": "The Russian capital stands for the government negotiating at Nagasaki, paired with Washington in the next line."
+    },
+    {
+      "name": "Washington",
+      "native": "聖東",
+      "period": "United States",
+      "note": "Shōin uses the capital for the American polity. The longer spelling 話聖東 transcribes the sound of Washington.",
+      "ja": "話?聖東"
+    },
+    {
+      "name": "Kaneko Shigenosuke",
+      "native": "澁木生",
+      "period": "1831–1855",
+      "note": "Shibuki was an assumed name of Shōin’s traveling companion Kaneko, who died in prison at Hagi. The final 生 addresses a younger scholar.",
+      "en": "Shibuki"
+    },
+    {
+      "name": "Sunzi",
+      "native": "孫子",
+      "period": "The Art of War",
+      "note": "The snake belongs to chapter 11. The seven comparisons and the discussion of spies come from chapters 1 and 13.",
+      "en": "Sunzi|Sun Wu",
+      "ja": "孫子|孫武"
+    },
+    {
+      "name": "Fushimi",
+      "native": "伏見",
+      "period": "South of Kyoto",
+      "note": "The castle site and river port from which Shōin envisaged controlling the approaches to the capital."
+    },
+    {
+      "name": "Oda Nobunaga",
+      "native": "平信長",
+      "period": "1534–1582",
+      "note": "Shōin uses Taira, the lineage name. Azuchi Castle stood above Lake Biwa."
+    },
+    {
+      "name": "Engishiki",
+      "native": "延喜式",
+      "period": "Presented in 927",
+      "note": "Regulations compiled for the Heian court. Shōin quotes rules for transport, worship and the escort of envoys."
+    },
+    {
+      "name": "Ezo",
+      "native": "蝦夷",
+      "period": "Northern territories",
+      "note": "Used in the contemporary proposals for the northern lands including Hokkaidō. In the ancient records the same characters designate the Emishi."
+    },
+    {
+      "name": "Okhotsk",
+      "native": "隩都加",
+      "period": "Russian Far East",
+      "note": "Port town on the Sea of Okhotsk, paired with Kamchatka in the proposed seizures."
+    },
+    {
+      "name": "Kamchatka",
+      "native": "加摸察加",
+      "period": "Russian Far East",
+      "note": "Peninsula northeast of the Kurils, the site of the Russian port of Petropavlovsk."
+    },
+    {
+      "name": "California",
+      "native": "葛利火爾尼亞",
+      "period": "Pacific coast",
+      "note": "Its admission to the United States in 1850 makes it an example of the westward advance of the Union."
+    },
+    {
+      "name": "Jinnō shōtōki",
+      "native": "神皇正統紀",
+      "period": "Fourteenth century",
+      "note": "Kitabatake Chikafusa’s history of imperial succession. Shōin explicitly questions the evidence for the episode he cites."
+    },
+    {
+      "name": "Jingū",
+      "native": "神功",
+      "period": "Legendary empress",
+      "note": "The chronology and account of her Korean campaign derive from the Japanese court chronicles."
+    },
+    {
+      "name": "Mimana",
+      "native": "任那",
+      "period": "Korean peninsula",
+      "note": "A name associated with the Gaya polities. Shōin’s interpretation of a Japanese territorial government there is disputed."
+    },
+    {
+      "name": "Wani",
+      "native": "王仁",
+      "period": "Traditional account",
+      "note": "A scholar from Baekje credited in early Japanese tradition with bringing Chinese texts. The Thousand Character Classic dates from later than the traditional reign assigned to this story."
+    },
+    {
+      "name": "Achiki",
+      "native": "阿直岐",
+      "period": "Traditional account",
+      "note": "A figure in the Nihon shoki said to have brought horses from Baekje and taught the crown prince."
+    },
+    {
+      "name": "Ono no Imoko",
+      "native": "小野臣妹子",
+      "period": "Early seventh century",
+      "note": "Yamato envoy to Sui China. The character 臣 in his full name represents the title omi."
+    },
+    {
+      "name": "Kanroku",
+      "native": "観勒",
+      "period": "Early seventh century",
+      "note": "Baekje monk associated with the transmission of calendrical knowledge to Japan."
+    },
+    {
+      "name": "Damjing",
+      "native": "曇徵",
+      "period": "Early seventh century",
+      "note": "Goguryeo monk known as Donchō in Japanese. The Nihon shoki credits him with several crafts."
+    },
+    {
+      "name": "Kōrokan",
+      "native": "鴻臚館",
+      "period": "Official guesthouse",
+      "note": "A lodging for envoys. The name was used at the capital and at major points of reception."
+    },
+    {
+      "name": "Dazaifu",
+      "native": "大宰府",
+      "period": "Northern Kyushu",
+      "note": "Regional headquarters responsible for diplomacy and defense.",
+      "ja": "[大太]宰府"
+    },
+    {
+      "name": "Gikei",
+      "native": "義卿",
+      "period": "Yoshida Shōin",
+      "note": "Shōzan addresses his pupil by his courtesy name."
+    },
+    {
+      "name": "Seikenfu",
+      "native": "省諐賦",
+      "period": "Sakuma Shōzan",
+      "note": "This is a verse work written in prison and quoted by its author. It has a title similar to his collection of prose reflections.",
+      "en": "Rhapsody on Examining My Errors"
+    },
+    {
+      "name": "Tenryū River",
+      "native": "天龍川",
+      "period": "Central Japan",
+      "note": "The river runs from Shinano, Shōzan’s home province, toward the Pacific. Shōin asks its water for news of his friend."
+    },
+    {
+      "name": "Ouyang Xiu",
+      "native": "歐陽永叔",
+      "period": "1007–1072",
+      "note": "The Song statesman is named by his courtesy name Yongshu. The dispute concerned the title due the biological father of Emperor Yingzong, who had succeeded by adoption.",
+      "en": "Ouyang Yongshu"
+    },
+    {
+      "name": "Noyama Prison",
+      "native": "野山獄",
+      "period": "Hagi",
+      "note": "The domain prison where Shōin wrote the record and began his talks on Mencius."
+    }
+  ]
+}

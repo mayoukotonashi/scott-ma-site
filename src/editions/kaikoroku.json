@@ -1,0 +1,4531 @@
+{
+  "meta": {
+    "title": "Record of Retrospection",
+    "short": "Kaikoroku",
+    "japanese": "回顧錄",
+    "series": "Kaikoroku",
+    "author": "Yoshida Shōin",
+    "author_ja": "吉田松陰",
+    "dates": "1854–1856",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "754748",
+    "english_label": "Working translation",
+    "jp_label": "日本語",
+    "text_label": "Transcription",
+    "reading_label": "Show reading marks",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read Yoshida Shōin’s Kaikoroku (回顧錄) in Japanese and English, with an aligned translation, name notes, a glossary and links to the printed source.",
+    "intro": "In 1854 Shōin and a companion tried to leave Japan aboard an American ship. A year later in prison he began writing down what they had done each day. A second account takes us back to the night they lost their boat. Tap or hover to follow a phrase across the columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “航海” or “kōkai”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-3-8\">The first attempt</a><a href=\"#part-4-17\">The cell plan</a><a href=\"#part-6-2\">The night aboard</a><a href=\"#part-6-18\">The petition</a><a href=\"../yushuroku/\">Record of Imprisonment →</a></nav>",
+    "notes": "<h3>The diary and the letters</h3>\n<p>The text follows Yoshida Kurazō, ed., <i>Shōin sensei icho</i>, vol. 1 (Min’yūsha), from <a href=\"https://dl.ndl.go.jp/pid/754748/1/162\" target=\"_blank\" rel=\"noopener\">the opening in Noyama Prison</a> to <a href=\"https://dl.ndl.go.jp/pid/754748/1/182\" target=\"_blank\" rel=\"noopener\">the separate note to the Americans</a>. The <a href=\"https://dl.ndl.go.jp/pid/754748/1/160\" target=\"_blank\" rel=\"noopener\">editor’s introduction</a> and the separate appendix headed <span lang=\"ja\">回顧錄附載</span> fall outside the text. Compare the annotated version in <a href=\"https://dl.ndl.go.jp/pid/1048683/1/215\" target=\"_blank\" rel=\"noopener\"><i>Yoshida Shōin zenshū</i>, vol. 10 (Iwanami)</a>.</p>\n<p>The events begin on the third day of the third month of 1854. The opening date belongs to the act of remembering in 1855. The weather in a parenthesis can refer to the day of writing a year later. The account of boarding Perry’s ships carries its own date in 1854. A recollection of Kaneko’s treatment was added in 1856. The letters to the Americans retain the date of the eleventh even though Shōin says he changed the rendezvous later.</p>\n<h3>Who is speaking?</h3>\n<p>Shōin calls himself Tora or Torajirō and signs as Norikata. The two students give assumed names to the Americans. Shibuki Matsutarō is Kaneko Shigenosuke. When Shōin tells Williams they have no parents, compare what he told Kurokawa about his own. At <a href=\"https://dl.ndl.go.jp/pid/754748/1/175\" target=\"_blank\" rel=\"noopener\">the note on Toyoda</a>, Kurazō quotes a request from Shōin to delete part of a letter, then records his reason for retaining it. The prison plan redraws <a href=\"https://dl.ndl.go.jp/pid/754748/1/173\" target=\"_blank\" rel=\"noopener\">the printed diagram</a> with its labels turned to face the reader.</p>\n<p>“Barbarians” and “foreigners” both render <span lang=\"ja\">夷</span>. Shōin’s account includes discriminatory language about status, notably <span lang=\"ja\">穢多</span> for a hereditary outcaste group. A <i>ri</i> was about 3.9 km, a <i>chō</i> about 109 m and a <i>ken</i> about 1.8 m. The clock times are approximate. The lengths of daylight and nighttime hours varied with the season.</p><h3>Reading this edition</h3>\n<p>The transcription was prepared with the help of National Diet Library text data and checked against the printed pages. Punctuation, voicing marks and some character forms have been regularized. The sequence of the source text is retained. Running heads, line breaks and small editorial variants are omitted. Dates follow the Japanese calendar of the text. </p>\n<p>The English is a working translation. The headings in English are editorial. Use the scan links to check individual passages and the glossary to trace a term through the work.</p>"
+  },
+  "glossary": {
+    "航海": {
+      "reading": "kōkai",
+      "kana": "こうかい",
+      "cue": "voyage|sea",
+      "definition": "Going to sea. Shōin has to conceal the destination even from his brother."
+    },
+    "夷舶": {
+      "reading": "ihaku",
+      "kana": "いはく",
+      "cue": "foreign|ship",
+      "definition": "Foreign ships, here those of the American squadron.",
+      "forms": [
+        "夷船"
+      ]
+    },
+    "夷人": {
+      "reading": "ijin",
+      "kana": "いじん",
+      "cue": "foreigner|barbarian",
+      "definition": "Shōin’s term for the foreigners, carrying a sense of exclusion from civilized society."
+    },
+    "夷情": {
+      "reading": "ijō",
+      "kana": "いじょう",
+      "cue": "intelligence|foreigners",
+      "definition": "Conditions among the foreign powers. Learning them is his stated reason for sailing."
+    },
+    "投夷書": {
+      "reading": "tōisho",
+      "kana": "とういしょ",
+      "cue": "letter|draft",
+      "definition": "The petition for passage. A separate note asks for a boat to meet the students."
+    },
+    "附啓": {
+      "reading": "fukei",
+      "kana": "ふけい",
+      "cue": "note|supplement",
+      "definition": "An accompanying note. The place of meeting changes as the ships move.",
+      "forms": [
+        "別啓"
+      ]
+    },
+    "通市": {
+      "reading": "tsūshi",
+      "kana": "つうし",
+      "cue": "trade",
+      "definition": "Trade with foreigners. Kimura’s approval provokes Shibuki’s anger."
+    },
+    "國禁": {
+      "reading": "kokkin",
+      "kana": "こっきん",
+      "cue": "prohibition|ban",
+      "definition": "A national prohibition, especially here that on leaving the country without authorization."
+    },
+    "幕吏": {
+      "reading": "bakuri",
+      "kana": "ばくり",
+      "cue": "official",
+      "definition": "Officials of the shogunate, including the men negotiating with the foreign squadron."
+    },
+    "志士": {
+      "reading": "shishi",
+      "kana": "しし",
+      "cue": "man of purpose|men of purpose",
+      "definition": "A man resolved on public action."
+    },
+    "皇朝": {
+      "reading": "kōchō",
+      "kana": "こうちょう",
+      "cue": "court",
+      "definition": "The imperial court. Shōin distinguishes the interests of the court and the domain."
+    },
+    "萬死": {
+      "reading": "banshi",
+      "kana": "ばんし",
+      "cue": "ten thousand deaths",
+      "definition": "A conventional extreme expression for deserved punishment or a determination to face death."
+    },
+    "與力": {
+      "reading": "yoriki",
+      "kana": "よりき",
+      "cue": "officer",
+      "definition": "An officer in a magistrate’s service, senior to the dōshin."
+    },
+    "同心": {
+      "reading": "dōshin",
+      "kana": "どうしん",
+      "cue": "constable",
+      "definition": "An officer carrying out arrests, investigation or escort duty."
+    },
+    "岡引": {
+      "reading": "okappiki",
+      "kana": "おかっぴき",
+      "cue": "agent",
+      "definition": "An unofficial police assistant employed by a constable."
+    },
+    "番所": {
+      "reading": "bansho",
+      "kana": "ばんしょ",
+      "cue": "guard",
+      "definition": "A guard station, where local officials also receive testimony."
+    },
+    "口供": {
+      "reading": "kōkyō",
+      "kana": "こうきょう",
+      "cue": "deposition|account",
+      "definition": "A statement under examination. Shōin also describes the written deposition and its signatures.",
+      "forms": [
+        "口書"
+      ]
+    },
+    "名主": {
+      "reading": "nanushi",
+      "kana": "なぬし",
+      "cue": "headman|head prisoner",
+      "definition": "A village headman at Kakizaki. In the Edo jail the same word means the senior prisoner."
+    },
+    "揚屋": {
+      "reading": "ageya",
+      "kana": "あげや",
+      "cue": "ageya",
+      "definition": "A separate ward in the jail for prisoners of certain ranks and occupations."
+    },
+    "護吏": {
+      "reading": "gori",
+      "kana": "ごり",
+      "cue": "escort|official",
+      "definition": "The officers responsible for taking the prisoners back to their domain."
+    },
+    "輿": {
+      "reading": "koshi",
+      "kana": "こし",
+      "cue": "palanquin",
+      "definition": "A conveyance on poles. The men were carried in enclosed palanquins under guard.",
+      "forms": [
+        "轎",
+        "駕籠"
+      ]
+    },
+    "曲折": {
+      "reading": "kyokusetsu",
+      "kana": "きょくせつ",
+      "cue": "twists and turns",
+      "definition": "The sequence of circumstances a short verdict of failure leaves out."
+    }
+  },
+  "parts": [
+    {
+      "name": "Leaving Edo",
+      "jpTitle": "三月三日より五日",
+      "title": "A secret and a promise",
+      "info": "Shōin writes in prison in 1855 about the corresponding days a year earlier.",
+      "sections": [
+        {
+          "title": "Third month, day 3 · A year later",
+          "heading": "",
+          "rows": [
+            [
+              162,
+              [
+                [
+                  "When the third day of the third month came round while I was in Noyama Prison, I looked back on the events of the year before and was overcome by feeling.",
+                  "野山獄にありし時三月三日に遇ひけれは去年の事を回顧し感慨の至に堪へす"
+                ],
+                [
+                  "That is why I set them down here day by day.",
+                  "因て日を逐て是を錄すること左の如し"
+                ],
+                [
+                  "Third day of the third month, 1855.",
+                  "乙卯三月三日"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 3 · An outing among the blossoms",
+          "heading": "",
+          "rows": [
+            [
+              162,
+              [
+                [
+                  "Third day of the third month last year. Set fair.",
+                  "去年三月三日牢晴"
+                ],
+                [
+                  "The American ships had been lying at Kanagawa a long time. Hayashi and the other officials had finished their many conferences.",
+                  "是より先き亞美理駕舶金川に泊すること日久し林以下の官員度々の應接畢り"
+                ],
+                [
+                  "By now everyone was saying that the question of friendship and trade had been settled.",
+                  "此節に至ては和友通市の議も已に决したるの聞え專なれは"
+                ],
+                [
+                  "Nothing more could be accomplished by staying here. Our best course was to cross at once to the foreigners’ country and find out how matters really stood.",
+                  "今や此地に留るも力を致すへき所なし疾々夷國へ渡り其情實を探知せんには如かしと"
+                ],
+                [
+                  "Shibuki Matsutarō and I had made our pact but had yet to tell our other friends.",
+                  "澁木松太郞と約せしか未た他の同志へは告けす"
+                ],
+                [
+                  "Remembering that ancient outing to bathe in the Yi,",
+                  "是日浴沂の昔を思出し"
+                ]
+              ]
+            ],
+            [
+              162,
+              [
+                [
+                  "my friends came to Toriyama’s house where I lodged, proposing an outing around Mukōjima, Shirahige and Umewaka.",
+                  "向島白髭梅穉のわたりへ遊はゝやと同友群をなして寓居せし鳥山か宅へ訪ひ來るにそ"
+                ],
+                [
+                  "“Splendid!” Out I went.",
+                  "夫は一段の事と打出てぬ"
+                ],
+                [
+                  "White horses, green cherry trees, powder and rouge on pretty faces. The sights of a world at peace were more than the eye could take in.",
+                  "白馬碧櫻靑粉紅娥太平の光景目に餘りたることにて"
+                ],
+                [
+                  "At the height of pleasure sorrow welled up.",
+                  "樂極て哀を生す"
+                ],
+                [
+                  "For one thing, if I left my bones overseas, how could I count on ever seeing this spectacle in glorious Edo again?",
+                  "一つには尸を海外に沒せは再ひ華の江戶の此光景を又もや見んことも覺束なきを哀み"
+                ],
+                [
+                  "For another, with foreign ships anchored so near at Kanagawa, young men and women had no idea of the great danger to our country.",
+                  "一つには夷舶は近く金川に泊するに少年幼婦は國家の大患たることをも知らて"
+                ]
+              ]
+            ],
+            [
+              162,
+              [
+                [
+                  "How pathetic to see them flit so happily with the butterflies lost among the blossoms, singing with the warblers sporting in the willows!",
+                  "樂しけに花に迷ふ蝶と共に飛ひ柳に嬌ふる鶯と共に歌ふことこそ淺猿けれと哀みけれと"
+                ],
+                [
+                  "I let none of my sadness show in face or voice. It was after dark when I came home.",
+                  "少しも顏色聲音には是を出さて夜に入てそ歸りける"
+                ],
+                [
+                  "Out with me that day were Toriyama, Miyabe, Nagatori, Shirai, Shibuki, Suematsu, Umeda, Murakami, Sassa, Noguchi, Uchida and more than a dozen others. I cannot remember them all.",
+                  "此日同遊の人々鳥山。宮部。永鳥。白井。澁木。末松。梅田。村上。佐々。野口。內田。其他尙十數人悉くは覺えもやらす"
+                ],
+                [
+                  "Written on the third day of the third month this year, under cloudy skies.",
+                  "（今年三月三日曇天記之）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 4 · A story for my brother",
+          "heading": "",
+          "rows": [
+            [
+              163,
+              [
+                [
+                  "Morning of the fourth. I went to the domain residence to see Akira. I told him I meant to go to sea and asked for a loan.",
+                  "四日朝藩邸に詣り秋良を訪ひ航海の志を語り且金を借らんと欲す"
+                ],
+                [
+                  "He approved and told me to come back for the money later.",
+                  "秋良是を善しとす金は後刻とりに來るへき由を云ふ"
+                ],
+                [
+                  "I went to my elder brother’s quarters and told him a lie. “I want to retire to Kamakura to study.”",
+                  "阿兄の舍に詣り僞て曰鎌倉に隱れて書を讀んと欲すと"
+                ],
+                [
+                  "For some time my brother had worried about my wild conduct. He wanted me to make it my business to keep out of sight.",
+                  "是よりさき阿兄已に寅が狂暴を憂ひて韜晦を事とせんことを欲す"
+                ],
+                [
+                  "He had reasoned with me over and over, leaving nothing unsaid.",
+                  "其誨諭反覆至らさることなし"
+                ],
+                [
+                  "But the voyage was something I had made up my mind about last year.",
+                  "然れとも航海の事は素より去年來の决する所にて"
+                ],
+                [
+                  "I was staying on here for a time only to see which way things would go.",
+                  "此程時勢を見計り、しはし踏留るは假りの事なり、"
+                ]
+              ]
+            ],
+            [
+              163,
+              [
+                [
+                  "If there were a move to punish the Americans I would certainly give my life for the country. If things ended peacefully I would put to sea and gather intelligence.",
+                  "もし墨夷を膺懲するの擧あらは固より一死國に報すへく又事遂に平穩ならは海に入て探報をなすへし"
+                ],
+                [
+                  "With that fixed in my mind I held nothing back and avoided no taboo, whether debating with others or devising plans for the country.",
+                  "と思詰しこと故人に對し事を論するにも國の爲めに計を畫するにも餘力を殘さす嫌諱を避けす"
+                ],
+                [
+                  "I had no fear of the executioner’s axe behind me. Wealth and rank before me offered no temptation.",
+                  "斧鉞後に恐るゝ所なく富貴前に誘ふ所なし"
+                ],
+                [
+                  "No wonder everyone who saw the thrust of my pen or heard me speak thought me a wild man. This was how I came to betray my brother’s kindness.",
+                  "故に其筆鋒口氣見るもの聞くもの狂暴とせさるはなきも理にて阿兄の厚意に負くも亦是か爲なり"
+                ]
+              ]
+            ],
+            [
+              163,
+              [
+                [
+                  "When I told him of my journey to Kamakura his delight was extraordinary.",
+                  "然る處鎌倉の行を告けけれは阿兄の悅ひ大方ならす"
+                ],
+                [
+                  "So this, I realized, was how Shun must have rejoiced when Xiang said, “I have been sick with longing for you.”",
+                  "かの舜の象か欝陶とし君を思ふと云ひしを悅ひ玉ひしもかくやと思ひ知られける"
+                ],
+                [
+                  "Even wild Torajirō had a heart. I leave it to you all to imagine what went on inside it then.",
+                  "此時狂暴の寅次も胸中いかゝありけん皆人察し玉へ"
+                ],
+                [
+                  "I gave my brother a written pledge. It ran as follows.",
+                  "扨寅は阿兄へ誓文を獻しける其文に云く"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 4 · An oath sealed in blood",
+          "heading": "",
+          "rows": [
+            [
+              163,
+              [
+                [
+                  "From this year of the wood tiger [1854] through the year of the water dog [1862] I shall say nothing of the affairs of state.",
+                  "今甲寅の歲より壬戌の歲まて不言天下國家之事。"
+                ],
+                [
+                  "I shall practice none of the arts of Su Qin and Zhang Yi.",
+                  "不爲蘇秦張儀之術。"
+                ],
+                [
+                  "At home I shall be a bookworm. Abroad I shall travel the length and breadth of the land,",
+                  "退ては爲蠹魚。進ては跋涉天下。"
+                ],
+                [
+                  "studying its circumstances closely to lay the groundwork for serving the country in years to come.",
+                  "熟覽形勢以爲他年報國之基耳。"
+                ],
+                [
+                  "Though Fuji should crumble and the Tone run dry, I swear I will never go back on my word.",
+                  "富嶽雖崩刀水雖涸、誓不負此言也。"
+                ],
+                [
+                  "Written on the fourth day of the third month, 1854. Yoshida Torajirō, Fujiwara no Norikata.",
+                  "甲寅三月四日書　吉田寅次郞藤原矩方"
+                ],
+                [
+                  "To Sugi Umetarō.",
+                  "杉梅太郞殿"
+                ],
+                [
+                  "This I wrote. Then I took my small knife, pricked my finger and pressed fresh blood to the paper.",
+                  "とそ認め小柄を取り指を刺し鮮血を出しこれに粘しぬ"
+                ],
+                [
+                  "My delighted brother gave me a gold coin worth two shu.",
+                  "阿兄悅ひて二朱金一片を出し賜ふ"
+                ],
+                [
+                  "I told him I was going on to the Hinoki residence and promised to call again on my way back.",
+                  "是より檜邸に往き歸途又過るへきことを約し去る"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 4 · A loan withdrawn",
+          "heading": "",
+          "rows": [
+            [
+              163,
+              [
+                [
+                  "At the Hinoki residence I called on Kuruhara Ryōzō. He was out, so I left a note.",
+                  "夫より檜邸に往き來原良藏を訪ふ在らす書を留めて云く"
+                ],
+                [
+                  "“I want to withdraw to Kamakura at once. I have something to discuss with you. I would be most grateful if you would come to my humble lodging tomorrow.",
+                  "急に鎌倉に隱匿せんと欲す因て商議したき事あり明日弊寓へ枉けらるれは幸甚なり"
+                ],
+                [
+                  "Better yet, bring Mr Tsuboi along.” I left it there.",
+                  "且坪井氏を携へ來らは更に妙とそ認め置き"
+                ],
+                [
+                  "As I was leaving the gate Ryōzō and Tansui came back. I told them the substance of it and left.",
+                  "邸門を出る時良藏淡水歸り來りし故云々を語りて去る"
+                ],
+                [
+                  "It began to rain and night fell. Barefoot I called at the upper residence again and went to see Akira.",
+                  "時に雨降り出し日も又暮る徒跣して又上邸へ過きり秋良を訪ふ"
+                ],
+                [
+                  "Akira said, “I’ve thought over our talk this morning. Please wait a while. If you need money for anything else I will give it to you.",
+                  "秋良曰今朝の事熟思するに暫く待玉へ金の事も他の用にとならは贈るへし"
+                ]
+              ]
+            ],
+            [
+              163,
+              [
+                [
+                  "But I forbid you to put it toward the expense of a voyage.",
+                  "航海の費に供することは禁する所なり"
+                ],
+                [
+                  "“Your honored father has long favored me with his friendship. If he ever disapproves of this, what am I to say for myself?”",
+                  "敦、貴丈人と宿昔より交義を辱くす貴丈人若し此事を不是とし玉ふことあらは敦將た何を以て是を辯せんなと云ふ"
+                ],
+                [
+                  "I said, “I believe the undertaking entirely right. Still, I’ll think over what you say. As to the money, I have no use for it except the voyage. I need no loan.”",
+                  "寅乃曰此事寅自ら至當とす然れとも足下の言寅將に再思せんとす金に至ては航海の外用ふる所なし借ることを用ゐす、"
+                ],
+                [
+                  "I went on in general terms. “The great opportunity has passed. Nothing remains to be done.",
+                  "とて泛然と天下の大機會已に去る復たなすへきことなし"
+                ]
+              ]
+            ],
+            [
+              163,
+              [
+                [
+                  "The country must build up its strength and sharpen its edge. Men of service must deepen their learning and perfect their skills.” With that I left.",
+                  "國家に在ては力を畜へ銳を養ふの時士夫に在ては學を殖し術を精ふするの時なとゝ論して出て去る"
+                ],
+                [
+                  "I should have called on my brother as promised that morning.",
+                  "今朝の約もあり阿兄へ過るへきことなれとも"
+                ],
+                [
+                  "But if I went in and we talked, I was sure to shed tears in spite of myself. Then he would certainly suspect something.",
+                  "過きりて談話する時は必す不覺淚を洒くに至るへし然る時は阿兄の疑を發し玉ふこと必せり"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "I made a clean break and passed him by. It was deep night when I reached my lodging.",
+                  "と思ひ斷然して過きらす寓居に歸れは夜も已に深にける"
+                ],
+                [
+                  "Written on the fourth, cloudy.",
+                  "（四日曇天記之）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 5 · Friends debate the plan",
+          "heading": "",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "Morning of the fifth. A letter came from my brother. Why had I failed to come last night? What day was I finally leaving for Kamakura?",
+                  "五日朝阿兄より書來る昨夜何故來らさりしや彌何日より鎌倉へ行やとのことなり"
+                ],
+                [
+                  "My reply was, “It was late and raining last night so I went straight home. I set off today and cannot call again.”",
+                  "因て答書云昨夜々深け雨降る故直に歸る今日より發程する故又過ることを得すと"
+                ],
+                [
+                  "Kuruhara, Akagawa, Tsuboi, Shirai, Miyabe, Sassa and Matsuda came together.",
+                  "已にして來原。赤川。坪井。白井。宮部。佐々。松田來り集る"
+                ],
+                [
+                  "We went out with Nagatori, who lodged with me, and held a great meeting at a restaurant called Isemoto near Kyōbashi. I explained my plan and asked their opinions.",
+                  "同寓永鳥と同く寓を出て京橋傍の伊勢本と云酒樓に大會し予か策を語り且諸子の論を請ふ"
+                ],
+                [
+                  "At first only Nagatori approved wholeheartedly. Soon the rest fell in with him.",
+                  "初は深く然りとするもの永鳥一人のみ已にして衆皆之に同す"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "Only Miyabe said, “It’s a perilous scheme.” He hated the thought of losing me.",
+                  "只宮部曰是危計なりと意甚た痛惜す"
+                ],
+                [
+                  "Everyone argued against Miyabe. Kuruhara and Nagatori sat silent.",
+                  "衆皆宮部を駁す來原永鳥默然云はす"
+                ],
+                [
+                  "After a long interval Kuruhara suddenly asked, “Is finding out about the foreigners something we ought to undertake now?”",
+                  "久之來原突然曰夷情を探問するは當今の務むへき所かと"
+                ],
+                [
+                  "“Of course,” Miyabe said.",
+                  "宮部曰固なり"
+                ],
+                [
+                  "“If it is, why ask whether doing what we ought to do will succeed or fail?",
+                  "來原曰實に然らは事の當に爲へきをなす何そ成敗をとはん"
+                ],
+                [
+                  "Should he stumble once and have his head exposed, I for one would have no regrets for Torajirō.”",
+                  "一跌首を梟する吾れ寅次に於て憾となさす"
+                ],
+                [
+                  "Another silence. Then Nagatori said slowly, “Yoshida’s strength is the courage and vigor with which he presses ahead.",
+                  "と又久之永鳥徐曰勇銳力前は吉田君の長所なり"
+                ],
+                [
+                  "You would stop him with painstaking caution. I know you will never manage it.”",
+                  "縝密持重を以て是を止めんと欲す吾其事を成すことなきを知ると"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 5 · One undertaking each",
+          "heading": "",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "I took up my brush and wrote, “Once a man sees his course and resolves to follow it, though Fuji crumble and the Tone run dry, who could turn him from it?”",
+                  "余乃揮毫曰。丈夫有所見。决意爲之。富岳雖崩。刀水雖竭。亦誰移易之哉。"
+                ],
+                [
+                  "Miyabe saw I had no intention of staying and at last agreed.",
+                  "宮部其留意なきを知り遂に之に同す"
+                ],
+                [
+                  "Sassa wept aloud, tears streaming down his face. “Our divine land has sunk so low! How do you propose to keep it from going under?”",
+                  "佐々痛哭流涕して曰神州の陸沈此に至る君其れ何の術を以て是を維持せんと欲するかと"
+                ],
+                [
+                  "I too found myself in tears. At last we made a pledge together.",
+                  "余亦不覺流涕遂に共に誓て曰"
+                ],
+                [
+                  "“I have made up my mind to carry out a dangerous plan. I fully expect that one slip will put my head on display at Suzugamori.",
+                  "寅已に斷然危計を行ふ固より自ら期す一跌して首を鈴森に梟することを"
+                ],
+                [
+                  "“But if each of you from today brings one undertaking to fruition in repayment to our country,",
+                  "然れとも諸君今日より各一事を成して國に酬いなは"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "whatever the failures mixed in with the successes, how could that fail to nourish the very life of the nation? What do you say? What do you say?”",
+                  "其間成敗なきに非すと云とも何そ國脉を培養せさらん如何々々"
+                ],
+                [
+                  "All agreed. By now the sun was low in the west. I bade them farewell forever and went ahead alone to my lodgings to pack with Shibuki.",
+                  "と衆皆然之角て日も西に傾きけれは永訣を告けて余獨り先つ寓に歸り澁木と謀り結束す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 5 · A single bag of books",
+          "heading": "",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "My host returned looking dejected. I asked why. “I’ve lost a younger cousin back home,” he said.",
+                  "時に寓主外より歸り悵然の色あり其由を問へは曰鄕梓の一從弟を失ふと"
+                ],
+                [
+                  "I wept for him and told him what we had decided that day.",
+                  "余之か爲に涙を出し且今日の議定する所を語る"
+                ],
+                [
+                  "He shed a few lines of tears for me too. “I bitterly regret that you are leaving. But I know how firm your decision is, so I shall not try to keep you.”",
+                  "主亦余か爲に淚數行して曰吾極めて君か去るを恨む然れとも深く君か决するを知る故に是を留ることをなさすと"
+                ],
+                [
+                  "I asked him for his two volumes of Tōshisen shōko. He brought them out as a parting gift.",
+                  "主藏する所の唐詩選掌故二册を請ふ主乃ち出し餞とす"
+                ],
+                [
+                  "I sold the clothing I could spare and got a few shu.",
+                  "有る所の衣物を沽却し金數朱を得、"
+                ],
+                [
+                  "My gear for a voyage ten thousand leagues across the sea. One ridiculous bag! Laughable indeed.",
+                  "海外萬里之行裝。一愚囊而已矣。是則可咲。"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "And what did the bag contain?",
+                  "扨囊中何の有る所そ"
+                ],
+                [
+                  "One small accordion-fold text of the Classic of Filial Piety, both parts of a Dutch grammar, two volumes of Yakuken, two of Tōshisen shōko and several notebooks of extracts. What economy!",
+                  "小折本孝經正文一、和蘭文典前後編。譯鍵二册.唐詩選掌故二册。抄錄數册、嗚呼亦約矣。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 5 · A sword, a mirror and a poem",
+          "heading": "",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "We were nearly packed and it was dark when the friends of earlier in the day came again.",
+                  "結束略終り天又昏黑なる時前數子又來る"
+                ],
+                [
+                  "We invited our host to join us and set off together. In the street out front we parted from Sassa.",
+                  "乃寓主を誘ひ共に寓を出て前街にて佐々と別る"
+                ],
+                [
+                  "His tear stains were still wet. He gave me five coins for the journey, took off a robe, draped it over my shoulders and left.",
+                  "佐々淚痕未た消せす金五圓を出し路費の爲に贈る且衣一領を脫して予に加へて去る"
+                ],
+                [
+                  "Nagatori gave me a rolled map.",
+                  "永鳥輿地圖一軸を出し贈る"
+                ],
+                [
+                  "Miyabe took off the sword he wore and insisted on trading it for mine. He gave me a sacred mirror too.",
+                  "宮部佩ふる所の刀を脫し强て予か刀と替ふ又神鏡一面を贈る"
+                ],
+                [
+                  "On the spot he composed a poem.",
+                  "歌一首を口占して曰"
+                ],
+                [
+                  "“In reverence for the true Way of the august gods, go on with it in mind, go on with it in mind.”",
+                  "皇神の眞の道を畏みて思つゝ行け思つゝ行け、"
+                ],
+                [
+                  "At Kajibashi I met Gunji. I said nothing of what was in my heart. We exchanged a bow and parted.",
+                  "鍛冶橋下にて郡司に遇ふ心事を語らす一拜して別る"
+                ]
+              ]
+            ],
+            [
+              164,
+              [
+                [
+                  "Akagawa, Kuruhara, Tsuboi and Shirai somehow slipped out of sight.",
+                  "赤川來原坪井白井飄然相失ふ"
+                ],
+                [
+                  "Miyabe was to call at the Kobiki residence, I at Shōzan’s house. We agreed to meet Shibuki, our host and Nagatori at Akabanebashi and went our ways.",
+                  "宮部は木挽邸に過きり予は象山宅に過きるへき故澁生及ひ寓主永鳥と赤羽根橋に會することを約して別る"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 5 · A farewell in Shōzan’s absence",
+          "heading": "",
+          "rows": [
+            [
+              164,
+              [
+                [
+                  "Shōzan was then on guard at Yokohama. I met his household and left a letter.",
+                  "象山是時橫濱に戍す因て其家人に面し一書を託して曰"
+                ],
+                [
+                  "“There’s no hurry about delivering this. Only give it to the master in person.”",
+                  "此書急に達することを要せす唯直に先生に渡し玉へと"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "The drift of the letter was this. “I am in such financial straits that I can no longer stay in the capital.",
+                  "其書中の趣は僕生計困迫。勢不得久寓都下。"
+                ],
+                [
+                  "I am going to withdraw into the hills of Kamakura to carry out the purpose of my life. Who knows when I shall see you again? How bitterly I regret this!”",
+                  "將隱匿鎌府山中。以成平生之志。不知何日復見先生也。痛恨々々。"
+                ],
+                [
+                  "At the end I copied two short poems in the old style, following the rhymes of the poem Shōzan gave me when I went west last year.",
+                  "且書尾に去年西遊の時象山の送詩の韻を步せし短古二首錄し置くなり"
+                ],
+                [
+                  "I hurried from his house to Akabanebashi and found I was ahead of the others after all.",
+                  "象山の宅を出て赤羽根橋に趨れは却て諸子に先ち"
+                ],
+                [
+                  "After I had stood a little while at the end of the bridge, Shibuki, Nagatori and our host arrived.",
+                  "橋頭に立つこと少時澁生永鳥寓主來る"
+                ],
+                [
+                  "A long time passed and Miyabe failed to appear. We lingered and lingered. It was unbearably hard to leave.",
+                  "久之して宮部來らす遲徊多時遺情に堪へす"
+                ],
+                [
+                  "But there was no help for it. We took leave of the other two and Shibuki and I hurried west.",
+                  "然れとも詮方なし二子と別れ澁生と同しく西に向て急きける"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "I heard afterward that in his very haste Miyabe had lost his way, gone straight out to Mita and finally spent the night in Kanagawa, grieving as he went that he had missed us.",
+                  "後にきけは宮部餘りに急き道を誤り直に三田に出て遂に神奈川に宿し"
+                ],
+                [
+                  "We pushed on in the dark to Hodogaya and took lodgings. The nights were short. Eight ri on the road and already dawn was breaking.",
+                  "吾二人と遇はさるを傷みなから去りしとかや吾二人は夜を冐し保土谷に至り宿す短夜なれは八里の行程に早東雲とはなりぬ"
+                ],
+                [
+                  "Written on the fifth, rainy.",
+                  "（五日雨天是を記す）"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yokohama",
+      "jpTitle": "横濱にて",
+      "title": "Trying to reach the fleet",
+      "info": "Days 6–13 of the third month of 1854.",
+      "sections": [
+        {
+          "title": "Day 6 · Shōzan has the same idea",
+          "heading": "",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "Sixth. Clear. After a little sleep at our inn in Hodogaya I got up past eight and prepared a draft letter to deliver to an American ship.",
+                  "六日晴保土谷の旅舍にて一睡し朝五つ過起て墨夷船に投する書稿を具し"
+                ],
+                [
+                  "I left the inn, strolled around the post town, had my hair dressed and took a bath. I went back to the inn for lunch.",
+                  "旅舍を出て驛中を徘徊し束髪浴湯し旅舍に還り午食す"
+                ],
+                [
+                  "I left my ridiculous bag in their care. We set out for Yokohama to see how the foreign ships lay at anchor.",
+                  "愚囊は旅舍に託し置き橫濱に往き夷舶繫泊の形勢を見んと欲す"
+                ],
+                [
+                  "In the village we ran into Shōzan’s servant Ginzō. We had no wish to see Shōzan himself.",
+                  "橫濱村中にて偶象山の僕銀藏に逢ふ吾輩もと象山を見ることを欲せす"
+                ],
+                [
+                  "But as we could think of no ingenious means of getting close to the ships, I tried asking Ginzō",
+                  "然れとも夷舶に近寄へき奇策を得さる故試に銀藏に向ひ"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "if he had any clever way of hiring a fisherman to take us out for a look.",
+                  "漁父を誂し夷舶に近寄り見物すへき奇計共はなきものやと尋し處"
+                ],
+                [
+                  "“What luck!” he said. “Tonight my master means to go in the guise of a fisherman and see the ships for himself. It’s all but arranged.”",
+                  "銀藏曰幸なり今夜主人身を漁父に扮し夷舶を見物せんと欲す事略決すと"
+                ],
+                [
+                  "Beside ourselves with delight, we went to Shōzan’s camp.",
+                  "吾輩欣喜に堪へす象山の營に至る"
+                ],
+                [
+                  "“Very fortunate,” he said. “Let’s do it tonight when everyone has settled down.”",
+                  "象山曰事甚幸なり今夜人定後を以すへしと"
+                ],
+                [
+                  "We went back to Hodogaya, fetched our one bag and returned to his camp in Yokohama early that evening.",
+                  "吾輩乃ち保土谷に歸り一囊を携へ初夜に又橫濱象山營に往く"
+                ],
+                [
+                  "But the fishermen went back on their word, fearing a reprimand for launching a boat at night.",
+                  "然る處漁父等夜間船を發し人の呵責する所とならんことを恐れ初の諾を變改す"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "There was no making a lawsuit or a quarrel out of it, so we spent the night in camp.",
+                  "されはとて公事にも喧嘩にもならねは營中に其夜は留宿せしなり"
+                ],
+                [
+                  "Sixth. Bright in the morning, overcast in the afternoon.",
+                  "（六日朝快晴午後曇天）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 7 · A letter of introduction",
+          "heading": "",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "Seventh. Clear. In the morning Shōzan said, “An Uraga constable named Yoshimura Ichirō is on assignment at Kanagawa.",
+                  "七日晴朝象山曰浦賀の組同心吉村一郞と云者此節神奈川へ出役し居る故此者へ"
+                ],
+                [
+                  "I’ll give you a letter to him. Go out on the official boat that takes on fuel and water and have a close look at the ships.",
+                  "添書すへき間薪水積込の官舟に乘り夷舶に近付見るへし"
+                ],
+                [
+                  "“You’ll see what things are like aboard. You may even get to know some of the foreigners by sight. That could help your plan.”",
+                  "然るときは舶中の容子も相分り又趣に因ては夷人の面を知り置き策を行ふの一助ともなるへし"
+                ],
+                [
+                  "With Shōzan’s own letter in hand we hired a village fisherman to take us to Kanagawa.",
+                  "と乃ち象山の手書を持し村中の漁師を倩ひ神奈川に至る"
+                ],
+                [
+                  "This fisherman was a remarkable character. He enjoyed finding things out about the foreigners and drew very skillful pictures of them.",
+                  "此漁師頗る奇氣あり又好て夷事を探索し夷人の圖なとを作る甚巧なり"
+                ]
+              ]
+            ],
+            [
+              165,
+              [
+                [
+                  "It struck us that here was someone we could draw into the plan. Once at Kanagawa, instead of calling on Yoshimura, we arranged to go back to Yokohama in the same boat after dark.",
+                  "吾輩此者共に事を謀るへしと意ふや神奈川に至り吉村をは訪はす夜に入て又此舟に乘て橫濱に歸るを約す"
+                ],
+                [
+                  "Ōtsuki Heiji was staying at Kanagawa, so we called on him.",
+                  "大槻平治此時神奈川に留る故是を訪ふ"
+                ],
+                [
+                  "I had heard he had gone out to a foreign ship in a fishing boat, composed a poem and presented it to Luo Sen. Perhaps he had some bright idea.",
+                  "平治漁舟に乘し夷船に至り詩を賦し羅森に贈りたる事を聞きし故奇策はなきかと思ひ訪ひたるなり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 7 · A boatman loses his nerve",
+          "heading": "",
+          "rows": [
+            [
+              165,
+              [
+                [
+                  "We went up to a restaurant and ordered sake. We invited the boatman in and treated him to as much food and drink as he liked.",
+                  "角て酒樓に登り酒を置き舟子を招き恣に醉飽せしめ"
+                ],
+                [
+                  "With a few hints we brought him round. He agreed to take us near a foreign ship.",
+                  "微言を以て之を動す渠夷舶に近つくことを許す"
+                ],
+                [
+                  "Rash and thoughtless, we told ourselves the plan was as good as accomplished.",
+                  "吾輩輕銳深思せす謂く策已に成ると"
+                ],
+                [
+                  "We boarded after dark, paid him over the odds and told him to pull alongside.",
+                  "夜に入り舟に登り格外に金を與へ夷船に乘付けしむ"
+                ],
+                [
+                  "Faced with the thing itself he shrank back in terror. We tried to persuade him every way we could. He stubbornly refused to listen and we had to land at Yokohama again.",
+                  "渠事に臨み畏避退却す吾輩解喩百方渠遂に執て聽かす已むことを得す又橫濱に上陸す"
+                ],
+                [
+                  "We happened upon Shōzan walking through the village with a servant. We gave him a full account and once again stayed at his camp.",
+                  "偶象山一僕を從へ村中を徘徊するに遇ふ具に語るに故を以てす遂に又象山營に宿す"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "That night Shōzan hired another fisherman to try to get to the ships at the hour of the ox.",
+                  "是夜象山又一漁父を誂し丑時夷舶に近つくことを謀る"
+                ],
+                [
+                  "I took out the letter I had drafted on the sixth and showed it to him. He added and deleted a few characters for me.",
+                  "六日草する所の投夷書を出し象山に示す象山爲に數字を增削す"
+                ],
+                [
+                  "Shibuki had gone aboard after drinking, been tossed about in rough seas and come down with headache and dizziness. He went to bed early and soon recovered.",
+                  "澁生酒後船に上り激浪の掀飜に遇ひ頭痛眩暈を發し早く寐ぬ已にして癒ゆ"
+                ],
+                [
+                  "When the hour came, the fisherman begged off on account of a shift of wind and dangerous waves.",
+                  "丑時に至り漁父風轉し浪險なるを以て辭す"
+                ],
+                [
+                  "I went to the shore with Shōzan and Shibuki. We looked at the waves and went back bitterly disappointed.",
+                  "象山、澁生と海濱に至り浪を觀悵恨して歸る"
+                ],
+                [
+                  "(Seventh. Clear.)",
+                  "（七日晴）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 8 · A signal on the beach",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Eighth. Rain. We drank and talked at Shōzan’s camp until noon. After lunch I went to Honmoku to inspect the lie of the land and sea.",
+                  "八日雨午時まて象山營にて酒を酌み談話す午食後本牧へ行き地形海勢を閱す"
+                ],
+                [
+                  "The waves that day were mountains.",
+                  "是日怒浪如山"
+                ],
+                [
+                  "I went back to camp, talked a little longer and around four made for our old inn at Hodogaya.",
+                  "象山營に歸り又談話少時七つ頃より保土谷舊宿舍に投す"
+                ],
+                [
+                  "Concerned for us, Nagatori had reached Hodogaya ahead of me and taken rooms there. We talked till nightfall about what had happened since we parted at Akabanebashi.",
+                  "永鳥吾輩の事を慮り是日吾に先ちて保土谷に來り宿し居る赤羽根橋一別後の事を語り夜に至る"
+                ],
+                [
+                  "That night I drafted a supplement to the letter to the foreigners.",
+                  "是夜投夷書の附啓を草す"
+                ],
+                [
+                  "“At the first watch we will light a signal fire on a deserted stretch of coast south of Yokohama village. Come and fetch us in a ship’s boat.”",
+                  "附啓中に云く橫濱村南海岸斷絕無人家處にて初更火を點して號とする故脚船にて來り迎へよと"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "I had picked the spot with care on my way to Honmoku.",
+                  "其地本牧へ行くとき詳に是を卜す"
+                ],
+                [
+                  "(Overcast.)",
+                  "（曇天）"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                6,
+                22,
+                "The revised rendezvous"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Day 9 · Shibuki proposes we steal a boat",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Ninth. Clear. In the morning we left Nagatori at the inn. Shibuki and I went to Kanagawa to deliver Shōzan’s letter to Yoshimura Ichirō.",
+                  "九日晴朝永鳥を旅宿に留め澁生と金川に至り吉村一郞を訪ひ象山の書を達す"
+                ],
+                [
+                  "His relief had arrived and he was about to return to Uraga. He left the affair with Taiya Saburōbei and went his way.",
+                  "一郎交代して浦賀に歸らんとす故に鯛屋三郞兵衛に事を託して去る"
+                ],
+                [
+                  "When we asked at the Taiya we were told, “No boats taking on fuel and water today. Wait till tomorrow.”",
+                  "鯛屋に往て問ふに今日は薪水積入の船なし明日を待つへしと云"
+                ],
+                [
+                  "Hearing that some foreigners had landed at Yokohama we raced over there hoping for a chance to give them the letter.",
+                  "此日夷人橫濱に上るを聞き走て之に趨く因便書を付せんと欲す"
+                ],
+                [
+                  "They had already gone.",
+                  "至則夷人已に去る"
+                ],
+                [
+                  "Sighing and nearly in tears, Shibuki said, “Is Heaven against our undertaking? Why should everything we try go so horribly wrong?”",
+                  "澁生歎息泣んと欲して曰天吾事を成すことを欲せさるか何そ其事々齟齬此に至るや"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "He went on, “How can we achieve anything without taking risks? Tonight we’ll steal a boat and pull straight alongside.",
+                  "且曰危險に乘せされは何そ功を成すことを得んや今夜舟を盜んて直に夷船へ押付くへし"
+                ],
+                [
+                  "We’re lucky today. Fine weather and a calm sea. I know a little about handling a boat and I’ll take responsibility for it.”",
+                  "幸に今日天和浪恬僕略舟を操することを解す敢て其事に任せんと"
+                ],
+                [
+                  "“If you can take that on,” I said, “how could I refuse?”",
+                  "余曰足下能く是に任せは寅何そ辭せんと"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 9 · The village dogs",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Walking along the sandy beach we found two small boats, but no sculling oars.",
+                  "因て沙濱を徘徊するに二小舟あり但櫓なし"
+                ],
+                [
+                  "A search of the fishermen’s houses disclosed several oars in an empty hut. Delighted, we cried, “It’s done!” and hurried back to our inn in Hodogaya.",
+                  "遍く漁家を視るに一小空屋中櫓數挺あるを見る二人大に喜ひて曰事成矣と急に保土谷の旅舍に返る"
+                ],
+                [
+                  "We had been coming and going at night and our secretive ways had made the innkeepers thoroughly suspicious.",
+                  "是より先き吾輩夜を以て來り夜を以て去り蹤跡詭秘なるを以て旅舍頗る疑を生す"
+                ],
+                [
+                  "This evening we said we were returning to Edo. We left late in the afternoon and bought a small lantern on the way.",
+                  "是夜江戶に歸るを以て名とし哺時旅舍を出て途中小提燈一把を買ふ"
+                ],
+                [
+                  "At Kanagawadai we went up to a restaurant and deliberately made a great show of carousing. At midnight we went on to Yokohama.",
+                  "金川臺に至り酒樓に登り故らに酣宴し子夜に至り又橫濱に至る"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "The fishermen had already taken out both little boats we had seen that day.",
+                  "晝日見る所の二小舟は漁人已に乘て去る"
+                ],
+                [
+                  "It was pitch-dark, with a particularly nasty wind and mountainous seas. Every calculation we had made by daylight had gone awry.",
+                  "且天色黯黑風氣特に惡しく海波山の如し晝日の筭悉く違ふ"
+                ],
+                [
+                  "I sighed deeply. “No rudder to take us across the river! Whatever shall I do?”",
+                  "大歎曰江を渡るの舵なき吾將た如何せんと"
+                ],
+                [
+                  "Just then a pack of village dogs came barking at us. I laughed and told Shibuki, “Only now do I know how hard it is to be a thief.”",
+                  "是時村犬群り來り吾を吠ゆ余咲て澁生に謂て曰吾初て盜の難きを知ると"
+                ],
+                [
+                  "We had come that night fully resolved. With things in this state we had no idea which way to turn.",
+                  "是夜吾輩已に策を決して此に來る而して事正に如此計出ん所を知らす"
+                ],
+                [
+                  "We ended up back at Hodogaya. Rain was falling and dawn breaking as we reached it. We took refuge at the old inn again.",
+                  "遂に又保土谷に至る至る頃に天雨ふり夜明く又舊旅舎に投す"
+                ]
+              ]
+            ],
+            [
+              166,
+              [
+                [
+                  "The innkeepers grew more suspicious still. Nagatori was still there. “Another plan gone wrong, you two?”",
+                  "旅舍益々疑ふ永鳥依然として在り曰二君の計又違ふか"
+                ],
+                [
+                  "I laughed. “The more my plans go wrong the firmer my resolve. Heaven is testing me. What have I to worry about?” Shibuki’s whole face was fury.",
+                  "余咲曰計愈違て志愈堅し天の我を試る我亦何をか憂んと澁生怒憤滿面"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 10 · An innkeeper who cleared the river",
+          "heading": "",
+          "rows": [
+            [
+              166,
+              [
+                [
+                  "Tenth. Rain. We took our ease at the inn.",
+                  "十日雨旅舍に悠々す"
+                ],
+                [
+                  "At noon Kuruhara and Akagawa came through the rain. We talked our plan over briefly and all went to Kanagawa. The two went straight back.",
+                  "午時來原赤川雨を衝て來る共に事を謀ること少時相伴て金川に至る二子直に歸る"
+                ],
+                [
+                  "Nagatori and I put up at the Hamaya in the post town of Kanagawa.",
+                  "永鳥と共に金川宿濱屋に宿す"
+                ],
+                [
+                  "Our host Nagashima Gengo, over seventy, was a match in vigor for a man in his prime. He was a formidable police agent. Every gambler knew his name.",
+                  "屋主永島源吾年七十餘健剛壯夫に愧ちす大岡引にて博徒等其名を知さるものなし"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "One day an American landed at Kanagawa, announced he was going to Edo and raced east as far as the Rokugō River at Kawasaki.",
+                  "某日墨奴一人神奈川へ上陸し江戶に往くと云て東に走り河崎六鄕川迄往たる時も"
+                ],
+                [
+                  "The old man beat him to the river and removed every last ferryboat.",
+                  "此翁先つ走て川に至り渡船の數を盡して之を撤す"
+                ],
+                [
+                  "The American could not get into Edo and went away. Our host told this on himself with tremendous pride.",
+                  "故に墨奴江戶に入ることを得すして去る自ら其事を談し誇ること甚し"
+                ],
+                [
+                  "They say Gengo is both a kinsman and a close friend of Nagashima Genzaemon of Ōtsu Tado village in Sagami. These are men who could be put to good use in an emergency.",
+                  "源吾相州大津田戶村の永島源左兵衛と同族且親交の由此輩有事の時用に供すへき者なり"
+                ],
+                [
+                  "With the rain there was no boat for fuel and water today.",
+                  "是日雨なれは薪水積入の舟もなし"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 11 and 12 · Waiting for a supply boat",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Eleventh. Clear. A boat did go out with fuel and water today, but officers went with it so our chance was lost.",
+                  "十一日晴是日薪水積入の船あれとも與力等乘組て往く故吾事ならす"
+                ],
+                [
+                  "Earlier, four domains had been entrusted with this work. (Hikone, Aizu, Kawagoe and Oshi.) We passed the day at the inn in a daze.",
+                  "是より前き薪水積入は四藩に託す（彥根。會津。河越。忍）是日茫々然として旅舎にて日を消す"
+                ],
+                [
+                  "Twelfth. Clear. It seems the foreign ships will shortly sail for Shimoda. They finished taking on fuel and water yesterday. We have run out of good ideas.",
+                  "十二日晴夷船近日より出帆下田に至る容子なり薪水は昨日已に積入れ畢る復た妙策なし"
+                ],
+                [
+                  "Nagatori set off for Edo today. Another day passed in a daze.",
+                  "永鳥今日より江戶に歸る是日も亦茫然日を消す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 13 · A view of Edo",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Thirteenth. Clear. Something was different about the foreign ships from early morning. Officers kept going out to confer. It looked as if the ships might sail.",
+                  "十三日晴是日夷船朝より常に異なることあり與力等屢次往て掛合ふに出帆をもなすへきやの容子なり"
+                ],
+                [
+                  "The foreigners are sly as a rule. They never speak plainly of their departures or the like, so even shogunal officials cannot tell what they will do. It is the same in everything.",
+                  "全體夷人狡猾出帆等の事分明に云はす是を以て幕府吏も其必す如何を斷すること能はす諸事皆然り"
+                ],
+                [
+                  "Before noon the ships began to weigh anchor. All but one sped in toward Edo.",
+                  "已にして午前より各錨を起し一隻を留め餘は悉く江戶に向て駛入す"
+                ],
+                [
+                  "We too ran to Haneda. Presently the ships came off Haneda and turned back. The one left behind fired a blank.",
+                  "吾等も走て羽田に至る已にして夷船羽田沖に至り却回す是時嚮きに留る所の一隻舶より空砲を發す"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "I later learned that the whole fleet had withdrawn that day to anchor at Kanazawa.",
+                  "後に聞けは是日夷舶悉く金澤に退て泊す"
+                ],
+                [
+                  "(This was the place where they first anchored on arriving in the first month.) One of them sailed straight home.",
+                  "（初め正月來舶の初め金澤に泊す即其地なり）内一隻は直に本國に回る"
+                ],
+                [
+                  "Later in Shimoda I asked Fujita Shinpachirō, steward to Kurokawa Kahei, what had happened.",
+                  "後下田にて黑川嘉兵衛か用人藤田愼八郎に此時の事を聞くに"
+                ],
+                [
+                  "He told me that Commodore Perry was overjoyed, saying he had all he asked for and was satisfied.",
+                  "夷將彼理は求むる所已に許允を得し上は滿足なりと喜ふこと限なけれとも"
+                ],
+                [
+                  "But his officers were eager for a glimpse of Edo.",
+                  "諸將輩皆江戶を一見せんことを望む"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Perry feared losing the goodwill of our court, yet found it hard to disappoint his officers. He decided to go a little closer.",
+                  "彼理一には皇朝の歡心を失んことを恐れ一には諸將の意に違ふを難かる因て少しく江戶に近つかんことを謀る"
+                ],
+                [
+                  "A Japanese officer hurried aboard Perry’s ship and, pointing at the pagoda of Honmonji in Ikegami, tricked him by saying, “That is the pagoda of Zōjōji.”",
+                  "時に與力某彼理か乘る所の舶に急に乘入る而して池上本門寺の塔を指し紿きて曰是れ增上寺の塔なりと"
+                ],
+                [
+                  "“We’ve seen Edo now,” Perry said. “We may as well go.” He signaled the officers to turn back.",
+                  "是に於て彼理曰已に江戶を見る去るも亦可なりと因て諸將を招て回すと"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 13 · A change of destination",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Shibuki and I decided that day to make for Shimoda at once. I left a letter at the Hamaya for Nagatori.",
+                  "是日澁生と議す急に下田に至るへしと一書を作り濱屋に留め永鳥に贈る"
+                ],
+                [
+                  "I entrusted another to Tsuda Utata of Matsushiro",
+                  "又一書を作り松代の津田轉"
+                ],
+                [
+                  "(on official business in Kanagawa while Matsushiro troops were at Yokohama)",
+                  "（公儀人なり松代橫濱出張中神奈川に宿す）"
+                ],
+                [
+                  "to forward to Shōzan.",
+                  "に託し象山に達す"
+                ],
+                [
+                  "The two letters said much the same thing. In substance, “Everything has miscarried. Nothing has gone as we wished.",
+                  "二書意同し大意云く萬事蹉跌。一無如意者。"
+                ],
+                [
+                  "We are leaving for Shimoda, though again without any definite plan.”",
+                  "將去往下田。亦非有定策也。"
+                ],
+                [
+                  "We spent the night at Hodogaya. The Matsushiro and Kokura forces encamped at Yokohama to guard the negotiations struck camp that very day. Shōzan went back to Edo with them.",
+                  "是夜保土谷に宿す松代小倉二藩前是應接警衛として橫濱に陣す即日陣拂なり象山陣に從て江戶に歸る"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shimoda",
+      "jpTitle": "三月十四日より廿八日",
+      "title": "Two attempts at sea",
+      "info": "Across Izu to Shimoda, the American ships, and our surrender.",
+      "sections": [
+        {
+          "title": "Days 14–16 · The road to Atami",
+          "heading": "",
+          "rows": [
+            [
+              167,
+              [
+                [
+                  "Fourteenth. Left Hodogaya, passed through Totsuka and put up at Zuisenji in Kamakura. Rain from noon.",
+                  "十四日保土谷を發し戶塚を經、鎌府に至り瑞泉寺に投す是日午時より雨"
+                ],
+                [
+                  "Fifteenth. Rain. Left Kamakura for Fujisawa.",
+                  "十五日雨鎌倉を發し藤澤に出つ"
+                ],
+                [
+                  "The Sakawa River had risen considerably. I took off my shoes and waded across. Stepping into a deep place, I got soaked from the chest down.",
+                  "酒匂川水頗る長す徒跣して是を涉る誤て深處に陷り胸以下皆潤ふ"
+                ],
+                [
+                  "We lodged at Odawara and I lit a brushwood fire to dry off.",
+                  "小田原に宿し柴を燒き是を燎る"
+                ],
+                [
+                  "Sixteenth. Clear. Turned left out of Odawara onto a little road. Two ri brought us to the Nebukawa barrier.",
+                  "十六日晴小田原より左折して小路に入る行こと二里根婦川の關なり"
+                ],
+                [
+                  "We gave out that we were going to Atami for the baths. The barrier guards let us pass.",
+                  "言を託して曰熱海に往て入湯せんと欲すと關吏是を許す"
+                ]
+              ]
+            ],
+            [
+              167,
+              [
+                [
+                  "Another five ri and we stopped for the night at Atami. The sun was still high. I took several baths.",
+                  "又行こと五里熱海に宿す時に日尙高し湯に浴すること數次"
+                ],
+                [
+                  "The water boils up right in town. Thick clouds of steam, just like Mount Unzen in Shimabara and Mount Asama in Shinano.",
+                  "溫湯沸出の處驛中にあり濃煙簇々島原溫山信州朝間岳等に同し"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "Ōshima is some seven ri offshore. Thick smoke rises there too, above the clouds. The Atami water is fiercely salty.",
+                  "大島陸を離るゝこと七里計亦濃煙雲を凌て登る熱海の湯鹽味甚烈"
+                ],
+                [
+                  "(I have quite forgotten the place names and distances from Odawara to Shimoda, so I leave them out. Even the few I give must be full of mistakes.)",
+                  "（小田原より下田に至るの間地名里程都て忘却す故に闕て記せす間々記する者も謬誤固より多かるへし）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 17 and 18 · Following the ships",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Seventeenth. Clear. From Atami to Itō for lunch. There are hot springs here too.",
+                  "十七日晴熱海を發し伊東に至り午食す此地にも溫泉あり"
+                ],
+                [
+                  "We put up at a place called Ōkawa or something of the sort. (I cannot recall the name for certain.)",
+                  "大河とか（地名慥かに覺えす）云ふ處に宿す"
+                ],
+                [
+                  "On the road we saw two foreign ships speeding toward Shimoda. They had left Kanazawa.",
+                  "此日途中夷舶二隻下田に向て駛るを見る是れ金澤を發せしものなり"
+                ],
+                [
+                  "Eighteenth. Clear. Reached Shimoda in the afternoon. Two foreign vessels lay at the harbor mouth.",
+                  "十八日晴午後下田に達す異船二隻下田の港口に泊す"
+                ],
+                [
+                  "The locals told me they had moored at dawn. They were the ones we had seen yesterday from the road.",
+                  "是を土人に問へは今曉來り繫ると即昨日道上見る所なり"
+                ],
+                [
+                  "We stayed in Shimoda. Soon the ships came farther in and anchored five or six chō offshore.",
+                  "下田に宿す已にして夷舶更に進み陸を離るること五六町許に繫る"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 19 and 20 · Nobody to read the letter",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Nineteenth. Clear. Up early to see the foreign ships from the shore. From here on I cannot recall the events of every day.",
+                  "十九日晴早起海濱に往て夷舶を見る是より日々の事悉く覺えす"
+                ],
+                [
+                  "I met Kurokawa Kahei once. His steward Fujita Shinpachirō was a man of feeling and a good talker. I often went over to see him.",
+                  "一たひ黑川嘉兵衛に面す其用人藤田愼八郞慷慨善く談す屢往て面晤す"
+                ],
+                [
+                  "Kimura Guntarō, a retainer of Sakura, lodged with us for several nights.",
+                  "佐倉の藩士木村軍太郞數夜同宿す"
+                ],
+                [
+                  "The foreigners came ashore almost every day. Off they went in threes and fives. There was hardly a street or field they missed.",
+                  "夷人大抵日々上陸す三々五々相伴て往く市街田畝遍からさることなし"
+                ],
+                [
+                  "Two men from Satsuma also came to make inquiries. I often called at their lodgings.",
+                  "薩人二人亦來り探問す數其宿する所を訪ふ"
+                ],
+                [
+                  "Neither ship had a man who knew Chinese or Dutch. The shogunal officials had great trouble dealing with them.",
+                  "二隻舶中漢蘭の語を解するものなし故に幕吏輩皆其應接に苦む"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "I talked it over with Shibuki. “If we give them our letter now they won’t be able to read it. Let’s wait for Perry.” We slept in Shimoda.",
+                  "因て澁生と謀る今や書を投するも渠讀むこと能はす且彼理の來るを待んと是夜は下田に宿す"
+                ],
+                [
+                  "Twentieth. Clear. My scabies flared up a little. I stole away to bathe in the hot springs at Rendaiji village.",
+                  "廿日晴余疥癬稍發す因て間を偸み蓮臺寺村に往て溫湯に浴す"
+                ],
+                [
+                  "It is close, only a ri from Shimoda. Shibuki went back to Shimoda that night. I stayed in the village.",
+                  "村は下田を去ること一里にして近し是夜澁生は下田に歸る余は村に宿す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 21 and 22 · Perry arrives",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Twenty-first. Shibuki came to Rendaiji in the morning. Perry and his other officers arrived today.",
+                  "廿一日朝澁生蓮臺寺村に來る是日彼理其他の將來る"
+                ],
+                [
+                  "We left the village late in the afternoon and prowled the shore until about eight, observing the ships after dark.",
+                  "哺時村を發し海岸に往き夜五ツ時まて裴回して夷船夜間の狀を察す"
+                ],
+                [
+                  "Stayed at the same inn in Shimoda.",
+                  "下田の前宿に宿す"
+                ],
+                [
+                  "Twenty-second, morning. Yesterday Kimura Guntarō came back to our inn too. He said he had sailed from Uraga about four yesterday morning and got in before four in the afternoon.",
+                  "廿二日朝昨日木村軍太郞亦同宿に來宿す云ふ昨曉七つ時舟を浦賀に發し夕七つ前下田に著すと"
+                ],
+                [
+                  "Since last night we have been changing “Yokohama shore” in the accompanying note to “Kakizaki shore.”",
+                  "昨夜より附啓中の橫濱海岸云々を改て柿崎海濱云々に作り"
+                ],
+                [
+                  "We made fair copies of the letter and the note. Shibuki and I each tucked a copy in our breast, intending to hand it over as soon as a foreigner landed.",
+                  "本書附啓各一通を淨寫し澁生と各一通を懷にし夷人の上陸を待て是を與んと欲す"
+                ]
+              ]
+            ],
+            [
+              168,
+              [
+                [
+                  "Today the two of us went with Kimura to the Kakizaki shore to see the ships.",
+                  "是日吾等二人木村と柿崎海岸に往て夷舶を觀る。"
+                ],
+                [
+                  "Nearest was the Mississippi (a steamer), about a chō from shore.",
+                  "美斯西悉比船（火輪船也）岸を離るゝこと一町許尤も近し"
+                ],
+                [
+                  "Another chō or so out lay the Powhatan (the steamer Perry was aboard).",
+                  "其次又一町許鮑厦旦舶（火輪舶にして彼理の乘る所）を泊す"
+                ],
+                [
+                  "The rest lay at anchor in order beyond them, six in all counting the earlier two.",
+                  "其他次を逐て泊す前二隻と連て六隻なり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 22 · Through a telescope",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Kimura had brought a finely made telescope. Looking aboard, we saw what seemed to be foreigners taking measurements.",
+                  "木村精工の千里鏡を携ふ船上を見るに夷人正に測量をなすものゝ如し"
+                ],
+                [
+                  "They put down boats that went back and forth between the ships and ran flags of various colors up and down the masts.",
+                  "又脚船を卸し各船相往來す又檣上種々の彩旗を升降す"
+                ],
+                [
+                  "One ship hoisted a flag and all followed. One lowered it and they all lowered theirs. I suppose they have agreed on signals for orders too.",
+                  "一船先つ擧く諸船皆擧く一船先つ卸す諸船皆卸す盖亦號令約束をなすものか"
+                ],
+                [
+                  "In the afternoon they sent out boats, daubed rocks on shore with white powder and tied white flags to trees. This too looked like survey work.",
+                  "午後脚船を發し海岸石上へ白粉を黏し又白旗を樹上に縛す亦是測量の用に似たり"
+                ],
+                [
+                  "Such things went on every day without fail. I slept at Rendaiji, Shibuki at Shimoda.",
+                  "如是者日々然らさることなし是夜蓮臺寺村に宿す澁生下田に宿す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 23 and 24 · A quarrel over trade",
+          "heading": "",
+          "rows": [
+            [
+              168,
+              [
+                [
+                  "Twenty-third. Rain. I borrowed a straw cape and hat in the morning and returned to Shimoda. Shibuki came out to meet me.",
+                  "廿三日雨朝一蓑笠を借り村より下田に歸る澁生迎へ說きて曰"
+                ],
+                [
+                  "“I had a drink with Kimura last night. We got onto the defense of the country.",
+                  "昨與木村飮。談防寇の事に及ふ"
+                ],
+                [
+                  "He pays no heed to the constitution of our realm. He’d foster the enemy’s strength. He thinks friendship and trade good policy.",
+                  "木村論する所國體を顧みす賊勢を養ひ和親通市を以て策の得るものとす"
+                ]
+              ]
+            ],
+            [
+              169,
+              [
+                [
+                  "I was beside myself with anger. I let him off only because I’ve known him such a little while.”",
+                  "僕憤怒に堪へす但其相知未た久しからさるを以て是を恕するのみと"
+                ],
+                [
+                  "“Even so, his is one of the better blades in the lot,” I said. “‘When you gather turnip and radish, don’t reject them for their roots.’” I left it at that with a laugh.",
+                  "余曰渠亦鐵中の錚々采葑采菲。無以下體。一笑して止む"
+                ],
+                [
+                  "Shibuki stuck to his guns. “It’s precisely men of that sort who lead the world astray.”",
+                  "澁生尙深く執て然りとせす曰世俗を惑すものは正に斯人の徒なりと"
+                ],
+                [
+                  "We went to see the ships with Kimura again today and ended up at the same inn.",
+                  "是日も木村と伴ひ夷船を見る遂に同宿す"
+                ],
+                [
+                  "Twenty-fourth. Perry and his officers went up to Ryōsenji in Shimoda. Kurokawa and his men went there to entertain them.",
+                  "廿四日夷將彼理等下田の了仙寺に登る黑川以下往て是を饗す"
+                ],
+                [
+                  "Shibuki and I took our bags to Rendaiji and stayed there.",
+                  "是日行囊を提け澁生と同しく蓮臺寺村に往き宿す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 25 · Dispatches for home",
+          "heading": "",
+          "rows": [
+            [
+              169,
+              [
+                [
+                  "Twenty-fifth. Left the village about four in the afternoon and walked the shore watching the ships until night. Bitter cold. We went into Shimoda for rice cakes in broth.",
+                  "廿五日夕七つ時村を發し海岸を徘徊し夷舶の狀を察し夜に至る寒きこと甚し下田町に往て餅汁を食ふ"
+                ],
+                [
+                  "Tonight we would put our plan to the test. I wrote out an account of developments in Shimoda and enclosed my diary from the fifth day of the third month, when we had left Edo.",
+                  "策を決する今夜に在る故一書を作り下田の動靜を陳し又三月五日江戶を發して以來の日記を合せ一封書を作り"
+                ],
+                [
+                  "I wanted the packet sent to our Edo residence for my elder brother. I entrusted it to the boatman Tosaya’s household.",
+                  "江戶邸に達し家兄に贈らんと思ひ船頭土佐屋に託す"
+                ],
+                [
+                  "I had heard that Tosaya was originally from our own Suō and had gone to Shimoda to be adopted into a family there.",
+                  "土佐屋なる者は素吾周防の者下田に往て人の養子となりし者と聞く"
+                ]
+              ]
+            ],
+            [
+              169,
+              [
+                [
+                  "I had called for him any number of times, but he had sailed for Ōshū a year before and still hadn’t come back.",
+                  "故數々往きて是を問ふ但船に乘て奥州に往き已に一年なれとも未た歸らすとなり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Day 25 · Past the guard boats",
+          "heading": "",
+          "rows": [
+            [
+              169,
+              [
+                [
+                  "We sat in the open on the shore below Mount Take until about two in the morning. The foreign ships rang the hours. One hour of theirs is half of ours so we could tell the time.",
+                  "武山下海岸に露坐し夜八つ時に至る夷船中時鐘を打つ彼の一時は吾の半時故に是を以て時を知ることを得"
+                ],
+                [
+                  "We made for Shimoda. A river runs through the town with plenty of little boats on it. We meant to steal one and put out in her.",
+                  "乃ち下田に至る下田に一川あり川中小船數多あり因て是を盜て出んと欲す"
+                ],
+                [
+                  "No sculls. We hunted some more and found two. We boarded a boat and went downstream toward the sea.",
+                  "但櫓なし更に探索して二挺を得乃ち舟に乘り流にそひ海に出つ"
+                ],
+                [
+                  "Several guard boats lay at the mouth. We were badly shaken.",
+                  "川口番船數隻あり吾等心頗動く"
+                ],
+                [
+                  "I said to Shibuki, “If the guards spot us and take us it will be Heaven’s doing. If Heaven has any spirit in it at all they’ll never see us.”",
+                  "因て澁生に謂て曰番船覺して吾を捕るは天なり天若し靈あらは決して覺せすと"
+                ]
+              ]
+            ],
+            [
+              169,
+              [
+                [
+                  "Soon we were past them without trouble and out at sea. The waves surged so high we couldn’t work the sculls.",
+                  "已にして難なく此を過き海に出つ海波洶湧櫓施し得す"
+                ],
+                [
+                  "It was a long way too from the Shimoda shore to the Powhatan. We decided we could hardly do it. We abandoned the boat and clambered ashore to plan another try.",
+                  "且下田岸より鮑厦旦舶に至る迄頗る遠し事成し得難きを謀り舟を捨て岸に登り後擧を謀る"
+                ],
+                [
+                  "Still before dawn. We lay down in the shrine to Benten at Kakizaki. We slept through daybreak.",
+                  "時に天未た明けす柿崎辨天祠に入て一臥す天の明るを覺えす"
+                ],
+                [
+                  "Someone came and opened the shrine door. We both got a great fright. He got an even bigger one.",
+                  "人來て祠戶を開く吾等二人大に驚く而して其人の驚くこと更に吾等よりも甚し"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Days 26 and 27 · A letter delivered",
+          "heading": "",
+          "rows": [
+            [
+              169,
+              [
+                [
+                  "Twenty-sixth. We went to a village",
+                  "廿六日某村"
+                ],
+                [
+                  "(I have forgotten its name. It is a seaside village over a hill east of Kakizaki.)",
+                  "（村名已に忘る柿崎村東一山を越るの海濱村落なり）"
+                ],
+                [
+                  "and had breakfast at a fisherman’s house, then slept a long time. After lunch we reached Kakizaki. It rained. Nowhere to stay.",
+                  "に往て漁家に入り朝食し又睡ること久し午食終り柿崎に至る雨降り宿すへき所なし"
+                ],
+                [
+                  "We went on to another place",
+                  "某所"
+                ],
+                [
+                  "(also in Kakizaki, on our route into Shimoda, a lone house at the top of a hill where they live by selling food and drink)",
+                  "（地亦柿崎に屬す下田に來る時經る所山坂上只一家あり酒食を賣て生とす）"
+                ],
+                [
+                  "and spent the night there.",
+                  "に往て宿す"
+                ],
+                [
+                  "Twenty-seventh. We set out for Kakizaki. Luckily we met a foreigner coming ashore and handed him our letter.",
+                  "廿七日此を發し柿崎に往く幸に一夷の上陸する者に遇て書翰を渡す"
+                ]
+              ]
+            ],
+            [
+              169,
+              [
+                [
+                  "We went back to Rendaiji for a long soak. Left the village at about four. That night we reached the foreign ships. Our plan failed.",
+                  "又蓮臺寺村に往き入湯すること多時七つ時村を發し是夜夷船に至る謀る所成らす"
+                ],
+                [
+                  "I tell it in full in my account of the night of the twenty-seventh, so I pass over it here.",
+                  "其詳廿七夜の記に詳にす故に玆に略す"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                6,
+                2,
+                "The full account of the night of the twenty-seventh"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Day 28 · We turn ourselves in",
+          "heading": "",
+          "rows": [
+            [
+              169,
+              [
+                [
+                  "Twenty-eighth. In the confusion afterward we went to the village headman’s house at Kakizaki. We told him how it had come about and asked him to see to it.",
+                  "廿八日狼狽の餘柿崎村名主の家に往き其所由を陳し且善く是を處せしむ"
+                ],
+                [
+                  "A constable came that night. We went aboard a boat with him to the guard station at Shimoda.",
+                  "夜同心某來る相伴て舟に登り下田番所に往く"
+                ],
+                [
+                  "The officers questioned us. We told them everything. We wanted to go overseas to study conditions in the nations of the world at first hand and devise a great plan of reprisal for our country.",
+                  "與力等吾を糺す吾等悉く其海外に往き萬國の情形を詳審し以て國家の爲めに膺懲の大策を立んと欲するの意を陳す"
+                ],
+                [
+                  "The officers turned pale with shock.",
+                  "與力輩愕々色を失ふ"
+                ],
+                [
+                  "In one voice we said, “We know we deserve ten thousand deaths. We have concealed nothing. Please take up a brush and write it down.”",
+                  "吾等二人聲を齊くして曰萬死自ら分とす一事隱くす所なし願くは筆を提て是を記せよと"
+                ]
+              ]
+            ],
+            [
+              169,
+              [
+                [
+                  "About ten that night they put us in the custody of officials from Shimoda and Kakizaki and lodged us at Chōmeiji.",
+                  "夜四つ時下田町柿崎村の役人に預け是を長命寺に置く"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "In custody",
+      "jpTitle": "下田より江戶",
+      "title": "From Shimoda to the Edo jail",
+      "info": "The diary closes at Hagi. Shōin returns to the interrogations, the journey and the hierarchy of prisoners.",
+      "sections": [
+        {
+          "title": "One mat between two",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "An officer soon came to put cords on us. Several days later Kurokawa summoned us back to the guard station at night for questioning.",
+                  "已にして吏來て繰紐を施す後數日にして夜間黑川又番所に召して吾等を糺す"
+                ],
+                [
+                  "By then the officials had my draft letter to the foreigners from my pack and Shōzan’s farewell poem of the eighteenth of the ninth month last year, among other things. I explained it all.",
+                  "此時官吏已に吾行囊中の投夷書の稿又象山去年九月十八日の送詩等を得事皆具陳す"
+                ],
+                [
+                  "That night we were put in the watchman’s jail at Hiraname. The cell was one mat in size. Our knees overlapped when we sat down. We suffered badly for want of space.",
+                  "是夜平滑と云ふ番人の獄に下す獄只一疊敷兩人膝を交へて居る頗る其狹きに苦む"
+                ],
+                [
+                  "I borrowed the Later Gazetteer of Mikawa and the Chronicle of Three Generations of the Sanada, among other books, from the guard.",
+                  "番人に借て三河後風土記眞田三代記等を讀む"
+                ],
+                [
+                  "Day and night we spoke at the tops of our voices about what makes the imperial realm what it is, what constitutes human relations and why one should detest the barbarians.",
+                  "又皇國の皇國たる所以人倫の人倫たる所以夷狄の惡むへき所以を日夜高聲に稱說す"
+                ]
+              ]
+            ],
+            [
+              170,
+              [
+                [
+                  "Dull as the jail attendants were, every one of them with a human heart shed tears of sympathy for our enterprise.",
+                  "獄奴蠢爾と雖も亦人心あるもの涙を揮て吾輩の志を悲しまさるはなし。"
+                ],
+                [
+                  "Once we were jailed the foreigners roamed about more and more. Some even came to the jail daily to stare in amazement.",
+                  "吾等已に獄に下て夷人益々徘徊す甚しきは日々獄前に來て愕然是を見るに至る。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The end of the diary",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "On the tenth of the fourth month two constables arrived from Hatchōbori to collect us.",
+                  "四月十日に至り八町堀同心二人迎へに來る。"
+                ],
+                [
+                  "On the fifteenth we reached the northern city magistrate’s office and were soon committed to Tenmachō jail.",
+                  "十五日北の町奉行に至る已にして傳馬街獄に下る。"
+                ],
+                [
+                  "I left the jail on the eighteenth of the ninth month. On the twenty-fourth of the tenth I came home to Hagi and was confined in Noyama Prison, here to end my days.",
+                  "九月十八日獄を出て十月廿四日萩に歸り野山獄に下る將以沒身、"
+                ],
+                [
+                  "Looking back, when feeling reaches its height it gives rise to sorrow. When sorrow reaches its height I burst out laughing. I fling down my brush with a thunderclap.",
+                  "往事を回顧すれは感極て悲生し悲極て大咲呵々筆を投して霹靂の聲をなす"
+                ],
+                [
+                  "Recorded by Yoshida Torajirō, Fujiwara no Norikata.",
+                  "吉田寅次郞藤原矩方誌"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Kurokawa asks after my parents",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "When Kurokawa Kahei had heard my story through he asked, “Have you a father?” “I have.” “A mother?” “I have.”",
+                  "黑川嘉兵衛吾始末を聞き終て曰汝父あるか余曰あり、母あるか曰あり"
+                ],
+                [
+                  "“You too aspire to the Way of the sages. To violate a great law of the state and bring your parents such distress, misguided as you are, I can only feel for you.",
+                  "嘉兵衛曰汝亦聖賢の道に志す者邦家の大典を犯し父母の憂をなす心得違とは雖も眞に愍むへし"
+                ],
+                [
+                  "There is nothing to be done now. You must be prepared.”",
+                  "今如何ともし難し善く覺悟すへしと"
+                ],
+                [
+                  "“I take ten thousand deaths for my due,” I said. “What more is there for me to prepare for at this late day?” Not another word. Kahei looked stricken.",
+                  "余曰吾萬死自ら分とす今日に至て復た何の覺悟かあらんと其他一語なし嘉兵衛愍然たり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Shibuki’s diary",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "Shibuki’s diary was extraordinarily exact. All our depositions in Shimoda were drawn up on its basis. The Edo magistrate’s office took it as evidence too.",
+                  "澁生か日記甚た詳密なり下田にて吾輩の口供を作る皆是を以て本とす江戶町奉行所にても是を以て證とす"
+                ],
+                [
+                  "It was most useful for reviewing events day by day.",
+                  "日を追て事を按するに於て甚た便なり"
+                ],
+                [
+                  "Looking at the diary, Kahei laughed. “Were you going to show it to the foreigners?”",
+                  "嘉兵日記を見て咲て曰豈異人に示さんと欲するかと"
+                ],
+                [
+                  "I drew myself up. “Do you still fail to see what we are about? I wanted to gather intelligence on the foreigners for my country. Why would I reveal my country’s affairs to them?",
+                  "余乃ち色を正して曰君未た我等の心事を了せさるか我れ國の爲めに夷情を探索せんと欲す何そ國事を彼に宣示することをなさん"
+                ]
+              ]
+            ],
+            [
+              170,
+              [
+                [
+                  "We kept this diary for just such an occasion as today.” Kahei fell silent.",
+                  "此日記を作る者は正に今日の事に供するのみと嘉兵默然たり"
+                ],
+                [
+                  "On its pages Shibuki had inscribed a name of his own choosing, “Peerless Wandering Student of Great Japan.”",
+                  "日記上澁生自ら號を撰ひ書して曰大日本無二遊生と"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Under escort",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "Two constables from Edo (Yamamoto Keizō and Ōyagi Shirōsaburō) and five police agents came for us.",
+                  "江戶より我輩を迎へに來る者同心二人（山本啓藏大八木四郞三郞）岡引五人なり"
+                ],
+                [
+                  "They clapped stocks on our feet, wound ropes round us, put manacles on our wrists and packed us into prisoners’ palanquins.",
+                  "足にはほたを打ち身には綱を掛け手には手錠を卸し遠丸かこに乘す"
+                ],
+                [
+                  "At each stop there were four guards apiece (eight for Shibuki and me together), one for each of us being of the outcaste group called eta.",
+                  "宿に就けは番人々別四人（余と澁生とにて八人也）內一人つゝ穢多なり"
+                ],
+                [
+                  "Leaving Shimoda, we spent a night at Nashimoto and one at Mishima.",
+                  "下田を發し梨下に宿し三島に宿す"
+                ],
+                [
+                  "The country here was out of the way and every post and village bustled to serve us. They generally turned out as many as eight bearers for each palanquin.",
+                  "此間は地僻なる故宿々村々の趨走大形ならす大抵一轎に人足八人程も出つ"
+                ],
+                [
+                  "The trouble taken by village and post officials was beyond words.",
+                  "村役人宿役人の周旋譬へき者なし"
+                ]
+              ]
+            ],
+            [
+              170,
+              [
+                [
+                  "Our guards at the inns kept watch all night, so I expounded the Great Way to them, as I had in Shimoda jail, and with even more relish.",
+                  "扨宿にて番人等寐すの番をなす故亦爲めに大道を說き聞すこと下田の獄に在る時の如くにして更に快なり"
+                ],
+                [
+                  "I have never enjoyed myself more in my life.",
+                  "余生來の愉快此時に過るはなし"
+                ],
+                [
+                  "(By the way, three or four eta turned out at Mishima, all vigorous young men. They were visibly fired up by what I told them and hated to see me go.",
+                  "（因に云三島にて穢多三四人出つ皆年少氣力ある者余か話を聞て大に憤動の色あり去るに臨て甚戀々たり"
+                ],
+                [
+                  "Throughout the east the eta study swordsmanship and mix with swordsmen. Some often have dealings with great robbers too. Their spirit is something to see.)",
+                  "惣て東國の穢多は擊劍を學ひ劍客等と交る又數々大盜と取結ふものあり其氣可觀なり）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The example of the Akō men",
+          "heading": "",
+          "rows": [
+            [
+              170,
+              [
+                [
+                  "The constables and police agents, backed by the shogunate’s authority, treated us as criminals, with great arrogance to be sure. Yet their kindness was truly moving.",
+                  "同心岡引等幕威を笠に著囚徒を以て我等を待つ倨敖固より甚しと雖も其親切なることは實に感するに足れり"
+                ],
+                [
+                  "At each staging point or rest house they took pains to ask if we wanted tea and sweets or had a fancy for anything to eat.",
+                  "途中立塲休所等にて必す茶菓等は入ぬか食はんと欲する者はなきかなと慇懃に是を問ふ"
+                ]
+              ]
+            ],
+            [
+              171,
+              [
+                [
+                  "In Shimoda jail I had read the Lives of the Loyal Men of Akō.",
+                  "余下田獄に於て赤穂義士傳を讀む"
+                ],
+                [
+                  "It says that once they were divided up and put in the custody of different houses, every one of them declined rich food and delicacies, as if by prior agreement.",
+                  "其中に云義士已に分れて諸家に預けられしに皆厚味美食は辭して食はさること諸人符節を合せたるか如しとあるを見"
+                ],
+                [
+                  "I turned and told Shibuki. He too greatly admired the principle.",
+                  "顧て澁生に語る澁生も亦深く此義を賞す"
+                ],
+                [
+                  "So from Shimoda to Edo we took nothing outside our three ordinary meals, not even a drop of water.",
+                  "故に下田より江戶に至るの間三度の常食の外は一滴水も口に入れす"
+                ],
+                [
+                  "Yet the police agents never flagged in their attentions. They say this is how the shogunate escorts all its prisoners.",
+                  "而して岡引等始終慇懃を盡す盖し幕吏罪人を護送するの法皆然りと云ふ"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Inspection at Hakone",
+          "heading": "",
+          "rows": [
+            [
+              171,
+              [
+                [
+                  "At the Hakone barrier they lined up the two palanquins (Shibuki’s and mine) before the guardhouse inside the gate.",
+                  "箱根關を過る時は關門內にて兩轎（余と澁生兩人）を番所の前に列す"
+                ],
+                [
+                  "Announcing an inspection under the barrier regulations, two officers went around the palanquins leaning on their staves. Then they waved us through.",
+                  "番吏關所の法に因て改むると云て兩人棒を杖つひて轎邊を廻り然る後通行せしむ"
+                ],
+                [
+                  "(The same on our return from Edo to Hagi, and at Arai too. This was enough to tell how practiced each station was and how well ordered its procedures.",
+                  "（江戸より萩に歸る時も同し荒井關も亦然り是を以て箱根と荒井と事故の練否法制の整否を見るに足る"
+                ],
+                [
+                  "At Hakone everything went with great speed and dignity. Arai was the reverse.",
+                  "箱根は事甚速にして威あり荒井は是に反す"
+                ]
+              ]
+            ],
+            [
+              171,
+              [
+                [
+                  "On our way home from Edo the Hakone officer asked, “Is this the prisoner who boarded a foreign ship down at Shimoda?”",
+                  "○江戶より還る時箱根の關を過るに關吏問云此囚人は下田表に於て夷國船へ乘入たるかと"
+                ],
+                [
+                  "Rather like the officer at Hangu Pass recognizing Zhong Jun as the student who had thrown away his silk pass.)",
+                  "函谷關の吏終軍の棄繻生たるを識るか如き事相類せり）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Prisoners one and two",
+          "heading": "",
+          "rows": [
+            [
+              171,
+              [
+                [
+                  "The constable escorting us said, “By shogunal law every prisoner’s full name has to be posted atop his palanquin.",
+                  "護送の同心云幕府の法囚人は必す其姓名を榜記し轎上に附す"
+                ],
+                [
+                  "In your case the authorities have shown special favor. They’ve left off your names and put up just ‘One’ and ‘Two.’ You should appreciate what that means.”",
+                  "今汝輩官府特に恩旨ありて其姓名を榜せしめす但一番二番を榜するのみ汝輩善く此旨を了すへしと"
+                ],
+                [
+                  "We could hardly keep from splitting our sides at this half measure.",
+                  "我二人聞き終て姑息の事抱腹に堪へす"
+                ],
+                [
+                  "On this venture I would have counted ten thousand deaths an honor. I wanted my name displayed for all to see. Leaving it off was the last thing I wanted.",
+                  "且此行我れ萬死自ら榮とす姓名を以て人に誇示するの意あり姓名を榜せさる如きは我意に非す"
+                ],
+                [
+                  "But I just answered, “Yes, yes.”",
+                  "然れとも唯應て曰唯々」"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "An audience with the magistrate",
+          "heading": "",
+          "rows": [
+            [
+              171,
+              [
+                [
+                  "On the fifteenth of the fourth month we left Hodogaya, reached Edo and went straight to the residence of the northern magistrate.",
+                  "四月十五日保土谷を發し江戶に着し直に北町奉行の第に至る"
+                ],
+                [
+                  "Beside the entrance we were handed over to his staff. They took us to a temporary cell and removed the ropes, manacles and stocks.",
+                  "玄關脇にて吾二人を奉行所へ引渡す夫より假牢へ入れ綱手錠ほたを脫す"
+                ],
+                [
+                  "Soon we were called in. Two examining clerks (Matsuura and Isogai. Isogai died of illness before our case was settled and Takahashi took his place.)",
+                  "少頃にして呼入れ留役二人（松浦磯貝磯貝は吾等の事未た結局せざる前に病死す高橋是に代る）"
+                ],
+                [
+                  "questioned us point by point. Shibuki was taken back to the same cell.",
+                  "我輩の逐一を糺し終へ澁生は原の假牢に返す"
+                ],
+                [
+                  "I was screened off in a room by the entrance with two constables on guard.",
+                  "余は玄關際の一間に屏風を圍み同心兩人番をなす"
+                ]
+              ]
+            ],
+            [
+              171,
+              [
+                [
+                  "Presently they announced a hearing, led me out and seated me on the wooden veranda. Looking round I saw Shibuki out on the white gravel.",
+                  "少頃にして相對是ありと云て我を連れ行き板緣に坐せしむ顧れは澁生白洲にあり"
+                ],
+                [
+                  "Then the magistrate appeared.",
+                  "已にして奉行出接す"
+                ],
+                [
+                  "(At hearings men entitled to wear noshime silk or of higher rank sit along the veranda. Those below them sit on the bare boards, foot soldiers and below on the gravel.)",
+                  "（相對の時熨斗目着用以上の者は緣通なり以下は板緣なり足輕以下は白洲なり）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What Shōzan knew",
+          "heading": "",
+          "rows": [
+            [
+              171,
+              [
+                [
+                  "His questions followed the report sent up from Shimoda for the most part. I answered each, hiding nothing.",
+                  "大抵下田より書き送る所を以て是を詰す故に余一々應對毫も隱藏することなし"
+                ],
+                [
+                  "About Shōzan, though, in Shimoda they had asked only about the farewell poem. I had said Shōzan knew nothing of the present affair. I stuck to that before the magistrate too.",
+                  "但象山の事に至ては下田にては送詩の事を問ふのみ故に此たひの事象山の知る所に非すと云ふ奉行所にても余固く前言を執る"
+                ],
+                [
+                  "“Be that as it may,” the magistrate said, “Shuri is already under arrest and has admitted in detail your visits to his camp at Yokohama. Concealment is useless.",
+                  "奉行曰然りと雖も修理已に縛に就き汝輩橫濱の陣所に往來する事を具服す汝輩隱藏するも無益なり"
+                ]
+              ]
+            ],
+            [
+              171,
+              [
+                [
+                  "“In all the rest of your account I see nothing to doubt. Your determination to give your lives for the country is clear.",
+                  "且汝輩の具する所を見るに一も疑ふへき者なし盖し國の爲めに死を致す其志昭々なり"
+                ],
+                [
+                  "“Only where Shuri is concerned do you hedge and prevaricate. I have every sympathy with the pains you take to repay your teacher.",
+                  "獨り修理か事に於て塗糊曖昧する者は吾極めて其師恩の爲めにするの苦心を憐む"
+                ],
+                [
+                  "“But public justice and private obligations are incompatible. I have the shogun’s orders to examine the whole affair strictly. Spare yourselves the trouble.",
+                  "然れとも公義と私恩と相容れす我今臺命を奉し嚴密に事の始末を糺す汝輩苦心を費すこと勿れ"
+                ]
+              ]
+            ],
+            [
+              171,
+              [
+                [
+                  "“You yourselves acted with your minds quite made up. Would your teacher alone lack such resolve? Even if you cover for him, Shuri himself conceals nothing. Think about that.”",
+                  "且汝輩已に覺悟を窮めて是を爲す汝か師獨り其覺悟なからんや汝輩爲めに隱藏すと云とも修理自ら隱藏せす汝其れ是を思へと"
+                ],
+                [
+                  "I then outlined our visits to Yokohama. But Shōzan genuinely knew nothing of the events at Shimoda.",
+                  "於是橫濱往來の大略を陳す然れとも下田の事は實に象山の知らさる所"
+                ],
+                [
+                  "The most we discussed at Yokohama was how to get close to a foreign ship. We showed him the letter we meant to deliver aboard, yet it hardly followed that he expected us to go this far.",
+                  "橫濱にて商議する所も夷船に近つくの策に過きす夷舶に投する書を以て示すと雖も象山必しも吾輩の茲に至ることを思はす"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "To him it came as a surprise.",
+                  "故に象山に在ては事意外に出つ"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The charge of instigation",
+          "heading": "",
+          "rows": [
+            [
+              172,
+              [
+                [
+                  "The magistrate suspected that Shōzan had given us our plan and that everything we did was of his devising. At his arrest Shōzan came very close to being wrongfully charged.",
+                  "而して奉行の象山を疑ふは則象山策を授て是を爲す二人の爲す所は皆其意匠に出つと故に象山初て縛に就く時頗る誣枉に陷んとす"
+                ],
+                [
+                  "The two of us stood firm. I said, “Am I the sort to act at another’s prompting in a great affair?” This did something to clear Shōzan.",
+                  "余二人志氣撓ます且自ら云ふ吾豈人の指引を受て大事をなす者ならんやと於是象山の寃稍解く"
+                ],
+                [
+                  "The shogunate’s men deeply resented his great reputation. They examined him repeatedly and spoke with great harshness. Shōzan for his part refused to take the blame or admit wrongdoing.",
+                  "然れとも幕吏深く象山の聲名世に高きを妬み此時度々罪を糺するに語氣甚刻象山亦敢て罪を負ひ惡を引かす"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "He argued back. “What has happened since last year is a crisis without precedent. The state needs extraordinary measures.",
+                  "抗論して昨年來の事は古今の大變國家宜く非常の政あるへし"
+                ],
+                [
+                  "“Manjirō has already been released from confinement. The press of affairs happens to have kept the government from ordering men abroad as yet.",
+                  "且已に萬二郞か禁錮を免す偶々國家多事未た士を海外に遣すの命なしと雖も"
+                ],
+                [
+                  "“But if anyone now goes overseas on his own to gather intelligence, surely the government should pardon him and put him to use. That was my intention in planning the matter.",
+                  "今私に海外に出て夷情を探聽する者あらは固より當に其罪を免し國用に供すへし此れ吾か事を謀るの本意なり"
+                ],
+                [
+                  "“I’ve had my eyes on Western books for ten years. I yield to few in this world. Yet when it comes to affairs overseas I often feel I am scratching an itch through my boot.",
+                  "且吾れ目を洋籍に曝すこと十年世人に於て多く讓る所なし然れとも海外の事に至ては靴を隔て痒を掻くの思甚多し"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "“That is why I want men of purpose to go abroad.” Words like these made the officials angrier still.",
+                  "故に有志の士海外に出ることを欲すなとヽ云ふ故に幕吏益々怒る"
+                ],
+                [
+                  "Finally Shōzan decided that the officials had neither eyes nor ears and that to keep arguing would only hurt his case. He submitted to the charge.",
+                  "最後に象山幕吏耳目なし呶々すれは却て自ら損するのみと故に遂に其罪に伏す"
+                ],
+                [
+                  "(The master adds this from a poem Shōzan wrote in prison. “My purpose from the first was to devise the best plan for the imperial court. Would I seek a kindred soul to serve some private end?”)",
+                  "（先生附記して云く象山獄中詩云元爲皇朝謀至策肯因私計要知音）"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "2": [
+              [
+                5,
+                1,
+                "Shōin’s defense of Shōzan"
+              ],
+              [
+                1,
+                1,
+                "Shōzan’s own prison reflections",
+                "seikenroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Two different prisons under one roof",
+          "heading": "",
+          "rows": [
+            [
+              172,
+              [
+                [
+                  "When our first hearing ended that day I rested briefly behind the screen, then went before the magistrate again.",
+                  "是日一應の相對終て又前の屏風裏に休ふこと少時又奉行前に至る"
+                ],
+                [
+                  "“Pending investigation you are committed to the ageya. Shibuki Matsutarō is committed to the common jail.”",
+                  "奉行吟味中揚屋入を申付る澁木松太郞は牢入を申付ると申渡す"
+                ],
+                [
+                  "The words were hardly out before two constables dragged me off the veranda. Back went the ropes.",
+                  "詞終るや否や同心兩人にて緣より引落す於是又綱を掛る"
+                ],
+                [
+                  "I was taken behind the screen again and given rice with miso and hot water. (The fare in Shimoda jail was the same.)",
+                  "又前の屏風裡に至り飯を食はしむ味噌白湯是に副ふ（下田獄中の賄も是に同し）"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "From the entrance I rode in a palanquin (the bearer Genzaemon was quite a character) to Tenmachō jail under guard of a prison constable. Shibuki walked. By the time we arrived it was dark.",
+                  "夫より玄關より轎に乘り（乘丁源左衞門甚た奇物なり）牢屋同心護して郵街獄に至る澁生は步して行く獄に至れは日已に晩る"
+                ],
+                [
+                  "There is a Hall of Enma in the jail. Here they asked our names and ages, checked them against the magistrate’s papers, then took us inside the outer door of the enclosure.",
+                  "獄に閻魔堂と云ふあり玆にて二人の姓名年齒を問ひ奉行所よりの送りと照し夫より外鞘の外戶中に入る"
+                ],
+                [
+                  "The keeper of the keys (Tamura Kintarō was on duty) demanded, “What are you under examination for?”",
+                  "鍵役（田村金太郞當直なりし）詰して曰御吟味筋は何事そ"
+                ],
+                [
+                  "“I boarded an American ship intending to sail out and travel the five continents. I was found out and caught.”",
+                  "余曰亞墨舶に乘し海に出て五大洲を周遊せんと欲す事覺し捕せらると"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "The keeper said such and such. I replied in kind. (A pointless debate, hardly worth recording.)",
+                  "鍵役云々余云々（無益の辯論記するに足らす）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Special treatment",
+          "heading": "",
+          "rows": [
+            [
+              172,
+              [
+                [
+                  "The duty officer said, “Listen well. Certain things are forbidden in the ageya. Gold, silver, blades, books and anything for making fire. Have you any of them?” He ordered a guard to check each article of clothing.",
+                  "當番曰善く聞くへし揚屋內には法度の品かある金銀刄物書物火道具類か法度也何も有りはせぬかとて張番に命し衣物を一々點撿せしむ"
+                ],
+                [
+                  "The keeper called, “Ageya!” “Yes!” “One for the ageya!” “Yes!”",
+                  "鍵役曰揚屋、對曰諾、揚屋入か一人ある、對曰諾、"
+                ],
+                [
+                  "“Under the northern magistrate. Yoshida, twenty-five, dependent of Sugi, retainer of Matsudaira.” “Yes!”",
+                  "北の御掛りにて松平-家來杉-厄介吉田-年二十五歲、對曰諾、"
+                ],
+                [
+                  "“The officer in charge has sent word to look after this prisoner. See you take good care of him!” “Yes!” (They call this a prisoner under special care.)",
+                  "此囚人は御掛より手當の事申來りたる故厚く手當をして遣すへし、對曰諾、（是を手當囚人と云）"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "Only then did the door open and I entered. They laid me face down on the boards inside and covered my head with a garment.",
+                  "而して後戶前開き獄內に入る入れは板間あり茲に伏せしめ衣物を以て頭を掩ふ"
+                ],
+                [
+                  "The head prisoner struck me once on the back with a disciplinary board and shouted, “Who has your case?”",
+                  "名主きめ板を以て背を擊つこと一聲呼曰御掛りは何人そ"
+                ],
+                [
+                  "“Ido, lord of Tsushima.” “What are you under investigation for?” I gave the same answer as before.",
+                  "曰く井戶對州御吟味筋は何事そ答曰云々"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The price of staying alive",
+          "heading": "",
+          "rows": [
+            [
+              172,
+              [
+                [
+                  "The head prisoner said, “Listen well. This is the foremost place in Japan, the East Entrance ageya where all three magistracies send their men. How many hundred ryō have you brought to keep yourself alive?”",
+                  "名主曰善く聞け日本一、三奉行入込東口揚屋とは是れなり命の蔓を何百兩携へ來るかと"
+                ],
+                [
+                  "“I was taken into custody at Shimoda. The authorities seized all I had. I haven’t a penny on me.”",
+                  "余曰余下田に在て縛に就く物皆官に沒す身一錢あることなしと"
+                ],
+                [
+                  "He flew into a rage. “The magistrate can show mercy all he likes, but how will you stay alive if there’s no mercy inside the jail? Don’t you care about yourself?”",
+                  "名主大怒曰奉行慈悲ありと雖も獄中慈悲なくんは何そ性命を保全することを得んや汝何そ自ら愛せさると"
+                ],
+                [
+                  "“Be that as it may there’s nothing I can do. Besides, I reckon death my due for what I have done. I have no fear of it.”",
+                  "余曰雖然無可如何且余罪死自ら分とす遂に死を畏れすと"
+                ]
+              ]
+            ],
+            [
+              172,
+              [
+                [
+                  "He relented. “Haven’t you a friend, an old acquaintance or a relative you could write to for money?” he asked gently.",
+                  "名主心折れ溫言して曰汝朋友故舊親戚書を發して金を請ふへきなきかと"
+                ],
+                [
+                  "“I can’t be sure, but there might be someone.” “Then write first thing tomorrow.” He hit me twice more on the back and stopped.",
+                  "余曰必し難しと雖も無きにしも非すと名主曰然らは明日急に書を發せよとて又背を二打して止む"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "One dissenting voice",
+          "heading": "",
+          "rows": [
+            [
+              173,
+              [
+                [
+                  "Now everyone wanted my history. I told it to them in detail. They were all deeply moved.",
+                  "是より衆皆余か履歷を聞かんと欲す余乃ち具に是を語る衆皆感激す"
+                ],
+                [
+                  "Only the monk Nichimyō, then assistant to the head prisoner, took me to task from the side.",
+                  "獨り浮屠日命時に名主添役たり傍より掎詰して曰"
+                ],
+                [
+                  "“Had you boarded the foreign ship and brought back the commander’s head, death would have been glorious. What did you do? Begged the foreigners for pity. What utter baseness!”",
+                  "夷舶に上り夷將の首を携へ來らは死して光輝あり汝か如きは憐を夷人に請ふ鄙も亦甚しと"
+                ],
+                [
+                  "Shibuki went to the cell for the homeless. Early next morning they moved him to the peasants’ cell. I cannot bear to tell of his hardships.",
+                  "澁生は無宿牢に陷る明早百姓牢に轉す其苦楚艱難吾れ是を云ふに忍ひす"
+                ],
+                [
+                  "He made it home in the end and died before me. The ill fortune of that short life leaves one desolate.",
+                  "遂に國に還り余に先ちて死す薄命不幸使人悵然"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                5,
+                12,
+                "What happened to Kaneko on the road"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "A prisoner’s promotions",
+          "heading": "",
+          "rows": [
+            [
+              173,
+              [
+                [
+                  "Next day I wrote to Shirai Kosuke for money. I became a “guest.”",
+                  "扨其明日書を發し金を白井小助に求む是に於て御客となり"
+                ],
+                [
+                  "Then I rose to junior elder, then provisional elder, then second officer and finally assistant.",
+                  "又升て若隱居となり又升て假坐隱居となり又升て二番役となり又升て添役となる"
+                ],
+                [
+                  "Prison regulations were strict and every rank had its proper place. I enjoyed it immensely.",
+                  "獄中法制嚴密名分井然甚樂むへし"
+                ],
+                [
+                  "Noyama Prison where I now live is quiet and good for reading, but it cannot match the pleasures of the jail in Edo.",
+                  "今吾れ野山獄に居る閑靜書を看るに可なりと雖も江戶獄の愉快に如かす"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Where we sat in the cell",
+          "heading": "",
+          "rows": [
+            [
+              173,
+              [
+                [
+                  "So I have drawn the following plan of the places we occupied in the jail.",
+                  "因て獄中坐を占むるの圖を作る左の如し"
+                ],
+                [
+                  "Three ken by two and a half. Front. Door. Wooden floor, extending here and here. Sink.",
+                  "三間　二間半　前　戶　板間　同　同　水流し　"
+                ],
+                [
+                  "Lookout (raised on piled mats). Head prisoner. Corner officer or elder. Provisional or junior elder in the recess. Guest in the recess.",
+                  "見張り（疊を積みて高くす）名主　角役或隱居　穴の假坐或若隱居　穴の御客　"
+                ],
+                [
+                  "Assistant. Second officer. Main side (junior or provisional elder). Guest. Same. Opposite row. Same. Same. Roughly like this.",
+                  "添役　二番役　本面（若隱居或假坐隱居）御客　同　向通り　同　同　大略如此"
+                ],
+                [
+                  "Finished writing on the seventh of the fourth month.",
+                  "四月七日錄了る"
+                ]
+              ]
+            ]
+          ],
+          "diagram": {
+            "file": "tenmacho.svg",
+            "alt": "A door opens onto a wooden floor between two rows. The head prisoner and lookout are to the right of the entrance, the assistant and second officer to the left. A sink stands across the floor from the door."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Prison letters",
+      "jpTitle": "野山獄來翰節略",
+      "title": "Letters from Noyama and a later recollection",
+      "info": "Shōzan’s defense and the treatment of the two prisoners on their journey home.",
+      "sections": [
+        {
+          "title": "Did Shōzan flinch?",
+          "heading": "",
+          "rows": [
+            [
+              173,
+              [
+                [
+                  "Extracts from letters sent from Noyama Prison.",
+                  "野山獄來翰節略"
+                ],
+                [
+                  "I hear some say Shōzan pleaded like a man unwilling to face the consequences. You have heard wrong.",
+                  "象山對吏未練を申たる樣申ものあるよし是れ聞違なり"
+                ],
+                [
+                  "In our depositions Shibuki and I said from the outset that we knew the prohibition perfectly well.",
+                  "弟と澁生か口供には國禁は百も承知の前なり"
+                ],
+                [
+                  "We had in mind the old saying, “Success goes to the sovereign. If the affair fails I alone face the charge.”",
+                  "古人所謂事成歸王、事敗獨身坐耳、と申心得にて"
+                ],
+                [
+                  "We said throughout, “If we succeed, the imperial court above and our lord below will both benefit. If we fail, we are quite prepared to have our heads cut off.”",
+                  "事成らは上は皇朝の御爲下は藩主の爲にもなるへくもし事敗れは私共首を刎らるゝとも不苦覺悟の上なりと始終申立候"
+                ]
+              ]
+            ],
+            [
+              174,
+              [
+                [
+                  "Our stand seemed so fine that the officials were struck dumb with admiration and agreed that this was what devotion to one’s country ought to be.",
+                  "故甚立派にて吏も舌を卷き國に報する志左もあるへしと感心いたし候"
+                ],
+                [
+                  "Shōzan took another line. The official said, “For ten years you have worried deeply about invasion on your country’s behalf, to the point of this latest affair.",
+                  "又象山は不然、吏曰其方十年來厚く爲國家外寇を患へ遂に此度の事に及ひ候段"
+                ],
+                [
+                  "“Your purpose is admirable. But do you acknowledge the gravity of breaking so serious a prohibition?”",
+                  "其志は感心なることなり乍去重き國禁を犯す段は恐入るか"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A ship driven off course",
+          "heading": "",
+          "rows": [
+            [
+              174,
+              [
+                [
+                  "“I have broken no prohibition,” Shōzan said. “Even last year when Tora and the others set out again, I said it would be well to be blown off course and carried over there.",
+                  "象山曰御國禁は犯不申昨年寅等再遊の砌にも風に放たれ候て彼地へ渡る段可然と申候"
+                ],
+                [
+                  "“With all respect, I beg you to understand how much thought I gave to this.",
+                  "此段は乍悉私深く苦心仕候儀御察奉願候"
+                ],
+                [
+                  "“I have known for ten years how urgently we need secret agents. Yet I knew how strict the prohibition was and never so much as breathed a word to my pupils.",
+                  "十年來間諜細作の急務たることは心付候へとも重き御國禁を存候故曾て門人なとへもおくひにも出したることなし"
+                ],
+                [
+                  "“Then Manjirō, the castaway from Tosa, was called into service. I thought permission for covert intelligence work would come in time. The government had its hands full and had yet to get that far.",
+                  "然處土佐の漂民萬次郞被召出候故私存候には間諜事も追々官許可有之候へとも廟堂も御多事にて未た其儀に及ひ玉はす"
+                ]
+              ]
+            ],
+            [
+              174,
+              [
+                [
+                  "“Still it seemed to have taken a first step away from the precedent of keeping castaways in long confinement.",
+                  "併漂民を永く禁錮するの一事は先御舊例を改められたる姿なり"
+                ],
+                [
+                  "“So if a man of purpose went abroad, provided it could be called drifting off course, there was a way for the authorities to show him clemency. Hence my advice about the wind.",
+                  "然れは志士外國へ出るも漂流とさへ名かつき候へは官にも其者を御宥寬なされ候道有之因て風に放たれ候樣と申たることに御座候"
+                ],
+                [
+                  "“As I privately understand it, ancient laws and precedents inevitably put some things beyond what the government can order.",
+                  "窃かに廟堂上を奉察候に古例古法に付無據も難被及御沙汰事有之"
+                ],
+                [
+                  "“My concern was to give effect to the intention beyond the letter of the law by finding a way for men to go abroad, accomplish something, come home and be of service.",
+                  "故何とか術を設け海外へ出て功を成し歸り御役に立へく候へは法外の意に行はれ候樣に苦心仕候儀に御座候"
+                ]
+              ]
+            ],
+            [
+              174,
+              [
+                [
+                  "“Besides, the upheaval since last year is unparalleled in the three thousand years of our divine land. I thought the government too would take exceptional measures.",
+                  "且昨年來の變神州三千年來の大變故官にも亦格外の御處置可有之奉存候"
+                ],
+                [
+                  "“That is why I approved of what Tora and the others did. I never had the slightest intention of defying the ban.”",
+                  "故寅等か所行可然と申候儀に御座候全く御國禁を背き候心底毛頭無之候"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Ido’s objection",
+          "heading": "",
+          "rows": [
+            [
+              174,
+              [
+                [
+                  "The lord of Tsushima was furious. “To claim on the strength of Manjirō’s case that the rule on confining men cast away abroad has been relaxed is outrageous presumption by an inferior about his superiors.",
+                  "對州大怒曰汝萬二郞事に付て外國漂流の者の禁錮の法弛みたるなと申は下として上を臆度する段甚不屆なり"
+                ],
+                [
+                  "“Even I do not know what profound considerations His Lordship may have had in mind.",
+                  "是は上樣如何なる御深慮被爲在候事にや此方其も不奉存事也"
+                ],
+                [
+                  "“To contrive to get abroad and intend to pass it off as drifting is in itself a breach of the ban. However extraordinary the crisis, a rule is a rule.” And so on.",
+                  "術を設け海外に出て漂流なと名を託し可申心底國禁を犯すなり且非常の大變とても法例は法例なり云々"
+                ],
+                [
+                  "They went back and forth quite fiercely.",
+                  "此論往復甚激なり"
+                ]
+              ]
+            ],
+            [
+              174,
+              [
+                [
+                  "At last Shōzan said, “If even at such an extraordinary moment you insist a law is a law and a precedent a precedent, there are no two ways about it. I plainly broke the ban.”",
+                  "遂に象山申すにはかゝる非常の節にも法は法例は例と被仰儀に御座候へは一も二も無之私國禁を犯すこと明なりと"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Whose life was at stake?",
+          "heading": "",
+          "rows": [
+            [
+              174,
+              [
+                [
+                  "Every time I faced the officials I said, “The two of us were risking our own skins. Success would win merit, failure would mean guilt. We put our very persons to the test of the law and gave up hoping to come through unscathed.",
+                  "寅毎對吏曰。寅等兩人自分のからたなり成れは功、敗れは罪、將身試法、不復求全候、"
+                ],
+                [
+                  "“For Shuri it was other people’s skins. He took endless pains to ensure our safety whether we succeeded or failed. Please consider how the difference in our positions affects our feelings.”",
+                  "修理は人のからたなり故に何卒成敗共に全かれと千萬苦心仕候儀に御座候何卒所遇に因て情合の異なる處御深察を奉願候と申候"
+                ],
+                [
+                  "This is what prompted the poem that begins “Petty officials are blind to the needs of the hour.”",
+                  "俗吏暗時務云々の詩爲是也"
+                ],
+                [
+                  "But on the day the record was settled Shōzan wrote, “The case is made. In a thousand years I shall have no regrets. I have not disgraced the name my lord’s house gave me.”",
+                  "然とも象山案定るの日作詩曰、案成千歲無遺憾。不忝君家與我名。"
+                ],
+                [
+                  "You can see his purpose in that too. It is wrong to call it faintheartedness.",
+                  "其志も亦可見、夫を未練と申は僻事なり"
+                ]
+              ]
+            ],
+            [
+              174,
+              [
+                [
+                  "Shōzan meant to persuade the magistrate during examination to relax the shogunate’s narrow prohibition. His words were often impassioned and extreme.",
+                  "象山對吏の間奉行を諭し幕府の陋禁を弛へさせんとの志なり其言慷慨過激なること多し"
+                ],
+                [
+                  "The officials probably took offense and made it sound as though he flinched.",
+                  "夫故幕吏等も惡み未練の樣申たるに可有之候"
+                ],
+                [
+                  "To the end Shōzan himself saw no guilt in it. His words were, “If going to prison innocent is a disgrace, is it then glorious to be rich and eminent through injustice?”",
+                  "象山遂亦不自以爲罪、其語曰、若以無罪下獄爲辱。不義而富且貴。亦在所榮歟。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What sort of man was Toyoda?",
+          "heading": "",
+          "rows": [
+            [
+              174,
+              [
+                [
+                  "Reply to a letter asking whether Mr Toyoda was a good man.",
+                  "豐氏善良の人なりやと申贈りける書の答"
+                ],
+                [
+                  "Toyoda was an utter fool. His conduct in escorting us was particularly disgraceful. He would not even have treated dogs and horses so.",
+                  "豐氏。大愚漢耳。其護送寅等。無狀特甚。曾不視以犬馬。"
+                ],
+                [
+                  "It is my nature to make the best of whatever comes. Besides, I tell myself that the worst outrages are all Heaven’s way of tempering my heart. I gave away nothing in word or look.",
+                  "寅性安所遇。且自謂橫逆之至。皆天磨吾心膓耳。是以不少發之辭色。"
+                ]
+              ]
+            ],
+            [
+              175,
+              [
+                [
+                  "Shibuki was quite different from me and was gravely ill besides. His indignation went to the marrow. Now it is all past and we can give it a laugh.",
+                  "但澁生與寅頗別又罹篤疾。故憤懣徹骨髓。而今則並爲往事。供之一笑而已。"
+                ],
+                [
+                  "When I first came here I wanted to put the details in a letter. I was afraid Father and Uncle might take against Toyoda and said nothing. Now I’ll set down a few things.",
+                  "寅來此之初。欲書中錄其詳。然恐大人丈人或不滿於豐氏。故不言。到今錄其數事。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Two conversations in three hundred ri",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "First. I had worn handcuffs since returning to our Edo residence. Out of Edo we stayed the first night at Kawasaki, the second at Fujisawa.",
+                  "一歸邸以來着手錠。發江戶第一夜、宿河崎。第二夜宿藤澤。"
+                ],
+                [
+                  "On the third morning Toyoda, Takehiro and Kajiyama came to my palanquin. “You can take off the cuffs by day. It’s outside the rules but we’ve talked it over and agreed.”",
+                  "第三日朝。豐武梶來輿傍曰。晝間たけは脫手錠御法にはなきことなれとも吾輩申談候なり"
+                ],
+                [
+                  "Then at Akiragi station the three came over to the palanquin several times. “The handover is at the Noyama compound, Fukugawa Sainosuke,” and so on.",
+                  "又明木驛に至り三人幾度と輿傍に來り曰引渡處は野山屋敷福川犀之助云々"
+                ],
+                [
+                  "In a journey of three hundred ri they spoke to me just twice. Such dignity!",
+                  "其與吾交言者。三百里之行。僅兩度耳。何其尊嚴也。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Meals by the road",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "Second. At lunch they set our palanquins on the ground and put low tables in front of them. We ate at ground level. The four went inside to drink and eat their fill, usually taking an hour or more.",
+                  "一午飯之時。置吾等輿于地上居案于輿前。地食之而四人則上店醉飽。率不下半時。"
+                ],
+                [
+                  "(So we often set out at the hour of the tiger before dawn and got to the next post after dark.)",
+                  "（是以曉以寅時發入夜達驛者多）"
+                ],
+                [
+                  "At worst they left the palanquins out in front and made us eat in the road, as at Fukuroi on the Tōkaidō and Kannabe on the San’yōdō. Even I could not help resenting it.",
+                  "甚者。置輿店前。路上食。在東海道袋井驛。在山陽道神邊驛然。雖寅不得不含。"
+                ],
+                [
+                  "To be fair, at Hakone and Arai (because there were official agents there), on two or three other occasions, and in our province at Ōtani as you saw, they did carry the palanquins up onto the raised floor.",
+                  "尤箱根荒井（御用聞ある故なり）其外兩三度及御國中にては大谷にて御覽の通り輿を座上に上く"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A screen between prisoners",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "Whenever they brought our palanquins inside, they put Shibuki and me in the same room.",
+                  "○澁生と寅との輿座上にある時皆同間に置く"
+                ],
+                [
+                  "At inns the first room went to Toyoda and the other three, the second to the steward, inspectors and so on, the third to the guards and attendants. In the next room they put our two palanquins side by side.",
+                  "宿屋にて占座第一豊等四名一間。第二肝煎橫目等。第三番の者及小遣。其次の間兩人の駕籠並置。"
+                ],
+                [
+                  "I challenged this as grossly disrespectful. They replied, “At rest there’s no harm in the same room. Each palanquin counts as a separate building.",
+                  "寅餘り無禮と思ひ詰之。對曰すゑ置くときは同間にても不苦駕籠は別むねなり"
+                ],
+                [
+                  "“On the road we keep number one and number two in their proper order. We’ve done nothing disrespectful.”",
+                  "行ときは一番二番の次を亂さす則非敢失禮"
+                ],
+                [
+                  "I let it go. But they must have thought better of it. Once inside the domain they gave us separate rooms or put up a screen where none was available.",
+                  "寅則置之。然れともいかゝにや思ひけん御國中へ入りては別間に致し別間なきときは屏風を立てゝ之を限れり"
+                ]
+              ]
+            ],
+            [
+              175,
+              [
+                [
+                  "It’s pointless to talk of it and just takes up time. I’ll say no more.",
+                  "雖謂無益。却費光陰。いもいふまい。"
+                ],
+                [
+                  "Compared with the two Hatchōbori constables who escorted us from Shimoda to Edo, the difference in consideration was as great as heaven and earth.",
+                  "大略下田より八町堀同心二名吾輩を江戶に護送せしに比較せは其不親切なること雲泥。"
+                ],
+                [
+                  "Their treatment of Shibuki was downright cruel. To be fair, Toyoda was probably only being stupid. The steward was probably the chief culprit.",
+                  "澁生を處する如きに至ては實に殘忍とも云へし尤是豐か罪にあらす愚なる故なるへし罪魁は肝煎なるへし"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A request to delete the passage",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "(Kurazō’s note. The master wrote in his own hand in the margin of the original, “Please delete everything from ‘Toyoda was an utter fool’ to ‘probably the chief culprit,’ as I asked before.",
+                  "（庫三按原本先生自書欄上云豐氏大愚漢耳以下肝煎なるへしの間は先書申上候通何卒御削去奉願候"
+                ],
+                [
+                  "“This injures both Toyoda and my own virtue. A gentleman is untroubled in adversity. Why insist on recording such things?",
+                  "不獨傷豐氏并自傷其德耳盖し君子は阨窮而不憂何必爲錄此事"
+                ],
+                [
+                  "“Pity for Shibuki’s short and unhappy life sometimes makes me speak of this. It is against my better intention.”",
+                  "但澁生の薄命不幸を憐み往々此事を言ふ非本志也"
+                ],
+                [
+                  "I have retained the passage so that readers may appreciate the hardships the master encountered at the time.)",
+                  "と今存之者欲使讀者識當時先生遭遇之艱苦也）"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                5,
+                5,
+                "The passage marked for deletion"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Matsuura and the great scholar",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "At first Matsuura often raised his voice in anger at Shōzan. One day when Shōzan would not admit guilt Matsuura burst out,",
+                  "松浦初の程は數々怒聲を以て象山に加ふ一日象山罪に伏せさるに因て松浦怒曰"
+                ],
+                [
+                  "“Shuri, I know well that you’ve read widely in the writings of Japan and China, ancient and modern, and that you’re a great Confucian and a learned man.",
+                  "修理其方和漢古今に博涉し大儒碩學なることは吾も承知せり"
+                ],
+                [
+                  "“But I hold office here expressly because I know by heart the countless volumes of shogunal law and am skilled at interrogation.",
+                  "然れとも余此府に居る幕朝の律令千萬卷悉く諳記し鞠訊に長するを以て特に此職を奉す"
+                ],
+                [
+                  "“And it isn’t just me. That is true of every man in this office.",
+                  "此府に居る者吾一人のみならす皆然らさることなし"
+                ]
+              ]
+            ],
+            [
+              175,
+              [
+                [
+                  "“We are under orders from above to examine your offense strictly. Great Confucian and scholar you may be, Shuri, I won’t be beaten! Shuri, I won’t be beaten!",
+                  "故に今上命を奉し嚴重に其方の罪を糺せよとの事故修理大儒碩學にても負けはせぬそ修理負けはせぬそ"
+                ],
+                [
+                  "“If I were book in hand attending your lectures, of course I’d bow to you from the next room. In the business of today I won’t give an inch!” Several times he shouted abuse like this.",
+                  "若し書を把て講を聽くときは二の間より拜することは固なり然れとも今日の事は少も讓りは致さぬそと高聲に罵ること數度に及へり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How do you read 沿革?",
+          "heading": "",
+          "rows": [
+            [
+              175,
+              [
+                [
+                  "He read the word enkaku, “historical changes,” as “hankwaku.” Listening with our heads down we couldn’t tell which characters he meant. I was puzzled too.",
+                  "又沿革と云ことを「はんくわく」と讀みたる故伏聽の際字性知れす寅も亦疑ふ"
+                ],
+                [
+                  "Shōzan raised his head. “Hankaku?” This set Matsuura off again.",
+                  "象山頭を擧て「ハンカク」とはと問たる所松浦又怒云"
+                ],
+                [
+                  "“I am reading the deposition back in case you dispute any point. What need is there to debate the meaning of every word? This comes of contempt for your superiors.”",
+                  "口供中不伏の件もあらはとて覆讀するなり今何そ一々字義を討論するを用ゐん是れ畢竟上を輕蔑するの念より起るなりと"
+                ],
+                [
+                  "“How could I be of a mind to show contempt for my superiors?” Shōzan retorted. “What an extraordinary thing to say!”",
+                  "象山抗言して云吾何の心そ敢て上を輕蔑せん是は以の外の事を仰せらるゝ者なりと"
+                ]
+              ]
+            ],
+            [
+              176,
+              [
+                [
+                  "Later Matsuura softened considerably. It seems that at first he could think only that Shōzan was mocking him. Only later did he understand what Shōzan meant.",
+                  "然れとも後には松浦も大に和す盖し初は象山を以て吾を侮るとのみ思ひたりと見ゆ後初て其心を知りたるなり"
+                ],
+                [
+                  "Another story to laugh over, added later. Twenty-first day of the fourth month, 1855. Tora.",
+                  "是亦一咲柄追て記す乙卯四月廿一日寅"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What I meant by disgraceful",
+          "heading": "",
+          "rows": [
+            [
+              176,
+              [
+                [
+                  "Many who read my account of Kaneko’s life and come to “Once we were out of Edo the escort behaved disgracefully” ask just how disgracefully.",
+                  "或人余か著す金子生行狀を讀み已發江戶護吏甚無狀。とあるを見て其無狀の狀は何如にと問ふ者多し"
+                ],
+                [
+                  "I never said a word. I had no wish to expose other people’s faults. Yet my silence made some all the more suspicious.",
+                  "而して余遂に一言を發せす是れ人の惡を發するを欲せさるなり然るに或は余か語らさるを以て益々之を疑ふ者あり"
+                ],
+                [
+                  "It occurred to me that by keeping quiet I might be exposing them more than if I spoke. That would be my fault. Let me give you the outline to clear up the doubt.",
+                  "因て思ふ言はされは却て人の惡を發すること言ふに過くへし是れ吾か罪なり請ふ大略を云て以て疑を解かん。"
+                ]
+              ]
+            ],
+            [
+              176,
+              [
+                [
+                  "Kaneko had been ill a long time in the Edo jail and couldn’t stand. On the day of his release they had to carry him out on his bedding.",
+                  "金子生江戶獄にても久く病み腰か立たぬ故出牢の日にも病牀の儘舁出せり"
+                ],
+                [
+                  "He wore a lined robe, with a little quilt tied around him over it. After so long an illness the robe and quilt were naturally filthy and in tatters. You could hardly bear to look.",
+                  "其時身には袷衣を着け其上へ小蒲團に紐を付けたるを纒へり袷衣も小蒲團も久病の事なれは勿論垢汙弊壞目も當てられぬことなり"
+                ],
+                [
+                  "From the night we got back to the residence he kept asking for a change of clothes. The officials never listened. He described his illness and asked for medical care too. Nothing much seemed to happen.",
+                  "因て歸邸の夜より着替の事を關々自ら願ひたれとも終に官吏聞入れす又病狀を陳し醫藥の事も願へとも甚捗取らさる容子なり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A doctor for Kaneko",
+          "heading": "",
+          "rows": [
+            [
+              176,
+              [
+                [
+                  "I was held separately on the premises but word reached me. The very next morning I asked the officer on duty to arrange medical care for him at once. The gist was this.",
+                  "余は邸中別繫なれとも此由略々耳に入りたる故歸邸の明朝番吏に生か爲に醫藥の事を速に周旋して呉よと賴む大意謂らく"
+                ],
+                [
+                  "“We expected ten thousand deaths. Lucky as we are to have got off lightly, why should we cling to what life remains?",
+                  "吾輩萬死自ら期す幸にして輕典に値ふと雖も餘命何そ惜むに足らん"
+                ],
+                [
+                  "“But think it over. We too are retainers of Nagato. Even the shogunate’s officials never neglected us up to this day. Can such cold treatment on our return to the residence accord with our lord’s wishes?",
+                  "然れとも善く考て見玉へ吾輩も亦是れ長門の臣なり幕吏さへ今日迄は疎かには取扱はさりしに歸邸の上却てかく少恩に處せらるゝは豈君公の思意に叶はんや"
+                ]
+              ]
+            ],
+            [
+              176,
+              [
+                [
+                  "“In the shogunate’s jail a physician came every day without fail and a surgeon every third day. He got a decoction three times a day and a plaster once a day.",
+                  "幕獄にては日々本道醫一人兩日を隔て外科醫一人必す來視す煎藥は日に必す三度給す膏藥は日に必す一度給す"
+                ],
+                [
+                  "“If anything acute came up in between, they sent extra visits and medicine.",
+                  "其間急症あれは格外に醫も來る藥も給す"
+                ],
+                [
+                  "“Back at the residence we cannot get any treatment arranged. If he survives the shogunate’s jail only to die in the residence jail, won’t that disgrace the domain?",
+                  "然るに歸邸の上絕て醫藥の事相捌けす幕獄に死せすして邸獄に死せは豈吾藩の大恥に非すや"
+                ]
+              ]
+            ],
+            [
+              176,
+              [
+                [
+                  "“I could stand it myself. But men like him are of humble station. Unless you show special kindness, suffering might make him forget himself and feel more grateful to the shogunate than to his own domain.",
+                  "且是も余ならしめは可なり彼等素輕賤なる者故格別に御愛憐なけれは病苦の餘りに本心を取失ひ本藩の恩よりも幕府の恩を感する樣にともあらは"
+                ],
+                [
+                  "“Isn’t this one way to lose men’s hearts?",
+                  "人心を失ふの一端に非すや"
+                ],
+                [
+                  "“If we die by the axe, he and I can close our eyes forever without regret. But dying of disease for want of treatment? Put yourself in a brave man’s place and see to it quickly.”",
+                  "且斧鉞に伏して死することなれは吾も彼も長瞑遺憾なけれとも醫藥に事を闕き病死せは何如あらん英雄の心事を察し速に周旋し玉へと云ふ"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A meal refused",
+          "heading": "",
+          "rows": [
+            [
+              176,
+              [
+                [
+                  "The officer seemed won over and went off. Noon came and still no treatment. When they brought lunch I refused it.",
+                  "番吏も屈伏の容子にて去る已にして午時迄醫藥來らす午飯を進むるに至て余辭して食はす"
+                ],
+                [
+                  "“It seems nothing has been done about what I told you again and again this morning. Even if I wanted to eat, how could I swallow a mouthful thinking of him?",
+                  "云く今朝反覆云ひたる事も絕て行はれさると見えたり吾食はんと欲すと云ふとも彼か事を思はゝ豈咽に下らんや"
+                ],
+                [
+                  "“It will be time enough to eat when I hear he has medical attention. Until then don’t put food before me!” I was weeping with rage as I spoke.",
+                  "醫藥來るを聞て後食ふも亦未た晩しとせす醫藥來らすんは吾前に食を進むることなかれと且泣き且憤りて云ふ"
+                ],
+                [
+                  "The officer, at a loss, reported this at once to the proper quarters.",
+                  "番吏も當惑して早速此由を物筋へ屆出たり"
+                ]
+              ]
+            ],
+            [
+              176,
+              [
+                [
+                  "It was past four before word came that a doctor had arrived. Overjoyed, I thanked the officer for his efforts.",
+                  "然る處七つ時過に醫初て來る由を報す余大に喜ひ番吏の周旋を謝述す"
+                ],
+                [
+                  "He offered me food. “I’m still so full of anger from this morning that I have no appetite. Let me wait until supper. Don’t trouble yourself.” And so I went without lunch. All this was before we left Edo.",
+                  "因て食を進む余云く朝來の怒憤滿腹未た食を思はす夜食の時を待て可なり念を勞することなかれとて是日遂に午食を廢す是れ未た江戶を發せさる時の事なり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The clothes he left Edo in",
+          "heading": "",
+          "rows": [
+            [
+              177,
+              [
+                [
+                  "On the eve of our departure a man called Ikuta Genshichi came. From what I heard him say to the officer on duty, he too had argued fiercely with Toyoda over clothes for Kaneko, to no avail.",
+                  "江戶を發するの前夜生田源七と云ふ人來て番吏と語るを聞くに金子か着替の事に就て源七も豐田と劇論したる趣なれとも遂に聞入れす"
+                ],
+                [
+                  "On the twenty-third of the ninth month they crammed him into a caged palanquin in the same filthy rags he had worn in the shogunate’s jail. In another just like it I was driven out with him through the Black Gate, where they put out the dead.",
+                  "九月廿三日には幕獄の垢弊衣の儘にて檻輿へ押込て吾も同しく檻輿にて死骸を捨つる黑門と云處より追出せり"
+                ],
+                [
+                  "On the way, the night we stopped at Yui, Shigenosuke asked once again for fresh clothes. I had lost count of how many times he had asked already.",
+                  "道中由井に宿したる夜重輔又重て着替の事を請ふ是より先き重輔か自ら請ふと幾度と云ふ數を知らす"
+                ]
+              ]
+            ],
+            [
+              177,
+              [
+                [
+                  "Since we set out, being jolted in the palanquin all day had brought on diarrhea. He had soiled his clothes repeatedly. His plea was all the more urgent now.",
+                  "道に就て以來終日輿中にて體を搖蕩する故泄利の症を發し衣を汚すこと亦度々に及へり故に玆に至り是を乞ふこと更に剴切なり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A promise put off",
+          "heading": "",
+          "rows": [
+            [
+              177,
+              [
+                [
+                  "“This is a miserable little post,” the escort said. “It’s hard to get anything here. Tomorrow night we reach Fuchū. We’ll send a man ahead to buy secondhand clothes. Hold out till then.” Shigenosuke accepted this at last.",
+                  "護吏の云く此驛は陋驛にて諸事不自由なり明夜は府中に至る故一人を先き立て古衣を買得せしむへし忍て夫迄を待つへしと重輔漸く納得す"
+                ],
+                [
+                  "At Fuchū next evening the officials changed their tune. “All sorts of difficulties at night. Tomorrow at Hanza’s in Mariko you can change at leisure by daylight.",
+                  "明夜府中に至る護吏詞を變して云く夜中にては諸事不都合多し明日は鞠子の半左方へ往き晝の明りにて緩々著替さすへし"
+                ]
+              ]
+            ],
+            [
+              177,
+              [
+                [
+                  "“He does business with the domain. It’s as good as being home. No need for reserve. We could even spend the night there. Make yourself hold out just one night and half a day.”",
+                  "彼は御出入の者なれは御國へ歸りたるも同樣にて何も心置の事なき故詰まり彼に宿しても可なり今より一夜と半日計を强ひて忍へと"
+                ],
+                [
+                  "“It’s bound to be another lie like last night,” Shigenosuke said. “I won’t fall for that trick twice.”",
+                  "重輔云く是必す昨夜の事と同しく妄言なり吾再ひ其術中に陷入らすと"
+                ],
+                [
+                  "I had said nothing till then. Their constant shifts infuriated me. One of the escort called Eikichi or something of the kind seemed capable and articulate. I called him over, challenged him about their change of front and told him how unbearable the sight was.",
+                  "是迄は余默々言せされとも餘り反覆なるに腹立たしくて護吏の中榮吉とか云ふ者頗る才幹能辯に見ゆる故夫れを呼ひ昨日來の反覆を詰りて見るに忍ひさるの狀を云ふ"
+                ]
+              ]
+            ],
+            [
+              177,
+              [
+                [
+                  "Eikichi gave way. I promised, “If tomorrow’s arrangements are really no lie, I’ll persuade Shigenosuke to agree.”",
+                  "榮吉も大に屈伏す余因て誓て云く明日の事果して虛妄に非すんは余重輔を喩解して納得さすへしと"
+                ],
+                [
+                  "Eikichi and the rest swore there would be no more deceit. I put the case to Shigenosuke on grounds of duty. How could even he refuse?",
+                  "榮吉等皆誓て云く敢て復た虛妄せす余因て重輔を喩すに大義を以てす重輔と雖も豈納得せさるを得んや"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What happened at Mariko",
+          "heading": "",
+          "rows": [
+            [
+              177,
+              [
+                [
+                  "The next day at Mariko, Shigenosuke’s palanquin did seem to have been carried into Hanza’s. They sent mine on ahead. All day I could find out nothing definite.",
+                  "已にして明日鞠子に至る重輔か輿は果して半左へ昇込たりと見ゆ余か輿は先へ遣りたり余終日未た其容子を詳にすることを得す"
+                ],
+                [
+                  "We stayed at Kanaya that night. “How about your change of clothes?” I asked Shigenosuke.",
+                  "其夜金谷に宿す余重輔に云ふ着替は何如"
+                ],
+                [
+                  "“Better they’d never stripped me at all,” he said furiously. “Why should I want a change?” Puzzled, I asked what he meant.",
+                  "重輔憤して云く衣を剝くは剝さるの勝れるに如かす何そ着替を望まんと余怪み問ふ何の謂そや"
+                ],
+                [
+                  "“Today they set the palanquin on the grass in Hanza’s back garden, spread a straw mat on the ground, dragged me out and had me undress.",
+                  "重輔云く今日半左方の後圃の芝原へ輿を居ゑ地上へ薦を布き吾を輿より引出し衣を解かせ"
+                ]
+              ]
+            ],
+            [
+              177,
+              [
+                [
+                  "“They wrapped just that same little quilt with the cords around me. They stripped off the lined robe underneath, cut it to shreds, threw out the filthiest bits and laid the rest in the palanquin. That was all.”",
+                  "只前の紐付の小蒲團一枚を吾體に纒はせ下の袷衣は剝取り寸斷し其尤も汙穢なる所は棄て其餘を以て輿中に布き置けり其他何事もなしと"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "New clothes for the day of arrival",
+          "heading": "",
+          "rows": [
+            [
+              177,
+              [
+                [
+                  "I called Eikichi over and took him to task. He went red and said nothing.",
+                  "余聽終り榮吉を呼て是を詰る榮吉赧然詞なし"
+                ],
+                [
+                  "“You may not know this,” I said. “I overheard Ikuta Genshichi at the residence jail. The authorities have provided a new robe for each of us. Put his on him at once! Tell Toyoda I said so!” I shouted.",
+                  "余因て云く汝等知らさるへし吾れ邸獄にて生田源七か云ふを微かに聞けり官府吾輩の爲めに各一新衣を備ふ速に是を着すへし此由余か言たると豐田へ云へと罵る"
+                ],
+                [
+                  "Eikichi came back. “He says the new robes are to have you looking presentable on the day you enter Hagi. It’s no use wearing new clothes on the road.”",
+                  "已にして榮吉報して云く彼の新衣は萩入の日鮮明ならしめんとなり道中にて新衣するは無益なりと云ふことなりと"
+                ]
+              ]
+            ],
+            [
+              177,
+              [
+                [
+                  "“Is that what Toyoda says?” I shouted. “Very well. You can’t get through to a petty official. Leave it to me.”",
+                  "余大聲して云く是れ豐田か說かよしよし俗吏は何を云ても分らぬ余か爲す所に任せよ"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The padded silk coat",
+          "heading": "",
+          "rows": [
+            [
+              177,
+              [
+                [
+                  "Even as I spoke I took off my outer coat, padded silk bearing the tomoe crest, and thrust it out of the palanquin.",
+                  "と云さまに着する所の上張の巴章を出したる絹の綿入を脫して輿外に出し"
+                ],
+                [
+                  "“Put this on Shigenosuke,” I told the guards. “And I forbid you to say a word about it to Toyoda.”",
+                  "護卒に云ふ是を以て重輔に着せよ然れとも此事を豐田へ語ることを禁するそと"
+                ]
+              ]
+            ],
+            [
+              178,
+              [
+                [
+                  "The guards could do nothing either way. They all gathered for a great conference. I grew angrier and pressed them to get it onto Shigenosuke at once.",
+                  "護卒は揚けも卸しも得す皆集て大評議なり余益々怒り速に重輔に着せしむ"
+                ],
+                [
+                  "When I left the shogunate’s jail I was wearing this coat over an unlined robe. With it off I was very cold in that one thin layer.",
+                  "初め余幕獄を出る時單物の上へ此上張を着たり今上張を脫し單物一枚となり頗る寒けれとも"
+                ],
+                [
+                  "But there was a quilt in the palanquin. I meant to get by wrapped up like a porter in a rush mat.",
+                  "輿中に蒲團一枚あれは雲助の席を著たる形裝にて凌く積なり"
+                ],
+                [
+                  "Shigenosuke heard this from his palanquin. “I am grateful for your kindness. It’s warmer than silk floss.",
+                  "重輔亦輿中より是を聞て云く君の厚意を辱くす纊を挾むよりも溫なり"
+                ]
+              ]
+            ],
+            [
+              178,
+              [
+                [
+                  "“I swear I’d sooner freeze to death than leave you cold to warm myself. I absolutely refuse. Even the guards’ misconduct is Heaven’s doing. Don’t worry about me.”",
+                  "僕寒死すと云ふとも誓て君を寒くして自ら溫にせす必す辭す護卒の亡狀亦天のみ君憂ふるなかれ"
+                ],
+                [
+                  "We argued furiously. The escort must have caught wind of this. They abruptly changed their minds.",
+                  "と往復大劇論をなせり護吏も此由を微かに聞きたると見えて忽ち議を變して、"
+                ],
+                [
+                  "“We had meant for you to enter Hagi in clean clothes, but if it can’t be helped we’ll let you have them now.” They produced the clothes.",
+                  "もと鮮衣を著せて萩に入らしめんと欲す今已むを得すんは著さすへしとて出す"
+                ],
+                [
+                  "“I’ve made up my mind to freeze to death,” said Shigenosuke. “No need to dress me.” I still wouldn’t take my coat back either.",
+                  "重輔云く吾已に寒死自ら决す着するに及はすと余亦未た敢て上張を收還せす"
+                ]
+              ]
+            ],
+            [
+              178,
+              [
+                [
+                  "The guards apologized profusely and coaxed him. At last it was settled.",
+                  "護卒大に誤りを陳して是を誘る故事漸く落着せり"
+                ],
+                [
+                  "There is one instance of misconduct on the road. To the escort it was doubtless perfectly natural. It is a jailbird who calls it misconduct. Readers need have no doubts about that.",
+                  "是れ旅中亡狀の一事なり是等の類は護吏に在ては固より當然ならん是を亡狀と云ふ者は囚奴の言なり看る者疑を致すことなかれ"
+                ],
+                [
+                  "Added on the twenty-second of the eighth month, 1856.",
+                  "丙辰八月廿二日追記す"
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The night voyage",
+      "jpTitle": "三月廿七夜記",
+      "title": "A night aboard the American ships",
+      "info": "Shōin answers a critic, reconstructs the voyage and gives the letter to the Americans.",
+      "sections": [
+        {
+          "title": "What good was prison to your country?",
+          "heading": "",
+          "rows": [
+            [
+              178,
+              [
+                [
+                  "In your last letter you ask, “What good has your going to jail done the country?” That went in like a needle through the crown of my head. I cringed into the earth.",
+                  "先書の高教に云。汝下獄於國何益此言頂門一針、瑟縮入地"
+                ],
+                [
+                  "But on that reckoning, Zhu Yun asked for Zhang Yu’s execution and Hu Quan for Qin Hui’s. One never served again, the other was banished to the frontier. What good did that do the Han or Song?",
+                  "併かくいへは朱雲請斬張禹胡詮請斬秦檜而して一は自後不復仕一は邊裔に貶竄せられ亦何益乎漢宋。"
+                ],
+                [
+                  "The loyal men of Akō took revenge and were ordered to die. Boyi and Shuqi loathed violence and starved to death. What good did they do?",
+                  "赤穗義士復讐賜死伯夷叔齊、惡暴餓死。亦何益。"
+                ],
+                [
+                  "Hence the gentleman speaks differently. “The sage is the teacher of a hundred generations,” and so on.",
+                  "故に君子はかくはいはす聖人は百世之師也云々と云"
+                ],
+                [
+                  "Compared with what Zhu and Hu did, we took great pains to make success certain. Yet the thing failed and here we are. Heaven. Fate. Why waste words when blamed for it?",
+                  "且弟輩所爲朱胡かする所に比すれは頗る萬全を期す然事敗至此。天也。命也。以是見議亦何そ多言せん"
+                ]
+              ]
+            ],
+            [
+              178,
+              [
+                [
+                  "But few can know the twists and turns by which our affair came to light. So I have written an account of the night of the twenty-seventh of the third month and ask only that you look it over.",
+                  "但僕か事發覺の曲折は人多く知らさるへし因て三月廿七夜の記を作り高鑒を希ふのみ"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Waiting for the tide",
+          "heading": "",
+          "rows": [
+            [
+              178,
+              [
+                [
+                  "Record of the night of the twenty-seventh of the third month.",
+                  "三月廿七夜記"
+                ],
+                [
+                  "Toward evening on the twenty-seventh I made a round of the shore at Kakizaki. Two fishing boats were afloat below the Benten shrine. Perfect! I was overjoyed.",
+                  "三月廿七日夕方柿崎の海濱を巡見するに辨天社下に漁舟二隻泛へり是れ究竟なりと大に喜ひ"
+                ],
+                [
+                  "Back at our inn in Rendaiji village we bathed. I wrote a letter after dark and we left saying we were off to our lodging in Shimoda.",
+                  "蓮臺寺村の宿へ歸り湯に入り夜書を認め下田のやとへ往くとて立出て"
+                ],
+                [
+                  "(In Shimoda the headman forbade going out at night, so we took another lodging at the baths in Rendaiji a ri away.",
+                  "（下田にて名主夜行を禁する故一里隔て蓮臺寺村の入湯場へもやとをとり"
+                ],
+                [
+                  "In Shimoda we said we were spending the night at Rendaiji and in Rendaiji we said Shimoda. We walked about at night reconnoitering the ships and usually slept out.)",
+                  "下田へは蓮臺寺へ宿すと云ひ蓮臺寺へは下田へ宿すと云て夜行して夷船の樣子彼是れ見廻り多く野宿をなす）"
+                ]
+              ]
+            ],
+            [
+              178,
+              [
+                [
+                  "We lay on the shore below Mount Take till past eight, then went down below the Benten shrine. The tide had ebbed. Both boats lay on the sand.",
+                  "武山の下海岸に夜五つ過まて臥す五つ過き此を去り辨天社下に至る然るに潮頭退きて漁舟二隻共に沙上にあり"
+                ],
+                [
+                  "So we went inside the shrine and slept soundly.",
+                  "故に辨天社中に入り安寢す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "No pin for the scull",
+          "heading": "",
+          "rows": [
+            [
+              178,
+              [
+                [
+                  "About two in the morning we left the shrine for the boats. The tide was in and the boats afloat. We got into one to push off. There was no pin for the scull.",
+                  "八つ時社を出て舟の所へ往く潮進み舟泛へり因て押出さんとて舟に上る然るに櫓くいなし"
+                ],
+                [
+                  "We tied the oars to either side of the boat with our loincloths and Shibuki and I pulled with all our strength.",
+                  "因てかいを犢鼻褌にて縛り船の兩旁へ縛り付け澁生と力を極めて押出す"
+                ],
+                [
+                  "The cloth gave way. We took off our sashes, tied the oars and pulled on.",
+                  "褌たゆ帶を解きかいを縛り又押ゆく"
+                ],
+                [
+                  "We brought the boat alongside the Mississippi about a chō from shore. We’d gone round and round so many times getting there I thought my arms would come off.",
+                  "岸を離るゝこと一町許「ミシッピー」舶へ押付是まてに舟幾度か廻り廻りてゆく腕脫せんと欲す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A note by lantern light",
+          "heading": "",
+          "rows": [
+            [
+              178,
+              [
+                [
+                  "At the sight of us alongside, people aboard the Mississippi took alarm and lowered a lantern.",
+                  "「ミシッビー」舶へ押付れは舶上より怪みて燈籠を卸す"
+                ],
+                [
+                  "(The lantern was made of glass and shaped like a round hand lamp.) The candle was like ours except that it was very white and the wick very fine.",
+                  "（燈籠は「ギヤマン」にて作る形圓き手行燈の如し）蠟燭は我邦に異ならす但し色甚白く心甚細し"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "By its light I wrote in Chinese characters, “We wish to go to America. Pray put this to your commander.” With that in my hand I went aboard.",
+                  "火光に就て漢字にて吾等欲往米利堅。君幸請之大將と認め手に持ちて舶に登る"
+                ],
+                [
+                  "(There was a ladder. Getting up was easy.)",
+                  "（舶には梯子ありて甚上りやすし）"
+                ],
+                [
+                  "Two or three foreigners came out looking extremely suspicious. I handed them the note and one took it inside.",
+                  "夷人二三人出來り甚怪む氣色なり認めたる書付を與ふ一夷携て內に入る"
+                ],
+                [
+                  "An older one came out holding a candle, wrote something in their sideways “crab script” and handed it back with our note. I couldn’t read the crab script.",
+                  "老夷出て燭を把り蟹文字をかき此方の書付と共に返す蟹文字は何事やらん讀めす"
+                ],
+                [
+                  "They kept gesturing for us to go to the Powhatan.",
+                  "夷人頻に手眞似にて「ポウバタン」舶へゆけと示す"
+                ],
+                [
+                  "(The Powhatan was the ship carrying Commander Perry.)",
+                  "（「ポウバタン」舶は大將ペルリ乘る所なり）"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "We gestured just as insistently for them to take us over in a ship’s boat. They gestured back that we should go in our own boat.",
+                  "吾等頻に手眞似にて「バッテイラ」にて連れ往けと云ふ夷又手眞似にて其舟にて往けと示す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Under the Powhatan’s ladder",
+          "heading": "",
+          "rows": [
+            [
+              179,
+              [
+                [
+                  "We had no choice. Back to our boat. We pulled with all our might for another chō or so and came alongside the seaward side of the Powhatan.",
+                  "已むことを得す又舟に還り力を極めて押行と又一町許り「ポウバタン」舶の外面に押付"
+                ],
+                [
+                  "Shibuki kept saying, “The wind’s too strong on the outside. Go to the inside.” But we had no control over the oars. The waves carried us to the outside.",
+                  "此時澁生頻に云ふ外面に付ては風强し內面に付へしと然れともかい自由ならす舟浪に隨て外面につく"
+                ],
+                [
+                  "Our boat got under the ship’s ladder. We rose and fell with the waves, striking the steps hard each time we rose.",
+                  "舶の梯子段の下へ我舟入り浪に因て浮沈す浮ふ毎に梯子段へ激すること甚し"
+                ],
+                [
+                  "Alarmed and angry, the foreigners came down the steps with poles to shove us out.",
+                  "夷人驚き怒り木棒を携へ梯子段を下り我舟を衝出す"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "My sash was off and my clothes just hanging about me. I couldn’t let them push us off. I jumped onto the ladder and told Shibuki to get the line.",
+                  "此時余帶を解き立かけて着居たり舟を衝出されてはたまらすと夷舶の梯子段へ飛渡り澁生に纜をとれと云ふ"
+                ],
+                [
+                  "He got hold of it, but before he could hand it to me the foreigners tried again to push our boat away with poles.",
+                  "澁生纜をとり未た余に渡さぬ內夷人又木棒にて我舟を衝退けんとす"
+                ],
+                [
+                  "He could hold out no longer and dropped the line and jumped across. Then they did push our boat away. Our swords and everything else were still in it.",
+                  "澁生たまり兼ね纜を棄て飛渡る已にして夷人遂に我舟を衝退く時に刀及雜物は皆舟にあり"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "The foreigners took us by the hand and led us up the steps. I thought, once aboard and talking to them we could settle the boat business somehow. I went in without looking back at it.",
+                  "夷人吾等二人の手をとり梯子段を上る此時謂へらく舶に入り夷人と語る上は我舟は如何樣にもなるへしと我舟をは顧みす夷舶中に入る"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "“What country’s writing is that?”",
+          "heading": "",
+          "rows": [
+            [
+              179,
+              [
+                [
+                  "Five or six foreigners kept the night watch aboard. All stood or practiced pacing about. Not one sat down.",
+                  "舶中に夜番の夷人五六名あり皆或は立ち或は步を習はす一も尻居に坐する者なし"
+                ],
+                [
+                  "They took us for sightseers and showed us the compass and so forth. I gestured for something to write with and couldn’t get the idea across. It was very awkward.",
+                  "夷人謂へらく吾等見物に來れりと故に羅針等を指示す余筆を借せと云ふ手眞似すれとも一向通せす頗る困る"
+                ],
+                [
+                  "Then Williams, who knew Japanese, came out. I borrowed a brush and wrote in literary Chinese that we wanted to go to America.",
+                  "其內日本語をしるもの「ウリヤムス」出て來る因て筆をかり米利堅にゆかんと欲するの意を漢語にて認む"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "“What country’s writing is that?” asked Williams. “Japanese,” I said. Williams laughed. “Why, it’s Chinese!”",
+                  "「ウリヤムス」曰く何國の字そ余曰日本字なり「ウリヤムス」咲曰もろこしの字てこそ"
+                ],
+                [
+                  "“Write your names. Write your names.” I wrote the aliases in the letter we had handed the foreigner who came ashore that morning. I was Urinaka Manji, Shibuki was Ichiki Kōta.",
+                  "又曰名をかけ名をかけと因て此日の朝上陸の夷人に渡したる書中に記し置つる僞名余は瓜中萬二。澁生は市木公太と記しぬ"
+                ],
+                [
+                  "Williams took it in with him and brought out the morning’s letter. “This is what you mean?” We nodded.",
+                  "「ウリヤムス」携て內に入り朝の書翰を持出此事なるへしと云ふ吾等うなつく"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                6,
+                18,
+                "The letter Williams retrieved"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Williams invokes the agreement at Yokohama",
+          "heading": "",
+          "rows": [
+            [
+              179,
+              [
+                [
+                  "“Only the commander and I know of this,” said Williams. “We’ve told no one else. The commander and I are truly delighted.",
+                  "「ウリヤムス」曰此事大將と余と知るのみ他人には知らせす大將も余も心誠に喜ふ"
+                ],
+                [
+                  "“But at Yokohama the American commander and Hayashi Daigaku no Kami made an agreement about the affairs of America and Japan. We cannot grant your request on our own authority.",
+                  "但橫濱にて米利堅大將と林大學頭と米利堅の天下と日本の天下との事を約束す故に私に君の請を諾し難し"
+                ],
+                [
+                  "“Wait a little. Before long we’ll open the way for Americans to come to Japan and Japanese to go to America. Travel between our countries will be like travel within one country.",
+                  "少しく待つへし遠からすして米利堅人は日本に來り日本人は米利堅に至り兩國往來すること同國の如くなる道を開くへし"
+                ],
+                [
+                  "“Come then. Besides, we shall be here three months more. We’re not going home now.”",
+                  "其時來るへし且吾等此に留ると尙三月すへし只今還るに非すと"
+                ]
+              ]
+            ],
+            [
+              179,
+              [
+                [
+                  "“Three months counting from this month or next?” I asked. Williams counted on his fingers. “From next month.”",
+                  "余因て問ふ三月とは今月よりか來月よりか「ウリヤムス」指を屈し對曰來月よりなり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "“Does Kurokawa know?”",
+          "heading": "",
+          "rows": [
+            [
+              179,
+              [
+                [
+                  "“Our laws forbid our coming out to your ship at night. If we go back our countrymen are sure to put us to death. We cannot go back now.”",
+                  "吾等曰吾れ夜間貴舶に來ることは國法の禁する所なり今還らは國人必吾を誅せん勢還るへからす"
+                ],
+                [
+                  "“Go back under cover of darkness and who will know?” said Williams. “Hurry back. Does your chief at Shimoda, Kurokawa Kahei, know about this?",
+                  "「ウリヤムス」曰夜に乘して還らは國人誰か知る者あらん早く還るへし此事を下田の大將黑川嘉兵知るか"
+                ]
+              ]
+            ],
+            [
+              180,
+              [
+                [
+                  "“Kahei gives permission, American commander takes you along. Kahei gives no permission, American commander does not take you along.”",
+                  "嘉兵許す米利堅大將連てゆく嘉兵許さぬ米利堅大將連てゆかぬ"
+                ],
+                [
+                  "“Then we’ll stay aboard. Please have the commander take it up with Kurokawa Kahei.” “That won’t do,” said Williams.",
+                  "余曰然らは吾等舶中に留るへし大將より黑川嘉兵へ掛合ひ吳るへし「ウリヤムス」曰左樣にはなり難し"
+                ],
+                [
+                  "Williams repeated what he had said at the start, pressing us to go home. Our plans had miscarried and the boat we had abandoned was on our minds. Finally we decided to go back.",
+                  "「ウリヤムス」反覆初のいふ所を云て吾か歸るを促す吾等計已に違ひ前に乘棄てたる舟は心にかゝり遂に歸るに決す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Questions about the two students",
+          "heading": "",
+          "rows": [
+            [
+              180,
+              [
+                [
+                  "“Do you wear two swords?” Williams asked. “Yes.” “Are you in government service?” “We are students.”",
+                  "「ウリヤムス」曰君兩刀を帶るか曰然り官に居るか曰書生なり。"
+                ],
+                [
+                  "“What is a student?” “Someone who reads books.” “Do you teach others?” “Yes.”",
+                  "書生とは何そや曰書物を讀む人なり。人に學問を教ふるか曰教ふ、"
+                ],
+                [
+                  "“Have you parents?” “Neither of us has a father or mother.” (I had a reason for saying that.)",
+                  "兩親あるか曰兩人共に父母なし。（此爲言少しく意あり）"
+                ],
+                [
+                  "“What day did you leave Edo?” “The fifth of the third month.”",
+                  "江戶を發すること何日そ曰三月五日。"
+                ],
+                [
+                  "“Did you know me before?” “Yes.” “From Yokohama or Shimoda?” “Both Yokohama and Shimoda.” Williams looked mystified. “I don’t know you.”",
+                  "曾て子を知るか曰知る。橫濱にて知るか下田にて知るか曰橫濱にても下田にても知る「ウリヤムス」怪て曰吾は知らす"
+                ]
+              ]
+            ],
+            [
+              180,
+              [
+                [
+                  "“What will you do in America?” “Study.”",
+                  "米利堅へ往き何をする曰學問をすると"
+                ],
+                [
+                  "A bell rang. On foreign ships they strike the hours at night. “What time is that by Japanese reckoning?” I asked.",
+                  "時に鐘を打つ凡そ夷舶中夜は時の鐘を打つ余曰日本の何時そ"
+                ],
+                [
+                  "Williams counted on his fingers but gave no clear answer. (Probably the bell for about four.)",
+                  "「ウリヤムス」指を屈して此を計る然れとも答詞詳ならす（此鐘は七つ時なるへし）"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A request to see Luo Sen",
+          "heading": "",
+          "rows": [
+            [
+              180,
+              [
+                [
+                  "“If you won’t grant our request please return our letter.” Williams said, “Let me keep it and look at it. I could read it all.”",
+                  "吾等曰君吾か請を聽すんは其書翰は返すへし「ウリヤムス」曰置てみる皆讀得たりと"
+                ],
+                [
+                  "I wrote “Luo Sen of Guangdong” and asked to meet him. “What do you want to see him for?” said Williams. “Besides, he is in bed now.”",
+                  "余廣東人羅森と書き此人に遇はせよと云ふ「ウリヤムス」曰遇て何の用かある且今臥して牀にあり"
+                ],
+                [
+                  "“Will you come next year too?” “From now on every year.” “Will this ship come again?” “Another ship will come.”",
+                  "余曰來年も來るか曰此よりは年々來るなり余曰此舶又來るか曰他の舶來るなりと"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Put ashore among rocks and trees",
+          "heading": "",
+          "rows": [
+            [
+              180,
+              [
+                [
+                  "As we were leaving we said, “We’ve lost our boat. We left important things in it. If we leave them there we’ll be found out. What shall we do?”",
+                  "歸るに臨み我等船を失ひたり舟中要具を置く棄置けは事發覺せん如何せんと"
+                ],
+                [
+                  "“I’ll send you back in our boat,” Williams said. “I’ve given the boatman his orders. Have him take you around to look for yours.”",
+                  "「ウリヤムス」曰我か傳馬にて君等を送るへし船頭に命し置けり所々乘行て君か舟を尋ねよと"
+                ],
+                [
+                  "We bowed and took our leave. But the boatman in the ship’s boat made straight for shore and put us off. We never got to look for our boat.",
+                  "因て一拜して去る然るに「パツテイラ」の船頭直に海岸に押付我等を"
+                ],
+                [
+                  "We landed among rocks and thick trees. It was dark and we couldn’t find our way. Day broke while we were in this desperate plight.",
+                  "上陸せしむ因て舟を尋ることを得す上陸せし處は巖石茂樹の中なり夜は暗し道は知れす大に困迫する間に夜は明けぬ"
+                ]
+              ]
+            ],
+            [
+              180,
+              [
+                [
+                  "We searched the shore. No boat.",
+                  "海岸を見廻れとも我舟みえす"
+                ],
+                [
+                  "We talked it over. “Things have come to this. Nothing can be done. It would look bad to get taken while skulking about.”",
+                  "因て相謀て曰事已に至此奈何ともすへからす。うろつく間に縛せられては見苦しとて"
+                ],
+                [
+                  "We went straight to the Kakizaki headman and told him. In the end we went to the Shimoda guard station, faced the officials and became prisoners.",
+                  "直に柿崎村の名主へ往て事を告く遂に下田番所に往き吏に對し囚奴となる"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "What I could have done differently",
+          "heading": "",
+          "rows": [
+            [
+              180,
+              [
+                [
+                  "Williams spoke Japanese at a tremendous clip without getting a word wrong. Yet often he seemed unable to understand what we said. I suspect cunning on his part.",
+                  "「ウリヤムス」日本語を使ひ誠に早口にて一語も誤らす而して吾等の云ふ所は解せさる如きこと多し盖し渠か狡黠ならん"
+                ],
+                [
+                  "This kept me from saying much of what I wanted. Such, in outline, was my affair.",
+                  "是を以て云はんと欲すること多く言ひ得す僕事大略如此"
+                ],
+                [
+                  "In the end it was a moment’s confusion as we boarded the foreign ship that cost us our boat.",
+                  "畢竟夷舶へ乘移る際少しく狼狽す故に我舟を失ふ"
+                ],
+                [
+                  "Had we kept the boat and carried our gear aboard, we could have insisted on staying without worrying about what lay behind us.",
+                  "若し舟を失はす又要具を携へ舶に登らは後に心かゝりなく舶中へ强て留ることを得"
+                ]
+              ]
+            ],
+            [
+              180,
+              [
+                [
+                  "By the time we’d shown them our papers, asked to inspect the ship and inquired about news abroad it would have been daylight.",
+                  "我文書等を夷人に示し又舶中の樣子を見んことを求め海外の風聞なとを尋ぬる間に夜は明くへし"
+                ],
+                [
+                  "Once day broke we could have pleaded the difficulty of going back in broad daylight and stayed the day. We’d surely have had time to talk it out and our plan would have come off by itself.",
+                  "夜明けは白晝には歸り難しと云て一日留らは其中には必熟談も出來計自ら遂くへし"
+                ],
+                [
+                  "Even if it failed, we could have gone ashore at night and made off quickly. We would have escaped this disaster.",
+                  "假令事遂けすとも夜に至り陸に返り急に去らはかゝる禍敗には至らぬなり"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A horse caught in the traces",
+          "heading": "",
+          "rows": [
+            [
+              180,
+              [
+                [
+                  "Trace the failure to its source. All this happened for want of a pin for the scull.",
+                  "其事の破れの本を尋れは櫓くいなき計りにてかくなりゆけり"
+                ],
+                [
+                  "I remember the Zuo Commentary describing a defeat in some battle with words like “the outside horse got caught and they stopped.”",
+                  "因て思ふ左傳某の役の敗を記して驂挂而止とやらあり"
+                ],
+                [
+                  "Great armies too come to grief through just such trifles. Master Zuo knew war. That is why his narrative is so good.",
+                  "大軍の敗もかゝる少事に因ることなり左氏知兵故に其叙事甚妙なり"
+                ],
+                [
+                  "I think too of Li Guang of the Han. He went with Wei Qing against the Xiongnu and lost his way. Qing wanted to report to the emperor the twists and turns by which he had lost contact with the army.",
+                  "又思。漢李廣。從衛靑擊匈奴。惑失道。靑欲上書報天子失軍曲折。"
+                ]
+              ]
+            ],
+            [
+              181,
+              [
+                [
+                  "There is a world of meaning in those words “twists and turns.” When an army loses we say indiscriminately that it was badly led. Hear the twists and turns and there must be circumstances beyond their control.",
+                  "この曲折と云ふこと甚味あり敗軍すれは一概に下手の樣に云へとも其曲折を聞けは必據據ことあるあるへし"
+                ],
+                [
+                  "Later men sit in judgment on heroes on paper. How sad!",
+                  "後人紙上論英雄。悲夫。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How the historians will tell it",
+          "heading": "",
+          "rows": [
+            [
+              181,
+              [
+                [
+                  "As for us, historians of a later day are sure to write, “Yoshida Torajirō and Shibuki Matsutarō, masterless men of Nagato, plotted to board a foreign ship and go overseas.",
+                  "吾等の事。後世史氏必書云長門浪人吉田寅次郎。澁木松太郎。謀乘夷舶出海外。"
+                ],
+                [
+                  "“They were discovered and arrested. Tora and his companion had a taste for the exotic and no practical skill. Hence this outcome.”",
+                  "事覺見捕寅等好奇無術。故至此。"
+                ],
+                [
+                  "Shibuki considered leaving his swords in the boat a source of deep shame and regret.",
+                  "と澁木生刀を舟中に遺せしを大恥大憾とす（ものなり）"
+                ],
+                [
+                  "Yet in defeat nothing goes as you wish. Even such great generals as Lords Dōshun and Tōshō sometimes fled alone on horseback in a rout.",
+                  "然れとも敗軍の時は何も心底に任せぬ洞春公東照公の名將にてさへ大敗軍には一騎落し玉ふこともあり"
+                ],
+                [
+                  "So we need hardly make a point of being ashamed. Our real regret should be that Heaven did not grant us success in our great undertaking.",
+                  "然れは吾等の事も强て恥とするに足らす但天命を得す大事成就せぬは憾と云ふへし"
+                ]
+              ]
+            ],
+            [
+              181,
+              [
+                [
+                  "That too is why we cannot escape the reproach, “What good did you do?”",
+                  "亦何益の譏を免れぬ所以なり"
+                ],
+                [
+                  "Recorded in Noyama Prison on the thirteenth of the eleventh month, 1854. Cold, snow flying. The pool of my inkstone kept freezing.",
+                  "甲寅十一月十三日野山獄中錄之時天寒雪飛。研池屢凍。"
+                ],
+                [
+                  "Twenty-One-Times Man of Daring, Norikata.",
+                  "二十一回猛士矩方"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                1,
+                1,
+                "Shōin’s defense of overseas travel",
+                "yushuroku"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "A poem at Shimoda",
+          "heading": "",
+          "rows": [
+            [
+              181,
+              [
+                [
+                  "A verse I composed at Shimoda.",
+                  "下田にて詠侍し"
+                ],
+                [
+                  "Let the world say good or ill, whatever it may please. The gods, I think, know my humble heart is true.",
+                  "世の人はよしあしこともいはゝいヘ賤か誠は神そ知るらん"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "How we signed our depositions",
+          "heading": "",
+          "rows": [
+            [
+              181,
+              [
+                [
+                  "Reply to Yanosuke’s question about affixing a seal to a deposition.",
+                  "矢之介口書判形の事を問ひける答"
+                ],
+                [
+                  "That’s an odd question. I’m at a loss what to say. There’s hardly anything worth telling about signing a deposition at the city magistrate’s office.",
+                  "ひよんな尋に預り返答に困り申候町奉行所口書々判の事云ふに足るへきことに無御座候"
+                ],
+                [
+                  "Some day in the teens of the eighth month, I can’t recall which, the deposition was settled. Here is how the day went.",
+                  "八月十何日か慥には不覺口書相定り候其日の次第"
+                ],
+                [
+                  "The magistrate and inspectors took their places as usual. Shibuki, Shōzan, Yoshimura, Toriyama Saburōbei, the resident representatives and the rest of us were called in.",
+                  "奉行目附如例出座余澁生象山吉村鳥山三郞兵衛其他留守居輩孰も被召出"
+                ],
+                [
+                  "An officer read out the deposition and accompanying papers.",
+                  "與力口書並御擦當書共讀知了。"
+                ],
+                [
+                  "“Any difference from what is in the deposition? If none, sign it. A decision will follow,” the magistrate said and withdrew.",
+                  "奉行云口書の通り相違はないかなくは書判せよ追て沙汰に及とて退座"
+                ],
+                [
+                  "I and the others signed under our names.",
+                  "其跡にて余以下名下へ書判を致す"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "One hundred and six seals",
+          "heading": "",
+          "rows": [
+            [
+              181,
+              [
+                [
+                  "They said the joins too must be sealed. As my name came first, they had me do it. (It was written on sheets joined together. These were the joins.)",
+                  "扨繼手へも判形可致とのこと尤余か名第一にある故余に書判せしむ（堅紙に記し布之其繼手なり）"
+                ],
+                [
+                  "Two constables sat to my left and right, feeding out the joins from the edge of the roll. I stamped them all.",
+                  "同心兩人左右に坐し小口より繼手の所を繰出す余乃ち悉く是に押す"
+                ],
+                [
+                  "The roll looked so enormous that I counted each place as I stamped it. I think it came to a hundred and six in the end.",
+                  "初め余其卷の甚大なるを見一々押する所を數へしに終に至り百有六にか至りし"
+                ],
+                [
+                  "I mentioned this to Hara, one of the constables at my side. “Did you actually count them?” he asked, looking astonished.",
+                  "因て左右に居る同心原へかくと告けしに同心原御數へ被成たかとて驚きたる貌して"
+                ]
+              ]
+            ],
+            [
+              181,
+              [
+                [
+                  "He passed it on to the officer who said something like, “Well done counting them all.”",
+                  "與力にもかくと告けゝれは與力もよく數へられたなとゝ挨拶致したり"
+                ],
+                [
+                  "Why waste words on such a trifle? Well, after that the jail constables must have spread the word of the hundred and six sheets even inside the jail. Everyone kept saying what a long, long thing it was.",
+                  "此事小事何そ齒牙に掛るに足らんや扨其後牢屋同心輩又牢中にても百六枚と披露せしか長い〳〵とて皆人言ひ合へり"
+                ],
+                [
+                  "Su Dongpo said of himself, “Blame and praise alike generally overshoot the facts.” I too feel the force of that.",
+                  "東坡自謂、毀譽率過其實。余亦不能無感焉"
+                ],
+                [
+                  "Night of the sixteenth of the sixth month.",
+                  "六月十六夜"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The letter to the American commanders",
+          "heading": "",
+          "rows": [
+            [
+              181,
+              [
+                [
+                  "Letter to the foreigners.",
+                  "投夷書"
+                ],
+                [
+                  "We, Urinaka Manji and Ichiki Kōta, students in Edo, Japan, respectfully present this letter to His Excellency the minister and the officers under his command.",
+                  "日本國江戶府書生瓜中萬二市木公太。呈書貴大臣各將官執事。"
+                ],
+                [
+                  "Weak by nature and small of stature, we are ashamed to rank among the warrior class. We have yet to master the use of sword and spear or train in the tactics of infantry and cavalry.",
+                  "生等賦禀薄弱。軀幹矮小。固自恥列士籍。未能精刀槍刺擊之技。未能練兵馬鬪爭之法。"
+                ]
+              ]
+            ],
+            [
+              182,
+              [
+                [
+                  "Drifting idly about, we have frittered away our years.",
+                  "汎々悠々。玩愒歲月。"
+                ],
+                [
+                  "Reading Chinese books, we learned something of the customs and teachings of Europe and America. Then we longed to travel through the five continents.",
+                  "及讀支那書。稍聞知歐羅巴米利幹風教。乃欲周遊五大洲。"
+                ],
+                [
+                  "Our country’s maritime prohibitions are exceedingly strict. Foreigners entering the interior and our own people going abroad alike fall under laws that admit of no pardon.",
+                  "然而吾國海禁甚嚴。外國之人入內地。與內地人到外國。皆在不貸之典。"
+                ],
+                [
+                  "For years the thought of travel has come surging back to our hearts and we have groaned to find the road barred.",
+                  "是以周遊之念勃々然往來於心胸間。而呻吟路阻。盖亦有年矣、"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "A request for passage",
+          "heading": "",
+          "rows": [
+            [
+              182,
+              [
+                [
+                  "By good fortune your great warships have lain, mast beside mast, at our harbor entrance for many days now.",
+                  "幸今貴國大軍艦。連檣來泊吾港口。爲日已久。"
+                ],
+                [
+                  "From long and careful observation we have come to know the kindly concern for all creatures of your minister and all your officers. The wish of a lifetime has stirred again.",
+                  "生等熟觀稔察。深悉貴大臣各將官仁厚愛物之意。平生之念。又復觸發。"
+                ],
+                [
+                  "Now we have made up our minds. We mean to ask you in deepest secrecy to let us take passage aboard and steal abroad to visit the five continents, giving no further thought to the national prohibition.",
+                  "今則斷然决策。將深密請託。假坐貴船中。潜出海外。以周遊五大洲。不復顧國禁也"
+                ],
+                [
+                  "Pray condescend to consider our humble feelings and let us accomplish this. In any service whatever that lies within our powers we will obey your commands.",
+                  "願執事辱察鄙衷。令得成此事。生等所能爲。百般使役。惟命是聽。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "The man on foot and the rider",
+          "heading": "",
+          "rows": [
+            [
+              182,
+              [
+                [
+                  "When a cripple sees a man walk, when a man on foot sees a rider, how great must their longing be!",
+                  "夫跛躄者之見行走者。行走者之見騎乘者。其意之歆羨如何耶。"
+                ],
+                [
+                  "And we, for all our running about our whole lives, cannot get beyond thirty degrees east to west and twenty-five north to south.",
+                  "况生等終身奔走。不能出東西三十度。南北二十五度之外。"
+                ],
+                [
+                  "From there we look at men who ride the long wind and surmount great waves, flashing over thousands upon thousands of ri, making neighbors of all five continents.",
+                  "以是視夫駕長風凌巨濤。電走千萬里。隣交五大洲者。"
+                ],
+                [
+                  "Can the lame man and the walker, the walker and the rider, begin to describe the difference?",
+                  "豈特跛躄之與行走。行走之與騎乘之可譬哉。"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Until you set sail",
+          "heading": "",
+          "rows": [
+            [
+              182,
+              [
+                [
+                  "If you will kindly look into our case and grant what we ask, what favor could exceed it?",
+                  "執事幸垂明察。許諾所請。何惠尙之。"
+                ],
+                [
+                  "Our country has yet to lift its maritime ban. If word gets out, pursuit and arrest will be the least of it. Our heads will assuredly fall at once.",
+                  "但吾國海禁未除。此事若或傳播。則生等不徒見追捕。刎斬立到。無疑也。"
+                ],
+                [
+                  "This too would do great injury to the benevolent intentions of your minister and officers.",
+                  "事或至此則傷貴大臣各將官仁厚愛物之意亦大矣。"
+                ],
+                [
+                  "We ask you both to grant our request and to take every care to hide us until you set sail, so we may escape the horror of beheading.",
+                  "執事願許所請。又當爲生等委曲包隱。至于開帆時。以令得免刎斬之慘。"
+                ],
+                [
+                  "Should we return of our own accord in some later year, our countrymen need not necessarily pursue the past.",
+                  "至若他年自歸。則國人亦不必追窮往事也。"
+                ],
+                [
+                  "Our words may be rough but our purpose is sincere and firm. Pray consider our circumstances and have pity on our intentions. Do not doubt us. Do not turn us away.",
+                  "生等言雖粗暴。意實誠確。執事願察其情。憐其意。勿爲疑。勿爲拒。"
+                ]
+              ]
+            ],
+            [
+              182,
+              [
+                [
+                  "Manji and Kōta together bow and present this letter. Japan, seventh year of Kaei, 1854, eleventh day of the third month.",
+                  "萬二公太同拜呈。日本嘉永七年甲寅三月十一日"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "Separate note · The rendezvous at Kakizaki",
+          "heading": "",
+          "rows": [
+            [
+              182,
+              [
+                [
+                  "Separate note. We have pondered the earnest request in our letter for days, seeking a plan in every direction.",
+                  "別啓本書內所開列懇請生等思之累日。多方求策"
+                ],
+                [
+                  "At Yokohama we meant to imitate a trading or fishing boat and draw near your ships under cover of night.",
+                  "在橫濱會欲傚商漁船隻乘暗夜近貴船"
+                ],
+                [
+                  "But the local patrols were so close that only official boats could approach. We hesitated.",
+                  "而地方巡邏甚密除官船外,一切不許近前。爲之踟躕。"
+                ],
+                [
+                  "Hearing you were coming here we came ahead to wait. We hoped to seize a little boat and come to yours. We have yet to manage it.",
+                  "聞貴船當來此地。先期來待。欲掠一小舟以近貴舟。而未能。"
+                ],
+                [
+                  "So we beg your senior officers to confer. If they grant our request, tomorrow night after people have gone to bed send a boat to fetch us from a spot clear of houses on the shore at Kakizaki village.",
+                  "因願貴船各大員合議。許允所請。則明夜人定後。發脚船一隻。至柿崎村海濱無人家處。見邀生等。"
+                ],
+                [
+                  "We will of course be there ahead of the appointed time to wait for you. We earnestly beg you to keep faith and fulfill our hopes.",
+                  "生等固應先約到該地相待。切祈約信無違。副生等之所望。"
+                ],
+                [
+                  "Eleventh day of the third month.",
+                  "三月十一日"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                3,
+                4,
+                "When the wording changed"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Kaneko Shigenosuke",
+      "native": "金子重輔",
+      "period": "1831–1855",
+      "note": "Shōin’s companion from Chōshū. He traveled as Shibuki Matsutarō and gave the name Ichiki Kōta to the Americans. He died in Hagi after falling ill in confinement.",
+      "en": "(?:Kaneko )?Shigenosuke|Kaneko|Shibuki(?: Matsutarō)?",
+      "ja": "澁木(?:松太郞)?|澁生|金子(?:生)?|重輔"
+    },
+    {
+      "name": "Sakuma Shōzan",
+      "native": "佐久間象山",
+      "period": "1811–1864",
+      "note": "Matsushiro scholar and artillery teacher. His personal designation Shuri appears during the examination. The authorities suspected him of devising the escape.",
+      "en": "Shōzan|Shuri",
+      "ja": "象山|修理"
+    },
+    {
+      "name": "Matthew Calbraith Perry",
+      "native": "彼理",
+      "period": "1794–1858",
+      "note": "Commander of the US squadron sent to Japan. Shōin and Kaneko boarded his flagship in Shimoda.",
+      "en": "Perry",
+      "ja": "彼理|ペルリ"
+    },
+    {
+      "name": "Hayashi Akira",
+      "native": "林大學頭",
+      "period": "1800–1859",
+      "note": "Head of the shogunate’s Confucian academy and chief Japanese negotiator of the Convention of Kanagawa.",
+      "en": "Hayashi(?: Daigaku no Kami)?",
+      "ja": "林(?:大學頭)?"
+    },
+    {
+      "name": "Kurokawa Kahei",
+      "native": "黑川嘉兵衛",
+      "period": "Shimoda official",
+      "note": "An official of the shogunate at Shimoda. Williams asks whether the students have his authorization.",
+      "en": "Kurokawa(?: Kahei)?|Kahei",
+      "ja": "黑川(?:嘉兵衛?)?|嘉兵衛?"
+    },
+    {
+      "name": "Fujita Shinpachirō",
+      "native": "藤田愼八郞",
+      "period": "Shimoda",
+      "note": "Kurokawa’s steward, the source Shōin gives for the story about the ships sailing toward Edo.",
+      "en": "Fujita Shinpachirō",
+      "ja": "藤田愼八[郞郎]"
+    },
+    {
+      "name": "Kuruhara Ryōzō",
+      "native": "來原良藏",
+      "period": "1829–1862",
+      "note": "Chōshū retainer and friend of Shōin. He argues at the farewell gathering that duty takes precedence over success.",
+      "en": "Kuruhara(?: Ryōzō)?|Ryōzō",
+      "ja": "來原(?:良藏)?|良藏"
+    },
+    {
+      "name": "Miyabe Teizō",
+      "native": "宮部鼎藏",
+      "period": "1820–1864",
+      "note": "Kumamoto retainer and companion of Shōin on his earlier journey through northeastern Japan.",
+      "en": "Miyabe",
+      "ja": "宮部"
+    },
+    {
+      "name": "Nagatori Sanpei",
+      "native": "永鳥三平",
+      "period": "Shōin’s companion",
+      "note": "Lodged with Shōin in Edo, gave him a map and came to Hodogaya to learn how the plan was going.",
+      "en": "Nagatori",
+      "ja": "永鳥"
+    },
+    {
+      "name": "Shirai Kosuke",
+      "native": "白井小助",
+      "period": "Chōshū",
+      "note": "A friend to whom Shōin applied for the money demanded of him in the Edo jail.",
+      "en": "Shirai(?: Kosuke)?",
+      "ja": "白井(?:小助)?"
+    },
+    {
+      "name": "Toriyama Shinzaburō",
+      "native": "鳥山新三郞",
+      "period": "Edo",
+      "note": "Shōin’s host in Edo. A note above the account of packing gives his name. A different Toriyama is listed at the signing of the deposition.",
+      "en": "Toriyama(?! Saburōbei)",
+      "ja": "鳥山(?!三郞兵衛)"
+    },
+    {
+      "name": "Kimura Guntarō",
+      "native": "木村軍太郞",
+      "period": "Sakura",
+      "note": "A retainer of Sakura with a fine telescope. Shibuki recounts their dispute over amity and trade.",
+      "en": "Kimura(?: Guntarō)?",
+      "ja": "木村(?:軍太郞)?"
+    },
+    {
+      "name": "Ido Satohiro",
+      "native": "井戶對州",
+      "period": "Edo magistrate",
+      "note": "Ido, who held the court title Tsushima no Kami, took part in the negotiations with Perry and investigated the boarding at Shimoda.",
+      "en": "Ido|lord of Tsushima",
+      "ja": "(?:井戶)?對州"
+    },
+    {
+      "name": "Nakahama Manjirō",
+      "native": "萬次郞",
+      "period": "1827–1898",
+      "note": "Fisherman from Tosa rescued by a US whaler. His employment by the shogunate was the precedent Shōzan invoked.",
+      "en": "Manjirō",
+      "ja": "萬[次二]郞"
+    },
+    {
+      "name": "Samuel Wells Williams",
+      "native": "ウリヤムス",
+      "period": "1812–1884",
+      "note": "American missionary, sinologist and interpreter with Perry’s expedition. The dialogue is Shōin’s recollection of their exchange.",
+      "en": "Williams"
+    },
+    {
+      "name": "Luo Sen",
+      "native": "羅森",
+      "period": "Chinese interpreter",
+      "note": "Cantonese writer and assistant to S. Wells Williams. His account of the visit is known as the Riben riji."
+    },
+    {
+      "name": "USS Mississippi",
+      "native": "美斯西悉比",
+      "period": "1841–1863",
+      "note": "American side-wheel steamer. The two men first sought passage aboard this ship.",
+      "en": "Mississippi",
+      "ja": "美斯西悉比|ミシッ[ピビ]ー"
+    },
+    {
+      "name": "USS Powhatan",
+      "native": "鮑厦旦",
+      "period": "1850–1887",
+      "note": "The steam frigate serving as Perry’s flagship at Shimoda.",
+      "en": "Powhatan",
+      "ja": "鮑厦旦|ポウバタン"
+    },
+    {
+      "name": "Urinaka Manji",
+      "native": "瓜中萬二",
+      "period": "Shōin’s alias",
+      "note": "The name under which Shōin addressed the American officers.",
+      "en": "Urinaka Manji|Manji",
+      "ja": "(?:瓜中)?萬二(?!郞)"
+    },
+    {
+      "name": "Ichiki Kōta",
+      "native": "市木公太",
+      "period": "Kaneko’s alias",
+      "note": "Kaneko’s signature on the joint petition to the American officers.",
+      "en": "Ichiki Kōta|Kōta",
+      "ja": "(?:市木)?公太"
+    },
+    {
+      "name": "Zhong Jun",
+      "native": "終軍",
+      "period": "Western Han",
+      "note": "The young scholar who discarded his silk border token at Hangu Pass, confident he would return as an envoy. The guard remembered him."
+    },
+    {
+      "name": "Li Guang",
+      "native": "李廣",
+      "period": "Died 119 BCE",
+      "note": "A Han general whose force lost its way on campaign. Shōin recalls the account in the Records of the Historian, chapter 109."
+    },
+    {
+      "name": "Wei Qing",
+      "native": "衛靑",
+      "period": "Died 106 BCE",
+      "note": "Han commander in the campaign against the Xiongnu. His inquiry into Li Guang’s march prompts Shōin’s meditation on historical judgment."
+    },
+    {
+      "name": "Zhu Yun",
+      "native": "朱雲",
+      "period": "Western Han",
+      "note": "Memorialist who requested the execution of the imperial tutor Zhang Yu. His story figures in the History of the Han, chapter 67."
+    },
+    {
+      "name": "Hu Quan",
+      "native": "胡詮",
+      "period": "1102–1180",
+      "note": "A Southern Song official banished for his memorial opposing the settlement with the Jin and demanding the execution of Qin Hui."
+    },
+    {
+      "name": "Mōri Motonari",
+      "native": "洞春公",
+      "period": "1497–1571",
+      "note": "The ancestor of the lords of Chōshū is named here by his posthumous designation.",
+      "en": "Dōshun"
+    },
+    {
+      "name": "Tokugawa Ieyasu",
+      "native": "東照公",
+      "period": "1543–1616",
+      "note": "The first Tokugawa shogun, invoked by his posthumous title.",
+      "en": "Tōshō"
+    },
+    {
+      "name": "Su Shi",
+      "native": "東坡",
+      "period": "1037–1101",
+      "note": "Song poet and statesman also known as Dongpo. Shōin borrows his observation about excessive praise and blame.",
+      "en": "Su Dongpo"
+    }
+  ]
+}

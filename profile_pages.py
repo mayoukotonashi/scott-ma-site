@@ -57,8 +57,8 @@ def page_metadata(site, route, title, description):
     if route == "resources":
         base = f"{site.local_url(route)}reference/"
         files = ("characters", "result-keys", "glossaries", "lookup")
-        return (f'<link rel="stylesheet" href="{base}lookup.css?v=2">' +
-                "".join(f'<script defer src="{base}{file}.js?v=2"></script>' for file in files))
+        return (f'<link rel="stylesheet" href="{base}lookup.css?v=3">' +
+                "".join(f'<script defer src="{base}{file}.js?v=3"></script>' for file in files))
     if route == "publications":
         return f'<script src="{site.local_url(route)}assets/publications.js" defer></script>'
     return ""

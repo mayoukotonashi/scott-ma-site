@@ -130,3 +130,39 @@
   };
   addEventListener('pageshow',filterTitles);
 }
+
+{
+  const bar=document.querySelector('.catalog-tabs');
+  const tabs=[...bar.querySelectorAll('[role=tab]')];
+  const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
+  function select(index,activate=false) {
+    tabs.forEach((tab,i)=>{
+      tab.tabIndex=i===index?0:-1;
+      tab.setAttribute('aria-selected',String(i===index));
+      panels[i].hidden=i!==index;
+    });
+    if(activate) {
+      tabs[index].focus();
+      const url=new URL(location.href);
+      url.hash=panels[index].id;
+      history.replaceState(history.state,'',url);
+    }
+  }
+  tabs.forEach((tab,i)=>{
+    panels[i].setAttribute('role','tabpanel');
+    panels[i].setAttribute('aria-labelledby',tab.id);
+    tab.addEventListener('click',()=>select(i,true));
+    tab.addEventListener('keydown',event=>{
+      const next={ArrowRight:(i+1)%tabs.length,ArrowLeft:(i+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[event.key];
+      if(next===undefined)return;
+      event.preventDefault();
+      select(next,true);
+    });
+  });
+  function followHash() {
+    select(location.hash==='#classics'?1:0);
+  }
+  followHash();
+  bar.hidden=false;
+  addEventListener('hashchange',followHash);
+}
