@@ -22436,7 +22436,11 @@
       "period": "1811–1864",
       "note": "Shōin’s teacher in Edo. In 1851 he advised dividing the day equally between Chinese and Dutch studies. Arrested in connection with the Shimoda voyage, he recited Mencius within earshot of Shōin in prison. See 6B.15 and 7B.3.",
       "en": "(?:Taira )?Shōzan",
-      "ja": "平?象山"
+      "ja": "平?象山",
+      "link": [
+        "Read Shōzan’s Seikenroku",
+        "../seikenroku/"
+      ]
     },
     {
       "name": "Tō In",
@@ -22620,7 +22624,11 @@
       "native": "徂徠",
       "period": "1666–1728",
       "note": "Author of Seidan. Shōin reports his praise for Itō Jinsai’s independence of mind, then asks who had broken with Song learning still earlier.",
-      "en": "Sorai"
+      "en": "Sorai",
+      "link": [
+        "Read Sorai’s Seidan",
+        "../seidan/"
+      ]
     },
     {
       "name": "Yamaga Sokō",
@@ -22633,7 +22641,11 @@
       "native": "太宰德夫",
       "period": "1680–1747",
       "note": "Tokufu was the courtesy name of Sorai’s student Dazai Shundai, author of Keizairoku. Shōin cites his essay on teachers alongside Han Yu’s.",
-      "en": "Dazai Tokufu"
+      "en": "Dazai Tokufu",
+      "link": [
+        "Read Shundai’s Keizairoku",
+        "../keizairoku/"
+      ]
     },
     {
       "name": "Asami Keisai",
@@ -22676,7 +22688,8 @@
       "native": "野山獄",
       "period": "Hagi",
       "note": "The domain prison for retainers in Hagi. Shōin began lecturing to the other prisoners here in 1855 and continued the meetings at home after his release.",
-      "en": "Noyama [Pp]rison"
+      "en": "Noyama(?: [Pp]rison)?",
+      "ja": "野山獄?"
     },
     {
       "name": "Hagi",
@@ -22858,13 +22871,21 @@
       "name": "Meng Ke",
       "native": "孟軻",
       "period": "Mencius",
-      "note": "Meng is the family name and Ke the personal name of the thinker usually called Mengzi, Master Meng. Shōin opens with the problem of his service to more than one ruler."
+      "note": "Meng is the family name and Ke the personal name of the thinker usually called Mengzi, Master Meng. Shōin opens with the problem of his service to more than one ruler.",
+      "link": [
+        "Compare Mencius 1A.1",
+        "../four-books/#mencius-1A-1"
+      ]
     },
     {
       "name": "Zhongni",
       "native": "仲尼",
       "period": "Confucius",
-      "note": "The courtesy name of Kong Qiu, Confucius. The use of this name in the quotations can obscure who is speaking or being discussed."
+      "note": "The courtesy name of Kong Qiu, Confucius. The use of this name in the quotations can obscure who is speaking or being discussed.",
+      "link": [
+        "Compare Analects 19.24",
+        "../four-books/#analects-19-24"
+      ]
     },
     {
       "name": "King Hui of Liang",
@@ -22872,7 +22893,11 @@
       "period": "Died 319 BCE",
       "note": "Ruler of Wei. Liang was another name for his state, taken from its capital Daliang. The first book of Mencius takes its title from him.",
       "en": "King Hui(?: of Liang)?",
-      "ja": "梁?惠王"
+      "ja": "梁?惠王",
+      "link": [
+        "Compare Mencius 1A.1",
+        "../four-books/#mencius-1A-1"
+      ]
     },
     {
       "name": "King Xuan of Qi",
@@ -22880,43 +22905,71 @@
       "period": "Warring States period",
       "note": "Ruler whom Mencius urges to extend the concern he showed for an ox at the sacrificial altar to the people under his rule.",
       "en": "King Xuan(?: of Qi)?",
-      "ja": "齊?宣王"
+      "ja": "齊?宣王",
+      "link": [
+        "Compare Mencius 1A.7",
+        "../four-books/#mencius-1A-7"
+      ]
     },
     {
       "name": "Duke Wen of Teng",
       "native": "滕文公",
       "period": "Warring States period",
-      "note": "The prince of a small state who consulted Mencius about mourning, landholding and government. His name also serves as the title of Book III."
+      "note": "The prince of a small state who consulted Mencius about mourning, landholding and government. His name also serves as the title of Book III.",
+      "link": [
+        "Compare Mencius 3A.3",
+        "../four-books/#mencius-3A-3"
+      ]
     },
     {
       "name": "Gongsun Chou",
       "native": "公孫丑",
       "period": "Disciple of Mencius",
-      "note": "His questions about office, courage and the cultivation of vital energy open Book II, which bears his name."
+      "note": "His questions about office, courage and the cultivation of vital energy open Book II, which bears his name.",
+      "link": [
+        "Compare Mencius 2A.2",
+        "../four-books/#mencius-2A-2"
+      ]
     },
     {
       "name": "Wan Zhang",
       "native": "萬章",
       "period": "Disciple of Mencius",
-      "note": "A questioner especially interested in the conduct of the ancient sages. Book V takes its title from his name."
+      "note": "A questioner especially interested in the conduct of the ancient sages. Book V takes its title from his name.",
+      "link": [
+        "Compare Mencius 5A.5",
+        "../four-books/#mencius-5A-5"
+      ]
     },
     {
       "name": "Gaozi",
       "native": "告子",
       "period": "Warring States period",
-      "note": "The interlocutor who likens human nature to willow wood and to water. His exchanges with Mencius open Book VI."
+      "note": "The interlocutor who likens human nature to willow wood and to water. His exchanges with Mencius open Book VI.",
+      "link": [
+        "Compare Mencius 6A.2",
+        "../four-books/#mencius-6A-2"
+      ]
     },
     {
       "name": "Li Lou",
       "native": "離婁",
       "period": "Legendary figure",
-      "note": "A man of extraordinary eyesight. Even he needed measuring instruments to make circles and squares. This illustration gives Book IV its name."
+      "note": "A man of extraordinary eyesight. Even he needed measuring instruments to make circles and squares. This illustration gives Book IV its name.",
+      "link": [
+        "Compare Mencius 4A.1",
+        "../four-books/#mencius-4A-1"
+      ]
     },
     {
       "name": "Guan Zhong",
       "native": "管仲",
       "period": "Died 645 BCE",
-      "note": "Minister who helped Duke Huan of Qi become hegemon. For Shōin his achievements raise the question of how long good government can survive its founders."
+      "note": "Minister who helped Duke Huan of Qi become hegemon. For Shōin his achievements raise the question of how long good government can survive its founders.",
+      "link": [
+        "Compare Analects 14.18",
+        "../four-books/#analects-14-18"
+      ]
     },
     {
       "name": "Duke Huan of Qi",
@@ -22924,33 +22977,55 @@
       "period": "Reigned 685–643 BCE",
       "note": "First of the traditional Five Hegemons. With Guan Zhong as minister he organized alliances among the lords of the Zhou states.",
       "en": "Duke Huan(?: of Qi)?",
-      "ja": "齊?桓公"
+      "ja": "齊?桓公",
+      "link": [
+        "Compare Analects 14.17",
+        "../four-books/#analects-14-17"
+      ]
     },
     {
       "name": "King Wen of Zhou",
       "native": "文王",
       "period": "Eleventh century BCE",
       "note": "Father of King Wu. The allegiance he won before the overthrow of Shang makes him a central example of government through virtue.",
-      "en": "King Wen(?: of Zhou)?"
+      "en": "King Wen(?: of Zhou)?|Wen(?= and Wu)",
+      "ja": "文王|文(?=武)",
+      "link": [
+        "Compare Mencius 1A.2",
+        "../four-books/#mencius-1A-2-3"
+      ]
     },
     {
       "name": "King Wu of Zhou",
       "native": "武王",
       "period": "Eleventh century BCE",
       "note": "Son of King Wen. Defeated the last Shang ruler at Muye. Shōin repeatedly questions whether Mencius’s defense of this act can apply in Japan.",
-      "en": "King Wu(?: of Zhou)?"
+      "en": "King Wu(?: of Zhou)?|(?<=Wen and )Wu",
+      "ja": "武王|(?<=文)武",
+      "link": [
+        "Compare Mencius 7B.3",
+        "../four-books/#mencius-7B-3-3"
+      ]
     },
     {
       "name": "Duke of Zhou",
       "native": "周公",
       "period": "Early Zhou dynasty",
-      "note": "Brother of King Wu. As regent for the young King Cheng he put down a revolt involving his own brothers."
+      "note": "Brother of King Wu. As regent for the young King Cheng he put down a revolt involving his own brothers.",
+      "link": [
+        "Compare Doctrine of the Mean 19.1",
+        "../four-books/#mean-19-1"
+      ]
     },
     {
       "name": "Yi Yin",
       "native": "伊尹",
       "period": "Early Shang tradition",
-      "note": "The minister credited with helping Tang overthrow Xia. His temporary removal of Tang’s successor Taijia becomes a test case for the motives of a minister."
+      "note": "The minister credited with helping Tang overthrow Xia. His temporary removal of Tang’s successor Taijia becomes a test case for the motives of a minister.",
+      "link": [
+        "Compare Mencius 5B.1",
+        "../four-books/#mencius-5B-1-2"
+      ]
     },
     {
       "name": "Grand Duke",
@@ -22962,13 +23037,21 @@
       "name": "Bo Yi",
       "native": "伯夷",
       "period": "Shang–Zhou transition",
-      "note": "With his brother Shu Qi he opposed King Wu’s attack on Shang. Tradition says the brothers then starved on Mount Shouyang. Mencius makes him the sage of purity."
+      "note": "With his brother Shu Qi he opposed King Wu’s attack on Shang. Tradition says the brothers then starved on Mount Shouyang. Mencius makes him the sage of purity.",
+      "link": [
+        "Compare Mencius 5B.1",
+        "../four-books/#mencius-5B-1"
+      ]
     },
     {
       "name": "Liuxia Hui",
       "native": "柳下惠",
       "period": "State of Lu",
-      "note": "A minister famed for getting along with people without losing himself. Shōin says he wants to take Hui as his principal model and temper that example with Bo Yi’s."
+      "note": "A minister famed for getting along with people without losing himself. Shōin says he wants to take Hui as his principal model and temper that example with Bo Yi’s.",
+      "link": [
+        "Compare Mencius 5B.1",
+        "../four-books/#mencius-5B-1-3"
+      ]
     },
     {
       "name": "Yan Hui",
@@ -22976,13 +23059,21 @@
       "period": "Disciple of Confucius",
       "note": "Yan Yuan is the courtesy name of Yan Hui. His contentment in poverty exemplifies the work of self-cultivation in circumstances that deny a person office.",
       "en": "Yan Hui|Yan Yuan",
-      "ja": "[顏顔][囘回淵]"
+      "ja": "[顏顔][囘回淵]",
+      "link": [
+        "Compare Analects 6.9",
+        "../four-books/#analects-6-9"
+      ]
     },
     {
       "name": "Zisi",
       "native": "子思",
       "period": "Fifth century BCE",
-      "note": "Kong Ji, grandson of Confucius. The teaching of the Doctrine of the Mean is traditionally associated with him."
+      "note": "Kong Ji, grandson of Confucius. The teaching of the Doctrine of the Mean is traditionally associated with him.",
+      "link": [
+        "Compare Mencius 5B.6",
+        "../four-books/#mencius-5B-6-4"
+      ]
     },
     {
       "name": "Zengzi",
@@ -22994,7 +23085,11 @@
       "name": "Zeng Xi",
       "native": "曾西",
       "period": "Descendant of Zengzi",
-      "note": "In 2A.1 he resents being compared with Guan Zhong. The second character of his name is 西. The Zeng Xi mentioned at the end of Book VII is Zengzi’s father."
+      "note": "In 2A.1 he resents being compared with Guan Zhong. The second character of his name is 西. The Zeng Xi mentioned at the end of Book VII is Zengzi’s father.",
+      "link": [
+        "Compare Mencius 2A.1",
+        "../four-books/#mencius-2A-1-3"
+      ]
     },
     {
       "name": "Zeng Xi",
@@ -23013,13 +23108,21 @@
       "name": "Xu Xing",
       "native": "許行",
       "period": "Warring States period",
-      "note": "Teacher who invoked the culture hero Shennong and held that rulers should till the soil alongside the people. The answer in 3A.4 turns on the division of labor."
+      "note": "Teacher who invoked the culture hero Shennong and held that rulers should till the soil alongside the people. The answer in 3A.4 turns on the division of labor.",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4"
+      ]
     },
     {
       "name": "Chen Liang",
       "native": "陳良",
       "period": "Warring States period",
-      "note": "A scholar from Chu who went north to study the learning of Confucius. Mencius reproaches his students for changing allegiance after his death."
+      "note": "A scholar from Chu who went north to study the learning of Confucius. Mencius reproaches his students for changing allegiance after his death.",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4-12"
+      ]
     },
     {
       "name": "Mo Di",
@@ -23032,7 +23135,11 @@
       "name": "Yang Zhu",
       "native": "楊朱",
       "period": "Warring States period",
-      "note": "A thinker identified in Mencius with acting for oneself. Shōin reads the attacks on Yang and Mo together as a defense of human relationships."
+      "note": "A thinker identified in Mencius with acting for oneself. Shōin reads the attacks on Yang and Mo together as a defense of human relationships.",
+      "link": [
+        "Compare Mencius 7A.26",
+        "../four-books/#mencius-7A-26"
+      ]
     },
     {
       "name": "Qin Zhang",
@@ -23168,21 +23275,27 @@
       "native": "張子",
       "period": "1020–1077",
       "note": "Song thinker who distinguished the nature of physical endowment from the nature of Heaven and Earth. Shōin also quotes his advice to write down an insight at once.",
-      "en": "Master Zhang"
+      "en": "Master Zhang|Zhang Zai|Hengqu",
+      "ja": "張子|張載|橫渠(?:先生)?"
     },
     {
       "name": "The Cheng brothers",
       "native": "程子",
       "period": "Northern Song",
       "note": "Cheng Hao and Cheng Yi. The commentaries often introduce one brother’s teaching simply as “Master Cheng.” Mingdao refers to Cheng Hao and Yichuan to Cheng Yi.",
-      "en": "Master Cheng"
+      "en": "Master Cheng",
+      "link": [
+        "Compare Great Learning 5.3",
+        "../four-books/#great-5-3"
+      ]
     },
     {
       "name": "Cheng Hao",
       "native": "程明道",
       "period": "1032–1085",
       "note": "The elder Cheng brother, known as Master Mingdao. Shōin takes his ambition to become a sage as an example of setting one’s purpose.",
-      "en": "Cheng Mingdao"
+      "en": "(?:Cheng )?Mingdao|Cheng Hao",
+      "ja": "程?明道|程顥"
     },
     {
       "name": "Zhu Xi",
@@ -23190,7 +23303,7 @@
       "period": "1130–1200",
       "note": "The Song editor and commentator whose Collected Commentaries on the Four Books frame much of the discussion. The Japanese 朱註 designates his commentary.",
       "en": "Zhu(?: Xi)?|Master Zhu|Lord Zhu",
-      "ja": "朱子|朱文公|朱註"
+      "ja": "朱子|朱文公|朱[註注]|朱熹"
     },
     {
       "name": "Xu Fang",
@@ -23237,7 +23350,11 @@
       "name": "Zhang Yi",
       "native": "張儀",
       "period": "Died c. 309 BCE",
-      "note": "Strategist who served Qin. Tradition contrasts his efforts to bind individual states to Qin with Su Qin’s advocacy of an alliance against it."
+      "note": "Strategist who served Qin. Tradition contrasts his efforts to bind individual states to Qin with Su Qin’s advocacy of an alliance against it.",
+      "link": [
+        "Compare Mencius 3B.2",
+        "../four-books/#mencius-3B-2"
+      ]
     },
     {
       "name": "Liu Ji",
@@ -23272,6 +23389,1601 @@
       "note": "The older man whom Shōin sets beside a giant from Ōshima. He uses the difference in their height to tease Kiho about how nearly the two cousins might approach Hideyoshi in ability.",
       "en": "(?:Hayashi )?Hyakuhi",
       "ja": "林?百非"
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸]"
+    },
+    {
+      "name": "Nagasaki",
+      "native": "長崎",
+      "period": "Western Kyushu",
+      "note": "Port where the shogunate supervised Chinese and Dutch trade and received reports of events overseas."
+    },
+    {
+      "name": "Kanagawa",
+      "native": "神奈川",
+      "period": "Musashi Province",
+      "note": "A post town on the Tōkaidō facing Yokohama. Its name is attached to the agreement of 1854 between Japan and the United States.",
+      "en": "Kanagawa",
+      "ja": "神奈川|金川"
+    },
+    {
+      "name": "Wakasa",
+      "native": "若狹",
+      "period": "Hokuriku",
+      "note": "Province on the indented coast of Wakasa Bay, connected to Kyoto by mountain roads.",
+      "en": "Wakasa",
+      "ja": "若[狹狭]"
+    },
+    {
+      "name": "Dewa",
+      "native": "出羽",
+      "period": "Northern Honshu",
+      "note": "Province along the Sea of Japan corresponding roughly to modern Yamagata and Akita."
+    },
+    {
+      "name": "Mutsu",
+      "native": "陸奧",
+      "period": "Northern Honshu",
+      "note": "The large northeastern province also called Ōshū. Its boundaries changed substantially over time.",
+      "en": "Mutsu",
+      "ja": "陸[奧奥]"
+    },
+    {
+      "name": "Ise",
+      "native": "伊勢",
+      "period": "Eastern Sea Circuit",
+      "note": "Province along the western shore of Ise Bay in present-day Mie. Its great shrine is dedicated to Amaterasu."
+    },
+    {
+      "name": "Settsu",
+      "native": "攝津",
+      "period": "Home provinces",
+      "note": "Province around the northern shore of Osaka Bay, including Osaka and much of present-day Kobe.",
+      "en": "Settsu",
+      "ja": "[攝摂]津"
+    },
+    {
+      "name": "Ryūkyū",
+      "native": "琉球",
+      "period": "Island kingdom",
+      "note": "Kingdom centred on Okinawa. It maintained tributary relations with China while under the control of Satsuma from 1609.",
+      "en": "Ryūkyū",
+      "ja": "流求|琉球"
+    },
+    {
+      "name": "Satsuma",
+      "native": "薩摩",
+      "period": "Southern Kyushu",
+      "note": "Province and domain ruled by the Shimazu. Its capital was Kagoshima."
+    },
+    {
+      "name": "Tsukushi",
+      "native": "筑紫",
+      "period": "Kyushu",
+      "note": "An old name for northern Kyushu and sometimes for the whole island. The region received missions arriving from the continent."
+    },
+    {
+      "name": "Aki",
+      "native": "安藝",
+      "period": "San’yō circuit",
+      "note": "Province on the Inland Sea in western Hiroshima Prefecture.",
+      "en": "Aki",
+      "ja": "安[藝芸]"
+    },
+    {
+      "name": "Izu",
+      "native": "伊豆",
+      "period": "Eastern Sea Circuit",
+      "note": "Province including the peninsula between Suruga and Sagami bays. Shimoda lies near its southern tip."
+    },
+    {
+      "name": "Sagami",
+      "native": "相模",
+      "period": "Eastern Sea Circuit",
+      "note": "Province in present-day Kanagawa including the Miura Peninsula on the west side of the entrance to Edo Bay."
+    },
+    {
+      "name": "Musashi",
+      "native": "武藏",
+      "period": "Eastern Japan",
+      "note": "Province that included Edo, the surrounding plain and much of the western shore of Edo Bay.",
+      "en": "Musashi",
+      "ja": "武[藏蔵]"
+    },
+    {
+      "name": "Matsumae",
+      "native": "松前",
+      "period": "Southern Ezo",
+      "note": "The Matsumae house controlled trade with Ainu communities and guarded the northern maritime frontier."
+    },
+    {
+      "name": "Osaka",
+      "native": "大坂",
+      "period": "Settsu Province",
+      "note": "Port and commercial centre at the eastern end of the Inland Sea. Domain warehouses here handled rice shipped from across Japan.",
+      "en": "Osaka|Ōsaka",
+      "ja": "大[坂阪]"
+    },
+    {
+      "name": "Odawara",
+      "native": "小田原",
+      "period": "Sagami Province",
+      "note": "Castle town and Tōkaidō post station on the eastern approach to the Hakone pass."
+    },
+    {
+      "name": "Ansei",
+      "native": "安政",
+      "period": "1854–1860",
+      "note": "Era name spanning the opening of the treaty ports and the political purge in which Shōin was executed."
+    },
+    {
+      "name": "Manchuria",
+      "native": "滿洲",
+      "period": "Northeast Asia",
+      "note": "Historical regional name for the Manchu homeland northeast of the Great Wall. It formed part of the Qing empire.",
+      "en": "Manchuria",
+      "ja": "[滿満][洲州]"
+    },
+    {
+      "name": "Taiwan",
+      "native": "台灣",
+      "period": "Qing empire",
+      "note": "Island off the coast of Fujian, under Qing rule when Shōin wrote. His proposal to seize it dates from the 1850s.",
+      "en": "Taiwan",
+      "ja": "[台臺][灣湾]"
+    },
+    {
+      "name": "Korea",
+      "native": "朝鮮",
+      "period": "Joseon dynasty",
+      "note": "The Korean kingdom ruled by the Yi dynasty, with its capital at present-day Seoul. Japan conducted much of its diplomacy and trade with Korea through Tsushima.",
+      "en": "Korea(?:n)?",
+      "ja": "朝鮮|韓地|征韓"
+    },
+    {
+      "name": "The Netherlands",
+      "native": "荷蘭",
+      "period": "Tokugawa foreign relations",
+      "note": "Dutch merchants at Dejima in Nagasaki provided books, instruments and reports on overseas events. The texts also use 蘭 as a short form for the Netherlands.",
+      "en": "Dutch(?:man|men)?|Holland|Netherlands",
+      "ja": "荷蘭|阿蘭陀|和蘭|蘭(?=夷|人|舶|船|書|學|学)"
+    },
+    {
+      "name": "United States",
+      "native": "米利堅",
+      "period": "Mid-nineteenth century",
+      "note": "The phonetic spelling 米利堅 and the rendering 合衆國 both refer to the United States. The American squadron under Perry visited Japan in 1853 and 1854.",
+      "en": "United States|Americans?|America",
+      "ja": "米利堅|彌利堅|合衆國?|米國"
+    },
+    {
+      "name": "Russia",
+      "native": "魯西亞",
+      "period": "Mid-nineteenth century",
+      "note": "The Russian Empire approached Japan through the North Pacific and sent Putiatin to Nagasaki in 1853 to negotiate a treaty.",
+      "en": "Russia(?:ns?)?",
+      "ja": "魯西亞|魯西亜|露西亞|露國|魯夷"
+    },
+    {
+      "name": "France",
+      "native": "拂郞察",
+      "period": "Western Europe",
+      "note": "A phonetic spelling of France. Shōin includes it among the powers that could reach Japanese waters as navigation improved."
+    },
+    {
+      "name": "Analects",
+      "native": "論語",
+      "period": "Confucian classics",
+      "note": "Conversations and sayings attributed to Confucius and his pupils. The work is one of the Four Books.",
+      "link": [
+        "Read the Analects",
+        "../four-books/#analects"
+      ]
+    },
+    {
+      "name": "Five Classics",
+      "native": "五經",
+      "period": "Classical learning",
+      "note": "The Changes, Documents, Odes, Rites and Spring and Autumn Annals. Teachers specialising in these texts held official posts in several East Asian courts.",
+      "en": "Five Classics",
+      "ja": "五[經経]"
+    },
+    {
+      "name": "Four Books",
+      "native": "四書",
+      "period": "Confucian classics",
+      "note": "The Great Learning, Doctrine of the Mean, Analects and Mencius. Zhu Xi’s commentaries shaped the study of these works in Japan."
+    },
+    {
+      "name": "Great Learning",
+      "native": "大學",
+      "period": "Four Books",
+      "note": "Originally a chapter of the Book of Rites. It connects the cultivation of one’s own conduct with the ordering of family and government.",
+      "en": "Great Learning",
+      "ja": "大[學学]",
+      "link": [
+        "Compare Great Learning T.1",
+        "../four-books/#great-T-1"
+      ]
+    },
+    {
+      "name": "Doctrine of the Mean",
+      "native": "中庸",
+      "period": "Four Books",
+      "note": "A text traditionally associated with Zisi. It treats sincerity, human nature and the cultivation of conduct appropriate to circumstances.",
+      "en": "(?:Doctrine of the )?Mean",
+      "link": [
+        "Compare Doctrine of the Mean 1.1",
+        "../four-books/#mean-1-1"
+      ]
+    },
+    {
+      "name": "Classic of Filial Piety",
+      "native": "孝經",
+      "period": "Confucian classics",
+      "note": "A dialogue between Confucius and Zengzi on obligations to parents and their place in political order.",
+      "en": "Classic of Filial Piety",
+      "ja": "孝[經経]"
+    },
+    {
+      "name": "Sui dynasty",
+      "native": "隋",
+      "period": "581–618",
+      "note": "The dynasty that reunited China after centuries of division. The Japanese court sent envoys and students to its capital.",
+      "en": "Sui"
+    },
+    {
+      "name": "Tang dynasty",
+      "native": "唐",
+      "period": "618–907",
+      "note": "The Chinese dynasty centred on Chang’an. Its court, laws and learning provided models for institutions in Japan.",
+      "en": "Tang",
+      "ja": "唐(?!山|順之|人山|虞)"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "(?<![韓陳晋晉])宋(?!玉|王|牼|句踐|ヨリ滕|人ニ非)"
+    },
+    {
+      "name": "Qing dynasty",
+      "native": "清朝",
+      "period": "1644–1912",
+      "note": "Manchu dynasty ruling China when the Opium War prompted renewed debate over coastal defences in Japan.",
+      "en": "Qing",
+      "ja": "[淸清](?:朝|國|人|儒|代)|[淸清](?=ノ|ニ|末|初|、|。)"
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "China, to 206 BCE",
+      "note": "The western state that conquered its rivals and unified the Chinese empire in 221 BCE. Its imperial dynasty collapsed soon after the First Emperor’s death.",
+      "en": "Qin",
+      "ja": "秦(?!人|漢等|大津|伴造)"
+    },
+    {
+      "name": "Sunzi",
+      "native": "孫子",
+      "period": "Military classics",
+      "note": "The strategist Sun Wu, traditionally credited with the Art of War. The name can designate either the author or the treatise.",
+      "en": "Sunzi(?:’s Art of War)?|Art of War",
+      "ja": "孫子(?:兵法)?"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書|儒|文|王)"
+    },
+    {
+      "name": "Ming dynasty",
+      "native": "明朝",
+      "period": "1368–1644",
+      "note": "The Chinese dynasty founded by Zhu Yuanzhang after the fall of the Yuan. Its court moved from Nanjing to Beijing.",
+      "en": "Ming",
+      "ja": "明(?:朝|代)|明(?=ノ|之|儒|人|末|初|清|、|。)"
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Historical spelling",
+      "note": "A phonetic rendering of Europe. In Japanese accounts of foreign affairs it also occurs shortened to 歐.",
+      "en": "Europe(?:an)?",
+      "ja": "歐羅巴(?:洲)?|歐洲"
+    },
+    {
+      "name": "Confucius",
+      "native": "孔子",
+      "period": "551–479 BCE",
+      "note": "Teacher from Lu whose conversations are collected in the Analects. Mencius regarded himself as a student of Confucius through the writings and teaching of later followers.",
+      "ja": "孔子|孔(?=孟)",
+      "link": [
+        "Compare Analects 2.4",
+        "../four-books/#analects-2-4"
+      ]
+    },
+    {
+      "name": "State of Song",
+      "native": "宋國",
+      "period": "Until 286 BCE",
+      "note": "A state centred on Shangqiu in eastern Henan. It figures in Mencius’s travels and in his discussion of what one good counsellor could do for a ruler.",
+      "en": "Song",
+      "ja": "(?<=[韓陳])宋|宋(?=王|ヨリ滕|人ニ非)",
+      "link": [
+        "Compare Mencius 3B.6",
+        "../four-books/#mencius-3B-6"
+      ]
+    },
+    {
+      "name": "Liu Song",
+      "native": "劉宋",
+      "period": "420–479",
+      "note": "Southern dynasty established by Liu Yu after the Eastern Jin, centuries before the Song of Zhao Kuangyin.",
+      "en": "Song",
+      "ja": "(?<=[晉晋])宋"
+    },
+    {
+      "name": "Qin and Han",
+      "native": "秦漢",
+      "period": "221 BCE–220 CE",
+      "note": "The dynasties that created and consolidated the imperial state in China. Han retained many Qin arrangements while modifying its laws and court institutions.",
+      "en": "Qin and Han"
+    },
+    {
+      "name": "State of Han",
+      "native": "韓",
+      "period": "403–230 BCE",
+      "note": "One of the three states that emerged from the partition of Jin. Written 韓, it was the first of the six eastern kingdoms conquered by Qin.",
+      "en": "Han",
+      "ja": "(?<=魏)韓(?=宋)"
+    },
+    {
+      "name": "State of Zhao",
+      "native": "趙",
+      "period": "403–222 BCE",
+      "note": "One of the three successor states of Jin. Its northern frontier brought its armies into close contact with mounted peoples of the steppe.",
+      "en": "Zhao",
+      "ja": "趙(?!氏|子|岐|匡|括|高|充|普|孟|盾|雲)"
+    },
+    {
+      "name": "Zhongshan",
+      "native": "中山",
+      "period": "Until 296 BCE",
+      "note": "A kingdom in present-day Hebei surrounded by powerful neighbours. Zhao conquered it in the third century BCE."
+    },
+    {
+      "name": "King Wuling of Zhao",
+      "native": "武靈王",
+      "period": "Reigned 325–299 BCE",
+      "note": "Ruler remembered for adopting the dress and mounted archery of the northern peoples in order to reform his army.",
+      "en": "King Wuling(?: of Zhao)?",
+      "ja": "(?:趙ノ)?武靈王"
+    },
+    {
+      "name": "Wang Mang",
+      "native": "王莽",
+      "period": "45 BCE–23 CE",
+      "note": "Regent who ended the Western Han and founded the Xin dynasty in 9 CE. His death in 23 was followed by restoration of the Han."
+    },
+    {
+      "name": "Yan Song",
+      "native": "嚴嵩",
+      "period": "1480–1567",
+      "note": "Grand secretary under the Ming Jiajing emperor, remembered for his long domination of court appointments and his fall from favour."
+    },
+    {
+      "name": "Tang Shunzhi",
+      "native": "唐順之",
+      "period": "1507–1560",
+      "note": "Ming essayist and official involved in coastal defence. Shōin cites his praise of Yan Song as an instance of the difficulty of breaking old ties."
+    },
+    {
+      "name": "Kōmō sakki",
+      "native": "講孟箚記",
+      "period": "1855–1856",
+      "note": "The title Shōin gives his notes on teaching Mencius in Noyama Prison. They also circulated under the title Kōmō yowa, used for this edition.",
+      "en": "Notes on Lecturing on Mencius",
+      "ja": "講孟[箚剳]記"
+    },
+    {
+      "name": "Wang Huan",
+      "native": "王驩",
+      "period": "State of Qi",
+      "note": "Official of Qi also called Zi’ao. Mencius’s refusal to discuss official business with him and his conduct at a condolence visit become tests of ritual propriety.",
+      "en": "Wang Huan|Zi’ao",
+      "ja": "王驩|子敖",
+      "link": [
+        "Compare Mencius 4B.27",
+        "../four-books/#mencius-4B-27"
+      ]
+    },
+    {
+      "name": "Han Xin",
+      "native": "韓信",
+      "period": "Died 196 BCE",
+      "note": "General who helped Liu Bang defeat Xiang Yu and found the Han dynasty. The paired abbreviation 韓白 evokes Han Xin and Bai Qi as exemplary generals.",
+      "en": "Han Xin",
+      "ja": "韓信|韓(?=白)"
+    },
+    {
+      "name": "Bai Qi",
+      "native": "白起",
+      "period": "Died 257 BCE",
+      "note": "Qin general who defeated Zhao at Changping. His surname is paired with Han Xin’s as shorthand for exceptional military command.",
+      "en": "Bai Qi",
+      "ja": "白起|(?<=韓)白"
+    },
+    {
+      "name": "Huo Guang",
+      "native": "霍光",
+      "period": "Died 68 BCE",
+      "note": "Powerful Han regent who deposed the Prince of Changyi and installed Emperor Xuan. A classic example of the powers and dangers of regency."
+    },
+    {
+      "name": "Jin Midi",
+      "native": "金日磾",
+      "period": "134–86 BCE",
+      "note": "Born a Xiongnu prince, he became a trusted official of Emperor Wu and one of the guardians appointed for the succeeding Han emperor."
+    },
+    {
+      "name": "Ouyang Xiu",
+      "native": "歐陽脩",
+      "period": "1007–1072",
+      "note": "Northern Song historian, essayist and official. His courtesy name was Yongshu, and his histories include the New History of the Five Dynasties.",
+      "en": "Ouyang Xiu|Ouyang Yongshu",
+      "ja": "歐陽[脩修]|歐陽永叔"
+    },
+    {
+      "name": "Classified Conversations",
+      "native": "朱子語類",
+      "period": "Zhu Xi, 1130–1200",
+      "note": "The Zhuzi yulei groups records of Zhu Xi’s discussions with his students by subject. The collection took shape through successive compilations after his death.",
+      "en": "(?:Zhu Xi’s )?Classified Conversations",
+      "ja": "(?:朱子)?語類"
+    },
+    {
+      "name": "Hōjō Ujinao",
+      "native": "北條氏直",
+      "period": "1562–1591",
+      "note": "Last ruler of the Odawara Hōjō. His surrender to Toyotomi Hideyoshi in 1590 ended the family’s rule in the Kantō region.",
+      "en": "(?:Hōjō )?Ujinao",
+      "ja": "(?:北[條条])?氏直"
+    },
+    {
+      "name": "Matsuda Hideharu",
+      "native": "松田英春",
+      "period": "Odawara, 1590",
+      "note": "Son of Matsuda Norihide. In Shōin’s account he tries to protect his father while revealing his secret dealings with the besiegers of Odawara.",
+      "en": "(?:Matsuda )?Hideharu",
+      "ja": "(?:松田)?英春"
+    },
+    {
+      "name": "Matsuda Norihide",
+      "native": "憲秀",
+      "period": "Died 1590",
+      "note": "Senior Hōjō retainer and father of Hideharu. Shōin examines the son’s divided obligations when his father deals with the enemy.",
+      "en": "(?:Matsuda )?Norihide",
+      "ja": "(?:松田)?憲秀"
+    },
+    {
+      "name": "Minamoto no Yoshitomo",
+      "native": "義朝",
+      "period": "1123–1160",
+      "note": "Warrior who backed Emperor Go-Shirakawa in 1156 against the side supported by his own father. Shōin asks how far fidelity to a ruler excuses disobedience to a father.",
+      "en": "(?:Minamoto no )?Yoshitomo",
+      "ja": "源?義朝"
+    },
+    {
+      "name": "Minamoto no Tameyoshi",
+      "native": "爲義",
+      "period": "1096–1156",
+      "note": "Father of Yoshitomo. Defeated in the Hōgen conflict, he surrendered and was executed.",
+      "en": "(?:Minamoto no )?Tameyoshi",
+      "ja": "源?爲義"
+    },
+    {
+      "name": "Hōgen conflict",
+      "native": "保元ノ亂",
+      "period": "1156",
+      "note": "Struggle in Kyoto between supporters of reigning emperor Go-Shirakawa and retired emperor Sutoku. It divided both the Minamoto and the Taira families."
+    },
+    {
+      "name": "Taira no Masakado",
+      "native": "平將門",
+      "period": "Died 940",
+      "note": "Warrior who established a rival court in eastern Japan and assumed the title of new emperor. His rebellion was suppressed in 940.",
+      "en": "(?:Taira no )?Masakado",
+      "ja": "平?將門"
+    },
+    {
+      "name": "Hōjō",
+      "native": "北條",
+      "period": "Medieval Japan",
+      "note": "The Kamakura Hōjō held the regency for the Minamoto shoguns and their successors. The later lords of Odawara, including Ujinao, were a separate family that adopted the name.",
+      "en": "Hōjō",
+      "ja": "北[條条](?!氏直|義時)"
+    },
+    {
+      "name": "Ashikaga",
+      "native": "足利",
+      "period": "1336–1573",
+      "note": "Warrior house that founded the Muromachi shogunate in Kyoto. Ashikaga Takauji’s break with Emperor Go-Daigo brought rival imperial lines into conflict."
+    },
+    {
+      "name": "Toyotomi",
+      "native": "豐臣",
+      "period": "Late sixteenth century",
+      "note": "Name granted by the court to Hideyoshi, whose campaigns brought the country under his rule. His son Hideyori’s line ended at Osaka in 1615.",
+      "en": "Toyotomi(?: Hideyoshi)?",
+      "ja": "豐臣(?:太閣|秀吉)?"
+    },
+    {
+      "name": "Tokugawa",
+      "native": "德川",
+      "period": "1603–1868",
+      "note": "House that held the shogunate at Edo from Ieyasu to Yoshinobu. Branches at Owari, Kii and Mito were known as the Three Houses.",
+      "en": "Tokugawa",
+      "ja": "[德徳]川"
+    },
+    {
+      "name": "Oda",
+      "native": "織田",
+      "period": "Sixteenth century",
+      "note": "Warrior house of Nobunaga, who displaced the last Ashikaga shogun in 1573. His conquests passed largely to Hideyoshi."
+    },
+    {
+      "name": "Maeda",
+      "native": "前田",
+      "period": "Kaga domain",
+      "note": "House based at Kanazawa. Service to the Maeda after the fall of Odawara enters Shōin’s criticism of Matsuda Hideharu."
+    },
+    {
+      "name": "Tsugaru",
+      "native": "津輕",
+      "period": "Northern Honshū",
+      "note": "Region in western Aomori facing the strait between Honshū and Ezo. The Hirosaki domain was governed by the Tsugaru family.",
+      "en": "Tsugaru",
+      "ja": "津[輕軽]"
+    },
+    {
+      "name": "Nanbu",
+      "native": "南部",
+      "period": "Northern Honshū",
+      "note": "The Nanbu family governed much of northern Mutsu, including the domains of Morioka and Hachinohe."
+    },
+    {
+      "name": "Sendai",
+      "native": "仙臺",
+      "period": "Mutsu province",
+      "note": "Date family domain on the Pacific coast of northeastern Honshū.",
+      "en": "Sendai",
+      "ja": "仙[臺台]"
+    },
+    {
+      "name": "Tokushi yoron",
+      "native": "讀史餘論",
+      "period": "Arai Hakuseki, 1712",
+      "note": "Further Thoughts on Reading History traces successive changes of political authority in Japan. Shōin cites Hakuseki’s quotation of a passage on the execution of Tameyoshi.",
+      "en": "Further Thoughts on Reading History"
+    },
+    {
+      "name": "Hōgen monogatari",
+      "native": "保元物語",
+      "period": "Medieval military tale",
+      "note": "The Tale of Hōgen recounts the succession struggle of 1156. Shōin takes up its judgment on the order that Yoshitomo execute his father.",
+      "en": "Tale of Hōgen"
+    },
+    {
+      "name": "Yūshūroku",
+      "native": "幽囚錄",
+      "period": "Yoshida Shōin, 1854",
+      "note": "Record of Imprisonment, written at Noyama after the failed attempt to leave Japan at Shimoda. Shōin argued for training in navigation and for a new maritime policy.",
+      "en": "Record of Imprisonment",
+      "link": [
+        "Read Yūshūroku",
+        "../yushuroku/"
+      ]
+    },
+    {
+      "name": "Edo gokki",
+      "native": "江戶獄記",
+      "period": "Yoshida Shōin",
+      "note": "Shōin’s account of the jail in Edo. He recorded practices he hoped could improve the conditions of prisoners in Hagi.",
+      "en": "Record of the Edo Prison",
+      "link": [
+        "Compare the prison account in Kaikoroku",
+        "../kaikoroku/#part-4"
+      ]
+    },
+    {
+      "name": "Noyama gokki",
+      "native": "野山獄記",
+      "period": "Yoshida Shōin",
+      "note": "An account of the prison at Hagi. Shōin sought to show how long some inmates had been confined and make a case for their release.",
+      "en": "Record of Noyama Prison"
+    },
+    {
+      "name": "Proposals for a Hall of Blessing",
+      "native": "福堂策",
+      "period": "Yoshida Shōin",
+      "note": "Two proposals for reforming the treatment of prisoners. The name Fukudō expresses the good that Shōin believed a prison could do for its inmates.",
+      "en": "(?:two )?proposals for a Hall of Blessing"
+    },
+    {
+      "name": "Juyitang ji",
+      "native": "居易堂集",
+      "period": "Xu Fang, 1622–1694",
+      "note": "Collected writings of the Ming loyalist Xu Fang, known as Sizhai. Shōin read the collection in prison in a copy lent by a friend.",
+      "en": "Collected Writings from the Juyi Hall"
+    },
+    {
+      "name": "Address as Heir",
+      "native": "世子告文",
+      "period": "Chōshū domain",
+      "note": "An address by a Mōri heir. Shōin recalls reading it to an audience of prisoners and guards at Noyama."
+    },
+    {
+      "native": "子路",
+      "name": "Zilu",
+      "period": "Lu · died 480 BCE",
+      "note": "Also called Jilu (季路). The Analects ranks him among the disciples skilled in government. His courage and readiness to speak his mind made him a demanding companion for Confucius. He died defending his lord during a coup in Wei.",
+      "en": "Zhong\\ You|Chung\\ Yu|Chi\\-lu|Zilu",
+      "ja": "仲由|子路|季路",
+      "link": [
+        "Compare Analects 11.21",
+        "../four-books/#analects-11-21"
+      ]
+    },
+    {
+      "native": "子夏",
+      "name": "Zixia",
+      "period": "Late sixth to fifth century BCE",
+      "note": "A disciple known for his command of the classics, especially the Odes. Sima Qian says he later taught at Xihe and counted Marquis Wen of Wei among his pupils. He and Ziyou disagreed over how to teach beginners.",
+      "en": "Bu\\ Shang|Zixia",
+      "ja": "卜商|子夏",
+      "link": [
+        "Compare Analects 19.12",
+        "../four-books/#analects-19-12"
+      ]
+    },
+    {
+      "native": "子游",
+      "name": "Ziyou",
+      "period": "Wu · fifth century BCE",
+      "note": "Also called Yan You (言游). Among Confucius’s ten outstanding disciples, Ziyou and Zixia excelled in the study of texts (文學). In the Record of Rites, Ziyou’s question prompts Confucius to describe the Great Unity (大同), a world held in common. Later generations honored him as the “Master of the South” (南方夫子).",
+      "en": "Master\\ of\\ the\\ South|Yan\\ Yan|Yan\\ You|Yen\\ Yu|Ziyou",
+      "ja": "南方夫子|子游|子遊|言偃|言游|言遊",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2-2"
+      ]
+    },
+    {
+      "native": "子張",
+      "name": "Zizhang",
+      "period": "Chen · fifth century BCE",
+      "note": "A younger disciple of Confucius who became a teacher in his own right. He argued for generosity in choosing friends, even toward people of lesser ability. Confucius calls him Shi (師). His friends shorten Zizhang to Zhang (張).",
+      "en": "Zhuansun\\ Shi|Zizhang",
+      "ja": "顓孫師|子張",
+      "link": [
+        "Compare Analects 19.3",
+        "../four-books/#analects-19-3"
+      ]
+    },
+    {
+      "native": "伯牛",
+      "name": "Boniu",
+      "period": "Lu · sixth to fifth century BCE",
+      "note": "Also called Ran Boniu. The Analects names him among four disciples distinguished for their conduct. Little of his teaching survives. Confucius’s lament at his sickbed gives a sense of how highly his teacher valued him.",
+      "en": "Ran\\ Boniu|Ran\\ Geng|Ran\\ Niu|Bo\\ Niu|Po\\-niu|Boniu",
+      "ja": "冉伯牛|伯牛|冉牛|冉耕",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2-2"
+      ]
+    },
+    {
+      "native": "宰我",
+      "name": "Zai Wo",
+      "period": "Lu · sixth to fifth century BCE",
+      "note": "Wo is short for his courtesy name Ziwo (子我). Renowned for eloquence, he presses Confucius on a difficult question of ritual. If a year completes the cycle of the seasons, why mourn a parent for three?",
+      "en": "Zai\\ Wo|Zai\\ Yu",
+      "ja": "子我|宰予|宰我",
+      "link": [
+        "Compare Analects 17.21",
+        "../four-books/#analects-17-21"
+      ]
+    },
+    {
+      "native": "公冶長",
+      "name": "Gongye Chang",
+      "period": "Fifth century BCE",
+      "note": "A disciple of Confucius and his son-in-law. The Analects says he had been imprisoned through no fault of his own. Confucius’s decision to give him his daughter in marriage made the distinction between imprisonment and guilt a matter of family honor.",
+      "en": "Gongye\\ Chang|Gongye",
+      "ja": "公冶長|公冶",
+      "link": [
+        "Compare Analects 5.1",
+        "../four-books/#analects-5-1"
+      ]
+    },
+    {
+      "native": "孟子",
+      "name": "Mencius",
+      "period": "Zou · traditionally 372–289 BCE",
+      "note": "The philosopher known in Chinese as Mengzi, “Master Meng.” He argued that everyone has the beginnings of goodness and that rulers must give people the means to nurture it. Later Confucians revered him as the “Second Sage,” next to Confucius himself.",
+      "ja": "孟子(?!反)|孟軻|(?<=孔)孟",
+      "link": [
+        "Compare Mencius 2A.6",
+        "../four-books/#mencius-2A-6"
+      ]
+    },
+    {
+      "native": "樂正子",
+      "name": "Yuezhengzi",
+      "period": "Fourth century BCE",
+      "note": "A pupil of Mencius whose prospective appointment to power in Lu delighted his teacher. Mencius stakes his hopes for the state on one quality in Ke, his willingness to welcome good advice from others.",
+      "en": "Yuezhengzi|Yuezheng Ke",
+      "ja": "樂正子|樂正克",
+      "link": [
+        "Compare Mencius 6B.13",
+        "../four-books/#mencius-6B-13"
+      ]
+    },
+    {
+      "native": "梁襄王",
+      "name": "King Xiang of Liang",
+      "period": "Wei · reigned 318–296 BCE",
+      "note": "Son and successor of King Hui. His kingdom faced growing pressure from Qin. When he asks who can unite the realm, Mencius answers that the people will rally to a ruler who takes no pleasure in killing.",
+      "en": "King Xiang(?: of Liang)?",
+      "ja": "梁?襄王",
+      "link": [
+        "Compare Mencius 1A.6",
+        "../four-books/#mencius-1A-6"
+      ]
+    },
+    {
+      "native": "鄒穆公",
+      "name": "Duke Mu of Zou",
+      "period": "Zou · Warring States period",
+      "note": "Ruler of the small state of Zou, the homeland of Mencius. After a clash with Lu he asked why his people had let their officers die. Mencius reminded him that during a famine those same officers had let the people starve.",
+      "en": "Duke\\ Mu\\ of\\ Zou|Duke\\ Mu",
+      "ja": "鄒穆公|穆公",
+      "link": [
+        "Compare Mencius 1B.12",
+        "../four-books/#mencius-1B-12"
+      ]
+    },
+    {
+      "native": "魯繆公",
+      "name": "Duke Mu of Lu",
+      "period": "Lu · fourth century BCE",
+      "note": "A ruler of Lu who sought out Zisi, the grandson of Confucius. Mencius uses their encounters to ask what a ruler owes an independent teacher and whether differences of rank allow for friendship.",
+      "en": "Duke\\ Mu\\ of\\ Lu|Duke\\ Mu",
+      "ja": "魯穆公|魯繆公|穆公|繆公",
+      "link": [
+        "Compare Mencius 5B.6",
+        "../four-books/#mencius-5B-6-4"
+      ]
+    },
+    {
+      "native": "陳相",
+      "name": "Chen Xiang",
+      "period": "Fourth century BCE",
+      "note": "A pupil of Chen Liang who joined the agricultural teacher Xu Xing. He presents Xu’s case for rulers working in the fields. Mencius asks him who makes the pots and tools that even a self-sufficient farmer needs.",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4-3"
+      ]
+    },
+    {
+      "native": "夷之",
+      "name": "Yi Zhi",
+      "period": "Mohist · Warring States period",
+      "note": "An advocate of the Mohist ideal of impartial care. Pressed by Mencius about his parents’ lavish burial, he argues that love need make no distinctions even if one begins by putting it into practice at home.",
+      "en": "Master\\ Yi|Mohist\\ Yi|Yi\\ Zhi",
+      "ja": "夷之|夷子",
+      "link": [
+        "Compare Mencius 3A.5",
+        "../four-books/#mencius-3A-5"
+      ]
+    },
+    {
+      "native": "匡章",
+      "name": "Kuang Zhang",
+      "period": "Qi · fourth century BCE",
+      "note": "A general of Qi who led the invasion of Yan in 314 BCE. His estrangement from his father damaged his reputation. Mencius defends him by distinguishing a quarrel over principle from neglect of one’s parents.",
+      "ja": "匡章|章子",
+      "link": [
+        "Compare Mencius 4B.30",
+        "../four-books/#mencius-4B-30"
+      ]
+    },
+    {
+      "native": "陳仲子",
+      "name": "Chen Zhongzi",
+      "period": "Qi · Warring States period",
+      "note": "An aristocrat of Qi who refused to live on his brother’s income and supported himself by weaving sandals. Mencius asks how far such scruples can go. Could anyone be sure who built his house or grew his grain?",
+      "en": "(?:Chen )?Zhongzi",
+      "ja": "陳?仲子",
+      "link": [
+        "Compare Mencius 3B.10",
+        "../four-books/#mencius-3B-10"
+      ]
+    },
+    {
+      "native": "子產",
+      "name": "Zichan",
+      "period": "Zheng · died 522 BCE",
+      "note": "Chief minister of Zheng, a small state between Jin and Chu. He won a reputation for diplomacy and for making the penal laws public. Mencius asks whether a kindly official who ferries people across a river should have built bridges instead.",
+      "en": "Gongsun\\ Qiao|Zichan",
+      "ja": "公孫僑|子產",
+      "link": [
+        "Compare Mencius 4B.2",
+        "../four-books/#mencius-4B-2"
+      ]
+    },
+    {
+      "native": "晏嬰",
+      "name": "Yan Ying",
+      "period": "Qi · died 500 BCE",
+      "note": "A minister and diplomat of Qi celebrated for speaking frankly to his rulers. The collection of stories and speeches known as the Yanzi Chunqiu bears his name. Confucius praises his ability to sustain respect in a long friendship.",
+      "en": "Yan\\ Pingzhong|Yan\\ Ying|Yanzi",
+      "ja": "晏平仲|晏嬰|晏子",
+      "link": [
+        "Compare Analects 5.16",
+        "../four-books/#analects-5-16"
+      ]
+    },
+    {
+      "native": "季孫宿",
+      "name": "Jisun Su",
+      "period": "Lu · died 535 BCE",
+      "note": "Son of Jisun Xingfu and head of the Ji family. He helped divide Lu’s armies between the three great lineages. His own house eventually controlled half of the levy, a measure of its power over the duke.",
+      "en": "Jisun\\ Su|Ji\\ Wuzi",
+      "ja": "季孫宿|季武子"
+    },
+    {
+      "native": "左丘明",
+      "name": "Zuo Qiuming",
+      "period": "Traditional attribution · dates uncertain",
+      "note": "Tradition associates this name with the Zuo Commentary on the Spring and Autumn Annals. Confucius names a man called Zuo Qiuming who shared his distaste for false friendliness. Whether the two can be identified remains uncertain.",
+      "link": [
+        "Compare Analects 5.24",
+        "../four-books/#analects-5-24"
+      ]
+    },
+    {
+      "native": "齊景公",
+      "name": "Duke Jing of Qi",
+      "period": "Qi · ruled 547–490 BCE",
+      "note": "A long-reigning ruler remembered for his exchanges with Yan Ying. Under him the Chen lineage, later called Tian, was gaining influence. The Analects also records his questions to Confucius.",
+      "en": "Duke\\ Jing\\ of\\ Qi|Duke\\ Jing",
+      "ja": "齊景公|景公",
+      "link": [
+        "Compare Analects 12.11",
+        "../four-books/#analects-12-11"
+      ]
+    },
+    {
+      "native": "鮑叔牙",
+      "name": "Bao Shuya",
+      "period": "Qi · late 8th and early 7th centuries BCE",
+      "note": "He helped the exiled prince Xiaobai become Duke Huan of Qi and recommended his friend Guan Zhong as minister, even though Guan had backed a rival prince. Their friendship became proverbial for recognizing another person’s true worth.",
+      "en": "Bao\\ Shuya|Bao\\ Shu",
+      "ja": "鮑叔牙|鮑叔"
+    },
+    {
+      "native": "衛靈公",
+      "name": "Duke Ling of Wei",
+      "period": "Wei · 540–493 BCE",
+      "note": "The ruler of Wei during several of Confucius’s stays there. He relied on capable ministers despite his own reputation for misconduct. His son Kuaikui’s flight after a plot against Nanzi left a disputed succession.",
+      "en": "Duke\\ Ling\\ of\\ Wei|Duke\\ Ling",
+      "ja": "衛靈公|衞靈公|靈公",
+      "link": [
+        "Compare Analects 15.1",
+        "../four-books/#analects-15-1"
+      ]
+    },
+    {
+      "native": "南子",
+      "name": "Nanzi",
+      "period": "Wei · died 480 BCE",
+      "note": "A princess of Song and influential consort of Duke Ling of Wei. A struggle with the heir Kuaikui helped precipitate a succession crisis. Zilu’s dismay when Confucius visited her hints at the risks of dealing with her at court.",
+      "en": "Nan\\-tsze|Nan\\ Zi|Nanzi",
+      "link": [
+        "Compare Analects 6.26",
+        "../four-books/#analects-6-26"
+      ]
+    },
+    {
+      "native": "陽虎",
+      "name": "Yang Hu",
+      "period": "Lu · active around 505–500 BCE",
+      "note": "A retainer of the Ji family who briefly controlled his own patrons and much of Lu. His rise illustrates how power passed from dukes to ministers and then to their servants. The Analects shows him trying to recruit Confucius.",
+      "en": "Yang\\ Huo|Yang\\ Hu",
+      "ja": "陽虎|陽貨",
+      "link": [
+        "Compare Analects 17.1",
+        "../four-books/#analects-17-1"
+      ]
+    },
+    {
+      "native": "衛",
+      "name": "State of Wei",
+      "period": "Northern Henan · until 209 BCE",
+      "note": "An old Zhou state, sometimes spelled Wey. Confucius spent time at this court. The similarly pronounced 魏, also called Liang, was a different state to the west.",
+      "en": "Wei",
+      "ja": "[衞衛](?!生|兵)",
+      "link": [
+        "Compare Analects 13.3",
+        "../four-books/#analects-13-3"
+      ]
+    },
+    {
+      "native": "魏",
+      "name": "State of Wei or Liang",
+      "period": "Warring States · conquered 225 BCE",
+      "note": "One of the three kingdoms to emerge from the division of Jin. Its capital at Daliang gave the state its other name. The court of King Hui at the opening of Mencius belongs to this Wei (魏). Confucius had visited a different Wei (衛).",
+      "en": "Wei",
+      "ja": "魏(?!源|氏|徵)",
+      "link": [
+        "Compare Mencius 1A.1",
+        "../four-books/#mencius-1A-1"
+      ]
+    },
+    {
+      "native": "魯",
+      "name": "State of Lu",
+      "period": "Shandong · until 249 BCE",
+      "note": "Home of Confucius. The ruling house traced its descent to the Duke of Zhou. The Three Huan families exercised much of the power nominally held by the duke.",
+      "en": "Lu",
+      "ja": "魯(?!西|國船|夷)",
+      "link": [
+        "Compare Analects 13.7",
+        "../four-books/#analects-13-7"
+      ]
+    },
+    {
+      "native": "齊",
+      "name": "State of Qi",
+      "period": "Shandong · conquered 221 BCE",
+      "note": "A wealthy eastern state centered on Linzi. In the Analects its great age is that of Duke Huan and his minister Guan Zhong. By the time Mencius visited King Xuan, the Tian family had replaced the old ruling house.",
+      "en": "Qi",
+      "ja": "(?<![叔伯])齊(?!宣|桓|威|景|[家一])",
+      "link": [
+        "Compare Mencius 1A.7",
+        "../four-books/#mencius-1A-7"
+      ]
+    },
+    {
+      "native": "鄭",
+      "name": "State of Zheng",
+      "period": "Henan · conquered 375 BCE",
+      "note": "A central state whose ministers had to steer between Jin and Chu. In the Analects, its music stands for a popular style the Master feared would displace court music.",
+      "en": "Zheng",
+      "link": [
+        "Compare Analects 17.18",
+        "../four-books/#analects-17-18"
+      ]
+    },
+    {
+      "native": "陳",
+      "name": "State of Chen",
+      "period": "Henan · conquered 478 BCE",
+      "note": "An eastern state associated with the descendants of Shun. Accounts of Confucius’s travels recall a desperate shortage of food between Chen and Cai.",
+      "en": "Chen",
+      "ja": "陳(?=宋|蔡|ニ|ノ國|國|、|。)",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2"
+      ]
+    },
+    {
+      "native": "蔡",
+      "name": "State of Cai",
+      "period": "Central China · conquered 447 BCE",
+      "note": "A Zhou state that changed its seat under pressure from Chu. The ordeal between Chen and Cai became a test of the disciples’ steadfastness.",
+      "en": "Cai",
+      "ja": "蔡(?!氏)",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2"
+      ]
+    },
+    {
+      "native": "楚",
+      "name": "State of Chu",
+      "period": "Middle Yangtze · conquered 223 BCE",
+      "note": "A great southern kingdom that expanded northwards into the central plains. Mencius uses the obvious disparity between Chu and little Zou to expose a king’s overconfidence.",
+      "en": "Chu",
+      "link": [
+        "Compare Mencius 1A.7",
+        "../four-books/#mencius-1A-7-17"
+      ]
+    },
+    {
+      "native": "滕",
+      "name": "State of Teng",
+      "period": "Southern Shandong · Zhou period",
+      "note": "A small neighbor of Lu. Mencius advises its duke about mourning, land distribution and survival between two large powers.",
+      "en": "Teng",
+      "link": [
+        "Compare Mencius 1B.13",
+        "../four-books/#mencius-1B-13"
+      ]
+    },
+    {
+      "native": "鄒",
+      "name": "Zou",
+      "period": "Southern Shandong · Zhou period",
+      "note": "The home state of Mencius, near modern Zoucheng. Its small size made it vulnerable to larger neighbors. In a clash with nearby Lu, the failure of its people to defend their officers became a lesson in the ties between rulers and subjects.",
+      "link": [
+        "Compare Mencius 1B.12",
+        "../four-books/#mencius-1B-12"
+      ]
+    },
+    {
+      "native": "燕",
+      "name": "State of Yan",
+      "period": "Beijing region · conquered 222 BCE",
+      "note": "A northern kingdom whose succession crisis led Qi to invade. Mencius distinguishes rescuing people from annexing their land.",
+      "en": "Yan",
+      "ja": "燕(?!居|子)",
+      "link": [
+        "Compare Mencius 1B.10",
+        "../four-books/#mencius-1B-10"
+      ]
+    },
+    {
+      "native": "薛",
+      "name": "Xue",
+      "period": "Southern Shandong · Zhou period",
+      "note": "A small state near Teng, later a territory of Qi. Mencius recalls the gifts he was offered here as he prepared for danger.",
+      "link": [
+        "Compare Mencius 2B.3",
+        "../four-books/#mencius-2B-3"
+      ]
+    },
+    {
+      "native": "黃河",
+      "name": "Yellow River",
+      "period": "Northern China",
+      "note": "The great river of the northern plains. In early texts “the River” (河) often means the Yellow River. Its shifting course and destructive floods help explain the lasting prestige of Yu, the legendary master of the waters.",
+      "ja": "河水|黃河",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4-7"
+      ]
+    },
+    {
+      "native": "牛山",
+      "name": "Ox Mountain",
+      "period": "Near Linzi · Shandong",
+      "note": "The once wooded hill whose trees were cut and new shoots grazed away. Mencius turns its ruined slopes into a warning against inferring an original nature from a damaged state.",
+      "en": "Niu\\ Mountain|Ox\\ Mountain|Mount\\ Niu",
+      "link": [
+        "Compare Mencius 6A.8",
+        "../four-books/#mencius-6A-8"
+      ]
+    },
+    {
+      "native": "堯",
+      "name": "Yao",
+      "period": "Legendary sage ruler",
+      "note": "A sage king celebrated for choosing Shun over his own son. His example became central to debates about whether a ruler can choose a successor. Mencius insists that even Yao could only recommend Shun. Heaven and the people had to accept him.",
+      "ja": "堯(?!曰篇)",
+      "link": [
+        "Compare Mencius 5A.5",
+        "../four-books/#mencius-5A-5"
+      ]
+    },
+    {
+      "native": "舜",
+      "name": "Shun",
+      "period": "Legendary sage ruler",
+      "note": "A sage king said to have risen from the fields to succeed Yao. His devotion to a family that tried to kill him made him the great exemplar of filial piety. Mencius devotes much of Book 5A to the difficulties of that example.",
+      "ja": "帝舜|虞舜|舜",
+      "link": [
+        "Compare Mencius 5A.1",
+        "../four-books/#mencius-5A-1"
+      ]
+    },
+    {
+      "native": "禹",
+      "name": "Yu the Great",
+      "period": "Legendary founder of Xia",
+      "note": "The hero who brought the great flood under control by opening channels for the waters. Tradition makes him the successor of Shun and founder of the Xia dynasty. With the accession of his son Qi, rule passed from father to son.",
+      "en": "Yu(?: the Great)?",
+      "ja": "夏禹|大禹|禹",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4-7"
+      ]
+    },
+    {
+      "native": "皋陶",
+      "name": "Gao Yao",
+      "period": "Legendary antiquity",
+      "note": "An early model of impartial justice, said to have served as Shun’s judge. A pupil asks Mencius what Gao Yao would do if the emperor’s father killed a man. The judge, he answers, would simply arrest him.",
+      "en": "Gao\\ Yao|Kao\\ Yao",
+      "ja": "皋陶|皐陶",
+      "link": [
+        "Compare Mencius 7A.35",
+        "../four-books/#mencius-7A-35"
+      ]
+    },
+    {
+      "native": "瞽瞍",
+      "name": "Gusou",
+      "period": "Legendary antiquity",
+      "note": "Shun’s blind father. His hostility makes him a difficult test case for the limits of filial duty. The name itself means a blind old man.",
+      "en": "Koo\\-sow|Gu\\ Sou|Gusou",
+      "ja": "瞽叟|瞽瞍",
+      "link": [
+        "Compare Mencius 5A.4",
+        "../four-books/#mencius-5A-4"
+      ]
+    },
+    {
+      "native": "象",
+      "name": "Xiang",
+      "period": "Legendary antiquity",
+      "note": "Shun’s jealous half brother. Mencius is pressed to explain how Shun could give a domain to a man who had tried to kill him.",
+      "ja": "(?<!氣)象(?!山|形)",
+      "link": [
+        "Compare Mencius 5A.3",
+        "../four-books/#mencius-5A-3"
+      ]
+    },
+    {
+      "native": "契",
+      "name": "Xie",
+      "period": "Ancestral traditions of Shang",
+      "note": "In accounts of Shun’s reign, Xie teaches the relations that make communal life possible. He was revered as an ancestor of the Shang.",
+      "en": "Hsieh|Xie",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4-8"
+      ]
+    },
+    {
+      "native": "益",
+      "name": "Yi",
+      "period": "Legendary antiquity",
+      "note": "A companion of Yu in the conquest of the flood and his chosen successor. The people turned to Yu’s son Qi instead. His name resembles that of Bo Yi (伯夷), the recluse remembered for refusing to serve Zhou.",
+      "en": "Bo\\ Yi|Yi",
+      "ja": "伯益|益",
+      "link": [
+        "Compare Mencius 5A.6",
+        "../four-books/#mencius-5A-6-2"
+      ]
+    },
+    {
+      "native": "神農",
+      "name": "Shennong",
+      "period": "Legendary antiquity",
+      "note": "A culture hero credited with teaching agriculture and, in later tradition, discovering the properties of medicinal plants. Xu Xing and his followers invoke him when they argue that rulers should grow their own food.",
+      "en": "Divine\\ Farmer|Shen\\ Nong|Shennong",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4"
+      ]
+    },
+    {
+      "native": "夏",
+      "name": "Xia dynasty",
+      "period": "Traditional first dynasty",
+      "note": "Later texts place Xia between Yu’s flood works and the rise of Shang. Its precise relation to archaeological cultures remains disputed.",
+      "en": "Xia",
+      "ja": "夏(?!季|至|月|日)",
+      "link": [
+        "Compare Analects 3.9",
+        "../four-books/#analects-3-9"
+      ]
+    },
+    {
+      "native": "桀",
+      "name": "Jie of Xia",
+      "period": "Traditional last king of Xia",
+      "note": "A conventional example of destructive rule. Later arguments for overthrowing a tyrant often pair his defeat by Tang with King Wu’s conquest of Shang.",
+      "en": "Jie(?: of Xia)?",
+      "ja": "夏桀|桀",
+      "link": [
+        "Compare Mencius 1B.8",
+        "../four-books/#mencius-1B-8"
+      ]
+    },
+    {
+      "native": "湯",
+      "name": "Tang of Shang",
+      "period": "Traditional founder of Shang",
+      "note": "The founder of Shang, remembered for overthrowing the tyrant Jie of Xia. In Mencius, people suffering under oppressive rulers long for Tang to come to their aid. Their welcome is the sign that his campaigns are just.",
+      "en": "Tang(?: of Shang)?",
+      "link": [
+        "Compare Mencius 3B.5",
+        "../four-books/#mencius-3B-5-4"
+      ]
+    },
+    {
+      "native": "太甲",
+      "name": "Taijia",
+      "period": "Early Shang tradition",
+      "note": "A king sent away by Yi Yin to reform his conduct and later restored to power. His story raises the question of when a minister can overrule his sovereign.",
+      "en": "Tai\\ Jia|Taijia",
+      "link": [
+        "Compare Mencius 7A.31",
+        "../four-books/#mencius-7A-31"
+      ]
+    },
+    {
+      "native": "殷",
+      "name": "Shang dynasty",
+      "period": "About 1600–1046 BCE",
+      "note": "The royal house overthrown by Zhou. Inscriptions on oracle bones from its last capital near Anyang are the earliest extensive records of Chinese writing. The Four Books repeatedly ask why this once powerful house lost Heaven’s favor.",
+      "en": "Yin|Shang",
+      "ja": "殷(?!勤)",
+      "link": [
+        "Compare Analects 2.23",
+        "../four-books/#analects-2-23-2"
+      ]
+    },
+    {
+      "native": "紂",
+      "name": "King Zhou of Shang",
+      "period": "End of Shang · eleventh century BCE",
+      "note": "The last Shang king, condemned as a tyrant. Mencius argues that his destruction of humaneness and rightness cost him his standing as a ruler. Here Zhou writes 紂, distinct from the succeeding dynasty 周.",
+      "en": "(?:King )?Zhou(?: of Shang)?",
+      "ja": "商紂|紂王|紂",
+      "link": [
+        "Compare Mencius 1B.8",
+        "../four-books/#mencius-1B-8"
+      ]
+    },
+    {
+      "native": "微子",
+      "name": "Weizi",
+      "period": "End of Shang · eleventh century BCE",
+      "note": "An elder brother of the last Shang king and, by tradition, the founder of the ruling house of Song. The Analects honors his withdrawal from court alongside two very different responses to the king’s cruelty.",
+      "en": "Viscount\\ of\\ Wei|Weizi\\ Qi|Weizi",
+      "ja": "微子啟|微子",
+      "link": [
+        "Compare Analects 18.1",
+        "../four-books/#analects-18-1"
+      ]
+    },
+    {
+      "native": "箕子",
+      "name": "Jizi",
+      "period": "End of Shang · eleventh century BCE",
+      "note": "A kinsman of the last Shang king who survived his rule in servitude. Tradition associates him with the Great Plan chapter of the Documents.",
+      "en": "Viscount\\ of\\ Ji|Jizi",
+      "link": [
+        "Compare Analects 18.1",
+        "../four-books/#analects-18-1"
+      ]
+    },
+    {
+      "native": "比干",
+      "name": "Bi Gan",
+      "period": "End of Shang · eleventh century BCE",
+      "note": "A kinsman remembered for dying after remonstrating with the last Shang king. His fate made him a model of dangerous loyalty.",
+      "en": "Bi\\ Gan|Bigan",
+      "link": [
+        "Compare Analects 18.1",
+        "../four-books/#analects-18-1"
+      ]
+    },
+    {
+      "native": "周",
+      "name": "Zhou dynasty",
+      "period": "About 1046–256 BCE",
+      "note": "The dynasty that replaced Shang. Confucius particularly admired the rites, music and institutions of its early kings. After the court moved east in 770 BCE, regional rulers increasingly held the military and political power.",
+      "en": "Zhou(?: dynasty)?",
+      "ja": "周(?!公|子|敦|濂|防|書|易|禮|旋|圍|密)",
+      "link": [
+        "Compare Analects 3.14",
+        "../four-books/#analects-3-14"
+      ]
+    },
+    {
+      "native": "太王",
+      "name": "King Tai",
+      "period": "Ancestor of Zhou",
+      "note": "Grandfather of King Wen and an ancestor of the Zhou royal house. He is said to have left Bin to spare his people a war over land. Their decision to follow him to Mount Qi made the story a lesson in how rulers win allegiance.",
+      "en": "Gugong\\ Danfu|King\\ Tai",
+      "ja": "古公亶父|大王|太王",
+      "link": [
+        "Compare Mencius 1B.15",
+        "../four-books/#mencius-1B-15"
+      ]
+    },
+    {
+      "native": "泰伯",
+      "name": "Taibo",
+      "period": "Ancestral traditions of Zhou",
+      "note": "The eldest son of King Tai and, by tradition, an ancestor of the kings of Wu. Confucius praises his willingness to give up power. Later accounts explain that his withdrawal cleared the way for the line of King Wen.",
+      "en": "Tai\\ Bo|Taibo",
+      "ja": "太伯|泰伯",
+      "link": [
+        "Compare Analects 8.1",
+        "../four-books/#analects-8-1"
+      ]
+    },
+    {
+      "native": "成王",
+      "name": "King Cheng",
+      "period": "Western Zhou · eleventh century BCE",
+      "note": "King Wu’s young successor. His uncle the Duke of Zhou ruled as regent and helped consolidate the conquest of Shang. Later writers remembered the reigns of Cheng and his son Kang together as an age of peace.",
+      "en": "King\\ Cheng\\ of\\ Zhou|King\\ Cheng",
+      "ja": "周成王|成王"
+    },
+    {
+      "native": "叔齊",
+      "name": "Shu Qi",
+      "period": "Traditionally late Shang and early Zhou",
+      "note": "The brother of Bo Yi. Each is said to have refused his father’s throne in favor of the other. Their rejection of the Zhou conquest made them models of fidelity.",
+      "en": "Shu Qi|Shuqi",
+      "link": [
+        "Compare Analects 7.14",
+        "../four-books/#analects-7-14-2"
+      ]
+    },
+    {
+      "native": "百里奚",
+      "name": "Baili Xi",
+      "period": "Qin · seventh century BCE",
+      "note": "A minister credited with helping Duke Mu build the power of Qin. His rise from obscurity became proverbial. Mencius disputes the story that he sold himself for five sheepskins to gain access to the ruler.",
+      "en": "Baili\\ Xi|Po\\-le\\ He",
+      "ja": "百里傒|百里奚",
+      "link": [
+        "Compare Mencius 5A.9",
+        "../four-books/#mencius-5A-9"
+      ]
+    },
+    {
+      "native": "尹焞",
+      "name": "Yin Tun",
+      "period": "Song · 1071–1142",
+      "note": "A close pupil of Cheng Yi who taught through the upheaval that divided Northern from Southern Song. Zhu Xi often quotes his concise judgments on how students might put the classics into practice.",
+      "en": "Master\\ Yin|Yin\\ Tun|Hejing",
+      "ja": "和靖|尹氏|尹焞"
+    },
+    {
+      "native": "詩經",
+      "name": "Classic of Poetry",
+      "period": "Ancient collection · 305 poems",
+      "note": "Also called the Songs or Odes. Students learned to quote a line in a new setting. Commentators often recover its earlier context to show how an argument has changed it.",
+      "en": "(?:Book of )?Odes",
+      "ja": "詩經|詩(?=曰|ニ曰|云|ニ云|ノ曰|ニ云フ)",
+      "link": [
+        "Compare Analects 2.2",
+        "../four-books/#analects-2-2"
+      ]
+    },
+    {
+      "native": "尚書",
+      "name": "Book of Documents",
+      "period": "Ancient collection · multiple periods",
+      "note": "Speeches, charges and narratives associated with early rulers. The Four Books often quote a phrase as an authoritative precedent. Chapters differ considerably in date and transmission.",
+      "en": "(?:Book of )?Documents",
+      "ja": "尙書|尚書|書經|書(?=曰|ニ曰|云|ニ云|ノ曰)",
+      "link": [
+        "Compare Mencius 7B.3",
+        "../four-books/#mencius-7B-3"
+      ]
+    },
+    {
+      "native": "易經",
+      "name": "Book of Changes",
+      "period": "Early divination text and later explanations",
+      "note": "A collection built around sixty-four hexagrams. The appended explanations made it a major source for accounts of change, moral conduct and the order of the cosmos.",
+      "en": "(?:Book of )?Changes",
+      "ja": "周易|易經|易(?=曰|ニ曰|云|ニ云|ノ曰)",
+      "link": [
+        "Compare Analects 7.16",
+        "../four-books/#analects-7-16"
+      ]
+    },
+    {
+      "native": "禮記",
+      "name": "Record of Rites",
+      "period": "Anthology transmitted in the Han",
+      "note": "A collection of ritual practice and reflection. The Great Learning and the Mean were chapters of this larger work before they became independent primers.",
+      "en": "Record of Rites",
+      "ja": "[禮礼]記",
+      "link": [
+        "Compare Doctrine of the Mean 1.1",
+        "../four-books/#mean-1-1"
+      ]
+    },
+    {
+      "native": "春秋",
+      "name": "Spring and Autumn Annals",
+      "period": "Chronicle of Lu · 722–481 BCE in the shorter traditions",
+      "note": "The chronicle that Mencius attributes to Confucius. In the commentarial traditions its choices of title, order and omission can express judgments about political conduct.",
+      "en": "Spring and Autumn(?: Annals)?",
+      "ja": "春秋(?!傳)",
+      "link": [
+        "Compare Mencius 3B.9",
+        "../four-books/#mencius-3B-9-8"
+      ]
+    },
+    {
+      "native": "左傳",
+      "name": "Zuo Commentary",
+      "period": "Early historical narrative · date debated",
+      "note": "A major early work of narrative history, transmitted as a commentary on the Spring and Autumn Annals. Its accounts of diplomacy, warfare and family conflicts preserve the speeches and decisions behind the chronicle’s brief entries.",
+      "en": "Zuo Commentary|Zuo’s Commentary",
+      "ja": "左[氏]?傳"
+    },
+    {
+      "native": "公山弗擾",
+      "name": "Gongshan Furao",
+      "period": "Lu · early fifth century BCE",
+      "note": "A retainer who controlled the Ji family’s town of Bi and rebelled against his patrons. The prospect that Confucius might answer his invitation alarms Zilu.",
+      "en": "Gongshan\\ Buniu|Gongshan\\ Furao",
+      "ja": "公山不狃|公山弗擾",
+      "link": [
+        "Compare Analects 17.5",
+        "../four-books/#analects-17-5"
+      ]
+    },
+    {
+      "native": "佛肸",
+      "name": "Bi Xi",
+      "period": "Jin · early fifth century BCE",
+      "note": "A rebel based at Zhongmou who invited Confucius to join him. Zilu invokes the Master’s own words against the proposal.",
+      "link": [
+        "Compare Analects 17.7",
+        "../four-books/#analects-17-7"
+      ]
+    },
+    {
+      "native": "孺悲",
+      "name": "Ru Bei",
+      "period": "Lu · fifth century BCE",
+      "note": "A visitor whom Confucius turns away claiming illness. Playing the zither within earshot makes the refusal unmistakable.",
+      "link": [
+        "Compare Analects 17.20",
+        "../four-books/#analects-17-20"
+      ]
+    },
+    {
+      "native": "蚳鼃",
+      "name": "Chi Wa",
+      "period": "Qi · fourth century BCE",
+      "note": "He accepts an office that allows him to advise the king. His resignation when his advice goes unheeded sparks a dispute about why Mencius himself has stayed.",
+      "ja": "蚔蛙|蚳蛙|蚳鼃",
+      "link": [
+        "Compare Mencius 2B.5",
+        "../four-books/#mencius-2B-5"
+      ]
+    },
+    {
+      "native": "泄柳",
+      "name": "Xie Liu",
+      "period": "Lu · Warring States period",
+      "note": "An independent scholar cited together with Zisi. Their different ways of keeping their distance from a ruler interest Mencius.",
+      "ja": "泄柳|洩柳",
+      "link": [
+        "Compare Mencius 2B.11",
+        "../four-books/#mencius-2B-11-3"
+      ]
+    },
+    {
+      "native": "魯平公",
+      "name": "Duke Ping of Lu",
+      "period": "Lu · late fourth century BCE",
+      "note": "A ruler of Lu in the late Warring States period, long after the dukes who knew Confucius. Mencius recalls both his generosity to worthy men and his failure to follow through on a proposed visit.",
+      "en": "Duke\\ Ping\\ of\\ Lu|Duke\\ Ping",
+      "ja": "魯平公|平公",
+      "link": [
+        "Compare Mencius 1B.16",
+        "../four-books/#mencius-1B-16"
+      ]
+    },
+    {
+      "native": "畢戰",
+      "name": "Bi Zhan",
+      "period": "Teng · fourth century BCE",
+      "note": "An officer of Teng charged with asking Mencius how to put the well-field system into practice. The reply begins with land boundaries and ends with an image of neighbors caring for one another in illness.",
+      "link": [
+        "Compare Mencius 3A.3",
+        "../four-books/#mencius-3A-3-13"
+      ]
+    },
+    {
+      "native": "曹交",
+      "name": "Cao Jiao",
+      "period": "Mencius 6B.2",
+      "note": "A visitor who asks whether anyone can become a Yao or Shun. Mencius brings the question down to the pace at which a younger man walks behind an elder.",
+      "link": [
+        "Compare Mencius 6B.2",
+        "../four-books/#mencius-6B-2"
+      ]
+    },
+    {
+      "native": "武丁",
+      "name": "Wu Ding",
+      "period": "Shang · thirteenth century BCE",
+      "note": "One of the best documented Shang kings. Oracle bones from his reign record military campaigns, sacrifices and the activities of his consort Fu Hao. Later texts remember his long silence in mourning and his choice of Fu Yue as minister.",
+      "en": "King\\ Wu\\ Ding|Wu\\ Ding",
+      "ja": "武丁|高宗",
+      "link": [
+        "Compare Analects 14.43",
+        "../four-books/#analects-14-43"
+      ]
+    },
+    {
+      "native": "傅說",
+      "name": "Fu Yue",
+      "period": "Shang tradition",
+      "note": "A celebrated minister whom King Wu Ding was said to have found working on a wall. In the Book of Documents he advises the king on learning and government. Mencius counts him among men whom hardship prepared for great responsibilities.",
+      "link": [
+        "Compare Mencius 6B.15",
+        "../four-books/#mencius-6B-15"
+      ]
+    },
+    {
+      "native": "管叔",
+      "name": "Guan Shu",
+      "period": "Early Western Zhou · eleventh century BCE",
+      "note": "King Wu’s brother. His rebellion led critics to ask whether the Duke of Zhou had been wrong to trust him. Mencius uses the episode to explain how a worthy person can err.",
+      "en": "Guan\\ Shu|Guanshu",
+      "ja": "管叔鮮|管叔",
+      "link": [
+        "Compare Mencius 2B.9",
+        "../four-books/#mencius-2B-9-2"
+      ]
+    },
+    {
+      "native": "范祖禹",
+      "name": "Fan Zuyu",
+      "period": "Northern Song · 1041–1098",
+      "note": "A historian and imperial tutor who worked with Sima Guang on the Comprehensive Mirror for Aid in Government. His study of the successes and failures of Tang rulers informed his advice at court. Zhu Xi also preserves his readings of the Analects.",
+      "en": "Master\\ Fan|Fan\\ Zuyu",
+      "ja": "范祖禹|范氏"
+    },
+    {
+      "native": "戰國",
+      "name": "Warring States period",
+      "period": "China and Japan",
+      "note": "Period of rivalry among regional states in China ending with Qin unification in 221 BCE. In Japanese history the same expression, Sengoku, describes the warfare of the fifteenth and sixteenth centuries.",
+      "en": "Warring States",
+      "ja": "戰國"
+    },
+    {
+      "native": "三代",
+      "name": "Three Dynasties",
+      "period": "Traditional periodization",
+      "note": "Xia, Shang and Zhou considered together as the age of the exemplary rulers whose institutions later authors sought to recover.",
+      "en": "Three Dynasties",
+      "link": [
+        "Compare Mencius 3A.3",
+        "../four-books/#mencius-3A-3-10"
+      ]
+    },
+    {
+      "native": "薛居州",
+      "name": "Xue Juzhou",
+      "period": "Song · Warring States period",
+      "note": "A worthy attendant at the court of Song. Mencius asks whether a single good man could reform a king surrounded by bad influences.",
+      "en": "Sëeh\\ Keu\\-chow|Xue\\ Juzhou",
+      "link": [
+        "Compare Mencius 3B.6",
+        "../four-books/#mencius-3B-6"
+      ]
     }
   ]
 }

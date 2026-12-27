@@ -390,6 +390,67 @@
       "native": "毅甫",
       "period": "Tamaki Hikosuke",
       "note": "Shōin’s younger cousin. The preceding essay explains the choice of his courtesy name for the ceremony of taking the adult cap."
+    },
+    {
+      "name": "Capping",
+      "native": "加冠",
+      "period": "Coming of age",
+      "note": "At a boy’s coming of age an elder formally bestowed his adult headgear. Shōin offered these precepts to Kiho on that occasion.",
+      "en": "capping"
+    },
+    {
+      "name": "The five relationships",
+      "native": "五倫",
+      "period": "Mencius 3A.4",
+      "note": "Parent and child, ruler and minister, husband and wife, elder and younger, and friends. Shōin singles out the first two for the young warrior.",
+      "en": "five relationships",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4"
+      ]
+    },
+    {
+      "name": "Befriending the ancients",
+      "native": "尙友",
+      "period": "Mencius 5B.8",
+      "note": "Mencius asks how a reader can know someone’s poems and writings yet remain ignorant of the person. Study of the author and the age makes friendship across time possible.",
+      "en": "seeking friends among the ancients",
+      "link": [
+        "Compare Mencius 5B.8",
+        "../four-books/#mencius-5B-8"
+      ]
+    },
+    {
+      "name": "Stop only at death",
+      "native": "死而後已",
+      "period": "Analects 8.7",
+      "note": "Zengzi calls the scholar’s burden heavy and the road long. Humanity is the burden he takes upon himself, and only death ends his journey.",
+      "link": [
+        "Compare Analects 8.7",
+        "../four-books/#analects-8-7"
+      ]
+    },
+    {
+      "name": "Birds and beasts",
+      "native": "禽獸",
+      "period": "Mencius 4B.19",
+      "note": "Mencius says the difference between human beings and the animals is slight. The gentleman holds on to it. Shōin opens his rules by asking what that difference consists in.",
+      "en": "birds and beasts",
+      "link": [
+        "Compare Mencius 4B.19",
+        "../four-books/#mencius-4B-19"
+      ]
+    },
+    {
+      "name": "Friends and humaneness",
+      "native": "輔仁",
+      "period": "Analects 12.24",
+      "note": "Zengzi says the gentleman gathers friends through learning and relies on friends to cultivate humanity. Shōin joins this to the practice of right.",
+      "en": "help you practice humanity",
+      "link": [
+        "Compare Analects 12.24",
+        "../four-books/#analects-12-24"
+      ]
     }
   ]
 }

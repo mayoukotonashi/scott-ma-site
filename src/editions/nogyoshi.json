@@ -3676,6 +3676,246 @@
       "native": "膠州灣",
       "period": "Shandong, China",
       "note": "The lecture gives 1895. German forces occupied the bay in November 1897, and the Qing government granted a lease in March 1898. Also called Kiaochow Bay."
+    },
+    {
+      "name": "The Netherlands",
+      "native": "和蘭",
+      "period": "Colonial North America",
+      "note": "Dutch colonists established New Netherland along the Hudson. Their settlement of New Amsterdam on Manhattan became New York under English rule in 1664.",
+      "en": "Dutch(?:man|men)?|Holland|Netherlands",
+      "ja": "和蘭陀?|蘭(?=、瑞典)"
+    },
+    {
+      "name": "United States",
+      "native": "米國",
+      "period": "United States land policy",
+      "note": "Satō alternates between two names for the United States, 米國 and 合衆國. Much of his account turns on the distinction between land held by individual states and the federal public domain.",
+      "en": "United States|Americans?|America",
+      "ja": "米國|合衆國?|米利堅|亞米利加"
+    },
+    {
+      "name": "Russia",
+      "native": "露國",
+      "period": "Russian America",
+      "note": "The Russian Empire transferred its North American territory to the United States in the 1867 Alaska Purchase.",
+      "en": "Russia(?:ns?)?",
+      "ja": "魯西亞|魯西亜|露西亞|露國|魯夷"
+    },
+    {
+      "name": "Britain",
+      "native": "英國",
+      "period": "Colonial North America",
+      "note": "The English Crown granted colonial charters both to trading companies and to individual proprietors. England and Scotland formed the Kingdom of Great Britain in 1707.",
+      "en": "Britain|(?<!New )England|British|English",
+      "ja": "英國|英(?=、佛|佛)"
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Historical spelling",
+      "note": "Satō uses both 歐羅巴, a phonetic rendering of Europe, and the abbreviated form 歐洲. He traces the movement of workers, seeds and livestock from Europe to North America.",
+      "en": "Europe(?:an)?",
+      "ja": "歐羅巴(?:洲)?|歐洲"
+    },
+    {
+      "name": "New World",
+      "native": "新大陸",
+      "period": "Atlantic history",
+      "note": "A European name for the Americas. Agriculture, trade and systems of land use existed there for millennia before the European settlements described by Satō."
+    },
+    {
+      "name": "Virginia",
+      "native": "バージニア",
+      "period": "Chesapeake region",
+      "note": "English settlers founded Jamestown here in 1607. Tobacco plantations and the labour systems that sustained them figure prominently in the colony’s history."
+    },
+    {
+      "name": "New York",
+      "native": "ニューヨーク",
+      "period": "Hudson Valley",
+      "note": "The Dutch colony of New Netherland came under English rule in 1664. Satō often uses the later state name to locate earlier settlements.",
+      "en": "New York",
+      "ja": "ニュー、?ヨーク"
+    },
+    {
+      "name": "Maryland",
+      "native": "メリーランド",
+      "period": "Chesapeake region",
+      "note": "Charles I granted the charter to Lord Baltimore in 1632. The first expedition of settlers arrived in 1634, two years after the grant."
+    },
+    {
+      "name": "New Sweden",
+      "native": "スウェーデン",
+      "period": "1638–1655",
+      "note": "The Swedish colony on the lower Delaware River included Fort Christina at present-day Wilmington. New Netherland took it over in 1655.",
+      "en": "Swedes",
+      "ja": "スウェーデン|瑞典"
+    },
+    {
+      "name": "Carolina",
+      "native": "カロライナ",
+      "period": "Southern colonies",
+      "note": "The English proprietary colony eventually divided into North and South Carolina. The settlement of Charleston was in the southern part."
+    },
+    {
+      "name": "Louisiana",
+      "native": "ルイジアナ",
+      "period": "Mississippi basin",
+      "note": "French Louisiana extended far beyond the modern state of the same name. In 1682 La Salle claimed the Mississippi watershed for France. Permanent French settlement on the Gulf came later."
+    },
+    {
+      "name": "Canada",
+      "native": "カナダ",
+      "period": "North America",
+      "note": "In the colonial period Canada usually meant the St Lawrence settlements of New France. Satō also uses present-day Canadian territory to locate earlier settlements."
+    },
+    {
+      "name": "Gulf of Mexico",
+      "native": "メキシコ灣",
+      "period": "North America",
+      "note": "The Mississippi enters the Gulf below New Orleans. Control of that outlet mattered to farmers shipping produce from the interior.",
+      "en": "Gulf of Mexico",
+      "ja": "メキシコ」?灣"
+    },
+    {
+      "name": "France",
+      "native": "佛國",
+      "period": "Colonial North America",
+      "note": "France founded settlements along the St Lawrence and Mississippi river systems. Its North American possessions changed hands in stages, notably in 1763 and 1803.",
+      "en": "French|France",
+      "ja": "佛國|佛(?=、|及|其)"
+    },
+    {
+      "name": "Spain",
+      "native": "西班牙",
+      "period": "Colonial North America",
+      "note": "Spanish possessions included Florida and large areas of the present American Southwest. Spain also governed Louisiana from the later eighteenth century.",
+      "en": "Spain|Spaniards|Spanish"
+    },
+    {
+      "name": "Massachusetts",
+      "native": "マサチューセッツ",
+      "period": "New England",
+      "note": "Plymouth and Massachusetts Bay began as separate English colonies. They were joined under a new royal charter in 1691."
+    },
+    {
+      "name": "New England",
+      "native": "ニューイングランド",
+      "period": "Northeastern North America",
+      "note": "Region of English colonization including Plymouth, Massachusetts Bay and Connecticut. Satō groups their agricultural experiments together.",
+      "en": "New England",
+      "ja": "ニュー、?イングランド"
+    },
+    {
+      "name": "Plymouth colony",
+      "native": "プリマウス",
+      "period": "1620–1691",
+      "note": "Settlement founded by passengers of the Mayflower at Patuxet on Wampanoag land. The earlier Plymouth Company was a chartered trading venture.",
+      "en": "Plymouth(?! Company)"
+    },
+    {
+      "name": "Boston",
+      "native": "ボストン",
+      "period": "Massachusetts Bay",
+      "note": "Port founded by English settlers in 1630. Satō uses the surrounding farms to illustrate the introduction of European orchard crops."
+    },
+    {
+      "name": "Connecticut",
+      "native": "コンネクチカット",
+      "period": "New England",
+      "note": "English colony centred on towns of the Connecticut River valley. Its royal charter of 1662 allowed substantial local self-government."
+    },
+    {
+      "name": "Georgia",
+      "native": "ジョージア",
+      "period": "Southern colonies",
+      "note": "Last of the thirteen British colonies to be established. A group led by James Oglethorpe founded Savannah in 1733."
+    },
+    {
+      "name": "Maine",
+      "native": "メーン",
+      "period": "New England",
+      "note": "Satō uses the modern name for the northern limit of the thirteen colonies. Maine was part of Massachusetts at independence and became a separate state in 1820."
+    },
+    {
+      "name": "Florida",
+      "native": "フロリダ",
+      "period": "Southeastern North America",
+      "note": "Spain founded St Augustine here in 1565. The United States took possession of Florida in 1821 under the Adams–Onís Treaty."
+    },
+    {
+      "name": "Texas",
+      "native": "テキサス",
+      "period": "North America",
+      "note": "An independent republic after its break with Mexico in 1836. It joined the United States in 1845 and retained control of its public lands."
+    },
+    {
+      "name": "Cuba",
+      "native": "キュバ",
+      "period": "Caribbean",
+      "note": "Island colonized by Spain in the early sixteenth century and an early centre for the spread of European livestock in the Caribbean."
+    },
+    {
+      "name": "Declaration of Independence",
+      "native": "獨立宣言",
+      "period": "4 July 1776",
+      "note": "The Continental Congress declared the thirteen colonies independent of Britain. Britain formally recognized their independence in 1783."
+    },
+    {
+      "name": "American War of Independence",
+      "native": "獨立戰爭",
+      "period": "1775–1783",
+      "note": "War between Britain and the rebelling colonies and their allies. Western land claims became a source of contention among the new states.",
+      "en": "War of Independence"
+    },
+    {
+      "name": "Treaty of Paris",
+      "native": "巴里條約",
+      "period": "10 February 1763",
+      "note": "The treaty ending the Seven Years’ War transferred Canada and other French possessions to Britain. A second Treaty of Paris in 1783 recognized American independence."
+    },
+    {
+      "name": "The Union",
+      "native": "聯邦",
+      "period": "United States",
+      "note": "The federal union of states. Satō follows the process by which federally administered territories became states on equal terms with the original thirteen.",
+      "en": "Union"
+    },
+    {
+      "name": "United States Congress",
+      "native": "米國國會",
+      "period": "Federal government",
+      "note": "The federal legislature. Congressional representation also supplied the formula for allocating land to the states under the Morrill Act of 1862.",
+      "en": "Congress",
+      "ja": "米國國會|議員"
+    },
+    {
+      "name": "Constitution of the United States",
+      "native": "米國の憲法",
+      "period": "1787–1789",
+      "note": "The Constitution took effect in 1789. The earlier dispute over western claims that Satō describes delayed ratification of the Articles of Confederation, completed in 1781."
+    },
+    {
+      "name": "French Revolution",
+      "native": "佛國革命",
+      "period": "1789–1799",
+      "note": "The overthrow of the French monarchy was followed by the rise of Napoleon, under whom France reacquired Louisiana from Spain.",
+      "ja": "佛國革命"
+    },
+    {
+      "name": "Germany",
+      "native": "獨逸",
+      "period": "Nineteenth and early twentieth centuries",
+      "note": "Satō compares the settlement of land within the German states with the overseas colonies acquired by the German Empire from the 1880s.",
+      "en": "German(?:y)?",
+      "ja": "獨[逸乙]"
+    },
+    {
+      "name": "Africa",
+      "native": "亞弗利加",
+      "period": "Atlantic history",
+      "note": "The forced transportation of enslaved Africans across the Atlantic supplied much of the labour on plantations in the Americas.",
+      "en": "Africa"
     }
   ]
 }

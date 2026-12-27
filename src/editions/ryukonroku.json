@@ -1068,11 +1068,11 @@
                   "一　同志諸友の內、小田村、中谷、久保、久坂、子遠兄弟等の事、鮎澤、堀江、長谷川、小林、勝野等へ告知し置く。"
                 ],
                 [
-                  "I have also told them of our village school and of Susa and Azuki.",
+                  "I have also told them of our village school and of Susa and Atsuki.",
                   "又村塾の事、須佐、阿月等の事も告置けり。"
                 ],
                 [
-                  "I have spoken to them all about Iida, Odera, Takasugi and Risuke as well.",
+                  "I have spoken to them all about Iida, Otera, Takasugi and Risuke as well.",
                   "飯田、尾寺、高杉及び利輔の事も諸人に告置しなり。"
                 ],
                 [
@@ -1209,15 +1209,19 @@
       "name": "Mencius",
       "native": "孟子",
       "period": "4A.12",
-      "note": "The passage in Li Lou I connects sincerity with the capacity to move others. Shōin quotes its conclusion on his handkerchief."
+      "note": "The passage in Li Lou I connects sincerity with the capacity to move others. Shōin quotes its conclusion on his handkerchief.",
+      "link": [
+        "Compare Mencius 2A.6",
+        "../four-books/#mencius-2A-6"
+      ]
     },
     {
       "name": "Umeda Genjirō",
       "native": "梅田源次郞",
       "period": "1815–1859",
       "note": "Umeda Unpin, a scholar from the Obama domain arrested in the Ansei purge. The magistrates ask about a meeting in Nagato.",
-      "en": "Umeda(?: Genjirō)?",
-      "ja": "梅田(?:源次郞)?"
+      "en": "Umeda(?: Genjirō)?|Genjirō",
+      "ja": "梅田(?:源次郞)?|源次郞"
     },
     {
       "name": "Ōhara Shigetomi",
@@ -1232,7 +1236,7 @@
       "period": "1804–1884",
       "note": "Lord of Sabae and a senior shogunal councillor. Shōin’s admission of a plan to intercept him changed the course of the hearing.",
       "en": "(?:lord of )?Sabae",
-      "ja": "鯖江侯?"
+      "ja": "鯖江侯?|鯖侯"
     },
     {
       "name": "Kusakabe Isaji",
@@ -1286,14 +1290,14 @@
       "period": "Mito",
       "note": "A fellow prisoner whose messages reached Shōin across the wards. Shōin entrusted the plan for a school to him and Shien.",
       "en": "Horie(?: Katsunosuke)?",
-      "ja": "堀江(?:克之助)?"
+      "ja": "堀江(?:克之助)?|堀(?=鮎)"
     },
     {
       "name": "Yabe Sadakane",
       "native": "矢部駿州",
       "period": "1789–1842",
       "note": "Former Edo magistrate Yabe Suruga-no-kami. Horie retells the story of his death in the custody of the Kuwana domain.",
-      "en": "Yabe"
+      "en": "Yabe(?:, governor of Suruga)?"
     },
     {
       "name": "Aizawa Idayū",
@@ -1301,7 +1305,7 @@
       "period": "Mito",
       "note": "A fellow prisoner to whom Shōin promised writings by Seikyō and Kuchiba.",
       "en": "Aizawa(?: Idayū)?",
-      "ja": "鮎澤(?:伊太夫)?"
+      "ja": "鮎澤(?:伊太夫)?|(?<=堀)鮎"
     },
     {
       "name": "Kobayashi Minbu",
@@ -1350,6 +1354,319 @@
       "period": "1841–1909",
       "note": "The future prime minister appears under his early name Risuke, among the young men Shōin recommended to friends in prison.",
       "en": "Risuke"
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸]"
+    },
+    {
+      "name": "Kyoto",
+      "native": "京都",
+      "period": "Imperial capital",
+      "note": "Seat of the imperial court during the Tokugawa period. In political writing the place name can also stand for the court.",
+      "en": "Kyoto",
+      "ja": "京都|京師|皇京|京[都師]?"
+    },
+    {
+      "name": "Hagi",
+      "native": "萩",
+      "period": "Nagato Province",
+      "note": "Castle town of the Mōri rulers of Chōshū and the home of Yoshida Shōin. Noyama Prison and the Shōka Sonjuku school were both here."
+    },
+    {
+      "name": "Nagato",
+      "native": "長門",
+      "period": "Western Honshu",
+      "note": "Province at the western tip of Honshu. Together with Suō it formed the core of the Chōshū domain.",
+      "en": "Nagato",
+      "ja": "長門|長州"
+    },
+    {
+      "name": "Echizen",
+      "native": "越前",
+      "period": "Hokuriku",
+      "note": "Province on the Sea of Japan, now the northern part of Fukui Prefecture. Tsuruga was one of its principal ports."
+    },
+    {
+      "name": "Mito",
+      "native": "水戶",
+      "period": "Hitachi Province",
+      "note": "Tokugawa domain in present-day Ibaraki. Both Horie and Aizawa came from Mito. Shōin also mentions it as the senior line of the Takamatsu house.",
+      "en": "Mito",
+      "ja": "水戶|水藩|水(?=[家人])"
+    },
+    {
+      "name": "Tang dynasty",
+      "native": "唐",
+      "period": "618–907",
+      "note": "The Chinese dynasty centred on Chang’an. Its court, laws and learning provided models for institutions in Japan.",
+      "en": "Tang",
+      "ja": "唐(?!山|人山)"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書)"
+    },
+    {
+      "name": "Guo Xi",
+      "native": "郭曦",
+      "period": "Tang dynasty",
+      "note": "The officer Guo Xi (郭晞), son of Guo Ziyi. In Liu Zongyuan’s account, Duan Xiushi confronted him in his camp and persuaded him to discipline his unruly soldiers. This edition writes the name with 曦."
+    },
+    {
+      "name": "Ishitani",
+      "native": "石谷",
+      "period": "Edo, 1859",
+      "note": "One of the two magistrates with whom Shōin disputed the wording of his written deposition before signing it."
+    },
+    {
+      "name": "Ikeda",
+      "native": "池田",
+      "period": "Edo, 1859",
+      "note": "The other magistrate present when Shōin objected that the record made him threaten violence if his remonstrance failed."
+    },
+    {
+      "name": "Yamaguchi Miwa",
+      "native": "山口三輪",
+      "period": "Edo, 1859",
+      "note": "Physician in Honjo who helped prisoners communicate with friends outside. Shōin recommends him to his own comrades as a trusted intermediary.",
+      "en": "Yamaguchi(?: Miwa)?|Miwa",
+      "ja": "山口(?:三輪)?|三輪"
+    },
+    {
+      "name": "Honjo",
+      "native": "本所",
+      "period": "Edo",
+      "note": "District east of the Sumida River in what is now Sumida Ward, Tokyo."
+    },
+    {
+      "name": "Kamezawachō",
+      "native": "龜澤町",
+      "period": "Honjo, Edo",
+      "note": "The neighbourhood where Shōin locates the physician Yamaguchi Miwa. The name survives in Kamezawa in Tokyo’s Sumida Ward."
+    },
+    {
+      "name": "Sonjō Hall",
+      "native": "尊攘堂",
+      "period": "Proposed school, 1859",
+      "note": "Hall that Shōin and Irie Kuichi discussed establishing. Its name abbreviates the programme of revering the emperor and expelling foreigners. The task of organising it falls to Irie."
+    },
+    {
+      "name": "Sugawara house",
+      "native": "菅家",
+      "period": "Kyoto court",
+      "note": "Scholarly lineages descended from Sugawara no Michizane, noted for Chinese letters and service as court lecturers.",
+      "en": "Sugawara"
+    },
+    {
+      "name": "Kiyohara house",
+      "native": "淸家",
+      "period": "Kyoto court",
+      "note": "Hereditary specialists in the Chinese classics who taught at court. The spelling abbreviates the family name Kiyohara.",
+      "en": "Kiyohara"
+    },
+    {
+      "name": "Retired emperor Reigen",
+      "native": "靈元上皇",
+      "period": "1654–1732",
+      "note": "Emperor from 1663 to 1687. Shōin invokes a plaque attributed to his brush as a precedent for imperial patronage of a school.",
+      "en": "Reigen"
+    },
+    {
+      "name": "Yoshida",
+      "native": "吉田",
+      "period": "Kyoto",
+      "note": "District in eastern Kyoto associated with Yoshida Shrine. Here it locates the Suzuka family."
+    },
+    {
+      "name": "Suzuka family",
+      "native": "鈴鹿",
+      "period": "Yoshida, Kyoto",
+      "note": "Shōin mentions two members of this family by provincial titles and suggests using them to stay in touch with Kobayashi Minbu.",
+      "en": "Suzuka"
+    },
+    {
+      "name": "Iwami",
+      "native": "石州",
+      "period": "Provincial title",
+      "note": "Here an abbreviated title for one of the two Suzuka. Iwami was a province on the Sea of Japan in what is now western Shimane."
+    },
+    {
+      "name": "Chikuzen",
+      "native": "筑州",
+      "period": "Provincial title",
+      "note": "The second Suzuka is distinguished by the title Chikuzen, the name of a province in northern Kyushu."
+    },
+    {
+      "name": "Hasegawa Sōemon",
+      "native": "長谷川宗右衞門",
+      "period": "Takamatsu domain",
+      "note": "Retainer who urged reconciliation between Takamatsu and its senior house in Mito. He and his son were held in separate wards.",
+      "en": "Hasegawa(?: Sōemon)?",
+      "ja": "長谷川(?:宗右衞門)?"
+    },
+    {
+      "name": "Hayami",
+      "native": "速水",
+      "period": "Edo, 1859",
+      "note": "Hasegawa Sōemon’s son, who shared Shōin’s quarters in the inner west ward."
+    },
+    {
+      "name": "Takamatsu",
+      "native": "高松",
+      "period": "Sanuki province",
+      "note": "Domain in present-day Kagawa. Its Matsudaira lords descended from a son of Tokugawa Yorifusa, the founder of the Mito house."
+    },
+    {
+      "name": "Sanuki",
+      "native": "讃",
+      "period": "Shikoku",
+      "note": "Abbreviation for 讃岐, the old province on the Inland Sea corresponding to present-day Kagawa."
+    },
+    {
+      "name": "Katsuno Yasuzaburō",
+      "native": "勝野保三郞",
+      "period": "Edo, 1859",
+      "note": "He shared quarters first with Hashimoto Sanai and then with Shōin. The compressed form 勝保 joins the first characters of his surname and personal name.",
+      "en": "Katsuno(?: Yasuzaburō)?",
+      "ja": "勝野(?:保三郞)?|勝保"
+    },
+    {
+      "name": "Katsuno Toyosaku",
+      "native": "豐作",
+      "period": "1859",
+      "note": "Father of Yasuzaburō. Shōin had heard that he was in hiding and wanted his friends to seek him out later.",
+      "en": "Toyosaku"
+    },
+    {
+      "name": "Gokokuron",
+      "native": "護國論",
+      "period": "Late Tokugawa period",
+      "note": "Defense of the Country, a tract by the Chōshū monk Gesshō, also called Seikyō. Shōin promises a copy to Aizawa Idayū.",
+      "en": "Defense of the Country"
+    },
+    {
+      "name": "Kuchiba",
+      "native": "口羽",
+      "period": "Chōshū circle",
+      "note": "The poet whose drafts Shōin asks his friends to circulate together with the writings of the monk Gesshō."
+    },
+    {
+      "name": "Odamura Inosuke",
+      "native": "小田村",
+      "period": "1829–1912",
+      "note": "Chōshū scholar and Shōin’s brother-in-law. Later known as Katori Motohiko, he became governor of Gunma.",
+      "en": "Odamura"
+    },
+    {
+      "name": "Nakatani Shōsuke",
+      "native": "中谷",
+      "period": "Chōshū domain",
+      "note": "A close associate of Shōin in the movement for political reform. Shōin commends him to his new prison acquaintances.",
+      "en": "Nakatani"
+    },
+    {
+      "name": "Kubo Seitarō",
+      "native": "久保",
+      "period": "Chōshū domain",
+      "note": "A pupil in Shōin’s circle and one of the men in Hagi to whom a copy of the Ryūkonroku was sent.",
+      "en": "Kubo"
+    },
+    {
+      "name": "Kusaka Genzui",
+      "native": "久坂",
+      "period": "1840–1864",
+      "note": "Shōin’s pupil and brother-in-law. He became a leading advocate of the loyalist cause in Chōshū and died in the fighting at Kyoto in 1864.",
+      "en": "Kusaka"
+    },
+    {
+      "name": "Takasugi Shinsaku",
+      "native": "高杉",
+      "period": "1839–1867",
+      "note": "Student at Shōin’s village school. In 1863 he organised the Kiheitai, a Chōshū militia drawn from several social ranks.",
+      "en": "Takasugi"
+    },
+    {
+      "name": "Iida Shōhaku",
+      "native": "飯田",
+      "period": "Chōshū domain",
+      "note": "One of Shōin’s pupils in Edo involved in transmitting his last writings to friends in Hagi.",
+      "en": "Iida"
+    },
+    {
+      "name": "Otera Shinnojō",
+      "native": "尾寺",
+      "period": "Chōshū domain",
+      "note": "Otera 新之丞 and Iida were among Shōin’s contacts in Edo who helped his last writings reach Hagi.",
+      "en": "Otera"
+    },
+    {
+      "name": "Susa",
+      "native": "須佐",
+      "period": "Nagato province",
+      "note": "Coastal settlement northeast of Hagi. Shōin names it alongside Atsuki when telling his fellow prisoners about the circles of students back home."
+    },
+    {
+      "name": "Atsuki",
+      "native": "阿月",
+      "period": "Suō province",
+      "note": "Village on the Inland Sea in present-day Yanai, home to the school known as Kokkidō."
+    },
+    {
+      "name": "Kuwana",
+      "native": "桑名",
+      "period": "Ise province",
+      "note": "Castle town and domain at the head of Ise Bay. Yabe was placed in the custody of its lord."
+    },
+    {
+      "name": "Satsuma",
+      "native": "薩",
+      "period": "Southern Kyushu",
+      "note": "A one-character abbreviation for the domain of the Shimazu family, here used to identify Kusakabe’s allegiance."
+    },
+    {
+      "name": "Zhao",
+      "native": "趙",
+      "period": "Northern China",
+      "note": "A Warring States kingdom whose name was revived under the Han. Guan Gao was chancellor to the Han king of Zhao."
+    },
+    {
+      "name": "Jing and Chu",
+      "native": "荊楚",
+      "period": "Ancient China",
+      "note": "Paired names for the southern region associated with the kingdom of Chu. Shōin invokes the grief of Qu Yuan, whom he calls Qu Ping."
+    },
+    {
+      "name": "Yan",
+      "native": "燕",
+      "period": "Warring States",
+      "note": "Northern state centred near present-day Beijing. The pairing of Yan and Zhao evokes a region famed for bold, resolute men."
+    },
+    {
+      "name": "Chu",
+      "native": "楚",
+      "period": "Warring States",
+      "note": "State in the Yangtze valley. The banished poet and minister Qu Yuan became a model of loyalty to his ruler."
+    },
+    {
+      "name": "Takatsukasa house",
+      "native": "鷹司家",
+      "period": "Kyoto court",
+      "note": "One of the five Fujiwara houses eligible to provide imperial regents. Kobayashi Minbu served the household as an officer."
+    },
+    {
+      "name": "American envoy",
+      "native": "墨使",
+      "period": "Treaty negotiations",
+      "note": "The first character abbreviates a phonetic rendering of America. Shōin says the authorities omitted his proposals for dealing with American diplomacy from the official record."
     }
   ]
 }

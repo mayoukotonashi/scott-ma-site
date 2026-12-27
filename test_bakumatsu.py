@@ -24,6 +24,39 @@ SOURCES = {
 
 
 class BakumatsuTest(unittest.TestCase):
+    def test_yushuroku_land_and_water_routes(self):
+        book = edition("yushuroku")
+        rows = [pairs for section in book["parts"][2]["sections"] for _, pairs in section["rows"]]
+        cards = book["names"]
+        regexes = patterns(cards)
+        hits = {}
+        for en, ja in rows[13]:
+            spans = annotate(en, ja, None, regexes)
+            if len(spans) > 3:
+                self.assertEqual({i for _, _, i in spans[3]}, {i for _, _, i in spans[4]})
+                hits.update({en[a:b]: cards[i]["native"] for a, b, i in spans[3]})
+        for name, original in [("Tōkaidō", "東海"), ("Tōkai", "東海"),
+                               ("Tōsandō", "東山"), ("Tōsan", "東山"),
+                               ("Engishiki", "延喜式"), ("San’in", "山陰"),
+                               ("Hokuriku", "北陸"), ("Tsuruga", "敦賀津"),
+                               ("Shiotsu", "鹽津"), ("Ōtsu", "大津")]:
+            self.assertEqual(hits[name], original)
+
+    def test_names_with_same_translation_use_the_original(self):
+        cards = edition("komo-yowa")["names"]
+        regexes = patterns(cards)
+        for en, ja, key in [("Zhou", "紂", "紂"), ("Zhou", "周", "周"),
+                            ("Tang", "唐", "唐"), ("Tang", "湯", "湯"),
+                            ("Song", "宋王", "宋國"), ("Song", "宋儒", "宋")]:
+            with self.subTest(original=ja):
+                result = annotate(en, ja, None, regexes)
+                self.assertEqual([cards[i]["native"] for _, _, i in result[3]], [key])
+
+    def test_popup_links_to_parallel_readings(self):
+        cards = build.reader_name_cards(edition("shiki-shichisoku")["names"])
+        self.assertEqual(next(card[4][1] for card in cards if card[1] == "死而後已"),
+                         "../four-books/#analects-8-7")
+
     def test_source_sequence_and_endings(self):
         for slug, (pid, first, last, ending) in SOURCES.items():
             with self.subTest(slug=slug):
@@ -103,3 +136,15 @@ class BakumatsuTest(unittest.TestCase):
                 self.assertIn(name, {names[i]["name"] for _, _, i in spans[3]})
                 if form in ("Neruenkaft", "Nitacity"):
                     self.assertTrue(any(form in ja[a:b] for a, b, _ in spans[4]))
+
+    def test_nitobe_baron_and_hirsch_have_distinct_evidence(self):
+        names = edition("nogyo-honron")["names"]
+        regexes = patterns(names)
+        for en, ja, expected, source in [
+            ("Baron", "バロン氏", "Baron", "839312/1/144"),
+            ("Baron Hirsch", "ヒルシユ男", "Baron Maurice de Hirsch", "north-american-review"),
+        ]:
+            result = annotate(en, ja, None, regexes)
+            for spans in result[3:]:
+                self.assertEqual([names[i]["name"] for _, _, i in spans], [expected])
+                self.assertIn(source, names[spans[0][2]]["link"][1])

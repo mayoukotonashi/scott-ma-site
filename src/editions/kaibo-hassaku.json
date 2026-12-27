@@ -2443,7 +2443,11 @@
       "name": "Doctrine of the Mean",
       "native": "中庸",
       "period": "Chapter 19",
-      "note": "Shōzan draws on the account of King Wu and the Duke of Zhou to argue that fidelity to predecessors can require changing their rules."
+      "note": "Shōzan draws on the account of King Wu and the Duke of Zhou to argue that fidelity to predecessors can require changing their rules.",
+      "link": [
+        "Compare Doctrine of the Mean 1.1",
+        "../four-books/#mean-1-1"
+      ]
     },
     {
       "name": "Peter the Great",
@@ -2518,6 +2522,300 @@
       "period": "1806–1874",
       "note": "Shogunal retainer and student of Takashima Shūhan who taught Western artillery in Edo.",
       "en": "Shimosone"
+    },
+    {
+      "name": "Edo",
+      "native": "江戶",
+      "period": "Tokugawa Japan",
+      "note": "The shogun’s seat and the centre of the Tokugawa government. The city was renamed Tokyo in 1868.",
+      "en": "Edo",
+      "ja": "江[戶戸府]"
+    },
+    {
+      "name": "Nagasaki",
+      "native": "長崎",
+      "period": "Western Kyushu",
+      "note": "Port where the shogunate supervised Chinese and Dutch trade and received reports of events overseas."
+    },
+    {
+      "name": "Ōshū",
+      "native": "奧州",
+      "period": "Northern Honshu",
+      "note": "Another name for Mutsu Province, also used more broadly for the northeast.",
+      "en": "Ōshū",
+      "ja": "[奧奥]州"
+    },
+    {
+      "name": "Satsuma",
+      "native": "薩摩",
+      "period": "Southern Kyushu",
+      "note": "Province and domain ruled by the Shimazu. Its capital was Kagoshima."
+    },
+    {
+      "name": "Izu",
+      "native": "伊豆",
+      "period": "Eastern Sea Circuit",
+      "note": "Province including the peninsula between Suruga and Sagami bays. Shimoda lies near its southern tip."
+    },
+    {
+      "name": "Kōzuke",
+      "native": "上野",
+      "period": "Eastern Mountain Circuit",
+      "note": "Inland province in present-day Gunma. The same characters are read Ueno for the district in Edo."
+    },
+    {
+      "name": "Shimotsuke",
+      "native": "下野",
+      "period": "Eastern Mountain Circuit",
+      "note": "Province north of Edo corresponding to present-day Tochigi."
+    },
+    {
+      "name": "Kai",
+      "native": "甲斐",
+      "period": "Central Honshu",
+      "note": "Mountain province in the basin of present-day Yamanashi."
+    },
+    {
+      "name": "Shinano",
+      "native": "信濃",
+      "period": "Central Honshu",
+      "note": "Mountain province corresponding to present-day Nagano. Its domains included Matsushiro.",
+      "en": "Shinano",
+      "ja": "信濃|信州|信中"
+    },
+    {
+      "name": "Mino",
+      "native": "美濃",
+      "period": "Central Honshu",
+      "note": "Province in southern Gifu, at a crossroads of the inland routes between eastern and western Japan."
+    },
+    {
+      "name": "Yamashiro",
+      "native": "山城",
+      "period": "Home provinces",
+      "note": "The province containing Kyoto, the imperial capital, and the river ports to its south."
+    },
+    {
+      "name": "Yamato",
+      "native": "大和",
+      "period": "Home provinces",
+      "note": "The province around present-day Nara. Its name could also refer more broadly to the early court and the country.",
+      "en": "Yamato",
+      "ja": "大和(?!魂)"
+    },
+    {
+      "name": "Kawachi",
+      "native": "河内",
+      "period": "Home provinces",
+      "note": "Province east of Osaka, between the plain of the Yodo River and the mountains bordering Yamato.",
+      "en": "Kawachi",
+      "ja": "河[内內]"
+    },
+    {
+      "name": "Tanba",
+      "native": "丹波",
+      "period": "Western Honshu",
+      "note": "Province in the uplands northwest of Kyoto, extending into present-day Hyōgo."
+    },
+    {
+      "name": "Mimasaka",
+      "native": "美作",
+      "period": "Western Honshu",
+      "note": "Inland province occupying the northern part of present-day Okayama."
+    },
+    {
+      "name": "Matsumae",
+      "native": "松前",
+      "period": "Southern Ezo",
+      "note": "The Matsumae house controlled trade with Ainu communities and guarded the northern maritime frontier."
+    },
+    {
+      "name": "Osaka",
+      "native": "大坂",
+      "period": "Settsu Province",
+      "note": "Port and commercial centre at the eastern end of the Inland Sea. Domain warehouses here handled rice shipped from across Japan.",
+      "en": "Osaka|Ōsaka",
+      "ja": "大[坂阪]"
+    },
+    {
+      "name": "Shimonoseki",
+      "native": "下關",
+      "period": "Nagato Province",
+      "note": "Port on the Honshu side of the strait between Honshu and Kyushu, linking the Inland Sea and the Sea of Japan.",
+      "en": "Shimonoseki",
+      "ja": "下[のノ]?[關関]"
+    },
+    {
+      "name": "Cape of Good Hope",
+      "native": "喜望峰",
+      "period": "Southern Africa",
+      "note": "Headland near the southern end of Africa on the sea route between Europe and Asia. Ships could replenish their supplies at nearby Cape Town.",
+      "en": "Cape of Good Hope",
+      "ja": "喜望[峯峰]"
+    },
+    {
+      "name": "The Netherlands",
+      "native": "荷蘭",
+      "period": "Tokugawa foreign relations",
+      "note": "Dutch merchants at Dejima in Nagasaki provided books, instruments and reports on overseas events. The texts also use 蘭 as a short form for the Netherlands.",
+      "en": "Dutch(?:man|men)?|Holland|Netherlands",
+      "ja": "荷蘭|阿蘭陀|和蘭|蘭(?=夷|人|舶|船|書|學|学)"
+    },
+    {
+      "name": "Russia",
+      "native": "魯西亞",
+      "period": "Mid-nineteenth century",
+      "note": "The Russian Empire pursued trade with Japan through the North Pacific. Shōzan cites the mission sent under Rezanov to Nagasaki in 1804.",
+      "en": "Russia(?:ns?)?",
+      "ja": "魯西亞|ロシヤ"
+    },
+    {
+      "name": "Britain",
+      "native": "英吉利",
+      "period": "Nineteenth century",
+      "note": "A phonetic spelling of England, used here for the British state. Accounts of British operations in Qing China informed Japanese discussions of coastal defence.",
+      "en": "Britain|England|British|English",
+      "ja": "英吉利|英夷|英國|イ[ギキ]リス"
+    },
+    {
+      "name": "Canton",
+      "native": "廣東",
+      "period": "South China",
+      "note": "Guangzhou, the principal port for European trade with Qing China before the treaty ports opened. The same characters can denote the surrounding province.",
+      "en": "Canton|Guangdong"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Tenpyō Shōhō",
+      "native": "天平勝寳",
+      "period": "749–757",
+      "note": "Japanese reign era during which news of An Lushan’s rebellion in Tang China reached Japan. The rebellion began in 755."
+    },
+    {
+      "name": "Bunka",
+      "native": "文化",
+      "period": "1804–1818",
+      "note": "Japanese era that opened with Rezanov’s arrival at Nagasaki in 1804. His mission to secure regular trade failed the next year."
+    },
+    {
+      "name": "Ningbo",
+      "native": "寧波",
+      "period": "Zhejiang, China",
+      "note": "Treaty port south of Hangzhou Bay. British forces took Ningbo in October 1841 during the First Opium War."
+    },
+    {
+      "name": "Fujian",
+      "native": "福建",
+      "period": "Southeast China",
+      "note": "Maritime province facing Taiwan. The British captured the port of Xiamen (Amoy) in 1841. Shōzan reports the news as he received it."
+    },
+    {
+      "name": "China",
+      "native": "唐山",
+      "period": "Tokugawa usage",
+      "note": "A Japanese term for China that remained in use long after the Tang dynasty. The current war discussed here was fought between Qing China and Britain.",
+      "en": "China"
+    },
+    {
+      "name": "Kaga",
+      "native": "加州",
+      "period": "Hokuriku",
+      "note": "Short provincial designation for Kaga, in present-day Ishikawa. The domain was ruled by the Maeda family from Kanazawa."
+    },
+    {
+      "name": "Hida",
+      "native": "飛彈",
+      "period": "Mountain provinces",
+      "note": "Mountainous province in northern Gifu, known for its forests and timber.",
+      "en": "Hida",
+      "ja": "飛[彈弾騨驒]"
+    },
+    {
+      "name": "Nanbu",
+      "native": "南部",
+      "period": "Northern Honshū",
+      "note": "Lands ruled by the Nanbu house in northern Mutsu. The coastline faced shipping routes leading north toward Ezo."
+    },
+    {
+      "name": "Ishinomaki",
+      "native": "石ノ卷",
+      "period": "Sendai domain",
+      "note": "Port at the mouth of the Kitakami River from which large quantities of rice were shipped to Edo."
+    },
+    {
+      "name": "Toba",
+      "native": "鳥羽",
+      "period": "Shima province",
+      "note": "Port on the approach to Ise Bay and a shelter for traffic between Osaka and Edo."
+    },
+    {
+      "name": "Niigata",
+      "native": "新潟",
+      "period": "Echigo province",
+      "note": "Port at the mouth of the Shinano on the Sea of Japan. Shōzan proposes it as a station for supervising shipping."
+    },
+    {
+      "name": "Sendai",
+      "native": "仙臺",
+      "period": "Mutsu province",
+      "note": "The Date family’s domain in northeastern Honshū, a major supplier of rice by sea to Edo."
+    },
+    {
+      "name": "Ezo",
+      "native": "蝦夷",
+      "period": "Northern maritime frontier",
+      "note": "Name used for territories north of Honshū including present-day Hokkaidō. Shōzan includes islands in the Kuril chain here."
+    },
+    {
+      "name": "Ōmi",
+      "native": "近江",
+      "period": "Central Honshū",
+      "note": "Inland province around Lake Biwa, in modern Shiga prefecture."
+    },
+    {
+      "name": "Cape Kannon",
+      "native": "觀音崎",
+      "period": "Miura Peninsula",
+      "note": "Headland on the western approach to Edo Bay. Shore batteries here fired on the Morrison in 1837."
+    },
+    {
+      "name": "Sagami",
+      "native": "相州",
+      "period": "Eastern Japan",
+      "note": "Province covering most of present-day Kanagawa. Its Miura Peninsula forms the western side of the entrance to Edo Bay."
+    },
+    {
+      "name": "Sakuma Shuri",
+      "native": "佐久間脩理",
+      "period": "1811–1864",
+      "note": "The signature of the memorial’s author. Shuri was a name used by Sakuma Shōzan in the service of Matsushiro domain."
+    },
+    {
+      "name": "Sagami and Bōsō",
+      "native": "相房",
+      "period": "Approaches to Edo",
+      "note": "The abbreviation combines the first character of Sagami with 房 for the Bōsō Peninsula. They face each other across the entrance to Edo Bay."
+    },
+    {
+      "name": "Mount Tai",
+      "native": "泰山",
+      "period": "Shandong, China",
+      "note": "The easternmost of China’s Five Sacred Peaks, where emperors performed sacrifices. Its solidity made it a familiar image of stability."
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Historical spelling",
+      "note": "A phonetic rendering of Europe. In Japanese accounts of foreign affairs it also occurs shortened to 歐.",
+      "en": "Europe(?:an)?",
+      "ja": "歐羅巴(?:洲)?|歐洲"
     }
   ]
 }

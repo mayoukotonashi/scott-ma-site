@@ -1684,6 +1684,28 @@
       "native": "金匱要略",
       "period": "Chinese medicine",
       "note": "The Jingui yaolüe, a collection on miscellaneous diseases associated with Zhang Zhongjing and traditionally paired with the Treatise on Cold Damage."
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Morning bell of five",
+      "native": "朝五時",
+      "period": "Tokugawa timekeeping",
+      "note": "Daylight was divided into six periods of seasonally varying length. The fifth bell fell roughly around eight in the morning.",
+      "en": "morning bell of five"
+    },
+    {
+      "name": "Noon bell of nine",
+      "native": "晝九時",
+      "period": "Tokugawa timekeeping",
+      "note": "The count of the hours descended from nine to four and then began again. The daylight cycle returned to nine at noon.",
+      "en": "noon bell of nine"
     }
   ]
 }

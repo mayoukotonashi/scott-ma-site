@@ -1407,6 +1407,52 @@
       "native": "橫井時存",
       "period": "1809–1869",
       "note": "Confucian scholar from Kumamoto, later an adviser in Fukui. Both texts bear his personal name 時存."
+    },
+    {
+      "name": "Kaei",
+      "native": "嘉永",
+      "period": "1848–1854",
+      "note": "Era name at the time of Perry’s arrival. The Japanese calendar changed to Ansei late in 1854."
+    },
+    {
+      "name": "Tang dynasty",
+      "native": "唐",
+      "period": "618–907",
+      "note": "The Chinese dynasty centred on Chang’an. Its court, laws and learning provided models for institutions in Japan.",
+      "en": "Tang",
+      "ja": "唐(?!山|人山)"
+    },
+    {
+      "name": "Song dynasty",
+      "native": "宋",
+      "period": "960–1279",
+      "note": "Chinese dynasty divided into Northern and Southern Song. Its scholars, including the Cheng brothers and Zhu Xi, shaped later Confucian study.",
+      "en": "Song",
+      "ja": "宋(?!玉)"
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "China, to 206 BCE",
+      "note": "The western state that conquered its rivals and unified the Chinese empire in 221 BCE. Its imperial dynasty collapsed soon after the First Emperor’s death.",
+      "en": "Qin",
+      "ja": "秦(?!人|漢等|大津|伴造)"
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The Western and Eastern Han dynasties ruled from Chang’an and Luoyang respectively, separated by Wang Mang’s short-lived Xin dynasty.",
+      "en": "Han",
+      "ja": "漢(?!土|學|人|國|字|語|籍|書)"
+    },
+    {
+      "name": "Ming dynasty",
+      "native": "明朝",
+      "period": "1368–1644",
+      "note": "The Chinese dynasty founded by Zhu Yuanzhang after the fall of the Yuan. Its court moved from Nanjing to Beijing.",
+      "en": "Ming",
+      "ja": "明(?=の賢)"
     }
   ]
 }

@@ -721,6 +721,20 @@ def reader_history(slug, edition):
     return ""
 
 
+def reader_name_cards(entries):
+    """Serialize the same popup and optional reading link for both reader layouts."""
+    cards = []
+    for entry in entries:
+        card = [entry[k] for k in ("name", "native", "period", "note")]
+        if "link" in entry:
+            label, href = entry["link"]
+            if not re.fullmatch(r"#part-\d+|\.\./[a-z0-9-]+/(?:#[a-zA-Z0-9-]+)?", href):
+                https_url(href)
+            card.append([label, href])
+        cards.append(card)
+    return cards
+
+
 def write_meiji_readers():
     layout = Template((SOURCE / "templates/meiji.html").read_text(encoding="utf-8"))
     for slug in (*MEIJI_READERS, "chisetsu"):
@@ -821,7 +835,7 @@ def write_meiji_readers():
         route = f"reference/{slug}"
         destination = OUTPUT / route
         destination.mkdir(exist_ok=True)
-        cards = [[entry[k] for k in ("name", "native", "period", "note")] for entry in entries]
+        cards = reader_name_cards(entries)
         (destination / "text.js").write_text(
             reader_history(slug, edition) +
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
@@ -899,15 +913,7 @@ def write_agricultural_readers():
         for index, entry in enumerate(entries):
             if index not in used_names:
                 raise ValueError(f"Unmatched name in {slug}: {entry['name']}")
-        cards = []
-        for entry in entries:
-            card = [entry[k] for k in ("name", "native", "period", "note")]
-            if "link" in entry:
-                label, href = entry["link"]
-                if not re.fullmatch(r"#part-\d+|\.\./[a-z0-9-]+/", href):
-                    https_url(href)
-                card.append([label, href])
-            cards.append(card)
+        cards = reader_name_cards(entries)
         if next(openings, None) is not None:
             raise ValueError(f"Extra opening spreads in {slug}")
         for start, end in edition["ranges"]:
