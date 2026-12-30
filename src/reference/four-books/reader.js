@@ -216,9 +216,9 @@ function noteLink(ref,title){
   return '<a class="cite-link" href="#'+ref+'" title="Copy link to '+title+'" aria-label="Copy link to '+title+'">'+icon('link')+'</a>';
 }
 function renderNote(n,q='',popup=false){
-  const context={zh:n.zh,en:n.en,source:n.file,row:n.row};
   const lines=[[],[]];
   for(const [i,both] of n.lines.entries()){
+    const context={zh:both[0],en:both[1],source:n.file,row:n.row};
     for(const side of [0,1]){
       const str=both[side];
       const boundary=i&&/^\s*[○◯]/u.test(both[0]);
@@ -238,7 +238,7 @@ function renderNote(n,q='',popup=false){
 function notesFor(group,hit,q='',popup=false){
   const {author,han,work,file}=group[0];
   const url='https://zh.wikisource.org/wiki/'+encodeURI(commentSources[file].replaceAll(' ','_'));
-  const heading=`<div class="byline"><h3>${named(author,{zh:han,en:author})} <span lang="zh">${han}</span></h3>
+  const heading=`<div class="byline"><h3>${named(author,{zh:han,en:author})} <span lang="zh">${named(han,{zh:han,en:author})}</span></h3>
     <a href="${url}" target="_blank" rel="noopener" aria-label="${author} · ${work} on Wikisource"><span lang="zh">${work}</span> ↗</a></div>`;
   return '<div class="tradition">'+heading+group.map(n=>renderNote(n,n===hit?q:'',popup)).join('')+'</div>';
 }
@@ -329,13 +329,13 @@ $('follow').onchange=()=>{
 };
 function comment(p){
   $('notes-cite').textContent=p.row.label;
-  const text=`<p lang="zh">${named(p.zh,p)}</p><p>${named(p.en,p)}</p>`;
+  const text=`<p lang="zh">${named(p.zh,originalContext(p))}</p><p>${named(p.en,p)}</p>`;
   const other=translation.value==='modern'?p.legge:p.modern;
   const comparison=`<details class="other-english"><summary>Compare with ${translation.value==='modern'?'James Legge':'modern English'}</summary>
     <p>${named(other,{row:p.row,zh:p.zh,en:other})}</p></details>`;
-  const printed=leggeNotes[p.ref]?'<details class="other-english"><summary>Legge’s note on this division</summary><p>'+escapeText(leggeNotes[p.ref])+'</p></details>':'';
+  const printed=leggeNotes[p.ref]?'<details class="other-english"><summary>Legge’s note on this division</summary><p>'+editorial(leggeNotes[p.ref],p)+'</p></details>':'';
   const explanation=choices[p.ref]||choices[p.row.id];
-  const reasoning=explanation?`<details class="other-english"><summary>${translation.value==='modern'?'Why this translation?':'About the modern translation'}</summary><p>${escapeText(explanation)}</p></details>`:'';
+  const reasoning=explanation?`<details class="other-english"><summary>${translation.value==='modern'?'Why this translation?':'About the modern translation'}</summary><p>${editorial(explanation,p)}</p></details>`:'';
   const lead=p.en.length>250?`<details><summary lang="zh">${escapeText(p.zh.length>28?p.zh.slice(0,25)+'…':p.zh)}</summary>${text}</details>`:text;
   const i=p.row.pairs.indexOf(p);
   const covers=n=>n.first<=i&&n.last>=i;
@@ -425,7 +425,7 @@ function gloss(p,used) {
 }
 function renderRow(row) {
   const used=new Set();
-  const supplement=row.id==='great-5-2'?'<h3 class="supplement">(Zhu Xi’s supplement <span lang="zh">朱熹補傳</span>)</h3>':'';
+  const supplement=row.id==='great-5-2'?`<h3 class="supplement">(${named('Zhu Xi’s supplement',originalContext(row.pairs[0]))} <span lang="zh">${named('朱熹補傳',originalContext(row.pairs[0]))}</span>)</h3>`:'';
   return supplement+row.groups.map((d,i)=>{
     const {ref,group}=d;
     const attrs=p=>`class="segment" aria-haspopup="dialog" data-ref="${p.ref}"`;
@@ -444,17 +444,23 @@ function renderRow(row) {
 function parallel(p,side,picks=[]){
   const src=side?p.en:p.zh;
   const splits=alignment[p.ref]?.[translation.value==='modern'?0:1]||[];
+  // Scan before splitting for alignment and glossary buttons. This also
+  // preserves the surrounding words used to disambiguate a short name.
+  const spans=[];
+  scanNames(src,side?p:originalContext(p),(hit,i,end)=>spans.push({hit,i,end}));
+  const cutsName=at=>spans.some(span=>span.i<at&&at<span.end);
   const bounds=splits.map(pair=>pair[side]).concat(src.length);
   let html='',at=0;
+  const fragment=stop=>renderNames(src,spans,at,stop);
   for(const [i,stop] of bounds.entries()){
     let inner='';
     for(const {end,t} of picks){
-      if(end<=at||end>stop)continue;
+      if(end<=at||end>stop||cutsName(end))continue;
       const tail=src.slice(end,stop).match(/^[,.:;?!’”"]*/u)[0];
-      inner+=named(src.slice(at,end),p)+`<span class="glued"><button class="term" data-term="${t.i}" title="${t.term} · ${t.py} · ${t.jp}"> (<span lang="zh">${t.term}</span> <i>${t.py}</i><i class="jp"> · ${t.jp}</i>)</button>${tail}</span>`;
+      inner+=fragment(end)+`<span class="glued"><button class="term" data-term="${t.i}" title="${t.term} · ${t.py} · ${t.jp}"> (<span lang="zh">${t.term}</span> <i>${t.py}</i><i class="jp"> · ${t.jp}</i>)</button>${tail}</span>`;
       at=end+tail.length;
     }
-    inner+=named(src.slice(at,stop),p);
+    inner+=fragment(stop);
     html+=`<span class="piece" data-align="${p.ref}-s${i}">${inner}</span>`;
     at=stop;
   }

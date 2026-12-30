@@ -23,24 +23,27 @@ const passageList=(()=>{
       });
     };
     if(p.file){
-      const ctx={row:p.row,source:p.file,en:p.en,zh:p.zh};
       // Omit the repeated quotation at the top of the note. Count its
       // author in a separate list, even if also mentioned in the body.
       const author=knownAs[p.han.replace(/等$/,'')];
       if(author)names[author.id].author.push({p,line:0});
-      p.lines.forEach(([zh,en],i)=>{scan(zh,ctx,'zh',i);scan(en,ctx,'modern',i);});
+      p.lines.forEach(([zh,en],i)=>{
+        const ctx={row:p.row,source:p.file,en,zh};
+        scan(zh,ctx,'zh',i);
+        scan(en,ctx,'modern',i);
+      });
     }else{
       // A translator can supply a speaker's name where the source just
       // says "he said". Only show hits in the two columns on screen.
+      scan(p.zh,originalContext(p),'zh');
       for(const version of ['modern','legge']){
         const ctx={row:p.row,zh:p.zh,en:p[version]};
-        scan(p.zh,ctx,version+'Zh');
         scan(p[version],ctx,version);
       }
     }
     for(const [id,hit] of found)names[id][p.file?'notes':'text'].push(hit);
   }
-  const inVersion=hit=>hit[translation.value]||hit[translation.value+'Zh'];
+  const inVersion=hit=>hit[translation.value]||hit.zh;
   function setAvailability(){
     if(!ready)return;
     for(const c of profiles){
@@ -114,7 +117,7 @@ const passageList=(()=>{
     const {p,line}=hit;
     const [zh,en]=p.file?p.lines[line]:[p.zh,p.en];
     return {ref:p.ref,label:p.row.label,page:p.page,author:p.author,han:p.han,zh,en,
-      zhHit:hit[p.file?'zh':translation.value+'Zh']||[0,0],enHit:hit[p.file?'modern':translation.value]||[0,0]};
+      zhHit:hit.zh||[0,0],enHit:hit[p.file?'modern':translation.value]||[0,0]};
   }
   function append(){
     $('more-mentions')?.remove();
