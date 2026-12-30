@@ -22,6 +22,7 @@ const profiles=people.map(([zh,en,dates,bio,other,wiki,identity,passage],id)=>{
 const knownAs=Object.fromEntries(profiles.map(p=>[p.zh,p]));
 // Context-dependent forms share the trie but are not general aliases in the glossary.
 for(const [head,forms] of [
+  ['臧武仲',['He']],
   ['孔子',['your Master','Your Master','Master','子']],
   ['季氏',['My master','your master','Our master','my master']],
 ]){
@@ -120,6 +121,14 @@ const shortReadings=`
 孺悲|a17-20|Pei
 魯|a18-4|Lu
 孟氏|a18-3 a19-19|孟/Meng/Mang
+孔子|a1-10 a3-24 a4-15 a7-14 a18-7 a19-17 a19-18 a19-22 a19-23 a19-25|our master/Our master/my master/your master/our Master/Our Master/my Master
+周八士|a18-11|八士
+殷三仁|a18-1|三仁
+逸民（論語）|a18-8|逸民/Men who withdrew from public life/men who have retired to privacy from the world
+荷蓧丈人|a18-7|丈人/old man
+海（論語微子）|a18-9|海/sea
+秦|a18-9|Ch’in
+黃河|a18-9|the river
 亞飯干|a18-9|Gan/Kan
 三飯繚|a18-9|Liao
 四飯缺|a18-9|Que/Chueh
@@ -150,6 +159,14 @@ const shortReadings=`
 王驩|m2B-6|Hwan
 季孫（孟子所引）|m2B-10|季孫/Jisun/Ke-sun
 陳臻|m2B-10|陳子/Master Chen/disciple Ch‘in
+陳臻|m6B-14|Ch‘in
+孟子|m1A-7 m2B-3 m2B-11 m3B-9 m4A-17 m4A-24 m4B-30 m6B-6|Master
+子濯孺子|m4B-24|Master
+曾參|m4B-31|our Master/先生
+子思|m4B-31|汲
+王驩|m4B-27|驩
+誄（禱篇）|a7-34|Eulogies
+殷|m3B-5|Shang
 晝邑|m2B-11 m2B-12|晝/Zhou/Chow
 休邑|m2B-14|休/Xiu/Hew
 崇邑|m2B-14|崇/Chong
@@ -315,7 +332,64 @@ const pairedNames=`
 曹國|曹|Cao|a15-1
 子服景伯|子服氏|Zifu
 臧孫辰|臧孫氏|Zangsun
+殷三仁|三仁|three humane men|a5-18 m1B-10 m2A-1 m5B-9
+子禽|陳|Chen|a1-10
+子禽|亢|Kang|a1-10
+伯夷|夷|Bo Yi|a5-18
+叔齊|齊|Shu Qi|a5-18
+孟氏|孟|Meng|a18-3
+棠邑|棠|Tang|m7B-23
+蓋邑|蓋|Ge|m2B-6
+有虞氏|虞|Yu|d18-2
+周|周|Zhou|d18-2
+微國|微|Wei|a18-1
+箕國|箕|Ji|a18-1
+趙氏（晉）|趙氏|Zhao|a17-7 m1A-5
+孔子|丘|Qiu|a18-6
+仲雍|仲雍|Zhongyong|a8-1 a18-8
+泰伯|大伯|Taibo|a18-8
+伯夷|夷|Yi|a7-14 a18-8
+叔齊|齊|Qi|a7-14
+柳下惠|惠|Hui|a18-8
+禮記|記|Record|a18-8
+師摯|摯|Zhi|a18-9
+亞飯干|干|Gan|a18-9
+亞飯干|幹|Gan|a18-9
+三飯繚|繚|Liao|a18-9
+四飯缺|缺|Que|a18-9
+播鞀武|武|Wu|a18-9
+少師陽|陽|Yang|a18-9
+擊磬襄|襄|Xiang|a18-9
 漢水|漢|Han|a18-9
+周宣王|宣王|King Xuan|a18-11
+長沮|沮|Ju|a18-11
+桀溺|溺|Ni|a18-11
+樊遲|遲|Chi|a12-22
+戚邑|戚|Qi|a7-14
+巫馬期|巫馬|Wuma|a7-30
+巫馬期|期|Qi|a7-30
+巫馬期|施|Shi|a7-30
+孟敬子|捷|Jie|a8-4
+文王|昌|Chang|a8-1
+臧為|為|Wei|a14-15
+防邑|防|Fang|a14-15
+鄒|邾|Zhu|a14-15
+后稷|棄|Qi|m3A-4
+溱水|溱|Zhen|m4B-2
+洧水|洧|Wei|m4B-2
+北宮錡|北宮|Beigong|m5B-2
+北宮錡|錡|Qi|m5B-2
+北宮黝|北宮|Beigong|m2A-2
+昭陽|昭陽|Zhao Yang|m1A-5
+舜|虞|Yu|a8-20
+虞國|虞|Yu|m5A-9 m6B-15
+孔氏（宗族）|孔氏|Kong family|a10-6
+陳氏（齊）|陳氏|Chen family|a12-11 a14-22
+周氏|周氏|Master Zhou|a2-13
+曾氏|曾氏|Master Zeng|a12-22
+吳氏|吳|Master Wu|a8-2
+胡氏（孟子）|胡氏|Master Hu|m3B-9 m6A-6
+吳安詩|吳氏|Master Wu|m5A-3
 東蒙|東蒙|Dongmeng
 瘠環|環|Huan|m5A-8
 桓魋|桓司馬|Huan|m5A-8
@@ -335,6 +409,24 @@ for(const line of pairedNames){
     (node.paired??=[]).push(rule);
   }
 }
+// A short form in a pronunciation note or a reference to an unnamed
+// person may be absent from the translation. Limit it to the attested row.
+// Neutral profiles keep disputed identifications out of either candidate's index.
+const noteReadings = {
+  'analects-14-15':{'紇':'臧武仲'},
+  'analects-17-7':{'佛':'佛肸','肸':'佛肸'},
+  'analects-18-6':{'沮':'長沮','溺':'桀溺'},
+  'analects-18-7':{'丈人':'荷蓧丈人','old man':'荷蓧丈人'},
+  'analects-18-8':{'逸民':'逸民（論語）','men who withdrew':'逸民（論語）','those who withdrew':'逸民（論語）'},
+  'analects-18-9':{'繚':'三飯繚','三飯':'三飯（樂章）','四飯':'四飯（樂章）','海':'海（論語微子）','海島':'海（論語微子）','Sea':'海（論語微子）','sea':'海（論語微子）'},
+  'analects-18-11':{'騧':'季騧','三仁':'殷三仁','逸民':'逸民（論語）','withdrawn worthies':'逸民（論語）','八士':'周八士','丈人':'荷蓧丈人','old man':'荷蓧丈人'},
+};
+for(const [row,forms] of Object.entries(noteReadings)){
+  for(const [word,head] of Object.entries(forms)){
+    if(!knownAs[head])throw new Error('Unknown profile '+head);
+    (nameNode(word).note??=Object.create(null))[row]=knownAs[head];
+  }
+}
 // These spellings need the immediate sentence. A neighboring commentator or
 // the title of another text in the same note is weak evidence for a name.
 const disambiguate=(word,ctx,s,end)=>{
@@ -342,6 +434,7 @@ const disambiguate=(word,ctx,s,end)=>{
   const left=s.slice(Math.max(0,start-14),start),right=s.slice(end,end+14);
   const test=re=>re.test(zh);
   switch(word){
+    case 'Wei':if(source&&row==='mencius-1A-5'&&test(/昭陽/))return '魏';break;
     case 'Shen':if(test(/參/)&&/Zeng|曾/.test(zh+en))return '曾參';break;
     case '陳':if(right.startsWith('子')&&/Master Chen/.test(en))return '陳臻';break;
     case '宋':if(source&&test(/有宋元豐|宋代|宋朝|北宋|南宋/))return '宋朝（帝國）';break;
@@ -396,11 +489,19 @@ const disambiguate=(word,ctx,s,end)=>{
       if(test(/徐氏/))return '徐氏';
       if(test(/許氏|許慎/))return '許慎';
       return test(/許行|許子/)||row==='mencius-3A-4'?'許行':'徐辟';
-    case '孔氏':return !source||/孔氏之門/.test(zh)?'孔子':/Master Kong/.test(en)?'孔氏':null;
-    case 'Master Kong':return test(/孔氏/) && source?'孔氏':'孔子';
+    case '孔氏':case 'Master Kong':
+      if(!source||!test(/孔氏/))return '孔子';
+      if(test(/孔氏之[門徒]/))return '孔子';
+      if(!/Master Kong/.test(en))return null;
+      return row.startsWith('analects-')?'孔安國':'孔氏';
+    case '周氏':case '曾氏':return null; // Only matched by the paired attributions above.
+    case '河':if(row==='analects-18-9'&&source&&/^河，河內/.test(zh))return '黃河';
+      return /Yellow River|\bHo\b|River/.test(en)&&!/[銀天]$/.test(left)?'黃河':null;
     case '吳氏':case 'Master Wu':return test(/吳氏/)?'吳氏':null;
     case 'Master Lu':case '陸氏':return test(/陸氏/)?'陸氏':null;
     case '王氏':return /Master Wang/.test(en)?'王氏':null;
+    case 'He':return source&&row==='analects-14-15'&&left.endsWith('I, ')&&test(/紇/)?'臧武仲':null;
+    case 'Documents of Yu':case 'Yu Documents':return test(/虞書/)?'尚書':null;
     case '史記':return /Historical Records|Records of the (Grand|Historian)|Shiji|Records of History|Records of the Scribe/.test(en)||left.endsWith('《')?'史記':null;
     case '孟子反':return right.startsWith('覆')||right.startsWith('復')||!test(/莊周|莊子/)&&!/Zifan/.test(en)?null:'孟子反';
     case '徐氏':case '陳氏':case '張氏':case '李氏':case '黃氏':case '何氏':case '馬氏':
@@ -415,7 +516,7 @@ const disambiguate=(word,ctx,s,end)=>{
     case '子之':return !left.endsWith('君')&&/子噲|燕王噲|Zizhi|Tsze-che/.test(zh+en)&&/燕|噲|相子之/.test(zh)?'子之（燕）':null;
     case '太史':case 'Jian':case 'Jie':case '簡':case '潔':
       if(/徒駭|Tuhai/.test(zh+en))return ({Jian:'簡',Jie:'潔'}[word]||word)+'（九河）';
-      if(word==='Jie'&&test(/桀/))return '桀';
+      if(word==='Jie'&&(test(/桀/)||source&&['mencius-1A-2','mencius-6B-6'].includes(row)&&!/^( means| is )/.test(right)))return '桀';
       return null;
     case '大呂':case '夷則':case '無射':case '無射之':case 'Wuyi':case '應鐘':case '仲呂':
       if(!test(/黃鐘|黃鍾|蕤賓|六律|律呂/))return null;
@@ -447,6 +548,7 @@ const disambiguate=(word,ctx,s,end)=>{
     case 'Wu':if(test(/吳|吴/))return '吳';
       return test(/武/)&&test(/文|湯|王/)?'武王':null;
     case 'Qi':
+      if(source&&['analects-14-17','mencius-1B-10','mencius-1B-11','mencius-1B-14'].includes(row)&&!test(/杞|啟|啓|淇|岐/) && !/^ means/.test(right))return '齊';
       if(source&&!test(/齊|杞|啟|啓|淇|岐/))return null;
       if(test(/微子啟|微子啓/)&&!test(/齊/))return '微子';
       if(test(/杞(?!梁)/)&&!test(/齊/))return '杞';
@@ -482,11 +584,15 @@ const disambiguate=(word,ctx,s,end)=>{
       return /^mencius-(2A-1|2A-2|2B-13|6B-5|7B-23|7B-29|7B-30)$/.test(row)?'孟子':null;
     case 'your Master':case 'Your Master':return row.startsWith('analects-')?'孔子':null;
     case 'The Master':case 'the Master':
+      if(source&&row==='mencius-7B-38'&&test(/先生生乎/))return '程顥';
+      if(source&&test(/夫子/)&&/^mencius-(5B-7|6B-5|7A-43|7B-23|7B-30)$/.test(row))return '孟子';
+      if(source&&test(/夫子|有若/)&&/^mencius-(3A-4|4A-14)$/.test(row))return '孔子';
       if(/^ (?:[A-Z]|of )/.test(right))return null;
       if(/^analects-|^mean-|^great-/.test(row))return '孔子';
       if(/^mencius-(1A-1|2A-2|5A-7|7B-37|7B-38)$/.test(row)&&test(/夫子|孔子/))return '孔子';
       return null;
     case '夫子':
+      if(left.endsWith('大')&&/^(魚|服何忌)/.test(right))return null;
       if(row==='analects-19-23'&&(/夫子之[云雲]/.test(zh)||source&&test(/武叔/)))return '叔孫州仇';
       if(row==='analects-14-14')return '公叔文子';
       if(row==='analects-14-26')return '蘧伯玉';
@@ -510,6 +616,7 @@ const disambiguate=(word,ctx,s,end)=>{
     case '子西':return /Zixi\b/.test(en)?'子西':null;
     case '子襄':return /Zixiang/.test(en)?'子襄':null;
     case '子':
+      if(!source&&row==='analects-17-7'&&right.startsWith('之往也'))return '孔子';
       // The teacher is often introduced by 子 alone. Avoid kinship terms,
       // disciples' names, and second-person address to someone else.
       if(source||!row.startsWith('analects-')||row==='analects-12-19'||!/(?:Master|Confucius)/.test(en))return null;
@@ -521,7 +628,9 @@ const disambiguate=(word,ctx,s,end)=>{
     case '莊子':case 'Master Zhuang':return row==='mencius-1B-1'?'莊暴':'莊子';
     case '何晏':return right.startsWith('也')&&!en.includes('He Yan')?null:'何晏';
     case '白圭':return row==='analects-11-5'||/jade|tablet/i.test(en)?'白圭之詩':'白圭';
-    case '告子':return /[明以敢]$/.test(left)&&!en.includes('Gaozi')?null:'告子';
+    case '告子':
+      if(/^路|^張/.test(right)&&/Zilu|Zizhang/.test(en))return null;
+      return /[明以敢]$/.test(left)&&!en.includes('Gaozi')?null:'告子';
     case '徐子':return /Xu Bi|Master Xu|Seu/.test(en)||row==='mencius-4B-18'?'徐辟':null;
     case 'Master Zhang':return test(/張氏/)?'張氏':test(/章子/)?'匡章':test(/張子|張載/)?'張載':null;
     case 'Master Gao':case 'Gaozi':case 'Kaou-tsze':
@@ -571,7 +680,6 @@ const disambiguate=(word,ctx,s,end)=>{
     case '狄':return /\bDi\b|Teih/.test(en)?'狄人':null;
     case '江':return /Yangtze|Këang|Keang/.test(en)?'長江':null;
     case '淮':return '淮水';
-    case '河':return /Yellow River|\bHo\b|River/.test(en)&&!/[銀天]$/.test(left)?'黃河':null;
     case '詩':return /Poetry|Odes|Book of Songs|Songs|hymns/.test(en)&&!right.startsWith('人')?'詩經':null;
     case '書':return /Documents|Book of History|\bShu\b/.test(en)?'尚書':null;
     case '易':return /Changes/.test(en)&&!/[變改交]$/.test(left)?'易經':null;
@@ -672,6 +780,7 @@ function identify(candidates,word,ctx,s,end){
     if(word==='楊子'&&after.startsWith('江'))return;
 
     if(word==='張子'&&!/Zhang Zai|Master Zhang/.test(en))return;
+    if(word==='鄒氏'&&!en.includes('Master Zou'))return;
     if(word==='孟子'&&/反/.test(after[0]||'')&&en.includes('Meng Zifan'))return;
     if(word==='趙氏'&&!/Zhao Qi|Master Zhao/.test(en))return;
 
@@ -718,7 +827,9 @@ function scanNames(s,ctx,visit){
     while(j<s.length&&(node=node[s[j]])){
       j++;
       if(latin.test(s[i])&&j<s.length&&latin.test(s[j]))continue;
-      const local=ctx.source?node.paired?.find(rule=>rule.matches(ctx))?.card:node.base?.[ctx.row?.id];
+      const local=ctx.source
+        ? node.note?.[ctx.row?.id]||node.paired?.find(rule=>rule.matches(ctx))?.card
+        : node.base?.[ctx.row?.id];
       const familiar=node.local?.[ctx.row?.id];
       const supported=familiar&&(!ctx.source||!/[由求師商平赤張偃點雍]/.test(s.slice(i,j))||
         familiar.forms.some(form=>/^[A-Z]/.test(form)&&ctx.en.includes(form)));

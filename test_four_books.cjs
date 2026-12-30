@@ -49,7 +49,7 @@ for(const [book,{key}] of Object.entries(books)){
       for(const [zh,en] of lines){
         const ctx = {row,source,zh,en};
         assert(!/[?□]/.test(zh),'Missing character in '+row.id);
-        notes.push({zh,en,hits:[...scan(zh,ctx),...scan(en,ctx)]});
+        notes.push({row:row.id,zh,en,hits:[...scan(zh,ctx),...scan(en,ctx)]});
       }
     }
   }));
@@ -86,4 +86,34 @@ for(const [zh,word,head] of [['蘧瑗','Qu Yuan','蘧伯玉'],['屈原','Qu Yuan
   const lines = notes.filter(n=>n.zh.includes(zh) && (n.en.includes(word)||n.zh.includes(word)));
   assert(lines.length && lines.every(n=>n.hits.some(([w,h])=>w===word && h===head)),zh);
 }
+
+// Verify the full sequence of popup targets in each version, including repeated names.
+function expectHeads(ref,zh,modern=zh,legge=modern){
+  const item = main.get('analects-'+ref);
+  for(const [side,sequence] of Object.entries({zh,modern,legge})){
+    assert.deepEqual(item[side].map(([,name])=>name),sequence.split(' '),ref+' '+side);
+  }
+}
+expectHeads('18-9','師摯 齊 亞飯干 楚 三飯繚 蔡 四飯缺 秦 方叔 黃河 播鞀武 漢水 少師陽 擊磬襄 海（論語微子）');
+expectHeads('18-11','周 周八士 伯達 伯適 仲突 仲忽 叔夜 叔夏 季隨 季騧');
+expectHeads('18-8-4','虞仲 夷逸');
+expectHeads('18-6-2','長沮 子路 孔子 魯 孔子','長沮 子路 孔子 孔子 魯');
+expectHeads('18-1','微子 箕子 比干','微子 箕子 比干','微子 箕子 紂 比干');
+expectHeads('17-7-2','子路 子路 孔子 佛肸 中牟 孔子','子路 孔子 佛肸 中牟');
+
+for(const [row,word,head] of [
+  ['analects-18-9','缺','四飯缺'],['analects-18-9','Que','四飯缺'],
+  ['analects-18-9','幹','亞飯干'],['analects-18-9','Wu','播鞀武'],
+  ['analects-18-11','宣王','周宣王'],['analects-18-8','仲雍','仲雍'],
+  ['analects-18-1','微','微國'],['analects-17-7','趙氏','趙氏（晉）'],
+  ['analects-11-13','王氏','王氏'],['analects-7-14','戚','戚邑'],
+  ['mencius-2B-5','Qi','齊']
+]){
+  const matches = notes.filter(n=>n.row===row).flatMap(n=>n.hits).filter(([w])=>w===word);
+  assert(matches.length && matches.every(([,h])=>h===head),row+' '+word);
+}
+const yuZhong = profiles.find(p=>p.zh==='虞仲');
+assert.match(yuZhong.identity,/uncertain/i);
+assert.match(yuZhong.bio,/仲雍/);
+assert.match(profiles.find(p=>p.zh==='王氏').identity,/王安石.*王雱/);
 console.log('Checked',profiles.length,'profiles,',main.size,'segments and',notes.length,'commentary lines.');
