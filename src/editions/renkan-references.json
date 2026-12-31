@@ -79,7 +79,7 @@
       "sourceOnlyOK": true
     },
     "佛蘭西": {
-      "ja": "(?<![a-zA-Z])(?i:French(?:man)?)(?![a-zA-Z])|佛[人語]|佛國|[佛法][郎朗蘭]西|(?i:France)",
+      "ja": "佛(?=の國政)|(?<![a-zA-Z])(?i:French(?:man)?)(?![a-zA-Z])|佛[人語]|佛國|[佛法][郎朗蘭]西|(?i:France)",
       "sourceOnlyOK": true
     },
     "獨逸": {
@@ -197,7 +197,7 @@
       "note": "French philosopher of positivism. Nishi illustrates Comte’s law of three stages with thunder. Compare the notebook on p. 426, which gives his birth year correctly as 1798."
     },
     "ミル": {
-      "ja": "(?i:john stuart Mill)|(?<![a-zA-Z])(?i:(?:John Stuart )?Mill)(?![a-zA-Z])|ミル氏",
+      "ja": "ミル(?=」等なり)|(?i:john stuart Mill)|(?<![a-zA-Z])(?i:(?:John Stuart )?Mill)(?![a-zA-Z])|ミル氏",
       "en": "Mill|(?:John Stuart )?Mill",
       "sourceOnlyOK": true
     },
@@ -247,6 +247,10 @@
     "ブンテン": {
       "ja": "(?<![a-zA-Z])(?i:bunsen)(?![a-zA-Z])|ブンテン|ブンデン|Bunsen",
       "en": "Bunsen|(?:Robert )?Bunsen",
+      "sourceOnlyOK": true
+    },
+    "ニュトン": {
+      "ja": "ニ[ユュ]ートン|(?<![a-zA-Z])(?i:(?:Isaac )?Newton)(?![a-zA-Z])|ニ[ユュ]トン",
       "sourceOnlyOK": true
     }
   },
@@ -434,8 +438,8 @@
       "name": "Learning centered on the mind",
       "native": "主心",
       "period": "Classical parallels",
-      "note": "The lecture connects this position to Wang Yangming. Compare the debate over whether the investigation of things 格物 begins with external objects or with the activity of the mind.",
-      "en": "focusing on the heart|focus of learning should be on the mind",
+      "note": "Wang Yangming 王陽明 gives the mind priority in learning. On pp. 24 and 55 Nishi questions how this can yield knowledge of the external world. Compare the debate over whether the investigation of things 格物 begins with external objects or with the activity of the mind.",
+      "en": "giving primacy to the mind|focusing on the heart|focus of learning should be on the mind",
       "sourceOnlyOK": true
     },
     {
@@ -1122,9 +1126,18 @@
       "native": "歸納演繹",
       "period": "Texts and debates",
       "note": "The lecture asks whether a first principle can yield further knowledge without the examination of cases. Compare John Stuart Mill’s A System of Logic, books II and III.",
-      "ja": "歸納ノ法　deduction　演繹ノ法|induction　歸納ノ法",
-      "en": "induction and deduction",
-      "sourceOnlyOK": true
+      "ja": "歸納ノ法　deduction　演繹ノ法|induction　歸納ノ法|演繹歸納|演繹及ひ歸納|(?i:induction) 卽ち歸納の法|(?i:induction)卽ち歸納の法|歸納の法|鉤引の法|演繹の法",
+      "en": "(?i:induction and deduction|deduction and induction|induction|deduction)",
+      "sourceOnlyOK": true,
+      "pages": [
+        23,
+        24,
+        25,
+        55,
+        56,
+        261,
+        318
+      ]
     },
     {
       "name": "Writing for whom?",
@@ -1509,7 +1522,11 @@
       "note": "Hyakunin isshu 百人一首 3, attributed to Kakinomoto no Hitomaro 柿本人麻呂. The pillow word ashihiki no introduces 山. The long tail in turn introduces the length of the solitary night.",
       "ja": "あし曳の山鳥の尾のしたり尾のなか〳〵し夜を獨りかも寐ん",
       "en": "Through the long.{0,115}alone",
-      "sourceOnlyOK": true
+      "sourceOnlyOK": true,
+      "link": [
+        "Read the source",
+        "https://www.waka-chokusen.org/hyaku/shousai.php?num=3"
+      ]
     },
     {
       "name": "Chūshingura",
@@ -2692,8 +2709,8 @@
       "native": "On Crimes and Punishments",
       "period": "Works and debates",
       "note": "Cesare Beccaria’s Dei delitti e delle pene (1764), an argument for proportionate punishment and against torture.",
-      "ja": "(?<![a-zA-Z])(?i:Treatise on Crime and Punishment)(?![a-zA-Z])",
-      "en": "(?i:Treatise on Crime and Punishment|On\\ Crimes\\ and\\ Punishments)",
+      "ja": "(?i:Treatise on Crimes? and Punishments?)",
+      "en": "(?i:(?:Treatise |On )?on Crimes? and Punishments?)",
       "sourceOnlyOK": true
     },
     {
@@ -2894,13 +2911,14 @@
       "name": "Essay on Enfeoffment",
       "native": "封建論",
       "period": "Texts and debates",
-      "note": "Liu Zongyuan 柳宗元 argues that feudal arrangements arose from the force of circumstances. The lecture compresses his account of the successive aggregation of communities.",
-      "en": "Essay on Enfeoffment",
+      "note": "Liu Zongyuan 柳宗元 argues that circumstances produced enfeoffment. Nishi accepts the sequence of increasing administrative scale but contests Liu’s claim that the sages did not intend this arrangement.",
+      "en": "Essay on Enfeoffment|enfeoffment was never the intention of the sages",
       "link": [
         "Read the source",
-        "https://zh.wikisource.org/wiki/封建論"
+        "https://zh.wikisource.org/wiki/封建論_(柳宗元)"
       ],
-      "sourceOnlyOK": true
+      "sourceOnlyOK": true,
+      "ja": "封建論|封建は聖人の意にあらす"
     },
     {
       "name": "Engishiki",
@@ -3781,7 +3799,7 @@
       "period": "Religion and history",
       "note": "City on the Euphrates. The biblical accounts of the exile figure in the genealogy at Matthew 1.",
       "ja": "(?<![a-zA-Z])(?i:Babylon|Babyloniture)(?![a-zA-Z])",
-      "en": "(?i:Babylon|Babyloniture|Babylon)",
+      "en": "Babylonian captivity|Babylon",
       "sourceOnlyOK": true
     },
     {
@@ -4759,8 +4777,8 @@
       "native": "Julius Caesar",
       "period": "Astronomy and chronology",
       "note": "Roman statesman who introduced the Julian calendar, effective in 45 BCE.",
-      "ja": "(?<![a-zA-Z])(?i:Julius\\ Caesar)(?![a-zA-Z])",
-      "en": "(?i:Julius\\ Caesar|Julius\\ Caesar)",
+      "ja": "(?<![a-zA-Z])(?i:Julius\\ Caesar)(?![a-zA-Z])|セサル",
+      "en": "(?:Julius )?Caesar",
       "sourceOnlyOK": true
     },
     {
@@ -4886,13 +4904,17 @@
       "name": "William Allen Miller",
       "native": "William Allen Miller",
       "period": "Chemistry and natural history",
-      "note": "The quoted definition matches the opening of Miller’s Elements of Chemistry, Theoretical and Practical, part I. Miller taught in London. The lecture on p. 286 describes him as German.",
+      "note": "William Allen Miller taught chemistry at King’s College, London. The lecture calls him German. Compare the wording of the definition with the opening of his Elements of Chemistry, Theoretical and Practical, part I, ch. 1, §1.",
       "ja": "(?<![a-zA-Z])(?i:Miller)(?![a-zA-Z])|ミルレル",
       "en": "(?i:Miller|William\\ Allen\\ Miller)",
       "sourceOnlyOK": true,
       "pages": [
         286,
         536
+      ],
+      "link": [
+        "Read the source",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a4/Elements_of_Chemistry-_Theoretical_and_Practical_%28IA_elementschemist14millgoog%29.pdf#page=27"
       ]
     },
     {
@@ -5827,6 +5849,566 @@
         136
       ],
       "sourceOnlyOK": true
+    },
+    {
+      "name": "Three new characters",
+      "native": "新造の三字",
+      "period": "Translation",
+      "note": "The edition prints three characters with 行 enclosing 藍 for iodine, 臭 for bromine and 黄 for fluorine. The transcription gives their components in brackets. Compare the history of rival element names in 幕末・明治初期における日本語の元素名 (1), §3.6, p. 200.",
+      "ja": "〔⿴行[藍臭黄]〕|此三種の譯字",
+      "en": "iodine|bromine|fluorine|three characters",
+      "link": [
+        "Read the source",
+        "https://www.jstage.jst.go.jp/article/jhsj/28/172/28_193/_pdf/-char/ja#page=8"
+      ],
+      "pages": [
+        287
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Oxygen in salt",
+      "native": "鹽と酸素",
+      "period": "Textual note",
+      "note": "The printed record reads 酸素, oxygen. Compare the explanation on p. 291, where the constituents of common salt are given as chlorine and sodium. The discrepancy is preserved here.",
+      "ja": "鹽は酸素を含める",
+      "en": "contains oxygen",
+      "pages": [
+        287
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Sōen",
+      "native": "蒼鉛",
+      "period": "Terminology",
+      "note": "The printed list on p. 288 pairs 蒼鉛 with zinc and lists bismuth separately on p. 289. Today 蒼鉛 means bismuth and 亜鉛 means zinc. The Japanese term is retained where the lecture uses it alone.",
+      "en": "zinc|sōen 蒼鉛",
+      "pages": [
+        288,
+        289
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Definite proportions",
+      "native": "元質の分量",
+      "period": "Parallel",
+      "note": "Compare William Allen Miller, Elements of Chemistry, part I, ch. 1, §9, on the law of definite proportions. The record gives 1 to 80 for hydrogen and nitrogen. The subsequent comparison of atomic weight scales concerns hydrogen and oxygen.",
+      "ja": "其元質の分量|常に異なること無[しシ]|水素＝1：窒素＝80",
+      "en": "proportions of its elements constant|1 to 80",
+      "link": [
+        "Read the source",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a4/Elements_of_Chemistry-_Theoretical_and_Practical_%28IA_elementschemist14millgoog%29.pdf#page=27"
+      ],
+      "pages": [
+        290
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Elective affinity",
+      "native": "投合親和",
+      "period": "Debate",
+      "note": "The language of choice recalls the older theory of elective affinities. Compare Torbern Bergman’s tables of affinities. The lecture explains why the rise of electrical theories changed the status of this account of chemical combination. The diagrams on p. 291 distinguish a single displacement from an exchange of partners.",
+      "ja": "elective affinity|投合親和|投合とは|シングル|トーブル",
+      "en": "(?i:elective affinity|single affinity|double affinity)",
+      "link": [
+        "Read the source",
+        "https://rbx-exhibit2000.scs.illinois.edu/bergman.htm"
+      ],
+      "pages": [
+        291
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The unity of truth",
+      "native": "唯一の眞理",
+      "period": "Reading",
+      "note": "In both accounts the crow, the temperature of fire and water, and Newton’s apple illustrate the same argument. The many facts gathered through induction disclose one truth about a given kind of thing. Compare pp. 24–25 and 55–56.",
+      "ja": "only truth|眞理無二|無二の眞理",
+      "en": "only truth|truth is one",
+      "link": [
+        "Read the source",
+        "https://dictionary.sanseido-publ.co.jp/column/100gaku90"
+      ],
+      "pages": [
+        24,
+        55,
+        56,
+        57
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "How the cat eats",
+      "native": "猫と魚",
+      "period": "Reading",
+      "note": "The preceding comparison is with a cat eating a mouse. Here the lecture contrasts the way a person picks out the edible parts of a fish. The first account uses 肴. The other account on p. 55 specifies 魚.",
+      "ja": "猫の鼠|人の肴を食ふ|人の魚を食する|肴の食すへき所",
+      "en": "cat eating a mouse|person eats a fish",
+      "link": [
+        "Read the source",
+        "https://dictionary.sanseido-publ.co.jp/column/100gaku89"
+      ],
+      "pages": [
+        23,
+        24,
+        55
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Liberty and law",
+      "native": "自在と法",
+      "period": "Reading",
+      "note": "Compare the two accounts on pp. 25 and 56–57. Nishi tests the limits of legislation against a freedom he attributes even to plants and fish. 戻る here means to run counter to a principle.",
+      "ja": "liberty|自在の理|自由の理|自在の眞理|人の天性自在",
+      "en": "liberty|natural freedom",
+      "link": [
+        "Read the source",
+        "https://dictionary.sanseido-publ.co.jp/column/100gaku91"
+      ],
+      "pages": [
+        25,
+        56,
+        57
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Izanami",
+      "native": "伊弉册尊",
+      "period": "Mythology",
+      "note": "In the creation narrative of the Kojiki 古事記, Izanami dies after giving birth to the fire deity. Izanagi follows her to Yomi. The account here compresses their story.",
+      "link": [
+        "Read the source",
+        "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9167"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Izanagi",
+      "native": "伊弉諾尊",
+      "period": "Mythology",
+      "note": "The creator deity who follows Izanami into the land of the dead. In the Kojiki 古事記 the purification comes after he leaves Yomi.",
+      "link": [
+        "Read the source",
+        "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9167"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Yomi",
+      "native": "黃泉",
+      "period": "Mythology",
+      "note": "The land of the dead. The small reading supplies Yomi no kuni.",
+      "link": [
+        "Read the source",
+        "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9167"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Magatsuhi",
+      "native": "禍津日神",
+      "period": "Mythology",
+      "note": "Deities of calamity arise from the pollution of Yomi in the purification episode of the Kojiki 古事記. Nishi reduces the opposition to two figures in his comparison with Zoroaster.",
+      "link": [
+        "Read the source",
+        "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9167"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Naobi no Mitama",
+      "native": "直毘御魂",
+      "period": "Mythology",
+      "note": "The power that sets wrongs right. Compare Motoori Norinaga’s Naobi no mitama 直毘霊, prefixed to the Kojikiden 古事記傳. Here the name is paired with Magatsuhi in a comparison of teachings about good and evil.",
+      "link": [
+        "Read the source",
+        "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9167"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Parthia",
+      "native": "Parthen",
+      "period": "History",
+      "note": "The form Parthen is marked as it stands in the print. It probably refers to Parthia. The lecture’s account of the origins of Zoroastrianism reflects its own historical geography.",
+      "en": "Parthen",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Henry IV and Gregory VII",
+      "native": "顯利七世",
+      "period": "History",
+      "note": "The print reads Henry VII. The ruler excommunicated by Gregory VII in 1076 was Henry IV. The reconciliation took place at Canossa in 1077. The translation retains the lecture’s numbering and location.",
+      "ja": "顯利七世|法王之を屏宗",
+      "en": "Henry VII|pope excommunicated",
+      "link": [
+        "Read the source",
+        "https://sourcebooks.fordham.edu/source/1075GregoryVIIlettersandconflict1.asp"
+      ],
+      "pages": [
+        139
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Excommunication",
+      "native": "屏宗",
+      "period": "History",
+      "note": "Exclusion from ecclesiastical communion. The account uses the struggle between pope and ruler over authority as its example.",
+      "ja": "Excommunicate|屏宗",
+      "en": "excommunication|excommunicated",
+      "pages": [
+        139
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Crusades",
+      "native": "十字軍",
+      "period": "History",
+      "note": "The sequence here conflates campaigns and dates. Urban II preached the First Crusade in 1095. Jerusalem fell to the crusaders in 1099. The date 1249 in the lecture belongs to Louis IX’s Egyptian campaign. The two short notes on p. 139 query dates in the text.",
+      "ja": "十字軍|Crusade",
+      "en": "Crusaders|Crusades?",
+      "pages": [
+        139,
+        140
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Papacy",
+      "native": "羅瑪法王",
+      "period": "History",
+      "note": "The office of bishop of Rome. The successive episodes involve different popes, notably Leo III at Charlemagne’s coronation, Gregory VII in the conflict with Henry IV, and Urban II at the call for the First Crusade.",
+      "ja": "羅瑪法王|法王",
+      "en": "[Pp]ope",
+      "pages": [
+        139
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Annam",
+      "native": "安南",
+      "period": "History",
+      "note": "Annam 安南 is a historical name for Vietnam. The geographical scope of the name varies by period.",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Siam",
+      "native": "暹羅",
+      "period": "History",
+      "note": "Historic name of the kingdom centred in what is now Thailand.",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Satrap",
+      "native": "satrap",
+      "period": "History",
+      "note": "A Persian provincial governor. The gloss 御史 borrows a Chinese official title. Nishi asks how far this arrangement resembled feudalism.",
+      "ja": "(?i:satrap)",
+      "en": "[Ss]atraps?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Goths",
+      "native": "Goths",
+      "period": "History",
+      "note": "Theodoric was king of the Ostrogoths. The notebook groups the Goths with the Huns and Vandals in its account of migrations.",
+      "ja": "(?i:goths)",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Theodoric the Great",
+      "native": "Theodoric",
+      "period": "History",
+      "note": "Ostrogothic ruler of Italy from 493 to 526. Nishi treats his rule as a point of origin for European feudalism.",
+      "en": "Theodoric",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Huns",
+      "native": "Hun",
+      "period": "History",
+      "note": "The confederation associated with Attila in fifth-century Europe.",
+      "pages": [
+        461
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Vandals",
+      "native": "Vandals",
+      "period": "History",
+      "note": "A people who founded a kingdom in North Africa in the fifth century.",
+      "pages": [
+        461
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "French Revolution",
+      "native": "佛國顛覆",
+      "period": "History",
+      "note": "The reference is to the French Revolution beginning in 1789. The account contrasts seigneurial power with a territorial administration under the central government.",
+      "ja": "佛國顛覆|佛の顛覆",
+      "en": "French Revolution|revolution in France",
+      "pages": [
+        232
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Roman law",
+      "native": "羅瑪律",
+      "period": "History",
+      "note": "Compare the later reception of Justinian’s compilations in European jurisprudence. The lecture makes a broad claim here about both public and private law.",
+      "en": "Roman law",
+      "pages": [
+        232
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Florence",
+      "native": "Florence",
+      "period": "History",
+      "note": "Tuscan city where Machiavelli served the republic. Compare the biographical notes on p. 462.",
+      "ja": "Florence|Florentine",
+      "en": "Florence|Florentine",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Niccolò Machiavelli",
+      "native": "Machiavelli",
+      "period": "History",
+      "note": "Florentine diplomat and political writer (1469–1527). The parallel notebook on p. 462 gives the same dates and a form of the Italian title.",
+      "en": "Machiavelli",
+      "link": [
+        "Read the source",
+        "https://id.ndl.go.jp/auth/ndlna/00448380"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The Prince",
+      "native": "Principe",
+      "period": "History",
+      "note": "Machiavelli’s Il principe, written in 1513 and first printed in 1532. The lecture glosses the Italian title 本論. The notebook gives del principe.",
+      "ja": "(?:del )?[Pp]rincipe",
+      "en": "The Prince",
+      "pages": [
+        232,
+        462
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Iyo",
+      "native": "伊豫",
+      "period": "History",
+      "note": "Province in western Shikoku, now Ehime Prefecture. Antimony from Iyo is associated with the Ichinokawa mine.",
+      "link": [
+        "Read the source",
+        "https://ichinokawa.pinoko.jp/wp/history/"
+      ],
+      "pages": [
+        289
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The star and the flight to Egypt",
+      "native": "異星",
+      "period": "Texts and debates",
+      "note": "Compare Matthew 2.1–23. The Gospel places the visit of the magi at Bethlehem and the family’s settlement in Nazareth after the return from Egypt. The lecture questions the birthplace and reverses this geography.",
+      "ja": "異星|埃及に逃去る|經文に此地",
+      "en": "unusual star|strange star|Flee to Egypt|scriptural account",
+      "pages": [
+        132
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The genealogy in Matthew",
+      "native": "十四代",
+      "period": "Texts and debates",
+      "note": "Matthew 1.17 counts three groups of fourteen generations, ending with Christ. This account ends with Joseph. The anomalous Babyloniture refers to the deportation to Babylon.",
+      "en": "fourteen generations",
+      "pages": [
+        132
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Jus and lex",
+      "native": "羅甸の jus",
+      "period": "Texts and debates",
+      "note": "The lecture distinguishes two uses of law by comparing Latin jus and lex with French droit and loi, German Recht and Gesetz, and Dutch recht and wet. Its choice of jurisprudence as the name of a discipline turns on this distinction.",
+      "ja": "羅甸の jus|Jurisprudence|ジュリスプリーデンス|ジユリスプリーデンス",
+      "en": "[Jj]urisprudence|Latin jus",
+      "pages": [
+        183
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Origin of government",
+      "native": "政府の發端",
+      "period": "Texts and debates",
+      "note": "The passage moves from the selection of an arbiter to the delegation of part of each person’s rights. Compare the account of sovereignty on p. 213. No individual theorist is named here.",
+      "ja": "The Origin of Government|政府の發端|The recognized power",
+      "en": "origin of government|Recognized power",
+      "pages": [
+        212
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Phases of Venus",
+      "native": "Venus",
+      "period": "Texts and debates",
+      "note": "The small print reads 火星, Mars, beside Venus. The English refers to Galileo’s observations of the phases of Venus 金星, which challenged the traditional Ptolemaic arrangement of the planets.",
+      "en": "Venus",
+      "pages": [
+        276
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Milky Way",
+      "native": "Milky Way",
+      "period": "Texts and debates",
+      "note": "Compare Galileo’s Sidereus nuncius (1610), on the stars resolved by the telescope in the Milky Way and the satellites of Jupiter.",
+      "ja": "Milky Way",
+      "en": "Milky Way",
+      "pages": [
+        276
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Corpuscular theory of light",
+      "native": "光素は實體",
+      "period": "Texts and debates",
+      "note": "Compare Newton’s Opticks, Query 29. The objection turns on how an object can stop a ray of light. See the discussion of emission and wave theories that follows.",
+      "ja": "光素は實體|arrestation",
+      "en": "light is a material substance|light can be arrested",
+      "pages": [
+        276
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Fujiwara no Teika",
+      "native": "定家卿",
+      "period": "Poetry",
+      "note": "Fujiwara no Teika 藤原定家 (1162–1241), poet and anthologist. This is the lecture’s attribution. The small note 麻中蓬 identifies an image in the verse.",
+      "en": "Lord Teika",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Mugwort among hemp",
+      "native": "麻中蓬",
+      "period": "Poetry",
+      "note": "An allusion to the chapter Encouraging Learning 勸學 in the Xunzi 荀子. Mugwort grows upright amid the hemp without external support. The image of a plant unable to stand upright gives the lament its point.",
+      "ja": "麻中蓬|交る蓬",
+      "en": "[Mm]ugwort",
+      "link": [
+        "Read the source",
+        "https://www.chinese-classics.org/read/masters/xunzi/quan-xue"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Qu Yuan",
+      "native": "屈平",
+      "period": "Poetry",
+      "note": "Qu Yuan 屈原, personal name Ping 平. A poet of the state of Chu traditionally credited with the Li sao.",
+      "en": "Qu Yuan",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Li sao",
+      "native": "離騷",
+      "period": "Poetry",
+      "note": "The long poem traditionally attributed to Qu Yuan, transmitted in the Songs of Chu 楚辭. Nishi places it at a turning point in the history of the fu 賦.",
+      "en": "Li sao",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Bamboo branch songs",
+      "native": "竹枝體",
+      "period": "Poetry",
+      "note": "The zhuzhi 竹枝 tradition draws on popular songs. Compare the Tang poet Liu Yuxi’s 劉禹錫 Bamboo Branch Songs 竹枝詞.",
+      "en": "bamboo branch song",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Gidayū",
+      "native": "義太夫",
+      "period": "Poetry",
+      "note": "A style of narrative chanting associated with Takemoto Gidayū 竹本義太夫 and the puppet theatre. Nishi uses it as a point of comparison for Western poetry.",
+      "en": "gidayū",
+      "pages": [
+        98
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Aki",
+      "native": "安藝",
+      "period": "History",
+      "note": "Former province in western Honshū, centred on what is now western Hiroshima Prefecture. The year 庚午 here corresponds to 1870.",
+      "pages": [
+        98
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Hiroshima",
+      "native": "廣島",
+      "period": "History",
+      "note": "Nishi locates his experiment with rhymed Japanese verse in Hiroshima, in Aki Province.",
+      "pages": [
+        98
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Zou and Lu",
+      "native": "鄒魯",
+      "period": "History",
+      "note": "Zou 鄒 was the home of Mencius and Lu 魯 that of Confucius. The two place names together can stand for the tradition transmitted from them.",
+      "en": "Zou and Lu",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Minamoto no Yoritomo",
+      "native": "賴朝",
+      "period": "History",
+      "note": "Minamoto no Yoritomo 源頼朝 (1147–1199) established the warrior government at Kamakura. Nishi takes his rule as the beginning of a succession of military governments.",
+      "ja": "[賴頼]朝",
+      "en": "Yoritomo",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Light and darkness",
+      "native": "司明神と司暗神",
+      "period": "History",
+      "note": "The terms describe the roles of the two powers in the lecture’s account. Nishi interprets them through yin and yang 陰陽 and then compares the Japanese myth of purification. The suggested Buddhist influence is his conjecture.",
+      "ja": "司明神?|司暗神?",
+      "en": "god of light|god of darkness|presiding over light|other over darkness",
+      "pages": [
+        128
+      ],
+      "sourceOnlyOK": true
     }
   ],
   "phrases": {
@@ -5842,6 +6424,11 @@
     "12-17": {
       "base": "9ae140c02b799dac",
       "en": "In later times the four characters 學術技藝 were reduced to 學術, the first pair being understood to include the second."
+    },
+    "12-19": {
+      "base": "6dbed5a4333e5305",
+      "en": "[Ruby on scio] I know a thing.",
+      "ja": "〔ルビ・Scio〕私カ物ヲ知ル"
     },
     "13-1": {
       "base": "c2d8dbd54b6fc46c",
@@ -6346,14 +6933,227 @@
       "base": "6447d85d2778d62d",
       "ja": "此の歸納の法を知るを要せんには、先つ以前の[deduction|演繹の法]なるものを知らさるへからす。"
     },
+    "23-14": {
+      "base": "de3012a84592dd3a",
+      "en": "Confucian scholars have long reasoned in this way. Students of the classics give pride of place to the classics, historians to history. Each derives a variety of principles from what he prizes most. This is deduction, like a cat eating a mouse."
+    },
+    "23-15": {
+      "base": "c724affa5e941dbe",
+      "en": "Learning proceeds in two ways, deduction and induction. In the past learning was entirely deductive. As I said earlier, scholars had a single authority to rely on."
+    },
     "23-16": {
       "base": "9c3b92b04ecd9d8a",
       "en": "[Small print] A great scholar of England, a great scholar of Holland and a great scholar of France.",
       "ja": "〔細字〕英の大儒者　和蘭の大儒者　佛の大儒"
     },
+    "24-1": {
+      "base": "882079d00a89d7eb",
+      "en": "They derive everything from that one starting point."
+    },
+    "24-2": {
+      "base": "0de054ffcb187037",
+      "en": "In the end they cannot escape its confines and lapse into narrow-minded obstinacy.",
+      "ja": "故に終に其郭を脫すること能はすして、固陋頑愚に陷るなり。"
+    },
+    "24-3": {
+      "base": "c7abf9e8a5d971dd",
+      "en": "This is book learning alone, without real knowledge. Unable to put books to use, they become slaves to them."
+    },
+    "24-4": {
+      "base": "bb3154fb121c03f6",
+      "en": "In response to this evil, men such as Wang Yangming later argued that learning lay in real knowledge.",
+      "ja": "かく弊あるか故に後〔チ〕陽明の如き人ありて學は實知と云ふを論せり。"
+    },
+    "24-5": {
+      "base": "0ca62ed93ae9b564",
+      "en": "He spoke of “giving primacy to the mind,” saying that learning consists in taking the mind as master."
+    },
+    "24-6": {
+      "base": "979fdd8365115387",
+      "en": "He also spoke of innate knowledge and ability."
+    },
+    "24-7": {
+      "base": "727da68b5c723e2c",
+      "en": "Thus he placed the mind first and located learning in real knowledge."
+    },
+    "24-8": {
+      "base": "9ae9784ad6869714",
+      "en": "Yet this knowledge does not arise from the five senses. One simply extends to other things what one knows in oneself to be good. Here too the harm is considerable."
+    },
     "24-9": {
       "base": "287bae1eec609a2d",
       "en": "In Japan, Ōshio Heihachirō was among the later adherents of this school."
+    },
+    "24-10": {
+      "base": "499fb19b79caaca7",
+      "en": "Now take induction. To illustrate how it reverses the procedure of deduction, consider how a person eats a fish.",
+      "ja": "さて induction 卽ち歸納の法は、演繹の法に反して是を人の肴を食ふに譬ふ。"
+    },
+    "24-11": {
+      "base": "0f1d89955295ae20",
+      "en": "He eats the tasty parts a little at a time until he has eaten everything edible."
+    },
+    "24-12": {
+      "base": "efd1bab7f63cdf47",
+      "en": "In much the same way, we start with the smallest particulars of the truth and gather them all in from outside, examining each case."
+    },
+    "24-13": {
+      "base": "0d17d3b49af49dbe",
+      "en": "To understand induction one must grasp what is meant by “only truth,” that truth is one."
+    },
+    "24-14": {
+      "base": "27acd8ed9ca7a545",
+      "en": "Nowhere in the universe are there two principles governing the same thing."
+    },
+    "24-15": {
+      "base": "22410d864510923f",
+      "en": "Whatever departs from that principle is false."
+    },
+    "24-16": {
+      "base": "a73a3e6a6e26afd2",
+      "en": "Suppose three people see a crow over there. One calls it a bush warbler, another a hawk,",
+      "ja": "譬へは彼處に三人の人のあり、一羽の烏あるを見て一人リは之を鶯なりと云ひ、一人リは之を鷹なりと云ひ、"
+    },
+    "24-17": {
+      "base": "4c6edd2d66184f21",
+      "en": "and the third a crow. To call a crow a crow is true. To call it a bush warbler or a hawk is false.",
+      "ja": "一人リは之を烏なりと云ふか如く、烏を烏と云ふは卽ち眞理にして、其他の鶯なり鷹なりと云ふは皆僞りなるなり。"
+    },
+    "24-18": {
+      "base": "eeb856b09c51f02c",
+      "en": "Wherever they are, however many millions there may be, a crow is a crow, a bush warbler a bush warbler, and a hawk a hawk.",
+      "ja": "烏は何方にありて幾百萬ありても烏は烏、鶯は鶯、鷹は鷹なり。"
+    },
+    "24-19": {
+      "base": "be904e064434d8fa",
+      "en": "Wherever you go, fire is hot and water cold."
+    },
+    "24-20": {
+      "base": "a3bf61b824a6db58",
+      "en": "That is what it means for truth to be one. By induction we gather such truths and learn them by kind. Heat is a truth about fire, cold a truth about water."
+    },
+    "24-21": {
+      "base": "7dc644e36ee09b6f",
+      "en": "In the West, Newton discovered the earth’s attraction when he saw an apple fall from a tree. And it is more than apples that fall to the ground."
+    },
+    "24-22": {
+      "base": "2e2ce454a5e67920",
+      "en": "Stones and leaves alike fall downwards. Nothing falls upwards through the air. Herein lies the truth of the earth’s attraction."
+    },
+    "25-1": {
+      "base": "704c734090358e5c",
+      "en": "There is the term “fact.”",
+      "ja": "fact なるあり。"
+    },
+    "25-2": {
+      "base": "51b76d982af8fe3c",
+      "en": "In any inquiry, gather many instances and discover the one truth among them."
+    },
+    "25-3": {
+      "base": "35f15cb51f5b0973",
+      "en": "Try throwing a stone. It falls to the ground. So does a leaf. Throw cotton, lead or iron, and each falls to the ground."
+    },
+    "25-4": {
+      "base": "a34acc81c6280a81",
+      "en": "Each instance is a fact. That they all fall to the ground is one truth.",
+      "ja": "是卽ち fact にして、悉く地に落るは眞理の一ツなるものなり。"
+    },
+    "25-5": {
+      "base": "9dd5c99a536aefdc",
+      "en": "In the West too, learning once proceeded entirely by deduction. In recent times induction has become the accepted method."
+    },
+    "25-6": {
+      "base": "0f689403fb66e6bb",
+      "en": "For an example or two of truths about particular things, take politics."
+    },
+    "25-7": {
+      "base": "7d7dd4e80d54012a",
+      "en": "One truth in this field is liberty, a word we translate as 自在. Animals and even plants all desire freedom.",
+      "ja": "其中一ツの眞理は liberty 卽ち自在と譯する字にして、自由自在は動物のみならす、草木に至るまて皆欲する所なり。"
+    },
+    "25-8": {
+      "base": "9cdb49a8235f367a",
+      "en": "Suppose we raise a fish in a narrow channel."
+    },
+    "25-9": {
+      "base": "74e047b1fed8ef29",
+      "en": "Once the channel is connected to a river, the fish has no wish to stay there. It invariably escapes into the wider stream."
+    },
+    "25-10": {
+      "base": "699d7653c391aeb4",
+      "en": "Likewise, when a branch meets an obstacle as it grows, it grows around it in another direction."
+    },
+    "25-11": {
+      "base": "b11405979182dbf3",
+      "en": "Human beings enjoy the greatest freedom of all. The one thing that binds them and limits their movements is law."
+    },
+    "25-12": {
+      "base": "4de56f5139561930",
+      "en": "Law must accord with the principle of liberty."
+    },
+    "25-13": {
+      "base": "7ae7c132139b78c5",
+      "en": "Where it runs counter to that principle, disorder inevitably follows."
+    },
+    "25-14": {
+      "base": "e3438fe377081305",
+      "en": "Suppose we enact a law prohibiting robbery and murder."
+    },
+    "25-15": {
+      "base": "5a019409b0ec08ec",
+      "en": "This accords with the truth of law. Who could object?"
+    },
+    "25-16": {
+      "base": "2393cc259c99d3c6",
+      "en": "But a blanket prohibition on drinking and recreation would violate the truth of liberty. Such a law would break down at once and could never be put into effect."
+    },
+    "25-17": {
+      "base": "ced149de013002b5",
+      "en": "To take our natural freedom as a starting point and never violate it is one truth of political science."
+    },
+    "25-18": {
+      "base": "61f2d9a9af05111b",
+      "en": "Since this truth remains unchanged across the ages, even in making laws we must use what is called the method of testing, examining the past and consulting the present to arrive at that single truth."
+    },
+    "25-19": {
+      "base": "0405249814b602fa",
+      "en": "One truth of physics is the earth’s attraction."
+    },
+    "25-20": {
+      "base": "e4496e5906196746",
+      "en": "One truth of mechanics is that the rim of a turning wheel experiences centrifugal force. In astronomy, the wandering stars revolve and the fixed stars, however numerous, remain still. In chemistry one truth is constancy of quantity."
+    },
+    "25-21": {
+      "base": "6af0d74d447c4dc5",
+      "en": "This is called the “equivalent.” The quantity for a given element remains the same."
+    },
+    "26-1": {
+      "base": "a0784a5486a7d2dc",
+      "en": "For instance, oxygen combines with iron to form red rust and with copper to produce a green colour. There is a basic quantity in which oxygen combines. It may combine in amounts of one, two or three monme 匁. That unit does not change to give, say, one and a half monme."
+    },
+    "26-3": {
+      "base": "3d3146c5a63ee663",
+      "en": "A truth of pneumatics, the study of air, is that wherever we are, the higher we rise above the ground the thinner the air becomes."
+    },
+    "26-4": {
+      "base": "06e4a630b47e6fd5",
+      "en": "In arithmetic two twos make four. Put two things together with two more and you get four in any country."
+    },
+    "26-5": {
+      "base": "70c1d3e669f48fe5",
+      "en": "One truth of geometry is that two intersecting straight lines inevitably form angles."
+    },
+    "26-6": {
+      "base": "3ddaf577b179c5d7",
+      "en": "Each of these is an example of what I mean by a truth."
+    },
+    "26-7": {
+      "base": "e1cc75746b6cdc9d",
+      "en": "In pursuing a science we must grasp the one truth of a thing and take it deeply to heart."
+    },
+    "26-8": {
+      "base": "117922405c7308b6",
+      "en": "Thus everything has its own truth."
     },
     "27-16": {
       "base": "e068d40f934cd4ed",
@@ -6914,14 +7714,156 @@
       "base": "cc299096a964840c",
       "ja": "此の歸納の法を知るを要せんには、先つ以前の[deduction|演繹の法]なるものを知らさるへからす、演繹とは猶字義の如く、演はのふるの意、經は糸口より糸を引き出すの意にして、"
     },
+    "54-10": {
+      "base": "c9348ef0c833eac5",
+      "en": "Among the sages of antiquity, Confucius spoke of humanity and wisdom and Mencius taught the goodness of human nature. Confucius is harder to characterize, but we are told that whenever Mencius spoke he praised Yao and Shun. This was how he taught the goodness of human nature.",
+      "ja": "古昔聖賢の學に於ても、孔子は仁智を言ひ、孟子は性善を説く、孔子の如きに至りては更に論しかたしと雖も、孟子言へは必す堯舜を稱すと、是即ち性善を説くものにして、仁智と言"
+    },
     "54-11": {
       "base": "9988c30838d512d0",
       "en": "[Small print] A great scholar of England, a great scholar of Holland and a great scholar of France.",
       "ja": "〔細字〕英の大儒者　和蘭の大儒者　佛の儒者"
     },
+    "55-1": {
+      "base": "39b58bd436811b77",
+      "en": "Whether we speak of humanity and wisdom or of the goodness of human nature, each is a sign for a central idea from which many lines of reasoning are drawn. Scholars have generally proceeded in this way from antiquity. Students of Mencius take Mencius as their starting point,",
+      "ja": "ヒ、性善と言ふも、皆重なる所の一の[記號|カンバン]にして、是より幾緒の道理を引き出すなり、古來學者たるもの大槪ミなその理にして孟子を學ふ者は孟子を一の據とし、"
+    },
+    "55-2": {
+      "base": "312b2b64c94b1d44",
+      "en": "students of the Analects give pride of place to the Analects, and each derives a variety of principles from what he prizes most. This is deduction, like a cat eating a mouse. Learning proceeds in two ways, deduction and induction."
+    },
+    "55-3": {
+      "base": "086a6086348060d3",
+      "en": "In the past learning was entirely deductive. As I have said, scholars began with a single authority and derived everything from it. Unable to break out of its confines and stand on their own, they generally lapsed into narrow-minded obstinacy."
+    },
+    "55-4": {
+      "base": "feb68367240f5d33",
+      "en": "This is book learning alone, without real knowledge. Unable to put books to use, they become slaves to them."
+    },
+    "55-5": {
+      "base": "75f331fda0c44ba6",
+      "en": "To remedy this evil, men such as Wang Yangming later argued that learning lay in real knowledge. He spoke of “giving primacy to the mind,” saying that learning consists in taking the mind as master. He also spoke of innate knowledge and ability."
+    },
+    "55-6": {
+      "base": "46cceb86e4e802a9",
+      "en": "Yet even if learning puts the mind first and consists in real knowledge, that knowledge does not arise from the five senses. One simply extends to other things what one knows in oneself to be good. Here too the harm is considerable."
+    },
     "55-7": {
       "base": "c653655de75de8e8",
-      "en": "In Japan, Ōshio Heihachirō was an adherent of this school. Induction proceeds in the opposite direction to deduction. We may compare it to a person eating fish, taking the tasty flesh a little at a time,"
+      "en": "Our own Ōshio Heihachirō belonged to a branch of this tradition. Now take induction. To illustrate how it reverses the procedure of deduction, consider how a person eats a fish. He eats the tasty parts a little at a time,"
+    },
+    "55-8": {
+      "base": "ccd86dee97b4c7be",
+      "en": "until he has eaten everything edible. In much the same way we gather the truth in from outside, beginning with its smallest particulars and examining each case. To understand induction we must grasp what is meant by “only truth,” that truth is one.",
+      "ja": "終に食すへき所を食ひ盡すなり、此の如く眞理を其小なる所より悉く事に就て外より内に集るなり、此の歸納の法を知るには only truth [なる|卽ち]眞理無二と云ふことを知らさるへからす、"
+    },
+    "55-9": {
+      "base": "0ee111690bfa3a2c",
+      "en": "Nowhere in the universe are there two principles governing the same thing. Whatever departs from that principle is false.",
+      "ja": "凡そ宇宙間、道理に二ツあることなし、是に外なるものは[即ち|必す]僞りなるものなり、"
+    },
+    "55-10": {
+      "base": "624135558c6497e8",
+      "en": "Suppose three people see a crow over there. One calls it a bush warbler, another a hawk, the third a crow.",
+      "ja": "譬へは彼處に三人の人あり、一羽の烏あるを見て、一人は之を鶯なりと言ひ、一人は之を鷹なりと言ひ、又一人は之を烏なりと言ふか如く、"
+    },
+    "56-1": {
+      "base": "85c2b8c28ac58d9a",
+      "en": "To call a crow a crow is true. To call it a bush warbler or a hawk is false. Wherever they are, however many millions there may be, a crow is a crow, a bush warbler a bush warbler, and a hawk a hawk.",
+      "ja": "其烏を烏と云ふ卽ち眞理にして、其他の鶯なり、鷹なりと言ふは、皆僞りなるものなり、烏は何方にありて幾百萬ありとも烏は卽ち烏、鶯は鶯、鷹は卽ち鷹なり、"
+    },
+    "56-2": {
+      "base": "750fc774ac498572",
+      "en": "Wherever you go, fire is hot and water cold. That is what it means for truth to be one. By induction we gather these truths. Heat is a truth about fire, cold a truth about water."
+    },
+    "56-3": {
+      "base": "50fda339d118556e",
+      "en": "We must learn each according to its kind. In the West, Newton discovered the earth’s attraction when he saw an apple fall from a tree. And it is more than apples that fall to the ground. A stone,"
+    },
+    "56-4": {
+      "base": "74b5fd118818f1d9",
+      "en": "a leaf, everything falls downwards. Nothing falls upwards. Herein lies the truth of the earth’s attraction. We also speak of “fact.” In any inquiry we gather and test many instances to discover the one truth among them."
+    },
+    "56-5": {
+      "base": "c1cbd276488a8740",
+      "en": "Try throwing a stone. It falls to the ground. So does a leaf. Throw a feather, lead or iron, and each falls to the ground. Each instance is a fact."
+    },
+    "56-6": {
+      "base": "5ab67ef7ada7ff4c",
+      "en": "That they all fall to the ground is one truth. In the West too, learning once proceeded entirely by deduction. In recent times induction has become the accepted method. For an example or two of particular truths, take politics.",
+      "ja": "悉く地に落るは眞理の一ツなるものなり、古昔は西洋も皆演繹の學なりしか、近來は總て歸納の法と一定せり、今マ事に就て眞理の一二を論せんにはpolitic政事學なるあり、"
+    },
+    "56-7": {
+      "base": "f604c29a08b28d20",
+      "en": "The single truth here is liberty, a word we translate as 自在. Animals and even plants all desire freedom."
+    },
+    "56-8": {
+      "base": "86db2d8f6c74091e",
+      "en": "Suppose we raise a fish in a narrow channel. Once the channel is connected to a river, the fish has no wish to stay there. It invariably escapes into the wider stream."
+    },
+    "56-9": {
+      "base": "262cacd1c9ac0261",
+      "en": "Likewise, when a branch meets an obstacle as it grows, it grows around it in another direction. Human beings enjoy the greatest freedom of all. The one thing that binds them and limits their movements is law."
+    },
+    "56-10": {
+      "base": "f178f12d545da3a2",
+      "en": "Law must accord with the principle of liberty. Where it runs counter to that principle, disorder inevitably follows. Suppose we enact a law prohibiting robbery and murder."
+    },
+    "57-1": {
+      "base": "71961bc1a72990cd",
+      "en": "This accords with the truth of law. Who could object? But suppose we prohibit drinking and every other kind of enjoyment people like."
+    },
+    "57-2": {
+      "base": "8e64abfa46ce6fbf",
+      "en": "Such a prohibition violates the truth of liberty. The law would break down at once and could never be put into effect. To take our natural freedom as a starting point and never violate it is one truth of political science.",
+      "ja": "其自在の眞理に戻るか故に、其法忽ち破れて必す行はるゝの義なかるへし、唯タ人の天性自在なるものに基きて戻ることなき是[則|卽]ち政事學中一箇のtruthなるものなり、"
+    },
+    "57-4": {
+      "base": "c880b4a38e97c6ef",
+      "en": "Let me give an example or two. One truth of physics is the earth’s attraction. One truth of mechanics is that the rim of a turning wheel experiences centrifugal force. In astronomy, the wandering stars revolve"
+    },
+    "57-5": {
+      "base": "7082a55cee21e772",
+      "en": "and the fixed stars, however many thousands there are, remain still. In chemistry one truth is constancy of quantity. This is called the “equivalent.” The quantity for a given element remains the same."
+    },
+    "57-6": {
+      "base": "c9e26e585fee0a4f",
+      "en": "For instance, oxygen combines with iron to form red rust and with copper to produce verdigris. There is a basic quantity in which oxygen combines, in amounts of one, two or three monme 匁.",
+      "ja": "譬へは鐵に酸素の和する必す赤き[錆|サヒ]を生し銅に和する必す綠靑を生するか如き、其酸素の和する必す元トありて分量の一匁和するか、或は二匁、或は三匁と、"
+    },
+    "57-7": {
+      "base": "42391548a68a718f",
+      "en": "That unit does not change to give, say, one and a half monme. One truth of geology is that from the centre of the earth to its surface lie many strata, soil in one layer, coal in another, stone in another.",
+      "ja": "其元トの變して一匁五分なとゝ和するの理なし、地質學の一ツの眞理は地球の中心カラニーツテンより上向の地膚に至るまて幾層の層ありて、土は土の層、石炭は石炭、石は石と、"
+    },
+    "57-8": {
+      "base": "8f90413eef084b37",
+      "en": "As the diagram of concentric circles shows, the strata are the same everywhere. In pneumatics, wherever we are, the higher we rise above the ground the thinner the air becomes.",
+      "ja": "〔同心圓の圖〕の如く何處まても其層りは同しきものなり、又 pneumatics 即ち氣學の眞理は何處にても上高なれは上高に隨ひて地上よりは空氣の層り薄くなるなり、"
+    },
+    "57-9": {
+      "base": "68e7c5a4259f9e25",
+      "en": "In arithmetic two twos make four. Put two things together with two more and you get four in any country. One truth of geometry is that two intersecting straight lines inevitably form angles."
+    },
+    "57-10": {
+      "base": "80727c4d5396564a",
+      "en": "Each of these is an example of what I mean by a truth. In pursuing a science we must grasp the one truth of a thing",
+      "ja": "是皆眞理の一ツにして大略此の如きものなり、故に學たるものは苟も無二の眞理を捕へ得て之ヲ胸中に深く知らさるへから"
+    },
+    "57-11": {
+      "base": "980d3ef775789d29",
+      "en": "and take it deeply to heart.",
+      "ja": "す、"
+    },
+    "58-1": {
+      "base": "9d7adc82f47a3a37",
+      "en": "Everything has its own truth. To seek it we investigate things and learn from teachers. What we thus come to hold with unshakable conviction is the truth of the thing. All this investigation and learning constitutes science.",
+      "ja": "凡そ萬物皆其眞理あり、故に此眞理を求むるか爲めに物に就て講究し、師に就て見聞し心に信して動かすへからさる是其眞理にして是を講究見聞することは卽ち皆學なり、"
+    },
+    "58-2": {
+      "base": "56f1908a7012357d",
+      "en": "Once we know a single truth, acting on it is easy. Take the truth in physics that the earth exerts a force of attraction. Because of that attraction we can sail all around the globe without falling off."
     },
     "58-9": {
       "base": "eca7b243de1c0360",
@@ -7586,6 +8528,84 @@
       "en": "“Through the long, long night, long as the trailing tail of the mountain pheasant, must I sleep alone?” This poem uses what is called a pillow word, a form quite unknown abroad.",
       "ja": "「あし曳の山鳥の尾のしたり尾のなか〳〵し夜を獨りかも寐ん」此和歌は枕詞なるものを用へし體にして、曾て外國にあらさる所なり。"
     },
+    "98-2": {
+      "base": "0a4247531beb145e",
+      "en": "With associated words, or engo 縁語, the forms used in Japan come to five in all."
+    },
+    "98-3": {
+      "base": "7317d6c97ca78671",
+      "en": "Waka does not ordinarily rhyme. In the spring of the year of the metal horse, while staying in Hiroshima in Aki, I heard strings and pipes from a neighbouring house. I tried composing in rhyme but could get no pleasing cadence."
+    },
+    "98-4": {
+      "base": "2cc3f5f3616c8e15",
+      "en": "The poem ran, “From whose house come those strings and pipes? Drowned in the sound of spring rain, now heard, now lost, they linger at the ear of a restless traveller and keep him from his dreams.”"
+    },
+    "98-5": {
+      "base": "7d1be5c9e71cb8a6",
+      "en": "In Persia, they say, the beginnings of lines rhyme."
+    },
+    "98-6": {
+      "base": "813c1d5493828bb1",
+      "en": "I tried my hand at this too and found the cadence more pleasing than in my earlier attempt."
+    },
+    "98-7": {
+      "base": "9b7e558881a5e7f1",
+      "en": "The poem ran, “Does the wind off the shore at Tawa carry the scent of the cherry blossoms in bloom even to the flowers of the white waves?”"
+    },
+    "98-8": {
+      "base": "bc93f132238618fa",
+      "en": "The six principles of poetry, ya 雅, song 頌, feng 風, fu 賦, bi 比 and xing 興, have long been recognized in Japanese verse. They are too well known to need individual explanation."
+    },
+    "98-9": {
+      "base": "67bab4fce4915d9c",
+      "en": "Lord Teika wrote, “For all that, the heart I cherish cannot stand upright in this world. Mugwort mingled with the rest, what a wretched world it is!”"
+    },
+    "98-10": {
+      "base": "3149cb53679955f1",
+      "en": "This poem uses comparison within the mode of the odes. It laments the state of the world."
+    },
+    "98-11": {
+      "base": "08aa8a2713164376",
+      "en": "In China relatively few poems in the modes of the odes, hymns and airs were composed in later ages."
+    },
+    "98-12": {
+      "base": "ce680ede5755b255",
+      "en": "Chinese poetry took a new turn with Qu Yuan’s Li sao, a work in the fu form. By the Han and Wei periods the fu form had all but disappeared."
+    },
+    "98-13": {
+      "base": "4afa1b838b85b8d5",
+      "en": "The poetry of the Han, Wei and Six Dynasties broadly resembles the old-style verse of the Tang."
+    },
+    "98-14": {
+      "base": "74a1c3ef3e823dbe",
+      "en": "There is also the bamboo branch song. It belongs to the airs and resembles what we call a popular song.",
+      "ja": "又其他竹枝體なるものあり、即ち風の體にて俗に言ふ[流行歌|ハヤリウタ]の如きものなり。"
+    },
+    "98-15": {
+      "base": "af30e51b52bde3be",
+      "en": "Western poetry differs from that of China and Japan. As I have said, it resembles our gidayū narrative chanting. It has four forms."
+    },
+    "98-16": {
+      "base": "858c58c920e85409",
+      "en": "First the epic, second the lyric, third the ballad and fourth the dramatic.",
+      "ja": "第一 [Epic|賦詠體] 第二 [Lyric|風騷體] 第三 [Ballad|雜體] 第四 [Dramatic|循環體] なり。"
+    },
+    "98-17": {
+      "base": "4fc567a380d01c60",
+      "en": "Epic verse treats events in the external world. Lyric verse was sung to a seven-stringed instrument called a lyre, like the one illustrated, and expresses the feelings that outward things stir within."
+    },
+    "98-18": {
+      "base": "3d5bf37c455624e9",
+      "en": "Hence the name “lyric.”"
+    },
+    "98-19": {
+      "base": "56476117ca699a79",
+      "en": "The mixed form, called “lyrico-epic,” combines epic and lyric."
+    },
+    "98-20": {
+      "base": "f3f4f322a8f1bd74",
+      "en": "[Small print] Mugwort among hemp."
+    },
     "99-1": {
       "base": "ba554ae5ebd0ae91",
       "en": "What is called the cyclic form falls into two kinds."
@@ -7620,16 +8640,22 @@
     },
     "99-8": {
       "base": "74b8e1b74e29f51b",
-      "en": "As I explained in the general introduction, poetry belongs to the liberal arts, which embrace music, painting, sculpture, poetry and the like.",
-      "ja": "凡そ詩たるものは旣に總論中に說きし如く Liberal [Arts|雅藝] なるものにして、音樂、畫、彫像、詩、等悉く之に屬せさるはなく、"
+      "en": "As I explained in the general introduction, poetry is one of the liberal arts. Music, painting, sculpture, poetry and calligraphy all belong to them.",
+      "ja": "凡そ詩たるものは旣に總論中に說きし如く [Liberal|雅] [Arts|藝] なるものにして、[音樂|聲]、[畫|色]、[彫像|形]、詩、書、等悉く之に屬せさるはなく、"
     },
     "99-9": {
       "base": "ca9f6717988aa55f",
+      "en": "The rendering of sound, colour and form is called imitation. In depicting things, the aim is to bring out what is true in them. An imitation succeeds when it moves the feelings.",
       "ja": "其聲色形をなすを [imitation|擬似] とて、總て事物に就て眞を顯はすか如く擬似するを要し、此擬似を以て能く人情を動かすを好しとす。"
+    },
+    "99-10": {
+      "base": "865916dcb5c6b78a",
+      "en": "What moves the feelings is delight."
     },
     "99-11": {
       "base": "30547653b4e6dee5",
-      "en": "That is why the theater is so entertaining. Nothing surpasses it for the pleasure it gives."
+      "en": "Hence the great appeal of the theatre. Nothing surpasses it in giving pleasure. [Small print] The Western theatre is of the utmost refinement. It has none of the lewd farces we have in Japan.",
+      "ja": "故に彼の芝居の如きは最も面白きものにして、人情ヲ歡樂せしむる之に越えるものなしとす。〔細字〕西洋の芝居は最も上品なるものにて、我か國の如き淫褻猥戲の類は決てあらさる所なり。"
     },
     "99-12": {
       "base": "f6fab418d09669da",
@@ -7637,11 +8663,35 @@
     },
     "99-13": {
       "base": "25918ee4cf2115d5",
-      "ja": "散文は rational とて道理上に基き [Rhetoric|文章學] に對するものにて、敢て詩の對するものにあらすと言へり。"
+      "ja": "散文は [rational|道理上] とて道理上に基き [Rhetoric|文章學] に對するものにて、敢て詩の對するものにあらすと言へり。"
+    },
+    "99-14": {
+      "base": "3fe14aa2a1a2f99f",
+      "en": "On one account poetry sets little store by reasoning and prizes above all the feeling it evokes."
+    },
+    "99-15": {
+      "base": "052c847fbd63b1fc",
+      "en": "Underlying it is the discipline of aesthetics, which belongs on the side of poetry.",
+      "ja": "其根元は [Aesthetic|詩樂畫] なる學ありて卽ち詩に屬するものなり。"
+    },
+    "99-16": {
+      "base": "76f28c92f169bb01",
+      "en": "Logic in turn belongs on the side of argumentative prose.",
+      "ja": "又 [Logic|致知學] なるものは卽ち議論文に屬するものなり。"
     },
     "99-17": {
       "base": "f0e02b364202661d",
-      "ja": "此 Aesthetic及ひ [Logic|致知學]の二ツは元來Philosophy中の一部分なるものなり。"
+      "en": "Aesthetics and logic are both originally branches of philosophy.",
+      "ja": "此 Aesthetic 及ひ Logic の二ツは元來 [Philosophy|哲學] 中の一部分なるものなり。"
+    },
+    "99-18": {
+      "base": "4b4320a05d9894eb",
+      "en": "In every country poetry developed before prose. In China we find the Book of Odes at the outset, and in Japan the Man’yōshū,",
+      "ja": "凡そ詩たるものは何國に於ても文章に先き立て開けしものにて、漢土は最初に詩經あり、我か國は最初に萬葉集あるか如く、"
+    },
+    "99-19": {
+      "base": "10996c25c88c361f",
+      "en": "[Small print] Calligraphy expresses temperament."
     },
     "100-2": {
       "base": "0879656fc71f42aa",
@@ -8461,9 +9511,69 @@
       "en": "Its founder is Zoroaster, in Persian Zerdusht.",
       "ja": "此敎法の開祖たるものは Zoroaster 百兒西亞語 Zerdusht なる人とす。"
     },
+    "128-4": {
+      "base": "26db89bbbdf9d023",
+      "en": "Even now we know little for certain about the founder’s origins."
+    },
+    "128-5": {
+      "base": "4d8af809338b1616",
+      "en": "He probably lived around 2000 BCE."
+    },
+    "128-6": {
+      "base": "d2f0592b79d02264",
+      "en": "Some say there was a single founder."
+    },
+    "128-7": {
+      "base": "8570d62349c3f2ce",
+      "en": "Others say there were three."
+    },
+    "128-8": {
+      "base": "0c4483dd63943e95",
+      "en": "The matter remains uncertain."
+    },
+    "128-9": {
+      "base": "a3f8283db0b23c6e",
+      "en": "In outline, this teaching holds that there are two gods in the world, one presiding over light and the other over darkness."
+    },
+    "128-10": {
+      "base": "7603506ddc0cdc61",
+      "en": "The god of light is yang and presides over all good in the world. The god of darkness is yin and presides over all evil. The two are always at war. When light prevails, the country is well governed and people are at peace. When darkness prevails, disorder and unrest follow."
+    },
+    "128-11": {
+      "base": "8a5ea08a22305efb",
+      "en": "They say the bright sun we see today was made from the fire of the god of light. Hence the worship of fire."
+    },
+    "128-12": {
+      "base": "d82be9c831653d56",
+      "en": "This teaching also holds that in the course of time the god of light will ultimately prevail. This is precisely the idea of the world’s gradual progress in civilization."
+    },
+    "128-13": {
+      "base": "ccc99c44de7b823c",
+      "en": "Since many such accounts occur in Buddhist scriptures, this teaching too may have drawn on Buddhism."
+    },
+    "128-14": {
+      "base": "ffdfd7d39c2c52de",
+      "en": "In Motoori Norinaga’s account, Izanami had gone to Yomi in remote antiquity. Izanagi followed her there. On the way back with her two deities were born, Magatsuhi and Naobi no Mitama.",
+      "ja": "本居宣長の說に、太古伊弉册尊旣に[黃泉|ヨミノクニ]に赴かれしを、伊弉諾尊跡を慕ふて伊弉册尊を伴ひ歸れる道にて誕生せる神に[禍津日|マカツヒ]神及ひ[直毘|ナヲヒ]御魂の二神あり。"
+    },
+    "128-15": {
+      "base": "5ef5bf87f0462104",
+      "en": "These two deities preside over good and evil and are forever at war. When Magatsuhi prevails, the realm falls into disorder. When Naobi no Mitama prevails, order returns. So it is even today, he says."
+    },
     "128-16": {
       "base": "1c6b98e62056a0e6",
-      "en": "The idea is precisely the same as Zoroaster’s."
+      "en": "This proceeds from precisely the same idea as Zoroaster’s.",
+      "ja": "全く Zoroaster と同考に出てたり。"
+    },
+    "128-17": {
+      "base": "98868ee3b753dd16",
+      "en": "[Small print] Apparently a transcription of the name Zoroaster,",
+      "ja": "〔細字〕蘇鏤"
+    },
+    "128-18": {
+      "base": "163333f53b2eec76",
+      "en": "continued here with the final two characters.",
+      "ja": "斯打。"
     },
     "129-1": {
       "base": "1f88a97ad02c2c1c",
@@ -8669,10 +9779,39 @@
       "en": "Christian scripture says he was born in a place called Bethlehem.",
       "ja": "基督の經文に Bethlehem なる地に於て生れしと言へり。"
     },
+    "132-2": {
+      "base": "e0d3b5a8abd9b4ce",
+      "en": "Once an unusual star appeared, to the people’s astonishment. A man like an immortal came to the capital and announced that a sage must have been born there."
+    },
+    "132-3": {
+      "base": "c22a7e8fee19b896",
+      "en": "No one knew anything about it, so he asked the king. The king too was ignorant of the matter. He ordered his officials to search the capital, to no avail."
+    },
     "132-4": {
       "base": "7c75ebed85695f6b",
-      "en": "The stranger was then joined by others and sent to search the districts. At last they found him in Nazareth.",
+      "en": "He then sent others with the stranger to search the provinces. Sure enough, they found the child in Nazareth.",
       "ja": "夫より此異人に他の人を加へて諸部を探索せしめけるか、果してNazarethに於て之を見ることを得たり。"
+    },
+    "132-5": {
+      "base": "b233387c00f6ffc5",
+      "en": "They knew the place by the appearance of the strange star above it."
+    },
+    "132-6": {
+      "base": "209542c04814d95c",
+      "en": "They wished to send the newborn child to Jerusalem to show him to the king. One night an angel appeared to the stranger in a dream and told him, “If you return to the capital and see the king, he will surely kill you. Flee this place at once.”"
+    },
+    "132-7": {
+      "base": "e10300e55650e251",
+      "en": "The stranger fled, no one knew where."
+    },
+    "132-8": {
+      "base": "8710e8037d0bc39e",
+      "en": "Another night an angel appeared in a dream to Christ’s father and said, “Unless you take the child and leave here quickly, the king will surely kill him. Flee to Egypt.”",
+      "ja": "又或る夜基督を產せし父の夢に[天使|angel]來りて、汝其子を携へて早く此地を去らすんは國王必す此子を殺すへし、故に埃及に逃去るへしと言へり。"
+    },
+    "132-9": {
+      "base": "380985c5daaf69df",
+      "en": "So the father took his child and fled to Egypt."
     },
     "132-10": {
       "base": "7f018d6ac02055d8",
@@ -8681,7 +9820,7 @@
     },
     "132-11": {
       "base": "c77607169f91b7c5",
-      "en": "The scriptures must be mistaken in identifying this place as his birthplace."
+      "en": "The scriptural account must be mistaken in making this place his birthplace."
     },
     "132-12": {
       "base": "bd0baf3137280119",
@@ -8699,7 +9838,7 @@
     },
     "132-15": {
       "base": "1aa9eedfd559ccf0",
-      "en": "Joseph was troubled and intended to break off the marriage. One night an angel appeared to him in a dream and said that Mary had conceived by the Holy Spirit",
+      "en": "Joseph grew suspicious and thought of breaking off the marriage. One night an angel appeared to him in a dream and told him that Mary had conceived through the Holy Ghost",
       "ja": "故に Joseph 之を怪しみて娶ることを止めんと欲しけるか、或る夜の夢に天使來りて Mary の孕ミしは [Holy|神] [Ghost|靈] にし"
     },
     "133-1": {
@@ -8863,6 +10002,66 @@
     "139-1": {
       "base": "23e697d4d4d7b22c",
       "en": "Later, in the year 800, the pope conferred the office of Roman ruler on Charlemagne, king of the Franks."
+    },
+    "139-2": {
+      "base": "4bfb70d5f2a1022f",
+      "en": "The pope’s authority grew so great that even the royal office lay at his disposal. The practice of excommunication arose, by which those who dissented in matters of doctrine were struck from the rolls of believers.",
+      "ja": "法王の權威甚た盛んにして國王の職も却て法王より自由になすに至り、[Excommunicate|屏宗] とて、敎法に依て異論あるものは悉く其教弟の籍を脱せしむるのこと起れり。"
+    },
+    "139-3": {
+      "base": "3877f9878e78957c",
+      "en": "In 1076 the German emperor, called Henry VII here, quarrelled with the pope in Rome. When the pope excommunicated him, his subjects ceased to obey him."
+    },
+    "139-4": {
+      "base": "6e9bd59d3fc41a76",
+      "en": "Powerless, the emperor went to Rome in person, stroked the pope’s feet and begged forgiveness again and again. At length he was pardoned."
+    },
+    "139-5": {
+      "base": "28edba99aa4a6fd9",
+      "en": "Many other rulers, we are told, were excommunicated."
+    },
+    "139-6": {
+      "base": "3c0d2a6bb79937be",
+      "en": "In 1165 a great army known as the Crusaders arose at the city of Jerusalem."
+    },
+    "139-7": {
+      "base": "ec8e91abd1e4cafa",
+      "en": "The cross represents the form on which Christ was crucified."
+    },
+    "139-8": {
+      "base": "205c25da474aca5a",
+      "en": "In Jerusalem the place where Christ was born was called holy ground, and each year many pilgrims gathered there from various countries. At that time Jerusalem was under Turkish rule."
+    },
+    "139-9": {
+      "base": "88eb573be6506752",
+      "en": "The Turks professed Islam, which differed from the Roman faith, and sorely oppressed the pilgrims who gathered in Jerusalem. A French soldier named Peter the Hermit once went there on pilgrimage.",
+      "ja": "土耳其は囘敎を奉して羅瑪敎に異なるを以て、ゼリサリムに集る所の順禮を痛く苦めけるか、曾て佛郎西の兵卒なるPeter the Hermitなるもの順禮としてゼリサリムに至り、"
+    },
+    "139-10": {
+      "base": "1e56c448ae9c0d65",
+      "en": "Deeply distressed by what he saw, he went straight to Rome to tell the pope and asked leave to raise an army to capture Jerusalem. The pope consented. Peter then travelled from country to country gathering a great force.",
+      "ja": "その體を見て大に歎息し、直に羅瑪に赴き法王に其由を告け軍を起してゼリサリムを取り得んと請ひけれは、法王之を許せり。夫より各國を廻りて軍勢を大に催せり。"
+    },
+    "139-11": {
+      "base": "30cb6ddab1ed03bc",
+      "en": "This was the Crusade.",
+      "ja": "是を Crusade 卽ち十字軍とす。"
+    },
+    "139-13": {
+      "base": "3f2a438fdd18cbb7",
+      "en": "There were so many expeditions because, whenever the troops withdrew after capturing Jerusalem,"
+    },
+    "139-14": {
+      "base": "26861c4074032109",
+      "en": "[Small print] Could it be the year 176?"
+    },
+    "139-15": {
+      "base": "1be681d63a571599",
+      "en": "Could it be the year 1065?"
+    },
+    "140-1": {
+      "base": "e9713cdbe6c5effc",
+      "en": "the Turks took it back."
     },
     "140-5": {
       "base": "1605151ce31fa20f",
@@ -9110,13 +10309,70 @@
       "base": "05554b2e48adf63d",
       "ja": "此學ある所以とするは [know|知], act, [feel|感], intellect, will, [sensibility|感覺], true, [good|善], [beauty|美], [Logic|致知學], [Ethics|性學], [Aesthetics|美學] の順序あり。"
     },
+    "169-1": {
+      "base": "44d601bd34c0abe7",
+      "en": "Beauty means completeness of outward form, with nothing lacking."
+    },
+    "169-2": {
+      "base": "f36a278930e3836f",
+      "en": "The central question in aesthetics is that of sameness and difference."
+    },
+    "169-3": {
+      "base": "5f64978b73314dd7",
+      "en": "Everything between heaven and earth is constituted through sameness and difference."
+    },
+    "169-4": {
+      "base": "9a2c6707948964ff",
+      "en": "This holds for human beings and plants alike."
+    },
+    "169-5": {
+      "base": "fd8df55dbc91ea47",
+      "en": "In Japan great distinctions separate the sovereign at the top from the warriors and commoners below. In the West the sovereign, warriors and commoners are all regarded as human beings alike. Distinctions are slight and people stand on much the same footing."
+    },
+    "169-6": {
+      "base": "9ddd4f572127dc31",
+      "en": "Even there, differences arise of themselves. People are all human, yet each differs from the next. Dogs are all dogs, yet no two are alike.",
+      "ja": "自からまた異なるところあり。譬へは人はミな同し人なりと雖も、人々ミな異ならさるものなく、或は犬は同し犬なりといへとも、一ツ〳〵異ならさる犬なきかことし。"
+    },
     "169-7": {
       "base": "324ac63741cbc9e0",
-      "en": "Charm arises from a touch of irregularity in what is regular, and of regularity in what is irregular."
+      "en": "What gives a thing its charm is some irregularity in the midst of order and some order in the midst of irregularity."
+    },
+    "169-8": {
+      "base": "668369f5abf97706",
+      "en": "This is the principle on which aesthetics lays particular weight."
+    },
+    "169-9": {
+      "base": "f3b5544652bbb52c",
+      "en": "Even a lover of cherry blossoms takes more pleasure in looking at one tree after another than in always seeing the same branching pattern and the same flowers."
     },
     "169-10": {
       "base": "82af01e43afeeba1",
-      "ja": "第七[History|歷史] of [Philosophy|哲學].此史は太古より西洲の高名なる哲學者を擧て記せしものなり。"
+      "en": "Seventh, the history of philosophy. This history records celebrated philosophers of the West from antiquity onwards.",
+      "ja": "第七 [History|歷史] [of|之] [Philosophy|哲學]. 此史は太古より西洲の高名なる哲學者を擧て記せしものなり。"
+    },
+    "169-11": {
+      "base": "874c4e7e664a353f",
+      "en": "Philosophy corresponds to what is called Confucian learning in the East. The roots of that learning lie in Zou and Lu."
+    },
+    "169-12": {
+      "base": "05df6265e0b6098f",
+      "en": "Ever since the days of Zou and Lu, scholars have transmitted the school of Confucius and Mencius in an unbroken line without changing it. Western scholars too have inherited a continuous tradition of learning from antiquity,",
+      "ja": "其鄒魯より以來學者たるもの其孔孟の學派を連綿と相續し來りて、更に變革することなしと雖も、西洲の學者の如きは太古より連綿其學を受るといへとも、"
+    },
+    "169-13": {
+      "base": "def234fd25578863",
+      "en": "yet each has used his own discoveries to overturn his predecessors’ theories, retaining only what could withstand challenge.",
+      "ja": "各〻の發明に依て前の學者の説を討ち滅し唯タ動かすへからさるのことのミを採るか故に、"
+    },
+    "169-14": {
+      "base": "8e47705fa9a4cc6d",
+      "en": "Thus learning has advanced and renewed itself by degrees.",
+      "ja": "次第に開け次第に新たなるに及へり。"
+    },
+    "169-15": {
+      "base": "538907e6350c1b48",
+      "ja": "〔細字〕〔朱書〕○哲學歷史"
     },
     "171-3": {
       "base": "7af15d1adfa9e718",
@@ -9163,12 +10419,20 @@
     },
     "177-7": {
       "base": "b6dd09b271ec355c",
-      "en": "Next comes the Dutchman Spinoza. Though never a direct pupil of Descartes, he pursued the path Descartes had opened.",
-      "ja": "次きに蘭人の Spinoza にて、デカールトの眞の弟子にあらすといへとも、その道を續きて學ひしものなり。"
+      "en": "Next came the Dutchman Spinoza (1632–1677). Though never a direct pupil of Descartes, he pursued the path Descartes had opened.",
+      "ja": "次きに蘭人の Spinoza ＋1632 －1677 にて、デカールトの眞の弟子にあらすといへともその道を續きて學ひしものなり。"
+    },
+    "177-8": {
+      "base": "716ba60bff0515db",
+      "en": "He was Jewish by birth but disliked practising Judaism and went to Holland. The Jews, we are told, considered it a deep disgrace for one of their people to live abroad. They repeatedly called him back, but he would not return."
+    },
+    "177-9": {
+      "base": "38e66636e2a204da",
+      "en": "When he later fell into great poverty, they sent another messenger offering him any sum of money if, wherever he chose to live, he would at least profess Judaism in public."
     },
     "177-10": {
       "base": "7d356aae309c7bed",
-      "en": "He still refused. He devoted himself all the more to philosophy and is said to have earned a bare living making such things as telescopes.",
+      "en": "He still refused, devoted himself all the more to philosophy, and earned a bare living making such things as telescopes.",
       "ja": "更に肯することなく益々哲學を治め、僅かに望遠鏡の如きものを造りて生活の料に供しけるといふ。"
     },
     "177-11": {
@@ -9406,15 +10670,54 @@
     },
     "183-2": {
       "base": "a4ac0c8772beb97e",
-      "ja": "Politics & Science of [Law|法]. 此の如く政事學、法學と稱すと雖も、皆經濟學中より出るものにて、別つに政事學及ひ法學たるものあるにあらす。"
+      "ja": "[Politics|政事學] [&|并] [Science of Law|法律]. 此の如く政事學、法學と稱すと雖も、皆經濟學中より出るものにて、別つに政事學及ひ法學たるものあるにあらす。"
+    },
+    "183-5": {
+      "base": "bd0d476d99799b76",
+      "en": "The English word “law” belongs to ordinary speech and is ill suited to this use."
+    },
+    "183-6": {
+      "base": "6d016c248011f99c",
+      "en": "Nevertheless it has been borrowed for the purpose."
+    },
+    "183-7": {
+      "base": "3f8e235f970ccecf",
+      "en": "The proper word here is “jurisprudence.”"
+    },
+    "183-8": {
+      "base": "d4b128903ba45ab9",
+      "en": "This joins two Latin words, jus and prudentia, and means to study rightly."
+    },
+    "183-9": {
+      "base": "2eafb3185e82ca2b",
+      "en": "For Latin jus the French say droit, the Germans Recht, and the Dutch recht. For English “law,” the French say loi, the Germans Gesetz, the Dutch wet and the Romans lex.",
+      "ja": "jus なる字佛にては droit 獨逸は Recht 和蘭は [recht|レハーツ] 羅甸にては jus と稱し、又英の law 卽ち法なる字は佛國にては loi 獨逸にては Gesetz 和蘭にては wet 羅甸にては lex と稱するなり。"
     },
     "183-10": {
       "base": "4e0cbf261f647b23",
-      "ja": "〔…〕第一 [superior|上者] imposing it 第二 [inferior|下者] [obeying|服] it 法たるものは此二ツを兼て、上より之を措くときは下之に服するものをいふなり。"
+      "ja": "此の law なる文字に二ツの定義あり。第一 [superior|上者] [imposing|措] [it|之] 第二 [inferior|下者] [obeying|服] [it|之] とて、法なるものは此二ツを兼て、上より之を措くときは下之に服するものをいふなり。"
+    },
+    "183-11": {
+      "base": "ee46f31c5700c7e0",
+      "en": "Whether laws prove good or bad, beneficial or harmful, thus depends on how they are framed."
+    },
+    "183-12": {
+      "base": "484869b113dfe4b8",
+      "en": "A law can exist only in relation to particular cases."
+    },
+    "183-13": {
+      "base": "88d98063c8faaadf",
+      "en": "Jurisprudence is defined as “the relation or course between men in accord with justice or integrity",
+      "ja": "ジユリスプリーデンスなる字の定義は The [relation|關係] [or|卽] [course|通路] [between|際] [men|人々] [in|於] [accord|一致] [with|與] [justice|正直] [or|卽] [integrity|公正]"
     },
     "183-14": {
       "base": "d1df5ccb42085cee",
-      "ja": "the judgement of [each|人] man and in the opposition of wrong にて、人各正直即ち公正と一致に於て相係りたる通り路なり、且各の決斷に於て及ひ邪曲の反對に於てと言へり。"
+      "en": "in the judgement of each man and in the opposition of wrong.” That is, the course of relations between people in keeping with uprightness or fairness, both in each person’s judgement and in opposing wrongdoing.",
+      "ja": "[in|於] the [judgement|決斷] [of|之] [each|人] [man|々] and [in|於] the [opposition|反對] [of|之] [wrong|邪曲] にて、人各正直卽ち公正と一致に於て相係りたる通り路なり、且各の決斷に於て及ひ邪曲の反對に於てと言へり。"
+    },
+    "183-15": {
+      "base": "155389a1e67cfa09",
+      "en": "Thus “law” is difficult to use as the name of a science. The English word is being used here in the sense of “jurisprudence.”"
     },
     "186-3": {
       "base": "8194daaeaf14ae25",
@@ -9613,9 +10916,31 @@
       "base": "4bae25fb9be25800",
       "ja": "[infirmity|疾病]とて、發狂人或は瘡聾等の病あるものは年少の限りを越ゆると雖も後見人及ひ代人なかるへからす。"
     },
+    "212-13": {
+      "base": "c0d5905fe27f448d",
+      "en": "Public law, droit publique in French and Staatsrecht in German. The origin of government. When people could not distinguish right from wrong for themselves, disputes of every kind arose and they could not live in harmony.",
+      "ja": "[droit|公] [publique|權] 〔佛語〕 Public Law 〔英語〕 Staatsrecht 〔獨逸〕 卽ち政法 The [Origin|濫觴] of [Government|政府] 卽ち政府の發端たるものは人民各其是非を辨せさるより種々の爭擾を引起し一和せさりしより、"
+    },
+    "212-14": {
+      "base": "ebe4df41843d1bb6",
+      "en": "So they selected the wisest among them to stand at their head and decide right and wrong. This was the beginning of government."
+    },
+    "212-15": {
+      "base": "a94860bb50d66804",
+      "en": "Recognized power. Once a head has been appointed over all the people, he must have the authority to command their respect.",
+      "ja": "The [recognized|尊奉] [power|權]. 旣に萬民の首となすときは萬民各之を尊奉するの權を有せさるへからす。"
+    },
+    "213-1": {
+      "base": "ef575a9291c5f1fa",
+      "en": "The one who commands the respect of all the people and governs them as their head is called the sovereign, that is, the supreme authority."
+    },
     "213-2": {
       "base": "c63ac514dbb347d9",
       "ja": "To [whom|其] is attributed one part of the rights on [every|各] one in a state. 君主たるものには萬民各の權の一分を寄托せしものなるか故に、"
+    },
+    "213-3": {
+      "base": "e13d543d5b68111d",
+      "en": "Every person has a right to liberty. People cannot simply act as they please in disregard of the sovereign’s orders because they have already entrusted a portion of their rights to the sovereign."
     },
     "213-6": {
       "base": "f748341f5799b05a",
@@ -9677,6 +11002,10 @@
     "226-4": {
       "base": "bc5e6bcae6f901b0",
       "ja": "A和蘭陀は[provincial|州] statenなるもの十一區、其下にburg或は koyden即ち邑郡と稱するもの一州毎に三囘區つつあり。"
+    },
+    "226-12": {
+      "base": "36d233a47de4a640",
+      "en": "Some point to the government of France to argue against it, but those who do so are unfamiliar with conditions in France."
     },
     "227-7": {
       "base": "344b3c56c60270c1",
@@ -9776,11 +11105,142 @@
     },
     "231-1": {
       "base": "f66c6f4a8dfe0a64",
-      "ja": "第一一第二[Military|武門] Government.此政治は古昔羅瑪のセサルの後ちより此政治あり。"
+      "en": "Second, military government. In ancient Rome this form of government dates from the time of Caesar.",
+      "ja": "第二 [Military|武門] [Government|政治]. 此政治は古昔羅瑪のセサルの後ちより此政治あり。"
+    },
+    "231-2": {
+      "base": "715d82c81e544c5d",
+      "en": "The people are governed by the rules of the battlefield. Officials monopolize power and hold the people in subjection."
+    },
+    "231-3": {
+      "base": "c3cf96de63e9e7ce",
+      "en": "In Japan the governments from Yoritomo down to the Tokugawa have all been of this kind."
+    },
+    "231-4": {
+      "base": "808a2c9136e86676",
+      "en": "A country needs warriors, farmers, artisans, merchants and soldiers to govern it."
+    },
+    "231-5": {
+      "base": "165608e7039289ee",
+      "en": "Yet the system has a particular abuse. In Japan artisans and merchants are held in the lowest esteem. The union of the warrior and the soldier in particular has allowed them to use their authority to despise and oppress the other three orders."
+    },
+    "231-6": {
+      "base": "fbd393c808769b9b",
+      "en": "Third, the feudal system, or hōken 封建.",
+      "ja": "第三 [Feudal|藩] [System|制]. 卽ち封建なり。"
+    },
+    "231-7": {
+      "base": "cb6c03aead7498e9",
+      "en": "Feudalism is alike in Japan, China and the West."
+    },
+    "231-8": {
+      "base": "6d5e08336528d733",
+      "en": "Consider the origins of the relations of lord and vassal, sovereign and subjects, master and servant. Their names and meanings differ, yet all were established by contract.",
+      "ja": "其起りは [lord|領主], [vassal|家臣], [sovereign|君主], [subjects|臣民]、[master|主人], [servant|從僕] 等にて、各其名義異なるものにて皆同しく契約より定まりしところなり。"
+    },
+    "231-9": {
+      "base": "a396808d81d87a26",
+      "en": "Even in the Analects and Mencius, the terms “ruler” and “minister” cover relations of different kinds."
+    },
+    "231-10": {
+      "base": "da2a475e35ad1192",
+      "en": "We must take care on this point."
+    },
+    "231-11": {
+      "base": "f51e8896762da216",
+      "en": "Chinese feudalism prescribed rules for the sovereign, the regional lords, the high officials, the lesser officers and the people.",
+      "ja": "漢土の封建は大君、[諸侯|將帥]、[大夫|將校]、士民に法を立てしものなり。"
+    },
+    "231-12": {
+      "base": "3a11a60089015bda",
+      "en": "Some positions were hereditary."
+    },
+    "231-13": {
+      "base": "07f64bcd64d501c1",
+      "en": "A son succeeded to his father’s position."
+    },
+    "231-14": {
+      "base": "502819dfee29e784",
+      "en": "If there was no son, the line came to an end."
+    },
+    "231-15": {
+      "base": "e4d36a8529f9d891",
+      "en": "In the West, where there were daughters but no son, the sovereign held the right to decide whom the daughters would marry.",
+      "ja": "西洋にては男子なくして女子のミある時は、其嫁娶の權を君主の取る所となせり。"
+    },
+    "231-16": {
+      "base": "db977117244b0d19",
+      "en": "Adoption as we practise it in Japan was unknown there."
+    },
+    "231-17": {
+      "base": "a38593c14772f3bb",
+      "en": "Even in Japan it was unknown in antiquity and began only in recent times."
     },
     "231-18": {
       "base": "c4c57e47f9b2a9a8",
       "en": "On this system, Liu Zongyuan’s “Essay on Enfeoffment” is particularly apt. It traces the progression from settlement to county, from county to prefecture and from prefecture to all under Heaven."
+    },
+    "231-19": {
+      "base": "243598ec9511657e",
+      "en": "Yet I think he errs on one point in that essay, when he says that enfeoffment was never the intention of the sages."
+    },
+    "231-20": {
+      "base": "c8c2bb29aaa1c816",
+      "en": "The system of commanderies and counties arose differently in East and West. In China it sprang from the First Emperor of Qin’s desire to make all under Heaven his private possession. In the West it arose from the wish to make it common to all.",
+      "ja": "郡縣の起りは東西の差別ありて、漢土の郡縣は秦の始皇の天下を私するところより起り、西洋の郡縣は天下を公になさんと欲するより起るところなり。"
+    },
+    "231-21": {
+      "base": "15f407b9ce835a32",
+      "en": "[Small print] Commanders and officers, glossing the regional lords and high officials respectively.",
+      "ja": "〔細字・諸侯、大夫〕將帥、將校"
+    },
+    "232-2": {
+      "base": "878456daa5bc4f90",
+      "en": "The Ganges marks the boundary. To the east, in China and even in Annam and Siam, the feudal system has existed since antiquity.",
+      "ja": "Ganga 卽ち恒河を境として東洲、漢土は勿論安南暹羅等の如きも古來封建の制度なり。"
+    },
+    "232-3": {
+      "base": "d4d5a352fc141eba",
+      "en": "West of the Ganges there were leagues, arrangements resembling feudalism. Such a system prevailed in Judaea. Persia had its satraps. This too was only a resemblance to feudalism.",
+      "ja": "恒河より西の方に [league|同盟] といふありて、略封建に似たる制度あり。此の如き制度は猶太に於て行はれし、又ペルシアに [satrap|御史] なるものあり。是亦略封建に似たるのミにて、"
+    },
+    "232-5": {
+      "base": "33b3368a2151e267",
+      "en": "As Rome declined in the Middle Ages, peoples from the countries to the north entered Roman territory in what is called a migration.",
+      "ja": "中世羅瑪衰弱に及ひし頃、[emigration|蠻民移住] とて北部の各國より羅瑪へ入り來りしことあり。"
+    },
+    "232-7": {
+      "base": "bfbffe9abd25c016",
+      "en": "In the West, Theodoric of the Goths became king of Italy and in 493 divided up the land, establishing feudalism."
+    },
+    "232-8": {
+      "base": "2331568a5f355bc2",
+      "en": "Other countries followed his example, and feudalism prevailed from the ninth century until 1200."
+    },
+    "232-9": {
+      "base": "34b869213d0cdfd8",
+      "en": "This was an age of general warfare in which it was difficult to found a state without feudal institutions."
+    },
+    "232-10": {
+      "base": "5c33763f34cbd4ad",
+      "en": "Later, from the French Revolution onwards, the countries of the West arrived at today’s system of centrally administered districts and counties."
+    },
+    "232-11": {
+      "base": "b3697fb3aa5e1b76",
+      "en": "During the revolution in France the common people gained the upper hand, broke the power of the monarch and his officials, and finally established the system of districts and counties."
+    },
+    "232-12": {
+      "base": "d093650a4def3758",
+      "en": "How a country is governed depends on its political institutions, whichever system of territorial administration it adopts."
+    },
+    "232-15": {
+      "base": "b538b1ab838c22ff",
+      "en": "Earlier thinkers on politics include Montesquieu, Grotius, Rousseau and Mill, whom I have already discussed. There are also writers outside philosophy. Machiavelli (1469–1527) of Florence in Italy wrote a book called The Prince.",
+      "ja": "政事學に係はる先哲は前に說き示せしモンテンスキウ」ゴロシユース」ルーソヲ」及ひミル」等なり。其他哲學中に入らさる人あり。Machiavelli ＋1469 －1527 意太利の Florence なる地の人にて、[Principe|本論] と稱する書を著せり。"
+    },
+    "232-16": {
+      "base": "b00fbb1fdabb2e27",
+      "en": "He developed a new approach to the study of law."
     },
     "234-17": {
       "base": "e8c24ff0ed927b9d",
@@ -10064,6 +11524,47 @@
     "260-7": {
       "base": "db36a0ca099e30da",
       "ja": "more [interior|內部]へ穿鑿して論し、格物學はbody to bodyとて、總て物より物に就てmore exterionへ論し行くものなり。"
+    },
+    "261-6": {
+      "base": "e2b578bcc10e7329",
+      "en": "There is also what is called ether.",
+      "ja": "なほ其他に [ether|精氣] なるものあり。"
+    },
+    "261-7": {
+      "base": "e4e787ea7c783a90",
+      "en": "We cannot perceive length, breadth or thickness in any of these. We simply imagine them as having shape."
+    },
+    "261-11": {
+      "base": "a926d988c8c9cb78",
+      "ja": "格物學は都て物に就て其理を窮るものにて、卽ち [歸納|induction] の法のミを以てし、[鉤引|deduction] の法に於ては更に係はることなし。"
+    },
+    "261-15": {
+      "base": "76bdabfd90b583b0",
+      "en": "In fact, what we see in things is colour alone. Colour and shape do not appear to us separately."
+    },
+    "261-16": {
+      "base": "6c088b8f3f4d9307",
+      "en": "We distinguish the two because we are accustomed to seeing colour with our eyes and feeling for ourselves whether an object is square or round. Hence our sense of colour and shape as two things."
+    },
+    "261-18": {
+      "base": "560d9d8d681d7f06",
+      "en": "A thing emits a sound which reaches the ear through the motion of the air."
+    },
+    "261-19": {
+      "base": "60f25561513250f8",
+      "en": "All the sounds that reach the ear are alike as sounds. The meaning of speech falls to psychology and lies outside the scope of physics."
+    },
+    "261-20": {
+      "base": "8594b3b066d9fb6a",
+      "en": "Physics considers everything that makes a sound under the single aspect of its producing sound."
+    },
+    "261-21": {
+      "base": "778c0db25657a483",
+      "en": "It is as if a bird heard the sounds of all other things"
+    },
+    "262-1": {
+      "base": "06c541ab173f6b3f",
+      "en": "without considering what they meant."
     },
     "263-1": {
       "base": "5928fc4c576c6a7a",
@@ -10400,11 +11901,34 @@
     "276-7": {
       "base": "5a437d4e1c89b4f7",
       "en": "The celebrated Galileo then discovered how to use the telescope in astronomy. With it he found that Jupiter had several satellites,",
-      "ja": "しかせしより有名なるGalileoなる人、始めて望遠鏡を天文學に用ゆることを發明し、之に依て[Jupiter|木星]にsatellitesの數あることを見出し、"
+      "ja": "しかせしより有名なる Galileo なる人、始めて望遠鏡を天文學に用ゆることを發明し、之に依て [Jupiter|木星] に [satellites|月星] の數あることを見出し、"
+    },
+    "276-8": {
+      "base": "5b335c137d2aea44",
+      "en": "as well as the structure of the Milky Way and the phases of Venus.",
+      "ja": "其他 [structure|組立] [of|之] [Milky|天] [Way|河] 及ひ [phases|盈虧] [of|之] [Venus|火星] 等を發明せり。"
     },
     "276-9": {
       "base": "94771316bc609b06",
-      "ja": "その他spots of [sun|太陽]'s discの如きも望遠鏡の用へに依て見出し得たる所なり。"
+      "en": "The telescope also revealed the spots on the sun’s disc.",
+      "ja": "其他 [spots|黑點] [of|之] [sun|太陽]'s disc の如きも望遠鏡の用へに依て見出し得たる所なり。"
+    },
+    "276-11": {
+      "base": "11c590cad39561d4",
+      "en": "Newton then investigated light and vision and argued that light is a material substance."
+    },
+    "276-12": {
+      "base": "441032564a931eb3",
+      "en": "Like a material body, light can be arrested, that is, stopped by an object.",
+      "ja": "光素は實體あるものゝ如く [arrestation|止ヘキ] とて、物を以て支へることをなし得るものなり。"
+    },
+    "276-13": {
+      "base": "0b279870bd51c86c",
+      "en": "Something black, for example, will stop it."
+    },
+    "276-14": {
+      "base": "7a82990f9b56ead8",
+      "en": "Transparent materials such as glass and white paper, however, cannot stop light."
     },
     "277-4": {
       "base": "d9b51c703aad019c",
@@ -10601,27 +12125,137 @@
     },
     "286-2": {
       "base": "237d63c5f6caf48a",
-      "ja": "It is the [province|分界] of chemistry, to ascertain the nature of the [different|種々ノ] [substances|物體] of which the universe is [composed|組],"
+      "ja": "It is the [province|領分ノ意] [of|之] [chemistry|化學], to [ascertain|確メル] the [nature|性質] [of|之] the [different|色々ノ] [substances|實體] of which the [universe|寰宇] is [composed|組立],"
     },
     "286-3": {
       "base": "656e3d06ea59ea0d",
-      "ja": "to [trace|尋究スル] their [mutual|交互] reactions on each other, and to [effect|生スル] new combinations of these components with each other."
+      "ja": "to [trace|跡形ヲ尋テ穿鑿スル] their [mutual|互ノ・双方ノ] [reactions|生克] on each other, and to [effect|作ル・仕遂ル] new [combinations|結合] of these [components|組立] with each other."
     },
     "286-4": {
       "base": "32e1d16fbd688037",
-      "ja": "Chemistry なる學問は分つて Inorganic Chemistry 及ひ [Organic|有機上] Chemistry とす。"
+      "ja": "Chemistry なる學問は分つて [Inorganic|無機性體上] [Chemistry|化學] 及ひ [Organic|機性體上] [Chemistry|化學] とす。"
+    },
+    "286-6": {
+      "base": "1de762e0ff9ae134",
+      "en": "This was how the distinction used to be drawn. Today it is almost impossible to draw it."
+    },
+    "286-7": {
+      "base": "1ba58fc0d0fae27b",
+      "en": "Why is this so? Formerly mercury, vermilion, calomel and the like came from inorganic matter, from metals and minerals. Today we can obtain them from organic matter, that is, from plants as well.",
+      "ja": "其故如何となれは、古昔は無機性體金石上より水銀、朱、[甘汞|カロメル]なとを取りしも、今は機性體即ち草木の中よりも取ることを得、"
+    },
+    "286-8": {
+      "base": "d3ab40380cd9310b",
+      "en": "Conversely, we once obtained sugar and wax only from plants. Today we can obtain them from metals, minerals and earth. [Small print] For example, mercury is converted into vermilion, and vermilion in turn into calomel.",
+      "ja": "又機性體草木の中よりのミ砂糖、蠟の類を取りしも、今は無機性體即ち金石土の中より取り得るに至る。〔細字〕水銀を取り之を化して朱となし、又朱を化して[甘汞|カロメル]とするか如し。"
+    },
+    "286-9": {
+      "base": "9d66c0e8e2197966",
+      "en": "Such advances have made it all the harder to distinguish inorganic from organic matter."
+    },
+    "286-10": {
+      "base": "841aaf1f1f6807df",
+      "en": "Organic composition. Sugar and vinegar, for instance, can each be made from the other."
     },
     "286-11": {
       "base": "f14d88c4032ac3ab",
-      "ja": "尙ほ方今に至るも作りなし難きものは に屬したる [cellulose|筋脈], blose, 等なり。"
+      "en": "Among the substances belonging to organized bodies that are still difficult to make today are cellulose and blood.",
+      "ja": "尙ほ方今に至るも作りなし難きものは organized body に屬したる [cellulose|脂肪 ニキヒ], [blood|血] 等なり。"
     },
     "286-12": {
       "base": "ee49f28842ff0552",
-      "ja": "脂肪ニキビ血又此學を區別して、一ツを[Analytical|分解法] Chemistry,一 を [Synthetical|綜合法] Chemistry.分解法とは總ての物を分離して見ることを言ひ、"
+      "en": "We can also divide the field into analytical and synthetic chemistry. Analysis means separating things into their constituents and examining them.",
+      "ja": "又此學を區別して、一ツを [Analytical|分解法ノ] Chemistry, 一を [Synthetical|集合法] Chemistry. 分解法とは總ての物を分離して見ることを言ひ、"
+    },
+    "286-13": {
+      "base": "c15be5ef0f66cc09",
+      "en": "Synthesis means bringing a variety of things together to investigate them. The usual rule in teaching the science is to take analysis first and synthesis afterwards."
+    },
+    "286-14": {
+      "base": "0e90d3e4bbf4a137",
+      "en": "Since beginning with analysis entails considerable expense, we now find it advantageous to start with synthesis [small print, synthesis concerns the making of things]",
+      "ja": "しかしなから分解法を先になすときは、その入費大なるか故に、當今は集合法を先にし、〔細字〕集合法は物を制するに係はる。"
+    },
+    "287-1": {
+      "base": "10964bd7332dc574",
+      "en": "and study analysis afterwards.",
+      "ja": "分解法を後ちに學ふを益ありとす。"
+    },
+    "287-2": {
+      "base": "1b849bb10d35fa68",
+      "en": "Here, in the conduct of the work, lies the difference between art and science."
+    },
+    "287-3": {
+      "base": "8feb2f3697dc6b78",
+      "en": "“Element” means a root or basis. In China the term is xing 行, in Japan genso 元素.",
+      "ja": "[Element|元素]. 本の字にして、漢にては行となし、我か國にては元素とす。"
+    },
+    "287-5": {
+      "base": "a4ce4c5f5391b0fa",
+      "en": "In ancient India the five constituents of all things were earth, water, fire, wind and space. In China the five phases were water, fire, wood, metal and earth. In the West they were earth, water, fire and air."
+    },
+    "287-6": {
+      "base": "33f298d8ad7aa424",
+      "en": "Such was the general view of the elements in antiquity. In recent times one element after another has been discovered. Some sixty-four or sixty-five are now known."
+    },
+    "287-7": {
+      "base": "4211d878dfde96fb",
+      "en": "Most elements are metals.",
+      "ja": "元素たるものは大抵[金|カネ]になるへきものなり。"
+    },
+    "287-8": {
+      "base": "e96cfe35a874c604",
+      "en": "Some, however, are nonmetallic."
     },
     "287-9": {
       "base": "3cce9216e93e357c",
-      "ja": "故に此の (lement 卽ち元素を大略二ツに區別し、一を[metalloide|非金],一を [metals|金]とす。"
+      "en": "We can therefore divide the elements broadly into two classes, the nonmetals, here called “metalloids,” and the metals.",
+      "ja": "故に此の element 卽ち元素を大略二ツに區別し、一を [metalloids|非金]、一を [metals|金] とす。"
+    },
+    "287-10": {
+      "base": "e7e03d283e79b614",
+      "en": "There are several kinds of nonmetals."
+    },
+    "287-11": {
+      "base": "3c36b1933a1ee8d1",
+      "en": "First come the “gazolytes,” which do not become solid.",
+      "ja": "第一 [gazolytes|氣質] と稱して堅體にならさるものなり。"
+    },
+    "287-12": {
+      "base": "f276a65abca3218a",
+      "en": "There are three of these, oxygen, hydrogen and nitrogen.",
+      "ja": "之に三種あり、[oxygen|酸素], [hydrogen|水素], [nitrogen|窒素] とす。"
+    },
+    "287-13": {
+      "base": "8989991fd65f1d9b",
+      "en": "All three can become solid in combination with other substances, though none becomes solid on its own.",
+      "ja": "然かし此三種とも他物に結合するときは堅體となると雖も、唯タ是のミありては堅體となることなきものなり。"
+    },
+    "287-14": {
+      "base": "efef020c056fe78d",
+      "en": "Chemistry has made great strides of late. Even water has proved to be a compound, and chemists have investigated the elements that make it water."
+    },
+    "287-15": {
+      "base": "3494179c9c2a0412",
+      "en": "Second come the halogens. Four belong to this group.",
+      "ja": "第二 [Halogens|鹽質]. 之に屬するもの四種あり。"
+    },
+    "287-16": {
+      "base": "2cf141a7912c98a8",
+      "en": "Chlorine, iodine, bromine and fluorine.",
+      "ja": "[chlorine|鹽素], iodine 〔⿴行藍〕、bromine 〔⿴行臭〕、fluorine 〔⿴行黄〕。"
+    },
+    "287-17": {
+      "base": "4d1c913087160584",
+      "en": "The three characters used to translate the last three names were newly devised, each after a property of the element."
+    },
+    "287-18": {
+      "base": "22127fa99552e3e6",
+      "en": "Chlorine, or enso 鹽素, is present in salt."
+    },
+    "287-19": {
+      "base": "751437d82e9e6a0d",
+      "en": "The salt we use every day contains oxygen and is therefore a compound."
     },
     "288-1": {
       "base": "0ff33d0a6ef9af07",
@@ -10631,7 +12265,7 @@
     "288-2": {
       "base": "7260e10a5abe2fe1",
       "en": "Sulfur, phosphorus, carbon and boron are all solids, though none of them is a metal.",
-      "ja": "sulphur 硫黃、phosphorus 〔…〕燐、carbon 炭、boron 等は皆金にあらすして堅體となるものとす。"
+      "ja": "sulphur 硫黃、phosphorus 〔…〕日本燐、carbon 炭、boron 等は皆金にあらすして堅體となるものとす。"
     },
     "288-3": {
       "base": "0a2e63fcd5c2a77e",
@@ -10643,33 +12277,261 @@
       "en": "In this classification nine belong to the noble metals.",
       "ja": "之を區別して noble metals 寶金に屬するもの九種あり。"
     },
+    "288-5": {
+      "base": "ca4f9abb0a826f74",
+      "en": "(1) Mercury, silver, gold, platinum,",
+      "ja": "一　mercury 水銀、silver 銀、gold 金、platinum 白金、"
+    },
+    "288-7": {
+      "base": "2dea67e5b1df0174",
+      "en": "(2) The alkali metals come from the lye obtained by trickling water through ashes. Five metals belong to this group.",
+      "ja": "二　alcaline metals 鹼質金なるものは灰を水に滴らしめたるアクの中より取る所の金屬にして、之に屬するもの五種あり。"
+    },
+    "288-8": {
+      "base": "3d976fd1662ee50d",
+      "en": "Potassium, sodium, lithium, caesium and rubidium. Any kind of ash will do.",
+      "ja": "potassium, [sodium|鹽のニガリの類なり], lithium, caesium, rubidium. 右灰は如何なる灰にても可なりとす。"
+    },
+    "288-9": {
+      "base": "cefe26e9215785a8",
+      "en": "The alkaline earth metals come from the residue left after the lye has been drawn off. Four metals belong to this group.",
+      "ja": "alcaline earth 鹼土金なるものは灰を水にて滴らしめ、アクを取りたる後トの殘りの中より取る所の金屬にて、之に屬するもの四種あり。"
+    },
+    "288-10": {
+      "base": "47648e5a39de1b0e",
+      "en": "Barium, strontium, calcium, the element in lime, and magnesium, the element in magnesia.",
+      "ja": "barium 〔…〕、strontium, calcium 灰〔石灰の元素也〕、magnesium マグネシアの元素。"
+    },
+    "288-11": {
+      "base": "2f1cc84ba0ef6f0f",
+      "en": "Each is a metal. Magnesia and lime, obtained from what remains of the ashes after leaching, consist of a metal combined with oxygen. Remove the oxygen and only a little metal remains.",
+      "ja": "右各金屬にしてアクを取りたる灰の殘りより取り得るマグネシア、カルキの如きは、[金|カネ]に酸素の結合せしものにて、此酸素を分離するときは唯タ金の纔かを殘すに至る。"
+    },
+    "288-12": {
+      "base": "9cf4c03eb0aec477",
+      "ja": "common metal 即ち普通金屬の元素たるものは、iron 鐵、zinc 蒼鉛〔…〕、tin 錫、copper 銅、lead 鉛、"
+    },
+    "289-2": {
+      "base": "ad79b46174965d43",
+      "en": "molybdenum, neodymium, tellurium, antimony, called shirome in the reference to Iyo 伊豫, and arsenic. All these are elements.",
+      "ja": "molybdenum, neodymium, tellurium, antimony 和名伊豫[鑛|シロメ]、arsenic 礬石又砒石と言ふ皆元素なり。"
+    },
+    "289-3": {
+      "base": "7ba7c279c054b310",
+      "en": "Under intense heat, the metal called sōen 蒼鉛 vaporizes and disappears."
+    },
+    "289-4": {
+      "base": "64efb3b47d88b438",
+      "en": "Cobalt gives glass a blue colour. Nickel is an ingredient in the alloy called tōgin 唐銀."
+    },
+    "289-5": {
+      "base": "5cff6a7ed734a444",
+      "en": "There are ten “imperfect metals.”",
+      "ja": "imperfect metals 不充分の金屬十種あり。"
+    },
+    "289-6": {
+      "base": "4999ed40f0c60ca8",
+      "en": "Aluminium, terbium, glucinum, cerium, zirconium, lanthanium, thorium, didymium, yttrium and erbium. Of these ten, aluminium has recently come to be better understood.",
+      "ja": "aluminium, terbium, glucinum, cerium, zirconium, lanthanium, thorium, didymium, yttrium, erbium. 右十種の中近來捷かと發明せしはアルミニユームなり。"
+    },
+    "289-7": {
+      "base": "bbf674a23854b380",
+      "en": "Aluminium is obtained from alum.",
+      "ja": "之を製するの法[明礬|ミヤウバン]の中より此アルミニユームなるものを取り得る。"
+    },
+    "289-8": {
+      "base": "c9732626349e7d79",
+      "en": "It is white like silver."
+    },
+    "289-9": {
+      "base": "2df12c8b00d509a2",
+      "en": "Mixed with copper, it looks just like gold."
+    },
+    "289-10": {
+      "base": "8aa29c329c8c01e5",
+      "en": "In addition to the foregoing there are nine more metallic elements."
+    },
+    "289-11": {
+      "base": "8d5ef54e822011a8",
+      "en": "Selenium, niobium, pelopium, rubidium, tantalum, thallium, titanium, donarium and norium. These nine metallic elements are recent discoveries."
+    },
+    "289-12": {
+      "base": "8cb033d43e885b84",
+      "en": "This makes sixty-seven elements in all."
+    },
     "289-13": {
       "base": "5b78893cd91b6b4d",
-      "ja": "Atomic [Theory|之說].アトームとは物の極微細なるものにして、その形ちを見ること能はす。"
+      "en": "Atomic theory. An atom is a particle of matter so exceedingly small that its shape cannot be seen.",
+      "ja": "[Atomic|元質] [Theory|之說]. アトームとは物の極微細なるものにして、その形ちを見ること能はす。"
+    },
+    "289-14": {
+      "base": "2d9de8369cfba8f0",
+      "en": "The finest microscope allows us to see down to one three-hundred-thousandth of an English inch. Yet we have no way of knowing the weight of such a particle."
+    },
+    "290-1": {
+      "base": "35be37635994f4aa",
+      "en": "Though we cannot see an atom, when it combines with another substance we can see gaps at the points of contact under a microscope."
+    },
+    "290-2": {
+      "base": "b0912d17aab02188",
+      "en": "Whenever we separate a compound into its unlike constituents, we find the proportions of its elements constant."
+    },
+    "290-4": {
+      "base": "eec86adba10f97bd",
+      "en": "Thus the ratio of hydrogen to nitrogen is one to eighty, and that of nitrogen to oxygen fourteen to eight. These proportions do not vary."
+    },
+    "290-5": {
+      "base": "59466776e65b7475",
+      "en": "Although we cannot make out the shapes of the elements, examples like these show us the proportions by weight in which they combine."
     },
     "290-6": {
       "base": "103b103e6dbb97d5",
-      "ja": "右元質の分量を名付けて atomic [weight|量] 或は [combining|合] [proportion|比例] 或は [chemical|化學上ノ] [equivalent|相當] と言ふ。"
+      "en": "The quantity of an element just described is called its atomic weight, combining proportion or chemical equivalent.",
+      "ja": "右元質の分量を名付けて [atomic|元] [weight|量] 或は [combining|抱合] [proportion|比例] 或は [chemical|化學上ノ] [equivalent|直量] と言ふ。"
+    },
+    "290-7": {
+      "base": "1775743293bc46d2",
+      "en": "In Britain hydrogen is taken as one and oxygen as eight, while the countries of continental Europe take oxygen as one hundred."
+    },
+    "290-8": {
+      "base": "e055d0a7b492be67",
+      "en": "Converting from one scale to the other, we thus obtain twelve and a half for hydrogen."
     },
     "290-9": {
       "base": "9800ec3d22d888f3",
-      "ja": "ヒシックの部に於て說きし如く、ヒして萬有各保つ所の [affinity|親和]. 卽ち引力なり。"
+      "en": "Chemical affinity. As I explained in the section on physics, Newton discovered the force of attraction possessed by all things.",
+      "ja": "[chemical affinity|親和力]. ヒシックの部に於て說きし如く、ニュートンの發明にして萬有各保つ所の attraction 卽ち引力なり。"
+    },
+    "290-10": {
+      "base": "c66724fe0387ba52",
+      "en": "On the large scale we call this force “attraction,” and on the small scale “affinity.”"
+    },
+    "290-11": {
+      "base": "802e6d1c40b67775",
+      "en": "There are two kinds of affinity."
+    },
+    "290-12": {
+      "base": "bda6790dbcf40e9c",
+      "en": "Homogeneous and heterogeneous. Gold uniting with gold illustrates the former, gold uniting with copper the latter. The latter again divides into two kinds.",
+      "ja": "[homogeneous|同種], [heterogeneous|異種] 同種とは譬へは金と金と相合するか如きもの、異種とは金と銅と合するか如きものにて、此異種を分つて二ツとす。"
     },
     "290-13": {
       "base": "64dd0e0ea865a0aa",
-      "ja": "[cohesion|集合], affinity混合とは雜物の相混する物に混合親和て、譬へは水にて團子をこねたるか如し。"
+      "en": "Cohesion and affinity. By cohesion or mixing I mean a mingling of different things, as when we knead dumpling dough with water.",
+      "ja": "[cohesion|混合], [affinity|親和] 混合とは雜物の相混する物にて、譬へは水にて團子をこねたるか如し。"
+    },
+    "290-14": {
+      "base": "a5c7660d36bda151",
+      "en": "Another name for affinity is combination.",
+      "ja": "親和一ツに[結合|combination]と稱す。"
+    },
+    "290-15": {
+      "base": "26a7e58c3f355afc",
+      "en": "For instance, oxygen and hydrogen combine to form water,"
     },
     "291-1": {
       "base": "6b724f52ac067eba",
-      "ja": "或はchlorine と [sodium|曹達]と結合するときは[chloride|鹽化] of sodium即ち鹽を作すか如し。"
+      "en": "or chlorine and sodium combine to form chloride of sodium, that is, salt.",
+      "ja": "或は chlorine と sodium と結合するときは [chloride|鹽酸] of [sodium|曹達] 卽ち鹽を作すか如し。"
+    },
+    "291-2": {
+      "base": "9f02c307b5073b98",
+      "en": "In every case of affinity, the original substances change their nature and form a new substance."
+    },
+    "291-3": {
+      "base": "3c297c877f0448dc",
+      "en": "In a mixture they retain their original nature.",
+      "ja": "混合の如きしからす。"
     },
     "291-4": {
       "base": "b6ce800e599747a5",
-      "ja": "又 [elective|投合] afiuity. 卽ち氣に入れは合する義なり。"
+      "en": "There is also elective affinity. “Elective” means choosing. Things combine, so to speak, when they take a liking to one another.",
+      "ja": "又 [elective|投合] [affinity|親和力]. 投合とは撰ふといふ意にして、卽ち氣に入れは合する義なり。"
+    },
+    "291-5": {
+      "base": "3dad89cfe3a842a7",
+      "en": "Elective affinity is of two kinds."
+    },
+    "291-6": {
+      "base": "f79cf395af7ff4e0",
+      "en": "Single and double. The three-point diagram illustrates single affinity. In the example of powdered iron added to a combination of hydrogen and oxygen, the oxygen leaves the hydrogen and unites with the iron, leaving the hydrogen behind.",
+      "ja": "single, double. シングル」は〔三點の圖〕の如き親和にして、譬へは水素と酸素と合したるものに鐵の散粉を入るれは酸素は水素を離れて鐵と合して水素を殘すか如し。"
+    },
+    "291-7": {
+      "base": "92365d6bd190138e",
+      "en": "The four-point diagram illustrates double affinity. Take, for example, a compound of hydrochloric acid and phosphorus.",
+      "ja": "トーブル」は〔四點の圖〕の如き親和にして、譬へは鹽酸燐と合したるものあり。"
+    },
+    "291-8": {
+      "base": "60363a311fe3ddbd",
+      "en": "In water, the hydrogen unites with the hydrochloric acid and the phosphorus with the oxygen."
+    },
+    "291-9": {
+      "base": "c4048b844d55a4ab",
+      "en": "Elective affinity was once a subject of great importance. Recent discoveries have traced it to the principle of positive and negative electricity, so we now give it less weight."
+    },
+    "291-11": {
+      "base": "bd7437e362f31dd5",
+      "en": "When mercury is boiled over a strong fire, taken off the fire and left exposed to the air, it absorbs oxygen from the atmosphere and turns vermilion."
+    },
+    "291-12": {
+      "base": "62f7ec0834f9f987",
+      "en": "Further heating over a strong fire turns it back into mercury."
     },
     "291-13": {
       "base": "4ee048d770bcca5a",
-      "ja": "chemical [nomenclature|名稱] formulature 凡そ化學元質の語は定りありて語尾に依〔…〕りて其種類を區別することを得。"
+      "en": "Chemical nomenclature and symbolic formulae. The names of the elements follow rules that allow us to distinguish their classes by their endings.",
+      "ja": "[chemical|化學] [nomenclature|名稱] 并 [symbolic|符號] [formulae|式]. 凡そ化學元質の語は定りありて語尾に依りて其種類を區別することを得。"
+    },
+    "291-14": {
+      "base": "58ce24579e743db1",
+      "en": "For instance, the ending -ium marks a metal, -on a nonmetal, and -ine and -gen gases.",
+      "ja": "假令は常に ium の語尾は金屬、on は非金、ine, gen の語尾は氣體等の如く定まりあり。"
+    },
+    "292-1": {
+      "base": "2e1e593c0b28c2bc",
+      "en": "Phosphorus and sulphur are exceptions to this rule.",
+      "ja": "然れとも燐及ひ硫黄の如きは此の例にあらす。"
+    },
+    "292-2": {
+      "base": "463bd3ab0c8614cf",
+      "en": "The products of combining two elements fall into the following two classes."
+    },
+    "292-3": {
+      "base": "31c72893c1ddf3b8",
+      "en": "Bases, which are solids, and acids, which are fluids.",
+      "ja": "[Bases|本] 堅體、[Acids|酸] 流體。"
+    },
+    "292-4": {
+      "base": "8b2fa5a23524a613",
+      "en": "An example of a base is the rust that forms when iron combines with oxygen. An example of an acid is what forms when sulphur combines with oxygen."
+    },
+    "292-5": {
+      "base": "b58c2359adc378d6",
+      "en": "For bases we always use the ending -ide."
+    },
+    "292-7": {
+      "base": "cb3a3b64541db320",
+      "en": "This is what is called 唐土. Copper oxide is verdigris, and iron oxide is rust.",
+      "ja": "卽ち唐土と稱するもの或は oxide of copper は綠靑、oxide of iron は鐵の錆なり。"
+    },
+    "292-8": {
+      "base": "a84ebad3ad5ab49c",
+      "en": "The symbols for the elements are as follows."
+    },
+    "292-9": {
+      "base": "2b16bd2f5ca0dec5",
+      "en": "The prefixes include sub-, prot-, sesqui- (one and a half), bi-, ter-, penta- (five) and dodeca- (twelve).",
+      "ja": "sub, prot, sesqui 一半、bi, ter, penta 五、dodeca 十二。"
+    },
+    "292-10": {
+      "base": "e2bb284f86f99e1f",
+      "en": "Pb₂O₁ (lead), CuO (copper), Fe₂O₃ (iron), MnO₂ (manganese), AuO₃ (gold), PCl₅ (phosphorus), PS₁₂. Next come the symbols for acids.",
+      "ja": "Pb₂O₁ 鉛、CuO 銅、Fe₂O₃ 鐵、[MnO₂|manganese 金屬元素の名] AuO₃ 金、PCl₅ ホスホル、PS₁₂。酸の符號。"
+    },
+    "292-12": {
+      "base": "6b32d4c383534630",
+      "ja": "それ故に [hypochlorous acid|下等稀鹽酸], [nitrous acid|稀硝酸]. hypochloric acid 下等鹽酸。"
     },
     "293-1": {
       "base": "c739d2ebdf07910e",
@@ -10896,6 +12758,71 @@
     "138-2",
     "33-11",
     "34-2",
-    "34-12"
+    "34-12",
+    "286-4",
+    "286-10",
+    "286-12",
+    "287-3",
+    "287-15",
+    "288-1",
+    "288-3",
+    "288-5",
+    "288-7",
+    "288-9",
+    "288-10",
+    "288-12",
+    "289-3",
+    "289-4",
+    "289-5",
+    "289-6",
+    "289-10",
+    "289-11",
+    "289-12",
+    "289-13",
+    "290-2",
+    "290-6",
+    "290-7",
+    "290-9",
+    "290-11",
+    "291-4",
+    "291-5",
+    "291-9",
+    "291-10",
+    "291-11",
+    "291-13",
+    "292-2",
+    "292-3",
+    "292-5",
+    "292-8",
+    "292-9",
+    "292-10",
+    "292-11",
+    "24-10",
+    "55-7",
+    "128-14",
+    "139-3",
+    "139-6",
+    "183-13",
+    "212-13",
+    "212-15",
+    "232-7",
+    "232-15",
+    "261-9",
+    "261-13",
+    "261-17",
+    "276-11",
+    "98-8",
+    "98-11",
+    "98-15",
+    "169-7",
+    "169-9",
+    "169-10",
+    "231-1",
+    "231-4",
+    "231-6",
+    "231-11",
+    "231-12",
+    "231-18",
+    "231-20"
   ]
 }
