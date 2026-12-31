@@ -65,6 +65,24 @@ class RenkanTest(unittest.TestCase):
         self.assertIn("[speculation|觀想]", self.pages[14][4][1])
         self.assertNotIn("觀想", reading_text(self.pages[14][4][1]))
 
+    def test_writing_across_time_and_place(self):
+        self.assertNotIn("…", self.pages[16][8][0])
+        self.assertIn("文學は學術にあらす", self.pages[16][25][1])
+        for page, first, converse in [(16, 10, 13), (47, 2, 3)]:
+            en, ja = self.pages[page][first - 1]
+            self.assertIn("今日より古へに通し", ja)
+            self.assertRegex(en, r"we who live today.*the past.*the world over")
+            en, ja = self.pages[page][converse - 1]
+            self.assertRegex(en, r"future generations.*our own time.*people elsewhere.*about us")
+            pair = annotate(en, ja, page, self.patterns)
+            for side in (0, 1):
+                actors = [pair[side][a:b] for a, b, i in pair[3 + side]
+                          if self.cards[i]["native"] == "をして…しむ"]
+                self.assertEqual(len(actors), 2, (page, actors))
+        en, ja = self.pages[314][1]
+        self.assertRegex(ja, r"第一.*今ヨリ古.*第二.*後來ヲシテ.*第三.*天下四海ノ彼.*第四.*我ヲ知")
+        self.assertNotIn("Four periods", en)
+
     def test_names_in_both_accounts(self):
         for page, number, key in [(22, 7, "程子"), (53, 5, "中江藤樹"), (34, 15, "朱子"),
                                   (45, 11, "欲敏於行"), (14, 28, "王陽明")]:

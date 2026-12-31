@@ -252,6 +252,15 @@
     "ニュトン": {
       "ja": "ニ[ユュ]ートン|(?<![a-zA-Z])(?i:(?:Isaac )?Newton)(?![a-zA-Z])|ニ[ユュ]トン",
       "sourceOnlyOK": true
+    },
+    "ツヴィングリ": {
+      "note": "Huldrych Zwingli led the Reformation in Zurich. The diagram on p. 141 associates him with Sweden, apparently confusing Sweden with Switzerland.",
+      "sourceOnlyOK": true
+    },
+    "ムハンマド": {
+      "ja": "Abul Kasem Ibr Abdallam|(?<![a-zA-Z])(?i:Muhammad|Mohammed|Mahomet)(?![a-zA-Z])|馬哈默|馬哈黙|マホメ",
+      "en": "Abul Kasem Ibr Abdallam|Muhammad|Mohammed",
+      "sourceOnlyOK": true
     }
   },
   "terms": {
@@ -313,6 +322,10 @@
     },
     "知行": {
       "definition": "Knowing and acting. In both accounts, sensation moves inward and action proceeds outward. Nishi distinguishes this pair from science and art (學術). The note in red on pp. 14 and 45 takes up Wang Yangming’s account of their unity."
+    },
+    "文學": {
+      "definition": "Letters, writing or literature, according to context. On p. 16 the argument concerns what the written word makes it possible to know. Compare 文化 in the parallel account on p. 47 and 文字 in the notebook on p. 314.",
+      "cue": "literature|letters|the written word|writing"
     }
   },
   "entries": [
@@ -616,7 +629,7 @@
       "native": "亞剌比亞",
       "period": "Geography and languages",
       "note": "The geographical name also stands for the language of mathematical and astronomical works transmitted to Europe.",
-      "ja": "亞[剌羅][巴皮比]亞|(?<![a-zA-Z])(?i:Arab(?:ia|ian|ic|s)?|Aralian)(?![a-zA-Z])",
+      "ja": "亞[剌羅][巴皮比]亞|(?<![a-zA-Z])(?i:Arab(?:ia|ian|ic|s)?|Aralian)(?![a-zA-Z])|アラビア",
       "en": "Arab(?:ia|ian|ic|s)?|Aralians",
       "sourceOnlyOK": true
     },
@@ -4066,7 +4079,7 @@
       "native": "Khadīja",
       "period": "Religion and history",
       "note": "Meccan merchant and first wife of Muhammad, traditionally his first supporter.",
-      "ja": "(?<![a-zA-Z])(?i:Khadija|Khadljull)(?![a-zA-Z])",
+      "ja": "(?<![a-zA-Z])(?i:Khadija|Khadijah)(?![a-zA-Z])",
       "en": "(?i:Khadija|Khadljull|Khadīja)",
       "sourceOnlyOK": true
     },
@@ -4084,7 +4097,7 @@
       "native": "Medina",
       "period": "Religion and history",
       "note": "City to which Muhammad and his followers emigrated in 622. The migration, or hijra, marks the starting point of the Islamic era.",
-      "ja": "(?<![a-zA-Z])(?i:Medina)(?![a-zA-Z])",
+      "ja": "(?<![a-zA-Z])(?i:Medina)(?![a-zA-Z])|メシナ",
       "en": "(?i:Medina|Medina)",
       "sourceOnlyOK": true
     },
@@ -4093,7 +4106,7 @@
       "native": "Kaaba",
       "period": "Religion and history",
       "note": "Sanctuary in Mecca containing the Black Stone. Its location in Medina in the lecture is a geographical error.",
-      "ja": "(?<![a-zA-Z])(?i:Kaaba|Kuabu)(?![a-zA-Z])",
+      "ja": "(?<![a-zA-Z])(?i:Kaaba)(?![a-zA-Z])",
       "en": "(?i:Kaaba|Kuabu|Kaaba)",
       "sourceOnlyOK": true
     },
@@ -4112,7 +4125,7 @@
       "period": "Religion and history",
       "note": "Prominent leader of the Meccan opposition to Muhammad who later accepted Islam.",
       "ja": "(?<![a-zA-Z])(?i:Ab[co]o-Sof[fl]an)(?![a-zA-Z])",
-      "en": "(?i:Ab[co]o-Sof[fl]an|Abū\\ Sufyān)",
+      "en": "(?i:Ab[co]o-Sof[fl]an|Abū\\ Sufyān)|Abu Sufyan",
       "sourceOnlyOK": true
     },
     {
@@ -5351,7 +5364,7 @@
       "native": "Qur’an",
       "period": "Texts, teaching and controversy",
       "note": "Islam’s scripture. The following discussion compares accounts of its transmission. The notebook associates the compilation with the caliph ʿUthmān.",
-      "ja": "(?<![a-zA-Z])(?i:Koran|Qur[’']an)(?![a-zA-Z])",
+      "ja": "(?<![a-zA-Z])(?i:Koran|Qur[’']an)(?![a-zA-Z])|コラン",
       "en": "(?i:Koran|Qur[’']an|Qur’an)",
       "sourceOnlyOK": true
     },
@@ -6409,6 +6422,220 @@
         128
       ],
       "sourceOnlyOK": true
+    },
+    {
+      "name": "The benefits of writing",
+      "native": "文學の功徳",
+      "period": "Reading the passage",
+      "note": "On p. 16 the print places 字 beside the 學 of 文學. The parallel record has 文化, “written culture,” on p. 47. Nishi’s own notes say 文字, the written word. What matters here is that a reader can learn from people far away in time or place.",
+      "ja": "文學の功徳(?=と)|文化の功徳(?=たる第一)",
+      "en": "benefits of writing|first benefit",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Nishi’s four examples · p. 314",
+        "../hyakugaku-renkan/#page-314-2"
+      ]
+    },
+    {
+      "name": "Looking back from the present",
+      "native": "今日より古へに通す",
+      "period": "Reading the passage",
+      "note": "今日より gives the point of departure, the present. 古へに gives the direction, back into the past. Nishi pairs this with what future readers can learn about our own time.",
+      "ja": "今日より古へに通し",
+      "en": "(?:us|we) who live today",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Nishi’s four examples · p. 314",
+        "../hyakugaku-renkan/#page-314-2"
+      ]
+    },
+    {
+      "name": "The world over",
+      "native": "四海に通す",
+      "period": "Reading the passage",
+      "note": "四海 means the whole world. The notebook makes the human relation explicit with 天下四海ノ彼, people everywhere. We can learn about them, just as they can learn about us.",
+      "en": "people the world over",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Nishi’s four examples · p. 314",
+        "../hyakugaku-renkan/#page-314-2"
+      ]
+    },
+    {
+      "name": "Who comes to know?",
+      "native": "をして…しむ",
+      "period": "Reading the passage",
+      "note": "In the causative construction AをしてBを知らしむ, A comes to know B. 後來 means those who come after us. They learn about 今, our own time. In the second clause 彼れ, people elsewhere, learn about 我レ, us. The first しめ joins the clauses. The second しむ closes the sentence.",
+      "ja": "後來をして|彼[れレ]をして",
+      "en": "future generations|people elsewhere",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Causatives in kanbun kundoku · 大修館書店",
+        "https://www.taishukan.co.jp/kokugo/media/blog/?act=detail&id=34"
+      ]
+    },
+    {
+      "name": "Four benefits in two pairs",
+      "native": "四通",
+      "period": "Reading the passage",
+      "note": "The lecture gives two examples and then reverses each of them. The notebook puts each pair together. We learn about the past and later generations learn about us. We learn about people elsewhere and they learn about us. The parallel account uses the idiom 四通八達 for unrestricted reach.",
+      "ja": "四通(?:八達)?",
+      "en": "fourfold|nowhere they do not reach",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Nishi’s four examples · p. 314",
+        "../hyakugaku-renkan/#page-314-2"
+      ]
+    },
+    {
+      "name": "Writing across time and place",
+      "native": "文字ノ功德",
+      "period": "Reading the passage",
+      "note": "Nishi lists the two temporal relations first and the two geographical ones next. The lecture on p. 16 gives them in a different order. The small signs beside the four entries appear to alternate between 陽 and 陰. The end of the fourth entry is abbreviated or indistinct.",
+      "en": "Writing is of the greatest benefit",
+      "pages": [
+        314
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Read the lecture · p. 16",
+        "../hyakugaku-renkan/#page-16-9"
+      ]
+    },
+    {
+      "name": "People the world over",
+      "native": "天下四海ノ彼",
+      "period": "Reading the passage",
+      "note": "Compare 四海に通す on p. 16. Nishi opposes 彼, people elsewhere, to 我, ourselves. The fourth example reverses who knows whom.",
+      "en": "people the world over(?=[.] Fourth)",
+      "pages": [
+        314
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Compare 四海に通す · p. 16",
+        "../hyakugaku-renkan/#page-16-10"
+      ]
+    },
+    {
+      "name": "Future generations",
+      "native": "後來ヲシテ",
+      "period": "Reading the passage",
+      "note": "The second item in the manuscript corresponds to the first of the two converse cases in the lecture. The people of a later age can learn about the present.",
+      "en": "future generations",
+      "pages": [
+        314
+      ],
+      "sourceOnlyOK": true,
+      "link": [
+        "Compare the causative · p. 16",
+        "../hyakugaku-renkan/#page-16-13"
+      ]
+    },
+    {
+      "name": "Zayd ibn Ḥāritha",
+      "native": "セイト",
+      "period": "Early Islam",
+      "note": "A member of Muhammad’s household and, in early accounts, among the first to accept his teaching. The context identifies the name written セイト.",
+      "en": "Zayd",
+      "pages": [
+        142
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ali ibn Abi Talib",
+      "native": "ʿAlī",
+      "period": "Early Islam",
+      "note": "Muhammad’s cousin, later his son-in-law and the fourth caliph. His name follows 從弟, “younger male cousin,” in the print.",
+      "ja": "Ali",
+      "en": "Ali",
+      "pages": [
+        142
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Jingjiao",
+      "native": "景教",
+      "period": "Religious history",
+      "note": "The Chinese name for the Church of the East in Tang China. The lecture reports a conjecture identifying it with Islam. The missionary Aluoben 阿羅本 reached Chang’an 長安 in 635.",
+      "ja": "景[敎教]",
+      "link": [
+        "Read the source",
+        "https://kotobank.jp/word/景教-58637"
+      ],
+      "pages": [
+        141
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Emperor Kinmei",
+      "native": "欽明帝",
+      "period": "Japanese chronology",
+      "note": "The marginal note dates Muhammad’s birth by the traditional Japanese regnal chronology. 三十一二年 means the thirty-first or thirty-second year.",
+      "pages": [
+        141
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Syria",
+      "native": "Syria",
+      "period": "Geography",
+      "note": "The destination named in the story of Muhammad’s journey with his uncle. The description of Syria as part of Asia Minor is the lecture’s.",
+      "pages": [
+        141
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Sweden",
+      "native": "スエーデン",
+      "period": "Geography",
+      "note": "The name in the lecture is Sweden. Zwingli was active in Switzerland, especially in Zurich.",
+      "link": [
+        "Read the source",
+        "https://www.zuerich.com/en/huldrych-zwingli"
+      ],
+      "pages": [
+        141
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The invention of printing",
+      "native": "印刷術發明",
+      "period": "Textual note",
+      "note": "These are the examples and dates as the two lecture records give them. They associate Columbus with about 1440, although his first Atlantic voyage reached the Caribbean in 1492. On pp. 17 and 47 the account of which printing method came first is also at odds with the preceding sentence.",
+      "ja": "印刷術發明|一千四百四十年來",
+      "en": "(?:the )?(?:idea|invention) of printing|around 1440",
+      "pages": [
+        16,
+        47
+      ],
+      "sourceOnlyOK": true
     }
   ],
   "phrases": {
@@ -6611,11 +6838,24 @@
     },
     "16-2": {
       "base": "2e57e809ae56865b",
+      "en": "Again, there are “Industrious Art” and “Fine Arts.” For all the variety of terms applied to the arts, they mean much the same thing and distinguish only two kinds of art.",
       "ja": "又[Industrious|勉強] Art and [Fine|奇麗] Arts此の如く術に於て種々の語ありと雖も大概意を同ふし、只二ツの區別あるのみなり。"
+    },
+    "16-3": {
+      "base": "3c79f9f0b0ccd305",
+      "en": "Everyone in the world practices some art."
+    },
+    "16-4": {
+      "base": "3b199ec93d55018c",
+      "en": "Since every art necessarily rests on some science, everyone in the world is in that sense a scholar."
+    },
+    "16-5": {
+      "base": "cb550f1a758302a5",
+      "en": "Take the headman of a village, for example. His work must ultimately derive from political science."
     },
     "16-6": {
       "base": "b191d5901765a6f9",
-      "en": "Farming and dyeing, for example, derive from chemistry, carpentry from mechanics."
+      "en": "The work of farmers and dyers derives from chemistry, that of carpenters from mechanics."
     },
     "16-7": {
       "base": "0e20ed7db054a4bb",
@@ -6623,24 +6863,66 @@
     },
     "16-8": {
       "base": "7b7e278a13a7498f",
-      "en": "Yet science and art in the full sense require the aid of letters."
+      "en": "Yet science and art in the true sense require the aid of the written word.",
+      "ja": "然れとも眞の學術に至りては文[學|〔字〕]の資なかるへからす。"
+    },
+    "16-9": {
+      "base": "c9b6d3b25c0313e5",
+      "en": "We speak of the benefits of writing."
+    },
+    "16-10": {
+      "base": "15806f872bfd7322",
+      "en": "First, through writing we who live today can learn about the past. Second, we can learn about people the world over."
+    },
+    "16-11": {
+      "base": "1ce79d1c0ace6095",
+      "en": "Every means of gaining such knowledge depends on writing."
+    },
+    "16-12": {
+      "base": "63f50bfdb5427900",
+      "en": "The converse holds in each case."
+    },
+    "16-13": {
+      "base": "51b13be4c8bbbe62",
+      "en": "Through writing, future generations can learn about our own time, and people elsewhere can learn about us."
+    },
+    "16-14": {
+      "base": "d65a7ba8be8cdd95",
+      "en": "The benefits of writing are thus fourfold."
+    },
+    "16-15": {
+      "base": "d719649bb314adcc",
+      "en": "That is why we cannot do without writing."
     },
     "16-16": {
       "base": "965e71ae60fb64c3",
-      "en": "Without letters there can be no true science and art."
+      "en": "Nor can there be genuine science and art without it."
+    },
+    "16-17": {
+      "base": "e3cbcb953c3eacc0",
+      "en": "We have an expression, “to gather in all the different views.”"
+    },
+    "16-18": {
+      "base": "3999d2ba02ea3530",
+      "en": "When we know them all in this way, we attain the highest good. Once we have attained it and put it into practice, the way opens to daily renewal and abundance."
     },
     "16-21": {
       "base": "b4a0044e1b5ed0a5",
-      "en": "Letters are of the greatest assistance to the sciences and arts."
+      "en": "Writing is of the greatest assistance to the sciences and arts.",
+      "ja": "文[事|化]の學術に資けあること極めて大なるものなり。"
     },
     "16-22": {
       "base": "c1ca1f9b6328e7a9",
-      "en": "In the West, from about 1400, printing blocks were invented in Germany and subsequently a process called “stereotypography” for printing from type. Printing spread throughout the world and vastly increased human knowledge.",
+      "en": "In the West, printing, that is, printing from woodblocks, was invented in Germany (some say Holland) around the year 1400. The subsequent invention of printing from type, or “stereotypography,” greatly extended communication throughout the world and increased human knowledge.",
       "ja": "西洋一千四百年來獨逸にて〔和蘭とも云ふ〕[printing|印刷術]則ち版木を發明し、後チ又[stereotypography|版活字]活字版を發明せしより、大に世界に通し人智を増加するに至れり。"
+    },
+    "16-23": {
+      "base": "d3eb85891d328859",
+      "en": "This counts as one of the three great inventions of the West."
     },
     "16-24": {
       "base": "c7b6555a05efdb08",
-      "en": "Of the three great discoveries, one was Columbus’s discovery of America and another Galileo’s discovery of the earth’s motion. Together with printing these make three."
+      "en": "The other two were the discovery of America by a man named Columbus around 1440 and the discovery of the earth’s motion by a man named Galileo. Together these make three."
     },
     "16-25": {
       "base": "f46f89d170160347",
@@ -6648,17 +6930,25 @@
     },
     "16-26": {
       "base": "107716b87a79b0c5",
-      "en": "[Small print] Everything that lays down rules belongs to political science.",
-      "ja": "〔細字〕總て取極りをなすもの政事學の科なり。"
+      "en": "[Small print] Everything that lays down rules belongs to political science. The written word is not itself science or art.",
+      "ja": "〔細字〕總て取極りをなすもの政事學の科なり。　文學は學術にあらす。"
     },
     "16-27": {
       "base": "7ac33fe91c236cb7",
-      "en": "[Small print] The editor observes that from this point the Notes on the Linked Rings of the Sciences reads 文字 in place of 文學, 文事 and 文章.",
+      "en": "[Small print] The editor notes that from this point on, the Notes on the Linked Rings of the Sciences has 文字 in place of 文學, 文事 and 文章.",
       "ja": "〔細字〕校訂者曰、「百學連環覺書」には以下文學、文事、文章を文字に作る。"
     },
     "17-1": {
       "base": "067477bc671244df",
       "en": "In China this invention dates to the Song dynasty, and in Japan probably to some time after the Engi era."
+    },
+    "17-2": {
+      "base": "f208b968aeb5df65",
+      "en": "Before its invention, we are told, works circulated in manuscript in the West as well."
+    },
+    "17-3": {
+      "base": "3f70bd727b40ef3f",
+      "en": "In the West, printing from type came first. In Japan and China the order was reversed."
     },
     "17-4": {
       "base": "ae99d51c866490b0",
@@ -7505,24 +7795,43 @@
     },
     "46-9": {
       "base": "6f3b8a3f8f5a5f3b",
+      "en": "Again, there are “industrious art” and “fine art.” For all the variety of terms applied to the arts, they mean much the same thing and distinguish only two kinds of art.",
       "ja": "又[industrious|勉強] art and [fine|奇麗] art此の如く術に於て種々の語ありといへとも、大槪皆意を同ふして、只二ツの區別あるのミなり、"
     },
     "47-1": {
       "base": "fb188dda9f6fca88",
-      "en": "Take the headman of a village. His work must derive from political science, just as farming and dyeing derive from chemistry, and carpentry from mechanics. In this sense everyone in the world engages in science and art. Yet"
+      "en": "Take the headman of a village, for example. His work must ultimately derive from political science, just as the work of farmers and dyers derives from chemistry and that of carpenters from mechanics. In this sense everyone in the world engages in science and art. Yet"
+    },
+    "47-2": {
+      "base": "e4696df00ff0be34",
+      "en": "genuine science and art require the aid of written culture. Its first benefit is that we who live today can learn about the past. Its second is that we can learn about people the world over. Every means of gaining such knowledge depends on written culture. The converse holds in both the first and the second case."
+    },
+    "47-3": {
+      "base": "148a3b9081c4886a",
+      "en": "Through writing, future generations can learn about our own time, and people elsewhere can learn about us. So widely do the benefits of written culture spread that there is nowhere they do not reach. Hence we simply cannot do without the written word."
     },
     "47-4": {
       "base": "629edb1015ebfc16",
-      "en": "Without letters one can hardly attain to true science and art. There is a saying, “Gather in all opinions.” When we attain the highest good and act upon it, the way of daily renewal and abundance opens up. People today should therefore be wiser than those of old."
+      "en": "Nor can we attain to genuine science and art without it. We have an expression, “to gather in all the different views.” When we know them all in this way, we attain the highest good. Once we have attained it and put it into practice, the way opens to daily renewal and abundance. People today ought therefore to be wiser than those of old.",
+      "ja": "又文學なくして眞の學術に至るなかるへし、衆說を網羅すと云ふ語あり、此の如く悉く知るときは、至善を得、至善を得て、行ふときは則ち日新富有の道興る、故に今人は古人より賢ならさるへからす、"
     },
     "47-5": {
       "base": "ac88ef34a714fcd5",
-      "en": "Pupils ought to surpass their teachers. Letters are of the greatest assistance to the sciences and arts. In the West, from about 1400, printing blocks were invented in Germany and later printing from type spread throughout the world,",
-      "ja": "弟子は師に勝らさるへからす、文化の學術に資けあること極めて大なりとす、西洋一千四百年來獨逸に於て[printing|印刷術]卽ち版木を發明し、後チ又 活字版を發明セしより大に世界に通し、"
+      "en": "Pupils ought to surpass their teachers. Written culture is of the greatest assistance to science and art. In the West, printing, that is, printing from woodblocks, was invented in Germany (some say Holland) around the year 1400. The subsequent invention of printing from type, or “stereotypography,” greatly extended communication throughout the world",
+      "ja": "弟子は師に勝らさるへからす、文化の學術に資けあること極めて大なりとす、西洋一千四百年來獨逸に於て〔和蘭ともいふ〕[printing|印刷術]卽ち版木を發明し、後チ又 stereotypography 活字版を發明セしより大に世界に通し、"
     },
     "47-6": {
       "base": "1b53b64341aea9f0",
-      "en": "and increased human understanding. Printing counts as one of the three great discoveries of the West. The others were Columbus’s discovery of America and Galileo’s discovery of the motion of the earth."
+      "en": "and increased human knowledge. Printing counts as one of the three great inventions of the West. The other two were the discovery of America by a man named Columbus around 1440 and the discovery of the earth’s motion by a man named Galileo."
+    },
+    "47-7": {
+      "base": "851039d17726434c",
+      "en": "Together these make three. The idea of printing is said to have originated in the marks insects made as they ate into an old tree. In China the invention dates to the Song dynasty, and in Japan probably to some time after the Engi era. Before its invention, we are told, works circulated in manuscript in the West as well.",
+      "ja": "合せて三大發明とす、印刷術發明の根源は、蟲の古木を蝕せしより起ると云ふ、此發明漢に於ては宋の時代、本朝にては延喜の後ちなるへし、其發明以前は西洋にても寫本を以て通せしと云ふ、"
+    },
+    "47-8": {
+      "base": "d07274990bcbcf17",
+      "en": "In the West, printing from type came first. In Japan and China the order was reversed. Thanks to the invention just mentioned, culture flourished in the West from about 1500 onward."
     },
     "47-9": {
       "base": "df5df617c684a152",
@@ -7531,8 +7840,8 @@
     },
     "47-10": {
       "base": "71654346827d29c4",
-      "en": "[Small print] Everything that lays down rules belongs to political science. Letters differ from science and art. Some say Holland.",
-      "ja": "〔細字〕總て取り極りを爲すもの政事學の科なり文學は學術に異なり和蘭ともいふ"
+      "en": "[Small print] Everything that lays down rules belongs to political science. The written word is distinct from science and art.",
+      "ja": "〔細字〕總て取り極りを爲すもの政事學の科なり　文學は學術に異なり"
     },
     "48-1": {
       "base": "7b655f8ffff591d0",
@@ -9870,6 +10179,18 @@
       "en": "When he was still young the Devil said to Christ, “People call you God. If you are God, turn a stone into bread.” At these words he immediately turned a stone into bread.",
       "ja": "始め幼年の時、或る[Devil|鬼]あり基督に向て云く、人々汝を稱して神とせり、汝若し神ならハ石を化して[餅|パン]となすへしと言へしか、忽ち其語に應して石を化して餅となせり。"
     },
+    "133-7": {
+      "base": "9e43156ab314a48b",
+      "en": "On another occasion the Devil led Christ deep into the mountains, intending to keep him from returning."
+    },
+    "133-8": {
+      "base": "7da7722f730b7a5a",
+      "en": "But an angel came and enabled Christ to leave the mountains. At last the Devil gave in and dared hinder him no further."
+    },
+    "133-9": {
+      "base": "b1a659cc905d3bd3",
+      "en": "From then on he traveled from place to place preaching and is said to have performed all manner of miracles, instantly healing the sick and even raising the dead."
+    },
     "133-10": {
       "base": "fb02619a899774d9",
       "ja": "紀元後三十三年基督三十七歳にして、終に猶太の都府Jerusalemに於て磔殺せられけり。"
@@ -10071,24 +10392,139 @@
       "base": "63f4cbfc94e46f9e",
       "ja": "羅瑪法王の殘虐甚しきに依て、他に[Protestunt|新敎]なるもの起れり。"
     },
+    "141-1": {
+      "base": "09b03b6d252770cb",
+      "en": "Greece and Russia, for example, adhere to the Greek Orthodox faith."
+    },
+    "141-2": {
+      "base": "23d7e906430e134d",
+      "en": "For all the variety of religions in Europe, all trace their origins to Judaism."
+    },
+    "141-3": {
+      "base": "1979272d31e2de04",
+      "en": "[Diagram] Judaism, Islam, Christianity, the Roman, Arian and Greek churches, and Protestantism. The Protestant faith in Germany is called “Luther-Calvin” and that in Sweden “Zwingli.”",
+      "ja": "〔圖〕猶太　回教　基督　ローマ教　亞刺安教　キリシア教　新教　日耳曼の新教を Luther-Calvin と稱し、スエーデンの新教を Zwingli と稱す。"
+    },
+    "141-4": {
+      "base": "a6c6561e7b88e91d",
+      "en": "For the past two or three years the pope’s power has been much reduced, and he has barely held his ground under French protection. Now that the recent political upheaval has greatly weakened France, rumor has it that Germany will bring down the papacy."
+    },
+    "141-5": {
+      "base": "ef48a6e74b695e40",
+      "en": "England has a faith of its own and has long refused to obey the pope."
+    },
+    "141-6": {
+      "base": "f70d4337f677a62a",
+      "en": "Yet as it too has its origins in Christianity, it differs in no respect from the faith of Rome."
+    },
     "141-7": {
       "base": "f019a23afbdd3f2d",
-      "ja": "」囘々教フイ〳〵[Islam|回敎] 或は Mohammedan は猶太敎より出るものにして、漢土の唐時代に景敎と稱するもの入り來ることあり。」囘々敎 敎疑らくは此囘教なるへしと言ふ説あり。"
+      "en": "Islam. Islam, also called the Mohammedan religion, derives from Judaism. A religion called Jingjiao entered China under the Tang. Some have suggested that this may have been Islam.",
+      "ja": "[囘々教|ウイ〳〵　フイ〳〵]　[Islam|回々教] 或は [Mohammedan|回教] は猶太教より出るものにして、漢土の唐時代に景教と稱するもの入り來ることあり。疑らくは此回教なるへしと言ふ説あり。"
     },
     "141-8": {
       "base": "bdc4605d5eaac1c9",
-      "ja": "此囘敎は [Mohammed|馬哈默] 或は [Mahomet|馬哈默] と稱する人を開祖とす。"
+      "en": "This faith takes as its founder a man called Mohammed or Mahomet.",
+      "ja": "此回教は Mohammed 或は [Mahomet|馬哈默] と稱する人を開祖とす。"
+    },
+    "141-9": {
+      "base": "bf57d394d68c0528",
+      "en": "Another name for Muhammad was Abul Kasem Ibr Abdallam.",
+      "ja": "馬哈默の一の名を Abul Kasem Ibr Abdallam と稱せり。"
+    },
+    "141-10": {
+      "base": "7c1d7f8f64884323",
+      "en": "He was born in Mecca in Arabia in 570 CE and died in 632.",
+      "ja": "紀後五百七十年 Arabia の Mecca なる國に誕生し、六百三十二年に死せり。"
+    },
+    "141-11": {
+      "base": "31051fef94c554d0",
+      "en": "Muhammad is said to have descended from a noble family of Mecca."
+    },
+    "141-12": {
+      "base": "c6687fbc64bfd741",
+      "en": "Having lost both parents in childhood, he was raised by his uncle. When he was about thirteen, his uncle, wishing to teach him the merchant’s trade, took him to a place called Syria in Asia Minor.",
+      "ja": "幼少にして父母を失ひけるに依て、其伯父なるものに養育せられ、十三歳の頃商人の業を教へんと欲して其伯父小亞細亞の中にて Syria と稱する處に引き取りて、"
+    },
+    "141-13": {
+      "base": "7c021ba93d0ac497",
+      "en": "[Small print] Christianity contains a few things regarded as miraculous, but these were all later additions. Now that our understanding of the physical world has advanced so far, even walking through fire or making the dead move is hardly cause for wonder.",
+      "ja": "〔細字〕基督教の中に僅かに不思議となすものありと雖も皆後世の附錄せしものなり當今物理大に開けたれは猛火を蹈ミ死人を動かす等異とするに足らす。"
+    },
+    "141-14": {
+      "base": "123ede79e4fe13e7",
+      "en": "[Small print] Or 570, corresponding to the thirty-first or thirty-second year of the reign of our Emperor Kinmei.",
+      "ja": "〔細字〕或は五百七十年、我か欽明帝三十一二年に當ル。"
+    },
+    "142-1": {
+      "base": "2f794e8bf66f4cf5",
+      "en": "He lived there until he was about twenty-five. At that time a very wealthy widow named Khadija lived in Mecca.",
+      "ja": "此處に二十五歳の頃まて住居けるか、此頃メッカに最も豪富なる Khadijah と呼ひける一人の寡婦ありけるか、"
+    },
+    "142-2": {
+      "base": "884580003f9831f0",
+      "en": "That year she hired him as a servant, and he returned to his native Mecca. He eventually married into her household and became the wealthiest man in the land.",
+      "ja": "此年其寡婦の下僕に雇はれて本國メッカへと歸りけるか、終に此寡婦の[贅婿|イリムコ]となりて其國に並ひなき長者とそなれり。"
+    },
+    "142-3": {
+      "base": "11f7c80f7fd09cab",
+      "en": "After marrying the widow, he would sometimes go into a mountain cave to sit in silent contemplation, intent on winning people over to his teaching. It occurred to him that the best way to persuade others to believe was to begin by persuading his own wife."
     },
     "142-4": {
       "base": "b34682fe8a441aec",
+      "en": "One day, on returning from the mountains, he told his wife, “As I sat in silent contemplation in the cave, the angel Gabriel came to me and appointed me a preacher as God’s prophet.”",
       "ja": "或る日山中より歸り來り其妻に告けて曰ク、余レ山洞に在りて默坐觀想せる折から天使カブリエルの來りて余を神の[Prophet|豫言人]として説法者に擧られたりとて、"
+    },
+    "142-5": {
+      "base": "ee74c706004760e2",
+      "en": "When he explained the substance of his teaching, she believed him wholeheartedly. His servant Zayd, his younger cousin Ali and others followed suit, and the number of his disciples gradually grew.",
+      "ja": "其教法の大意を以て語りけれは、其妻大に之を信し、夫より下僕のセイト、從弟の Ali なるもの等大に之を信せしより次第に其門弟多くなりて、"
+    },
+    "142-6": {
+      "base": "a472faefb1a592ba",
+      "en": "Many embraced his teaching and held it in great reverence. His following grew still further when, in the lecture’s account, he wrote a sacred book called the Qur’an and laid down the precepts of his faith."
+    },
+    "142-7": {
+      "base": "aa47d386586ec0c2",
+      "en": "At that time there was a prominent tribe in Arabia called the Quraysh. One of its chiefs, Abu Sufyan, opposed this teaching",
+      "ja": "此頃アラビアにKoreishitesとて望族あり、其酋長にAboo-Soffanなる人ありて此教法を防き、"
+    },
+    "142-8": {
+      "base": "7611de82d1397bed",
+      "en": "and even plotted to drive him out. In 622 Muhammad took his disciples and fled from Mecca to Medina."
+    },
+    "142-9": {
+      "base": "7c5fe2f0a4b3ba73",
+      "en": "Countries that profess Islam reckon their era from that year."
     },
     "142-10": {
       "base": "2ed18e45807acf6c",
-      "en": "In this city of Medina there was a shrine called the Kaaba, where a black stone was venerated. Tradition attributed its construction to Abraham, the patriarch of the Jews. Each year many people from Arabia gathered there as on the pilgrimage around Shikoku."
+      "en": "In this city of Medina there was a shrine called the Kaaba, where a black stone was venerated. Tradition attributed its construction to Abraham, the patriarch of the Jews. Each year many people from Arabia gathered there as on the pilgrimage around Shikoku.",
+      "ja": "此メシナなる都にKaabaと稱せる祠ありて、黒き石を祭り古來猶太の太祖アブラハムの建る所なりと言ひ傳へて、年々アラビアの人民四國順禮の如く此地へ多く集りける風俗なりしかは、"
+    },
+    "142-11": {
+      "base": "6f4070840aca41ab",
+      "en": "Muhammad saw an opportunity here and began preaching there. Many pilgrims came to believe in him and revere him. As his following grew, Muhammad claimed to have received another revelation."
+    },
+    "142-12": {
+      "base": "d62cf9424f5a9ece",
+      "en": "He raised a great army, claiming that God had revealed to him that force of arms was the surest way to win people to this faith and that anyone who died for it was certain to enter paradise."
+    },
+    "142-13": {
+      "base": "d26dcbf8b8670398",
+      "en": "[Small print] The capital of Arabia."
+    },
+    "143-1": {
+      "base": "1ba81cbeeb4f0919",
+      "en": "He first defeated his enemy Abu Sufyan of the Quraysh and brought all Arabia under his rule. He then invaded other lands and grew still more powerful."
+    },
+    "143-2": {
+      "base": "0386268a944af5c1",
+      "en": "He destroyed all the old idols throughout Arabia and made the people profess the faith of Muhammad."
     },
     "143-3": {
       "base": "88b78722fa114cae",
+      "en": "Soon afterward, in 632, Muhammad died at the age of sixty-odd. His disciples became prophets and succeeded one another in office. They took Egypt and other parts of Africa and grew very powerful.",
       "ja": "其後ち間もなく六百三十二年、馬哈默六十歳あまりにして歿しけるか、其門弟[Prophet|豫言人]となり相續て其職に昇り、エジット及ひアフリカ等の諸部を取り勢ひ甚た盛なり。"
     },
     "143-4": {
@@ -11747,6 +12183,36 @@
       "base": "16f119ff43ae9c88",
       "ja": "即ち natural [state|形狀] of [atmosphere|空氣] なり。雰圍氣とは我か地球の周圍にある所の空氣にして〔圖〕の如し。"
     },
+    "270-9": {
+      "base": "e0e21b499ab8082c",
+      "en": "Air, however, contains hydrogen, so it is said that what formed was probably water."
+    },
+    "270-10": {
+      "base": "8d2bdf68958e01ae",
+      "en": "A space entirely devoid of air is called a vacuum.",
+      "ja": "空氣の全く盡くる所を[vacuum|空處]と言ふ。"
+    },
+    "270-11": {
+      "base": "d909b7f8bd8355fa",
+      "en": "There is no place on earth without air."
+    },
+    "270-12": {
+      "base": "30654386bc8bef96",
+      "en": "Yet one can easily remove the air and create an empty space."
+    },
+    "270-13": {
+      "base": "236c7b3deef413f3",
+      "en": "[Diagram] Empty space. Water. If we remove the air from this vessel and let water in from outside, the water rises to fill the empty space.",
+      "ja": "〔圖〕空處　水　此器の中の空氣を取り除き、他より水を入れるときは水その空處を充たして上に上るものなり。"
+    },
+    "270-14": {
+      "base": "b973216fc4331f71",
+      "en": "In former times people explained this by saying that the Lord of Heaven, abhorring a vacuum, made the water fill it, and that there was no limit to how high the water could rise."
+    },
+    "270-15": {
+      "base": "1bd42b1acddc3b70",
+      "en": "Today, however, everyone understands the principle and knows that there is a limit."
+    },
     "270-16": {
       "base": "f8c94ed1908d2c42",
       "en": "The principal instruments of pneumatics include the air pump and the barometer.",
@@ -12612,6 +13078,11 @@
       "base": "e3860c1cf16e3465",
       "en": "On the distinctions among 學, 術, 技 and 藝."
     },
+    "314-2": {
+      "base": "88409a27b86dcb29",
+      "en": "By this criterion, warriors, farmers, artisans and merchants all rank among scholars. 〔…〕 Farmers draw on chemistry 〔…〕 artisans on mechanics 〔…〕 merchants on the arts of government 〔…〕 Yet anyone who would attain to what we call science and art needs the aid of writing. Writing is of the greatest benefit to science and art. Its benefits fall into two classes. First (yang), we who live today can learn about the past. Second (yin), future generations can learn about our own time. Third (yang), we can learn about people the world over. Fourth (yin), people the world over can learn about us. 〔…〕",
+      "ja": "此目的ニ從ヘハ士農工商皆學者ノ一部分ニ非ルハナシ〔…〕農夫ハ化學ノ〔…〕百工ハ器械ノ〔…〕商人ハ政事諸術ノ〔…〕然レトモ所謂學術ニ至ル者ハ文字ノ資ナカルヘカラス　文字ノ功德ハ學術ニ關スル尤大シ　其功分テ二トナス　陽 第一 今ヨリ古ニ通ス　陰 第二 後來ヲシテ今ヲ知ラシム　陽 第三 天下四海ノ彼ニ通ス　陰 第四 天下四海 我ヲ知ラシ〔…〕"
+    },
     "317-1": {
       "base": "21e0976cc6c38ef6",
       "en": "The relation of letters to science and art 〔…〕 the doctrine that writing carries the Way. End and means, measure, medium."
@@ -12670,7 +13141,8 @@
     "15-17",
     "16-3",
     "16-9",
-    "16-22",
+    "16-17",
+    "16-21",
     "17-4",
     "17-13",
     "17-15",
