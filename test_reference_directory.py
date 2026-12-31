@@ -54,6 +54,30 @@ class ReferenceDirectoryTest(unittest.TestCase):
                                  edition(new)["glossary"].keys() | book["glossary"].keys())
                 self.assertIn(f'"{old}"', build.reader_history(new, edition(new)))
 
+    def test_gakusoku_rules_and_quotation_links(self):
+        book = edition("gakusoku")
+        part, = book["parts"]
+        sections = part["sections"]
+        self.assertEqual(len(sections), 7)
+        self.assertEqual(book["meta"]["ndl"], "1913029")
+        rows = []
+        for section, number in zip(sections, "一二三四五六七"):
+            self.assertIn("右學則" + number, text_of(section))
+            rows.extend(section["rows"])
+        self.assertEqual({page for page, _ in rows}, {139, 140, 141, 142})
+        self.assertTrue(text_of(sections[-1]).endswith("徂徠先生學則　終"))
+        for row, phrase, quote in [
+            (33, 1, "漢顓門之學。人殊其說。亦傳所聞於師。"),
+            (34, 5, "孔門諸子。各得其性所近者。"),
+            (36, 3, "君子之不器。水可舟而陸可車者。非也。"),
+        ]:
+            page, pairs = rows[row - 1]
+            self.assertEqual(page, 142)
+            self.assertEqual(re.sub("[㆐-㆟]", "", pairs[phrase - 1][1]), quote)
+            self.assertIn(f'href="#p1-{row}-{phrase}"', book["meta"]["shortcuts"])
+        target = edition("yakugen-wakumon")["parts"][9]["sections"][22]
+        self.assertIn("科目", target["heading"])
+
     def test_print_and_manuscript(self):
         book = edition("nogyoshi")
         colonial, public, germany, opening = book["parts"]

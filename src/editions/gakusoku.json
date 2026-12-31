@@ -1,0 +1,1769 @@
+{
+  "meta": {
+    "title": "Rules for Learning",
+    "short": "Gakusoku",
+    "japanese": "學則",
+    "series": "Gakusoku",
+    "author": "Ogyū Sorai",
+    "author_ja": "荻生徂徠",
+    "dates": "1727",
+    "image": "rice-fields-sarashina.webp",
+    "image_alt": "Color woodblock print of moonlit rice terraces and mountains in Sarashina",
+    "image_credit": "<a href=\"https://www.metmuseum.org/art/collection/search/44980\">Utagawa Hiroshige (歌川広重), Reflections of the Moon in the Rice Fields of Sarashina in Shinshu (信州更科田毎之月), ca. 1832.</a> The Metropolitan Museum of Art, JP1880. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. Public domain. Detail.",
+    "ndl": "1913029",
+    "english_label": "Working translation",
+    "jp_label": "漢文",
+    "text_label": "Kanbun",
+    "reading_label": "Show return marks (kaeriten)",
+    "rail_note": "",
+    "scan_title": "Open this passage in the National Diet Library scan",
+    "library": "the spread where the passage begins at the National Diet Library",
+    "description": "Read all seven rules of Ogyū Sorai’s Gakusoku 學則 in kanbun and English. Compare individual phrases, consult the glossary and open the 1929 printing at the National Diet Library.",
+    "intro": "What can a teacher do for pupils whose talents differ? Sorai compares teaching to timely rain. Everything grows, each according to its nature. Select a phrase to compare the two columns. Teal terms open the glossary and dotted names open notes.",
+    "search_hint": "Try “君子”, “顓門”, “senmon” or “vessel”.",
+    "shortcuts": "<nav class=\"paths\" aria-label=\"Selected passages and related works\"><a href=\"#part-1-1\">First rule</a><a href=\"#p1-33-1\">Han scholars</a><a href=\"#p1-34-5\">The disciples</a><a href=\"#p1-36-3\">Boat and cart</a><a href=\"../seidan/\">Seidan →</a></nav>",
+    "notes": "<h3>How to cite this text</h3>\n<p>Ogyū Sorai 荻生徂徠, “Sorai sensei gakusoku” 徂徠先生學則, in Seki Giichirō 關儀一郎, ed., <i>Nihon jurin sōsho</i> 日本儒林叢書, vol. 4, 論辨部 (Tokyo, 東洋圖書刊行會, 1929), 1–7. <a href=\"https://ndlsearch.ndl.go.jp/books/R100000039-I1913029\">National Diet Library catalogue</a>. The pagination starts over with this work.</p>\n<p>The reader follows the <a href=\"https://dl.ndl.go.jp/pid/1913029/1/139\">printed title and p. 1</a>, <a href=\"https://dl.ndl.go.jp/pid/1913029/1/140\">pp. 2–3</a>, <a href=\"https://dl.ndl.go.jp/pid/1913029/1/141\">pp. 4–5</a> and <a href=\"https://dl.ndl.go.jp/pid/1913029/1/142\">pp. 6–7</a>. All seven rules are included, through 徂徠先生學則終. The separately titled appendix falls outside this text. Each numbered 右學則 closes the preceding rule. Select a phrase and choose <b>View scan</b> to open the spread where its paragraph begins.</p>\n<h3>Where does the argument about specialization begin?</h3>\n<p>On p. 6, at the end of rule six, Sorai praises the coexistence of <a href=\"#p1-33-1\">distinct Han traditions of study</a> (顓門之學). In rule seven he asks why <a href=\"#p1-34-5\">Confucius’ disciples</a> learned different things from the same teacher. His <a href=\"#p1-36-3\">boat and cart</a> illustrate a reading he rejects. Compare <a href=\"../four-books/#analects-2-12\">Analects 2.12</a> and the <a href=\"#p1-39-3\">closing preference for a particular art</a> on pp. 6–7.</p>\n<p>For a later proposal to divide up the work of learning, see Hirose Tansō 廣瀨淡窓, <a href=\"../yakugen-wakumon/#part-10-23\"><i>Yakugen wakumon</i> 約言或問, Japanese text, question 20</a>. The parallel alone cannot establish that Tansō was drawing on this passage.</p>\n<h3>Editions and readings</h3>\n<p>1727 is the publication date of the <a href=\"https://www.wul.waseda.ac.jp/kotenseki/html/ro13/ro13_03443/index.html\">Edo printing held at Waseda University</a>. The title credits two pupils with collating the text, identified in <a href=\"https://ci.nii.ac.jp/ncid/BB20939055\">CiNii Books</a> as Miura Chikukei and Itō Nanshō. For a modern annotated edition see Nishida Taichirō 西田太一郎, ed., “Gakusoku” 学則, in <a href=\"https://ndlsearch.ndl.go.jp/books/R100000002-I000001244393\"><i>Nihon shisō taikei</i> 日本思想大系 36, <i>Ogyū Sorai</i> 荻生徂徠</a> (Iwanami Shoten 岩波書店, 1973).</p>\n<p>This is a working transcription of the 1929 printing. It follows the order of the kanbun 漢文 and retains the small circles dividing the text. Some character forms, spacing and return marks have been regularized. Hide the return marks under <b>Reading settings</b> to see the unmarked text. In the student credits the English gives the collators’ familiar names. In rule one the uncommon graph in 侏離 has been normalized to 離. The original uses 財 for talent in rule seven. The reading 水 in 水可舟 is clear in the print. For comparison, the <a href=\"https://www.shidianguji.com/zh/book/JP002003/chapter/1lxz899gigbgq\">online text of <i>Sorai shū</i> 徂徠集, fascicle 17</a> has 木 here.</p>\n<p>The English headings, paragraph divisions, translation and notes are editorial. The transcription and English working translation were prepared with AI and await independent scholarly review. Check the scans when quoting, especially the uncommon characters in rules one and six.</p>"
+  },
+  "glossary": {
+    "學則": {
+      "reading": "gakusoku",
+      "kana": "がくそく",
+      "definition": "Rules for learning. The print places the formula 右學則 and a number after each rule.",
+      "cue": "rules? for learning"
+    },
+    "聖人": {
+      "reading": "seijin",
+      "kana": "せいじん",
+      "definition": "A sage. Sorai gives the sages of antiquity a distinctive capacity to teach and govern. His seventh rule challenges the expectation that everyone can become one.",
+      "cue": "sages?"
+    },
+    "詩書禮樂": {
+      "reading": "shi sho rei gaku",
+      "kana": "ししょれいがく",
+      "definition": "The Odes and Documents together with rites and music. Sorai asks how their teaching can cross a sea and a language barrier.",
+      "cue": "Odes, (?:the )?Documents, rites and music"
+    },
+    "言語": {
+      "reading": "gengo",
+      "kana": "げんご",
+      "definition": "Speech or language. The first rule begins from a difference in how two peoples speak.",
+      "cue": "ways of speaking"
+    },
+    "侏離鴃舌": {
+      "reading": "shuri gekizetsu",
+      "kana": "しゅりげきぜつ",
+      "definition": "Speech heard as foreign chatter or the call of a shrike. Sorai turns the slur around. People on either side hear the other’s language in much the same way.",
+      "cue": "shrike-tongued chatter",
+      "forms": [
+        "朱離鴃舌"
+      ]
+    },
+    "和訓": {
+      "reading": "wakun",
+      "kana": "わくん",
+      "definition": "Japanese glosses or readings of a Chinese text. Sorai grants their use as a temporary aid to understanding.",
+      "cue": "Japanese readings"
+    },
+    "筌": {
+      "reading": "uke",
+      "kana": "うけ",
+      "definition": "A fish trap. Once a reader has grasped the sense, the aid that made it accessible can be set aside. Compare the Zhuangzi, chapter 26.",
+      "cue": "fish trap"
+    },
+    "辭": {
+      "reading": "ji",
+      "kana": "じ",
+      "definition": "Diction or phrasing. In the second rule the way words fit together matters as much as the words themselves.",
+      "cue": "diction"
+    },
+    "道": {
+      "reading": "michi",
+      "kana": "みち",
+      "definition": "The Way. Rule three asks how readers can recover the practices and institutions to which the name refers.",
+      "cue": "Way"
+    },
+    "物": {
+      "reading": "mono",
+      "kana": "もの",
+      "definition": "A thing. In rule three Sorai counts the Six Classics themselves as things to which students can turn when words about the Way multiply.",
+      "cue": "things?"
+    },
+    "名": {
+      "reading": "na",
+      "kana": "な",
+      "definition": "A name. In the chariot example a name remains even when the parts have been counted separately.",
+      "cue": "names?"
+    },
+    "空言": {
+      "reading": "kūgen",
+      "kana": "くうげん",
+      "definition": "Words detached from the things and practices they describe.",
+      "cue": "empty words"
+    },
+    "六經": {
+      "reading": "rikkei",
+      "kana": "りっけい",
+      "definition": "The six classical traditions of the Odes, Documents, rites, music, Changes and Spring and Autumn Annals. Rule seven stresses how much of this inheritance has been lost.",
+      "cue": "Six Classics"
+    },
+    "史": {
+      "reading": "shi",
+      "kana": "し",
+      "definition": "History or historical writing. In the fourth rule, studying history requires attention to the institutions peculiar to each age.",
+      "cue": "history"
+    },
+    "志": {
+      "reading": "shi",
+      "kana": "し",
+      "definition": "An intention or resolve. In rule four, a record or one of the topical treatises in a dynastic history.",
+      "cue": "intentions?|treatises|records"
+    },
+    "人情": {
+      "reading": "ninjō",
+      "kana": "にんじょう",
+      "definition": "Human feelings and inclinations. These help explain why even rival schools may preserve something worth learning.",
+      "cue": "human feelings|sentiments"
+    },
+    "禮樂": {
+      "reading": "reigaku",
+      "kana": "れいがく",
+      "definition": "Rites and music. In Sorai’s account they shape conduct and cultivate dispositions over time.",
+      "cue": "rites and music"
+    },
+    "人欲": {
+      "reading": "jinyoku",
+      "kana": "じんよく",
+      "definition": "Human desires. Sorai asks what could grow if the teacher’s whole effort went into removing them.",
+      "cue": "human desire"
+    },
+    "君子": {
+      "reading": "kunshi",
+      "kana": "くんし",
+      "definition": "A gentleman. Rule six praises breadth in his studies. Rule seven denies that this makes him equally suited to every task.",
+      "cue": "gentlem[ae]n"
+    },
+    "小人": {
+      "reading": "shōjin",
+      "kana": "しょうじん",
+      "definition": "The lesser or ordinary person. The contrast in rule five concerns how teaching forms customs as well as individual virtue.",
+      "cue": "ordinary people"
+    },
+    "顓門": {
+      "reading": "senmon",
+      "kana": "せんもん",
+      "definition": "A particular line of learning transmitted by a teacher. Compare the spelling 專門 in Tansō’s discussion of how to divide the work of scholars.",
+      "cue": "specialized traditions",
+      "forms": [
+        "專門",
+        "専門"
+      ]
+    },
+    "學問": {
+      "reading": "gakumon",
+      "kana": "がくもん",
+      "definition": "Learning or study. At the turn from rule six to rule seven the question shifts from how widely to study to what one can achieve.",
+      "cue": "pursuit of learning|learning"
+    },
+    "知命": {
+      "reading": "chimei",
+      "kana": "ちめい",
+      "definition": "Knowing one’s allotment. Sorai includes such circumstances as access to books, teachers and leisure.",
+      "cue": "knowing what is allotted|allotment"
+    },
+    "天命": {
+      "reading": "tenmei",
+      "kana": "てんめい",
+      "definition": "Heaven’s command or allotment. Sorai quotes the opening of the Doctrine of the Mean and immediately turns to variations among people.",
+      "cue": "what Heaven ordains"
+    },
+    "性": {
+      "reading": "sei",
+      "kana": "せい",
+      "definition": "Nature or disposition. Sorai uses 性 for what differs among the pupils of a single teacher.",
+      "cue": "natures?",
+      "forms": [
+        "dispositions?"
+      ]
+    },
+    "德": {
+      "reading": "toku",
+      "kana": "とく",
+      "definition": "Virtue or excellence. In rule seven different dispositions make for different excellences.",
+      "cue": "virtues?"
+    },
+    "財": {
+      "reading": "zai",
+      "kana": "ざい",
+      "definition": "Usually wealth or resources. In 達財 and 達其財 the graph is read in the sense of 材, a person’s talent or capacity.",
+      "cue": "talents?"
+    },
+    "成器": {
+      "reading": "ki o nasu",
+      "kana": "きをなす",
+      "definition": "To become a finished vessel or bring a capacity to maturity. The metaphor recurs in the final paragraph.",
+      "cue": "making vessels|become a vessel"
+    },
+    "器": {
+      "reading": "ki",
+      "kana": "き",
+      "definition": "A vessel or implement suited to a use. The examples of the boat and the cart test the limits of the comparison between an implement and a person.",
+      "cue": "vessels?"
+    },
+    "天職": {
+      "reading": "tenshoku",
+      "kana": "てんしょく",
+      "definition": "The work allotted by Heaven. Sorai relates a person’s aptitude to the work that person can undertake.",
+      "cue": "appointed work under Heaven"
+    },
+    "曲藝": {
+      "reading": "kyokugei",
+      "kana": "きょくげい",
+      "definition": "A particular art or branch of skill. Sorai ends with a preference for its practitioner over the professional teacher of moral doctrine.",
+      "cue": "particular art"
+    },
+    "道學": {
+      "reading": "dōgaku",
+      "kana": "どうがく",
+      "definition": "Learning of the Way. Sorai ends the seventh rule with a wry remark about the figure of the 道學先生.",
+      "cue": "Learning of the Way"
+    }
+  },
+  "parts": [
+    {
+      "name": "Seven rules",
+      "title": "Rules for learning",
+      "info": "1727 · Printed text, pp. 1–7",
+      "jpTitle": "徂徠先生學則",
+      "sections": [
+        {
+          "title": "1. Reading with the eyes and ears",
+          "heading": "學則一",
+          "rows": [
+            [
+              139,
+              [
+                [
+                  "Master Sorai’s Rules for Learning.",
+                  "徂徠先生學則"
+                ],
+                [
+                  "Collated jointly by his pupils Miura Chikukei and Itō Nanshō.",
+                  "門人　竹溪平義質子彬　南昌滕元啓維迪　同校"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "No sage has arisen in the Eastern Sea. No sage has arisen in the Western Sea.",
+                  "東海不㆑出㆓聖人㆒。西海不㆑出㆓聖人㆒。"
+                ],
+                [
+                  "All we have for instruction are the Odes, the Documents, rites and music.",
+                  "是唯詩書禮樂之爲㆑教也。"
+                ],
+                [
+                  "In antiquity, great a state as Chu was, what its Scribe of the Left, Yixiang, recited were the Three Ancient Records, Five Canons, Nine Hills and Eight Cords.",
+                  "古之時楚雖㆓大邦㆒。其左史倚相所㆑爲㆑誦。三墳五典九丘八索之書。"
+                ],
+                [
+                  "Apart from these he had nothing to study.",
+                  "舍㆑是無㆑爲㆑學。"
+                ],
+                [
+                  "And the outstanding men of later times, beginning with the likes of Chen Liang, are said to have gone north to study in the Central States.",
+                  "而後豪傑自㆓陳良㆒之徒。蓋皆北學㆓於中國㆒云。"
+                ],
+                [
+                  "Where else, then, are we people of the East to turn?",
+                  "則吾　東方之民又奚適。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "There is just the difficulty that our ways of speaking differ.",
+                  "亦唯言語異㆑宜。"
+                ],
+                [
+                  "It is like entertaining the seabird Yuanju with bells and pitch pipes.",
+                  "鐘呂之饗㆓爰居㆒。"
+                ],
+                [
+                  "What they call our jabbering, our shrike-tongued chatter, is just how their speech strikes us.",
+                  "彼謂㆓之侏離鴃舌㆒者。吾視猶㆑彼。"
+                ],
+                [
+                  "Even if Confucius had put to sea on a raft and Zilu had followed him here, they too would have been at a loss what to do.",
+                  "假使仲尼乘㆑桴。子路從㆑之游。亦未㆓如之何㆒已。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "Then there appeared a man called Kibi. He went west to study in China.",
+                  "有黃備氏者出。西學㆓於中國㆒。"
+                ],
+                [
+                  "He devised Japanese readings to teach his countrymen.",
+                  "作㆓爲和訓㆒以教㆓國人㆒。"
+                ],
+                [
+                  "It was as when the people of Chu substituted the word 㪍 for “to suckle” and called a tiger 於菟.",
+                  "亦猶易㆓乳以㆒㆑㪍。虎迺於菟。"
+                ],
+                [
+                  "He reversed the order of reading, crossing the threads and weaving them together, so the people of the two countries could understand one another.",
+                  "顚倒其讀。錯而綜㆑之。以通㆓二邦之志㆒。"
+                ],
+                [
+                  "And now what we had called shrike-tongued chatter sounded to us like our own speech.",
+                  "於㆑是乎吾謂㆓之侏離鴃舌㆒者。吾視猶㆑吾。"
+                ],
+                [
+                  "Perhaps the teaching of the Odes, the Documents, rites and music could now reach even beyond the sea!",
+                  "是則詩書禮樂之爲㆑教也。庶足㆔以被㆓諸海表㆒邪。"
+                ],
+                [
+                  "Such was Kibi’s service to the East. To this day the people depend on it.",
+                  "黃備氏之有㆓功德　東方㆒。民至㆑今賴㆑之。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "And yet, once you substitute the Chu words for suckling and tiger, reverse the reading and weave the threads afresh,",
+                  "雖㆑然。易㆓乳以㆒㆑㪍。虎迺於菟。顚倒其讀。錯而綜㆑之。"
+                ],
+                [
+                  "what we called shrike-tongued chatter seems to us our own. Our own, indeed!",
+                  "吾謂㆓之侏離鴃舌㆒者。吾視猶㆑吾。吾視猶㆑吾。"
+                ],
+                [
+                  "But the Odes, the Documents, rites and music are no longer in the language of China.",
+                  "而詩書禮樂不㆔復爲㆓中國之言㆒。"
+                ],
+                [
+                  "Suppose Confucius came on his raft with Zilu. To their eyes it would be right. To their ears it would be wrong.",
+                  "則假使仲尼乘㆑桴。子路從㆑之游。目㆑之則是。耳㆑之則非。"
+                ],
+                [
+                  "It would be just like regaling Yuanju with bells and pitch pipes.",
+                  "彼迺猶㆔鐘呂之饗㆓爰居㆒也已。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "Someone says, “Turn a length of brocade over and look. Front and back differ. It is all one piece. What harm can there be?”",
+                  "或曰。一匹錦覆以視㆑之。背面而殊。均之是物庸何傷乎。"
+                ],
+                [
+                  "Yet how do you know? Even in parts of China where there were no elephants, people still pictured them.",
+                  "則安知夫中國無㆑象。尙且象㆑之。"
+                ],
+                [
+                  "North of the river there are no oranges. Perhaps someone passed off a trifoliate orange in their stead.",
+                  "江北無㆑橘。或者假㆑之以㆑枳乎。"
+                ],
+                [
+                  "Reading the man of Chu’s ode on this basis, how few would get the scent and flavor right!",
+                  "以㆑此而誦㆓夫楚人之頌㆒。能不㆑忒㆓其臭味㆒者幾希。"
+                ],
+                [
+                  "Is it much the same with what China possesses and the lands round about lack?",
+                  "夫中國之所㆑有。四海之所㆑無。亦猶㆑是邪。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "The Odes, the Documents, rites and music are in the language of China.",
+                  "詩書禮樂。中國之言。"
+                ],
+                [
+                  "If we take it all for our own, shall we end by singing the Odes and Documents to the tunes of Ba and performing the rites and music as the dances of distant peoples?",
+                  "而吾視猶㆑吾。是其究必至㆘於巴㆓歈詩書㆒兜㆚昧其禮樂㆙㆖也哉。"
+                ],
+                [
+                  "The son of Ink and the grandson of Recitation! I cannot see how one may cling to the offspring and discard the ancestor.",
+                  "副墨之子。洛誦之孫。執以廢㆓其祖㆒。不㆑知㆓其可㆒。"
+                ],
+                [
+                  "And what if these children and grandchildren are fosterlings of the wasp, or a Lü in the house of Ying? Is this how we are to take up the writing tablet?",
+                  "而況之子之孫。非㆓冥令之肖㆒。則嬴氏之呂者。以㆑此而操㆑觚乎。"
+                ]
+              ]
+            ],
+            [
+              139,
+              [
+                [
+                  "The characters of Scribe Zhou and Li Si fill the tablets in all their brilliance. Neither they nor we can read them.",
+                  "籀斯之迹。粲然盈㆑簡。而彼不㆑可㆑讀。吾不㆑可㆑讀。"
+                ],
+                [
+                  "We must first set about doing what Kibi did.",
+                  "吾必從㆓事夫黃備氏之所㆑爲㆒。"
+                ],
+                [
+                  "Phrases sprout whiskers, the character 丁 grows a tail. The marks stud the page like stars, swarm over it like mayflies.",
+                  "句有㆑須。丁有㆑尾。纍纍乎星羅。擾擾然蜉蝣之來集。"
+                ],
+                [
+                  "Only then can we give it voice.",
+                  "而後可㆑得而言也已。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "These, then, are Kibi’s Odes, Documents, rites and music. They have ceased to be those of China.",
+                  "是迺黃備氏之詩書禮樂也。非㆓中國之詩書禮樂㆒也。"
+                ],
+                [
+                  "Is the harm perhaps worse than the shrike-tongued chatter itself?",
+                  "則其禍殆乎有㆓甚於侏離鴃舌㆒者也哉。"
+                ],
+                [
+                  "What, then, are we to do?",
+                  "然則如之何可也。"
+                ],
+                [
+                  "After all, it is only that our ways of speaking differ.",
+                  "亦唯言語異㆑宜。"
+                ],
+                [
+                  "As for Kibi’s method, one may use it to explain the sense of a passage. One must never transmit the text by reciting it that way.",
+                  "其於㆓黃備氏之業㆒。可㆓訓以故㆒。不㆑可㆓誦以傳㆒。"
+                ],
+                [
+                  "Borrow it for a while. Persist in it and you will be stuck.",
+                  "暫則假。久則泥。"
+                ],
+                [
+                  "A fish trap, a fish trap! Once you catch the fish, put the trap aside.",
+                  "筌乎筌乎。獲㆑魚舍㆑筌。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "Give mouth and ears a rest. Let the mind consult the eyes.",
+                  "口耳不㆑用。心與㆑目謀。"
+                ],
+                [
+                  "Think it over and think again. With a flash of insight it will come clear.",
+                  "思㆑之又思。神其通㆑之。"
+                ],
+                [
+                  "Then I shall hear with my eyes the language of China in the Odes, the Documents, rites and music.",
+                  "則詩書禮樂。中國之言。吾將聽㆑之以㆑目。"
+                ],
+                [
+                  "Let theirs be theirs and ours be ours. Let what is there be there and what is absent be absent. Follow the straight course.",
+                  "則彼彼吾吾。有㆑有無㆑無。直道以行㆑之。"
+                ],
+                [
+                  "If this teaching can reach all who have eyes set across their faces, the whole world can make its intentions known. Why stop at the East?",
+                  "可㆔以咸被㆓諸橫目之民㆒。則可㆔以通㆓天下之志㆒。何唯　東方。"
+                ],
+                [
+                  "Suppose Confucius came on his raft with Zilu and happened upon such a sight one day.",
+                  "則假使仲尼乘㆑桴。子路從㆑之游。旦暮遇㆑此。"
+                ],
+                [
+                  "Then to say that the Eastern Sea had produced a sage would really be no falsehood.",
+                  "則迺謂㆓之東海出聖人㆒也。良不㆑誣已。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "This I call a rule for learning. Let me repeat it as a warning.",
+                  "是謂㆓之學則㆒。迺申㆑之以戒曰。"
+                ],
+                [
+                  "Only when you can dispense with playing Kibi can you play Kibi’s part.",
+                  "若能不㆑爲㆓黃備氏㆒者。迺能爲㆓黃備氏㆒者。"
+                ],
+                [
+                  "Ah, why must you play Kibi at all?",
+                  "嘻。若何必黃備氏之爲。"
+                ],
+                [
+                  "End of the first rule.",
+                  "右學則一"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "2. Keeping company with the ancients",
+          "heading": "學則二",
+          "rows": [
+            [
+              140,
+              [
+                [
+                  "Space is like time. Time is like space.",
+                  "宇猶㆑宙也。宙猶㆑宇也。"
+                ],
+                [
+                  "Take the speech of today as your guide to ancient speech, or ancient speech as your guide to today’s, and either way you have the same shrike-tongued chatter.",
+                  "故以㆓今言㆒師㆓古言㆒。以㆓古言㆒師㆓今言㆒。均之朱離鴃舌哉。"
+                ],
+                [
+                  "What choice is there between tadpole script and writing on palm leaves?",
+                  "科斗貝多何擇也。"
+                ],
+                [
+                  "As the ages pass, they carry language along with them. Language in turn carries the Way along with it. This above all accounts for the obscurity of the Way.",
+                  "世載㆑言以遷。言載㆑道以遷。道之不㆑明。職是之由。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "To live a hundred generations later and transmit what went before is like the embassy of Yueshang passing through nine interpreters.",
+                  "處㆓百世之下㆒。傳㆓百世之上㆒。猶㆔之越裳氏重㆓九譯㆒邪。"
+                ],
+                [
+                  "The errors of successive translations are beyond sorting out. Yet even with ten thousand leagues between them, those men at least lived in the same age.",
+                  "重譯之差。不㆑可㆓辨詰㆒。萬里雖㆑夐乎。猶當㆓其世㆒。"
+                ],
+                [
+                  "How much better to do as Xuanzang did and go to India in person!",
+                  "孰若奘之身游㆓身毒㆒邪。"
+                ],
+                [
+                  "With age piled upon age, how shall the most remote descendants recognize their ancestor?",
+                  "故之又故。子孫雲仍。烏識㆓其祖㆒。"
+                ],
+                [
+                  "A thousand years have gone by. Customs have changed and things have disappeared. The old explanations cannot be relied upon.",
+                  "千歲逝矣。俗移物亡。故之不㆑可㆑恃也。"
+                ],
+                [
+                  "How can we place ourselves in the time of Confucius, join Ziyou and Zixia, and receive instruction in person? Space and time do differ after all!",
+                  "烏能置㆓身仲尼之時㆒。從㆓游夏㆒親受㆑業邪。宇與㆑宙果殊矣。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "And yet what survives decay is writing. The books are all there.",
+                  "雖㆑然。不㆑朽者文。其書具存。"
+                ],
+                [
+                  "Before the centuries carried the language away with them, even Guan, Yan, Lao and Lie wrote in much the same fashion. What matter if their ways differed?",
+                  "方夫世之未㆓載㆑言以遷㆒也。管晏老列亦類也。何惡㆓其道不㆒㆑同也。"
+                ],
+                [
+                  "Look to their diction, setting aside the Way for the moment. Will the mind fail to see?",
+                  "不㆓求諸道㆒而求諸辭。不㆑昧者心邪。"
+                ],
+                [
+                  "What makes speech sound like a shrike’s chatter? How often is it the individual words that differ? It is also the way people put their words together.",
+                  "朱離鴃舌。何嘗言與㆑言殊。其所㆔以錯㆓辭者㆒亦殊耳。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "Following the teaching of Li Yulin, I take the ancients as my teachers in cultivating diction.",
+                  "吾奉㆓于鱗氏之教㆒師㆑古修㆑辭。"
+                ],
+                [
+                  "Practice it and practice it. In time you will be transformed along with it.",
+                  "習㆑之習㆑之。久與㆑之化。"
+                ],
+                [
+                  "You come to resemble the ancients in diction, tone, spirit and intent. Resemble them in all four,",
+                  "而辭氣神志皆肖。辭氣神志皆肖。"
+                ],
+                [
+                  "and what difference will remain between the model before your eyes and the words on your lips?",
+                  "而目之師。口之言。何擇。"
+                ],
+                [
+                  "Only then will you meet the men of a thousand years ago morning and evening.",
+                  "夫然後千歲之人。旦莫遇㆑之。"
+                ],
+                [
+                  "That is what it means to place yourself in the time of Confucius, join Ziyou and Zixia, and receive instruction in person.",
+                  "是之謂㆘置㆓身仲尼之時㆒。從㆓游夏㆒親受㆑業㆖也。"
+                ],
+                [
+                  "That is what it means to keep company with the ancients. What need have you then to borrow another’s explanations?",
+                  "是之謂㆘與㆑古爲㆑徒㆖也。亦何假㆓彼之故㆒爲。"
+                ],
+                [
+                  "End of the second rule.",
+                  "右學則二"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "3. The chariot and its name",
+          "heading": "學則三",
+          "rows": [
+            [
+              140,
+              [
+                [
+                  "Count off the parts of a chariot and there is no chariot. Yet there is the name “chariot.”",
+                  "數㆑車無㆑車。而有㆓車之名㆒。"
+                ],
+                [
+                  "This was the ancient Way. Here Lao Dan’s words were sound.",
+                  "古之道也。非㆓聃言之失㆒也。"
+                ],
+                [
+                  "“The Way that can be spoken is no constant Way.” Here Lao Dan went wrong.",
+                  "道可㆑道。非㆓常道㆒。聃言之失也。"
+                ],
+                [
+                  "The name “Way” goes back to the sages themselves. How could Dan be right?",
+                  "夫自㆓聖人㆒而有㆓道之名㆒。聃豈非邪。"
+                ],
+                [
+                  "His understanding fell short of the sages’ and he lacked their art of teaching.",
+                  "祗其知弗㆑及㆓聖人㆒。教之無㆑術也。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "Intent on making others understand, unwilling to wait for growth, he set the thing aside and spoke of its name.",
+                  "務求㆑喩㆑之。不㆑竢㆓乎生㆒。乃舍㆑物而言㆓其名㆒。"
+                ],
+                [
+                  "However skillfully one speaks, how can that compare with seeing for oneself?",
+                  "言㆑之雖㆑巧乎。孰若目睹。"
+                ],
+                [
+                  "With a bare name and no thing, one has only empty words to describe it. The more elaborate the account, the further it goes astray.",
+                  "且也。徒名無㆑物。空言狀㆑之。故其言愈繁愈舛。"
+                ],
+                [
+                  "The speaker guesses. The listener guesses. Their fancies run free without end.",
+                  "言之者以㆑臆。聽之者以㆑臆。曼衍自恣。莫㆑有㆓底止㆒。"
+                ],
+                [
+                  "They delight in the blossom and never taste the fruit.",
+                  "徒翫㆓其華㆒。弗㆑食㆓其實㆒。"
+                ],
+                [
+                  "The reason is simple. Deeming the sages’ teaching insufficient, he wanted to outdo them. All too plainly he did not know his own measure.",
+                  "是無㆑它也。以㆓聖人之教㆒爲㆑不足。欲㆑勝而上㆑之。多見㆓其不㆒㆑知㆑量也已。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "Even so, when Lao Dan spoke of ritual, he took pains to omit no measure or number.",
+                  "雖㆑然。聃之言㆑禮。諄諄乎度數之弗㆑遺。"
+                ],
+                [
+                  "It is plain as day that casting off sageliness and putting an end to learning were far from his original intention.",
+                  "故棄㆑聖絕㆑學。非㆓其本心㆒者。彰彰乎明哉。"
+                ],
+                [
+                  "His mind was simply too keen. He insisted on putting it all into words. In his haste to impart what he knew to others, he could not wait for growth.",
+                  "祗其操㆑心之銳。務求㆑言㆑之。其於㆑人也。急欲㆑傳㆓之知㆒。不㆑竢㆓乎生㆒也。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "The Six Classics are things. The Way is present in them in full.",
+                  "夫六經物也。道具存焉。"
+                ],
+                [
+                  "Put it to work in affairs and it becomes palpable and clear.",
+                  "施㆓諸行事㆒。深切著明。"
+                ],
+                [
+                  "The sage abhorred empty words. “What does Heaven say? The four seasons go their rounds. The hundred things grow.”",
+                  "聖人之惡㆓空言㆒也。天何言也。四時行焉。百物生焉。"
+                ],
+                [
+                  "His art of teaching was this. “I do not open the way for anyone who has yet to struggle to understand, or give words to anyone who has yet to struggle to speak.” He waited for growth.",
+                  "教之術也。不㆑憤不㆑啓。不㆑悱不㆑發。竢㆓夫生㆒也。"
+                ],
+                [
+                  "Those who fail to understand this call it stinginess.",
+                  "不㆑知焉者謂㆓之愛㆒也。"
+                ],
+                [
+                  "Once growth begins, nothing can check it. No one can cast it into us from outside or seize it in a single raid.",
+                  "生斯無㆑禦。非㆓自外鑠㆒也。非㆓襲而取㆒也。"
+                ],
+                [
+                  "Hence the sages in teaching prized getting to things and sought to put their teaching into practice. Hence their concern with the things themselves.",
+                  "故聖人之教。貴㆓乎格㆒。求㆑行㆑之者也。故唯其物。"
+                ]
+              ]
+            ],
+            [
+              140,
+              [
+                [
+                  "Dan made it his business to speak about them. To put something into words is to bring out one aspect.",
+                  "聃也者。務言㆑之者也。夫言㆑之者。明㆓一端㆒者也。"
+                ],
+                [
+                  "To take up one and discard a hundred is where the harm lies.",
+                  "擧㆑一而廢㆑百。所㆓以害㆒也。"
+                ],
+                [
+                  "Later scholars condemn Dan and imitate his worst fault. They talk without end. The name survives and the thing is lost.",
+                  "後儒乃非㆑聃。而效㆓其尤㆒。言之弗㆑已。名存而物亡。"
+                ],
+                [
+                  "Discourses on humanity, righteousness, the Way and virtue flourish. The Way grows ever more obscure.",
+                  "仁義道德之說盛。而道益不㆑明。"
+                ],
+                [
+                  "In this age of ours the whole world sweeps along in one torrent. Are they all followers of Dan?",
+                  "方今之世。滔滔者天下皆聃之徒哉。"
+                ],
+                [
+                  "How could they know that nothing surpasses the sages’ teaching? Can there be any difference here between past and present?",
+                  "又安知㆓聖人之教莫㆒㆑尙焉。是豈有㆓古今㆒哉。"
+                ],
+                [
+                  "So I withdraw and seek it in the Six Classics. I attend only to the things themselves.",
+                  "故吾退而求㆓諸六經㆒。唯其物。"
+                ],
+                [
+                  "End of the third rule.",
+                  "右學則三"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "4. Knowing an age through its records",
+          "heading": "學則四",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Antiquity had sages. Today there are none. Hence in learning we must turn to antiquity.",
+                  "古有㆓聖人㆒。今無㆓聖人㆒。故學必古。"
+                ],
+                [
+                  "Yet without antiquity there is no present, and without the present no antiquity. How could we put the present aside?",
+                  "然無㆑古無㆑今。無㆑今無㆑古。今詎可㆑廢乎。"
+                ],
+                [
+                  "As age looks upon age, which has never been the past and which has never been the present?",
+                  "世世相望。孰匪㆑古而孰匪㆑今。"
+                ],
+                [
+                  "Understand antiquity to establish a standard. Know the present to give it form.",
+                  "故通㆑古以立㆑極。知㆑今以體㆑之。"
+                ],
+                [
+                  "Set the ages in order and see how things came about. Will the people’s customs and sentiments then be as plain as the palm of your hand?",
+                  "差㆓世世㆒以觀㆓其來㆒。其於㆓民俗人情㆒。猶㆑眎㆓諸掌㆒邪。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Past and present differ. How can we see the difference? Only in the things themselves.",
+                  "夫古今殊矣。何以見㆓其殊㆒。唯其物。"
+                ],
+                [
+                  "Things differ with the age. Ages differ with their things.",
+                  "物以㆑世殊。世以㆑物殊。"
+                ],
+                [
+                  "Since the Qin and Han there have been no sages. Yet each age has established something of its own.",
+                  "蓋自㆓秦漢㆒而後。莫㆑有㆓聖人㆒。然亦各有㆑所㆑建焉。"
+                ],
+                [
+                  "It is simply that no one’s knowledge encompassed all things. That is why there have been no sages.",
+                  "祗其知不㆑周㆑物。所㆓以無㆑聖人㆒也。"
+                ],
+                [
+                  "Still, where things once existed we must look for evidence in the records and see how they differed.",
+                  "雖㆑然。業已有㆑物。必徵㆓諸志㆒。而見㆓其殊㆒。"
+                ],
+                [
+                  "Only when we let the differences illuminate one another are we equipped to discuss an age.",
+                  "以㆑殊相映。而後足以論㆓其世㆒。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Otherwise it would be all too easy to hang up a single fixed balance and weigh a hundred generations in turn.",
+                  "不㆑爾懸㆓一定之權衡㆒。以歷試㆓百世㆒。亦易易焉耳。"
+                ],
+                [
+                  "That amounts to assuming oneself right without inquiring into the age. What use would history be then?",
+                  "是直㆑己而不㆑問㆓其世㆒。乃何以㆑史爲。"
+                ],
+                [
+                  "To know the present one must understand antiquity. To understand antiquity one must study history. In history one must study the treatises.",
+                  "故欲㆑知㆑今者。必通㆑古。欲㆑通㆑古者。必史。史必志。"
+                ],
+                [
+                  "Then the Six Classics grow clearer. Once they are clear, past and present cease to divide the Way of the sages.",
+                  "而後六經益明。六經明而聖人之道無㆓古今㆒。"
+                ],
+                [
+                  "Only then can the world be governed.",
+                  "夫然後天下可㆑得而治。"
+                ],
+                [
+                  "Thus the gentleman must study the age. Here again, attend to the things themselves.",
+                  "故君子必論㆑世。亦唯物。"
+                ],
+                [
+                  "End of the fourth rule.",
+                  "右學則四"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "5. What makes things grow",
+          "heading": "學則五",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "Is the Way of the sages like a gentle wind and welcome rain?",
+                  "聖人之道。猶㆓和風甘雨㆒邪。"
+                ],
+                [
+                  "Things get the nourishment they need and spring to life. Once alive they grow. Where is the end of it?",
+                  "物得㆓其養㆒以生。生斯長。豈有㆓窮已㆒乎。"
+                ],
+                [
+                  "By it the gentleman develops virtue and ordinary people form their customs. The whole world is set on the potter’s wheel.",
+                  "君子以成㆑德。小人以成㆑俗。天下錯㆓諸陶鈞之中㆒。"
+                ],
+                [
+                  "Such is the Way of the sages. That is why the gentleman places himself in its midst.",
+                  "聖人之道爲㆑爾。故君子錯㆓身于斯㆒。"
+                ],
+                [
+                  "Here he stores up learning and cultivates it, rests and takes his ease. He sets out toward the Way and goes as far along it as he can.",
+                  "藏焉。脩焉。息焉。游焉。鄕㆑道而行。中㆑道而廢。"
+                ],
+                [
+                  "From this come virtue and wisdom, skill and knowledge. By this he reaches breadth and depth, height and clarity.",
+                  "德慧術知。於焉而出。博厚高明。於焉而至。"
+                ],
+                [
+                  "Day by day he rises, month by month he advances. It happens without his knowing how. Hence the saying, “What difficulty can that present me?”",
+                  "日躋月烝。不㆑知㆑然而然。故曰。於㆑我何有哉。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Take the planting of herbs and trees. Does one fasten on branches and leaves, flowers and fruit one by one?",
+                  "譬諸植㆓草木㆒。枝葉華實。豈一一而傅㆑之哉。"
+                ],
+                [
+                  "All one attends to is banking soil around the roots.",
+                  "所㆑務本根之培已。"
+                ],
+                [
+                  "A monkey carved on a thorn, a mulberry leaf carved in jade. Clever work, certainly, but how many can do it?",
+                  "棘猴玉楮。雖㆑巧乎。非㆓人人所㆑能㆒也。"
+                ],
+                [
+                  "Even the cleverest artisan cannot do it for every living thing.",
+                  "雖㆑有㆓巧人㆒。亦不㆑能㆑周㆑物也。"
+                ],
+                [
+                  "Hence the saying, “If in great matters of virtue one keeps within bounds, in small matters one may step in and out.”",
+                  "故曰。大德不㆑踰㆑閑。小德出入可也。"
+                ],
+                [
+                  "And again, “Once the root is established, the Way grows.” It is growth that counts.",
+                  "又曰。本立而道生。貴㆓夫生㆒也。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Those who speak of exhausting the principles of everything under Heaven or scrutinizing the faintest stir of a single thought speak in ignorance of the Way.",
+                  "彼謂㆔窮㆓天下之理㆒。謂㆔察㆓一念之微㆒。皆不㆑知㆑道之言也。"
+                ],
+                [
+                  "So too are those mistaken who sort right from wrong and good from bad, scour and rinse, pick and scrape, until they leave no trace of human desire.",
+                  "故辨㆓是非㆒。別㆓淑慝㆒。疏淪澡雪。剔抉以盡。不㆑俾㆘一毫人欲之存㆖者。皆非也。"
+                ],
+                [
+                  "Suppose they manage it. Without nourishment, how can that tiny beginning grow?",
+                  "假使盡㆑之。苟不㆑有㆑所㆑養。其介然小者。安能長乎。"
+                ],
+                [
+                  "You are back where you began. The fault lies in having no art of teaching.",
+                  "亦舊耳。無㆑術之過也。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Ever since Qin governed the world by statutory regulations, rites and music have fallen away.",
+                  "自㆘秦以㆓功令㆒治㆓天下㆒㆖。禮樂泯焉。"
+                ],
+                [
+                  "The force of that example has reached down a hundred generations and still persists.",
+                  "其流風餘烈。被㆓百世㆒未㆑已。"
+                ],
+                [
+                  "The way of Shen and Han has reshaped what people hear and see to this very day.",
+                  "申韓之道。移㆓人耳目㆒以至㆓今日㆒。"
+                ],
+                [
+                  "The way of nurturing growth has dwindled away and the spirit of slaughter fills the universe.",
+                  "長養之道澌。而殺伐之氣塞㆓宇宙㆒。"
+                ],
+                [
+                  "The worthies and gentlemen of later times were all born into this. It explains how they went astray.",
+                  "後賢人君子。皆生㆓其中㆒。所㆓以差㆒也。"
+                ],
+                [
+                  "So let the student of the Way establish what is great. The small will follow.",
+                  "故學㆑道者立㆓其大者㆒。而小者從㆑之。"
+                ],
+                [
+                  "End of the fifth rule.",
+                  "右學則五"
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "title": "6. The uses of many schools",
+          "heading": "學則六",
+          "rows": [
+            [
+              141,
+              [
+                [
+                  "The gentleman is slow to cut himself off from people, and equally slow to discard things. That is how he achieves greatness.",
+                  "君子不㆓輕絕㆒㆑人。亦不㆓輕絕㆒㆑物。所㆔以成㆓其大㆒也。"
+                ],
+                [
+                  "Just look at how things grow.",
+                  "睹㆓夫生㆒已。"
+                ],
+                [
+                  "The tendencies of the myriad things between Heaven and earth twist and knot together. Their mingling makes a pattern.",
+                  "凡天地萬物之情。棼縕交結。雜以成㆑文。"
+                ],
+                [
+                  "Yin and yang follow upon each other, forever changing places.",
+                  "陰陽相仍。禪易弗㆑居。"
+                ],
+                [
+                  "Think of twisting a rope. Hard and soft enfold each other. There is no end to their meetings. It is like peeling back the layers of a plantain.",
+                  "譬㆓諸糾繩㆒。剛柔相苞。會會無㆑盡。喩如㆑剝㆑蕉。"
+                ],
+                [
+                  "One cannot get to the bottom of it all. Hence in matters of right and wrong, good and evil, there is no fixed rule for favoring or opposing a thing.",
+                  "不㆑可㆑得而窮詰已。故是非淑慝。無㆑適無㆑莫。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "In general, when something lacks the nourishment it needs, that is bad. When it lacks its proper place, that too is bad.",
+                  "大氐物不㆑得㆓其養㆒。惡也。不㆑得㆓其所㆒。惡也。"
+                ],
+                [
+                  "Nourish it to maturity and let it find its place. All this is good.",
+                  "養而成㆑之。俾㆑得㆓其所㆒。皆善也。"
+                ],
+                [
+                  "To put men on a level with tigers and wolves or mix weeds with grain is bad enough.",
+                  "媲㆓人虎狼㆒。糅㆓稗苐於穀㆒。惡已。"
+                ],
+                [
+                  "Even so, Heaven and earth do not reject tigers and wolves. Rain and dew make no exception for weeds.",
+                  "雖㆑然。天地不㆑厭㆓虎狼㆒。雨露不㆑擇㆓稗苐㆒。"
+                ],
+                [
+                  "Much the same holds for the Way of the sages.",
+                  "聖人之道。亦猶㆓若㆒㆑是夫。"
+                ],
+                [
+                  "When necessity forces them to remove, banish, flog or kill, what they hate is the harm done to humanity. They bear no hatred for evil as such.",
+                  "其不㆑得㆑已而去㆑之遠㆑之抶㆑之殺㆑之。惡㆓其害於仁㆒也。非㆔惡㆓其惡㆒也。"
+                ],
+                [
+                  "Thus excessive hatred of inhumanity shows a failure to love humanity to the full.",
+                  "故惡㆓不仁㆒之甚。好㆑仁之不㆑至也。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Shun chose from among the multitude and raised up Gao Yao. His punishment of the Four Malefactors is hardly what people praise him for.",
+                  "舜選㆓於衆㆒。擧㆓皋陶㆒。其誅㆓四凶㆒。非㆑所㆑稱也。"
+                ],
+                [
+                  "In the age of the sages no talent was cast aside, no thing thrown away.",
+                  "聖人之世。無㆓棄材㆒。無㆓棄物㆒。"
+                ],
+                [
+                  "In the days of Yao and Shun, they say, every household deserved a fief. Did everyone have the makings of a duke or marquis?",
+                  "堯舜之民。比屋可㆑封。豈皆公侯之材哉。"
+                ],
+                [
+                  "Nor were they granted it out of pity. It means that each contributed to good government.",
+                  "亦非㆓愍而有㆒㆑之。謂㆔其有㆓裨乎治㆒也。"
+                ],
+                [
+                  "They examined common sayings and took counsel from grass cutters and wood gatherers. Could all these people have been worthies?",
+                  "察㆓邇言㆒。采㆓芻蕘㆒。其人豈皆賢邪。"
+                ]
+              ]
+            ],
+            [
+              141,
+              [
+                [
+                  "Poison cures sickness. Even the lowly herb ling has its season of ascendancy. A stone from another mountain can polish jade.",
+                  "毒已㆑疾。苓有㆑時乎帝。它山之石攻㆑玉。"
+                ],
+                [
+                  "The bad man is a resource for the good man. That is how the sages achieve greatness.",
+                  "不善人善人之資。是聖人之所㆔以成㆓其大㆒也。"
+                ],
+                [
+                  "Draw firm boundaries between good and evil and the domain of the former kings contracts. Set the orthodox against the heterodox and the territory of Confucius shrinks. All this is the fault of the scholars.",
+                  "故善惡皦皦。先王之封疆朘矣。邪正誾誾。仲尼之區域削矣。皆儒者之罪也。"
+                ],
+                [
+                  "The teachings of the many masters, the hundred schools and the nine currents, down to the likes of Buddha and Laozi, are all fragments of the Way.",
+                  "是故諸子百家九流之言。以及㆓佛老之類㆒。皆道之裂已。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "All likewise spring from human feelings. Hence they contain sayings of the highest order.",
+                  "亦莫㆑有㆘不㆑由㆓人情㆒出㆖焉。故有㆓至言㆒。"
+                ],
+                [
+                  "The Way of the sages does full justice to human feelings. Otherwise how could they govern people and bring them peace?",
+                  "夫聖人之道。盡㆓人之情㆒已矣。不㆑爾。何以能治而安㆑之哉。"
+                ],
+                [
+                  "So long as one establishes what is great and gathers all this in, what part of it falls outside the Way of the sages?",
+                  "故苟立㆓其大者㆒。撫而有㆑之。孰非㆓聖人之道㆒也。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "In the specialized traditions of Han learning, each man gave a different account, yet each transmitted what he had heard from his teacher.",
+                  "漢顓門之學。人殊㆓其說㆒。亦傳㆓所㆑聞於師㆒。"
+                ],
+                [
+                  "Even what came straight from the seventy disciples could hardly have been free of error. There were losses and gains in turn.",
+                  "七十子自出。豈無㆓繆誤㆒。失得更有㆑之。"
+                ],
+                [
+                  "In preserving them side by side and taking them together, the Way escaped being discarded.",
+                  "並存而兼焉。道之不㆑弃也。"
+                ],
+                [
+                  "When Kong Yingda wrote his subcommentaries he held to the teaching of a single school. When the Ming compiled the Great Compendia,",
+                  "頴達作㆑疏。乃執㆓一家之言㆒。明作㆓大全㆒。"
+                ],
+                [
+                  "even Yingda fell into neglect. Learning grew ever narrower. That is why it falls short of antiquity.",
+                  "而頴達亦廢矣。學之益陋。所㆓以弗㆒㆑及㆑古也。"
+                ],
+                [
+                  "In pursuing learning, then, once you have established what is great, prize breadth. Do not shrink from a mixture. Better leave a doubt open and wait for growth.",
+                  "故學問之道。苟立㆓其大者㆒。貴㆓乎博㆒。不㆑厭㆑雜。寧闕㆑疑。以竢㆓夫生㆒。"
+                ],
+                [
+                  "End of the sixth rule.",
+                  "右學則六"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "6": [
+              [
+                1,
+                7,
+                "Rule seven on the different dispositions of the disciples"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "7. What each disciple could become",
+          "heading": "學則七",
+          "rows": [
+            [
+              142,
+              [
+                [
+                  "Even so, “Without knowing what is allotted to him, a man has no means of becoming a gentleman.”",
+                  "雖㆑然。不㆑知㆑命。無㆔以爲㆓君子㆒。"
+                ],
+                [
+                  "How could this apply only to getting along in the world? It holds throughout the pursuit of learning too.",
+                  "豈翅處㆑世。雖㆓學問之道㆒。莫㆑不㆓皆然㆒已。"
+                ],
+                [
+                  "“What Heaven ordains is called one’s nature.” People differ in their natures, and with each nature the virtues differ.",
+                  "天命之謂性。人殊㆓其性㆒。性殊㆓其德㆒。"
+                ],
+                [
+                  "In bringing out their talents and making vessels of them, one cannot make them all alike.",
+                  "達㆑財成㆑器。不可㆑得而一焉。"
+                ],
+                [
+                  "Each disciple of Confucius attained what best suited his disposition.",
+                  "孔門諸子。各得㆓其性所㆑近㆒者。"
+                ],
+                [
+                  "Was there anything lacking in the teaching of Confucius?",
+                  "豈仲尼之教有㆑所㆑不㆑足乎。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "It was like the transforming effect of timely rain. Everything grew.",
+                  "譬如㆓時雨化㆒㆑之。莫㆑不㆑生焉已。"
+                ],
+                [
+                  "Great things grew great and small things grew small. Would one not wish the small to grow great?",
+                  "大者大生。小者小生。豈不㆑欲㆓小者大生㆒邪。"
+                ],
+                [
+                  "In fact their allotments differ. The gentleman understands this and so does not force them.",
+                  "實命不㆑同。君子知㆑命。故不㆑強㆑之。"
+                ],
+                [
+                  "Once a vessel has taken shape, there are things beyond even a sage’s reach. Hence the sage dare not force it.",
+                  "及㆓乎器之成㆒也。雖㆓聖人㆒有㆑所㆑不㆑及焉。故聖人不㆓敢強㆒㆑之。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "Thus it is wrong to say that everyone can become a sage.",
+                  "是故人可㆔皆爲㆓聖人㆒者。非也。"
+                ],
+                [
+                  "It is wrong to say that one’s nature can be changed.",
+                  "性可㆑易者。非也。"
+                ],
+                [
+                  "“The gentleman is no vessel” does not mean he can serve as a boat on water and a cart on land.",
+                  "君子之不㆑器。水可㆑舟而陸可㆑車者。非也。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "What the world values is a matter of men. It does not come from Heaven.",
+                  "世俗所㆑尙。人也。非㆑天也。"
+                ],
+                [
+                  "Hence to pursue what the world values in search of recognition is to be ignorant of one’s allotment.",
+                  "故務㆓世俗所㆑尙㆒。以求㆓人知㆒者。不㆑知㆑命也。"
+                ],
+                [
+                  "The Six Classics survive in fragments. Born into the present age, who has seen them whole? That is one’s lot.",
+                  "夫六經殘缺矣。生㆓於今世㆒。孰見㆓其全㆒。命也。"
+                ],
+                [
+                  "In a remote village one lacks teachers and friends. That is one’s lot. Too poor to own books. That too is one’s lot.",
+                  "僻邑無㆓師友㆒。命也。家貧無㆑書。命也。"
+                ],
+                [
+                  "Even so, if one seeks with a sincere heart, Heaven will surely lend a hand.",
+                  "雖㆑然。心誠求㆑之。天其佑㆑之。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "If official duties leave you no time to spare, that is one’s lot.",
+                  "仕不㆑優。無㆑暇。命也。"
+                ],
+                [
+                  "So if you cannot study yourself, take pleasure in the studies of others. If it is in your power to enable someone else to study, do so.",
+                  "故己不㆑能㆑學者。喜㆓人之學㆒也。力能使㆓人學㆒者。使㆓人學㆒也。"
+                ],
+                [
+                  "Even without studying you will be as one who studies.",
+                  "雖㆑不㆑學猶㆑學也。"
+                ],
+                [
+                  "Why insist that talent and intelligence, virtue and conduct must come from yourself before you can feel satisfied?",
+                  "何必才知德行出㆓諸己㆒。而後媮快乎。"
+                ],
+                [
+                  "What is allotted to us is what we can do nothing about.",
+                  "故命也者。不㆑可㆓如㆑之何㆒者也。"
+                ]
+              ]
+            ],
+            [
+              142,
+              [
+                [
+                  "So too with attaining through study what best suits one’s disposition.",
+                  "故學而得㆓其性所㆑近㆒。亦猶㆓若㆒㆑是夫。"
+                ],
+                [
+                  "To bring out one’s talents and become a vessel fit to discharge one’s appointed work under Heaven was the ancient Way.",
+                  "達㆓其財㆒。成㆑器以共㆓天職㆒。古之道也。"
+                ],
+                [
+                  "In my studies, then, I would sooner be a man versed in one particular art among the hundred schools of the masters than aspire to be a teacher of the Learning of the Way.",
+                  "故學寧爲㆓諸子百家曲藝之士㆒。而不㆑願㆑爲㆓道學先生㆒。"
+                ],
+                [
+                  "End of the seventh rule.",
+                  "右學則七"
+                ],
+                [
+                  "End of Master Sorai’s Rules for Learning.",
+                  "徂徠先生學則　終"
+                ]
+              ]
+            ]
+          ],
+          "related": {
+            "1": [
+              [
+                10,
+                23,
+                "Hirose Tansō on specialized study 專門の學",
+                "yakugen-wakumon"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "names": [
+    {
+      "name": "Ogyū Sorai",
+      "native": "荻生徂徠",
+      "period": "1666–1728",
+      "note": "Author of the seven rules. Here his students call him Master Sorai. His Seidan takes up questions of government.",
+      "en": "Master Sorai",
+      "ja": "徂徠先生",
+      "link": [
+        "Read Seidan 政談",
+        "../seidan/"
+      ]
+    },
+    {
+      "name": "Miura Chikukei",
+      "native": "三浦竹溪",
+      "period": "Edo period",
+      "note": "One of the two pupils credited with collating the text. His names appear here as 竹溪平義質子彬.",
+      "ja": "竹溪平義質子彬"
+    },
+    {
+      "name": "Itō Nanshō",
+      "native": "伊藤南昌",
+      "period": "Edo period",
+      "note": "The second of the two collators. The printed heading gives his names as 南昌滕元啓維迪.",
+      "ja": "南昌滕元啓維迪"
+    },
+    {
+      "name": "Eastern and Western Seas",
+      "native": "東海・西海",
+      "period": "Rule one",
+      "note": "Sorai frames the opening rule with the question of where a sage might arise. The Eastern Sea also evokes his own position in Japan, looking west toward China.",
+      "en": "Eastern Sea|Western Sea",
+      "ja": "東海|西海"
+    },
+    {
+      "name": "Chu",
+      "native": "楚",
+      "period": "Ancient state",
+      "note": "A southern state centered on the middle Yangzi. The examples of the words for suckling and tiger come from a story about Chu speech in the Zuo tradition, Duke Xuan, year 4."
+    },
+    {
+      "name": "Yixiang",
+      "native": "倚相",
+      "period": "Scribe of Chu",
+      "note": "In the Zuo tradition, Duke Zhao, year 12, the ruler of Chu says his Scribe of the Left can read four sets of ancient books."
+    },
+    {
+      "name": "Ancient books of the scribe",
+      "native": "三墳五典九丘八索",
+      "period": "Zuo tradition",
+      "note": "Four traditional titles for writings of remote antiquity. Sorai gives the Nine Hills before the Eight Cords, reversing the familiar order in the Zuo tradition.",
+      "en": "Three Ancient Records, Five Canons, Nine Hills and Eight Cords"
+    },
+    {
+      "name": "Chen Liang",
+      "native": "陳良",
+      "period": "Mencius 3A.4",
+      "note": "A southerner who went north to study the Way associated with the Duke of Zhou and Confucius. Sorai makes his story a precedent for learning across a cultural boundary.",
+      "link": [
+        "Compare Mencius 3A.4",
+        "../four-books/#mencius-3A-4"
+      ]
+    },
+    {
+      "name": "Central States",
+      "native": "中國",
+      "period": "China",
+      "note": "In the story of Chen Liang, the states to the north of Chu. From the perspective of Sorai’s Japan, China lies across the sea to the west.",
+      "en": "Central States|China"
+    },
+    {
+      "name": "Yuanju",
+      "native": "爰居",
+      "period": "Stories of the seabird",
+      "note": "The name of a seabird in the Discourses of the States. A related story in the Zhuangzi, chapter 18, has the ruler of Lu entertain a seabird with human ceremonial music. The bird does not thrive."
+    },
+    {
+      "name": "Confucius",
+      "native": "孔子",
+      "period": "551–479 BCE",
+      "note": "Zhongni 仲尼 is the courtesy name of Confucius. 孔門, literally the gate of Kong, denotes his school. The imagined raft journey recalls the Analects.",
+      "ja": "仲尼|孔門",
+      "link": [
+        "Compare Analects 5.6",
+        "../four-books/#analects-5-6"
+      ]
+    },
+    {
+      "name": "Zilu",
+      "native": "子路",
+      "period": "Disciple of Confucius",
+      "note": "When Confucius imagines putting out to sea on a raft, he names Zilu as the disciple who might accompany him.",
+      "link": [
+        "Compare Analects 5.6",
+        "../four-books/#analects-5-6"
+      ]
+    },
+    {
+      "name": "Kibi no Makibi",
+      "native": "吉備真備",
+      "period": "695–775",
+      "note": "A Japanese scholar and official who studied in Tang China. Sorai writes 黃備氏 here and credits Kibi with devising a system of Japanese readings. This is a traditional attribution.",
+      "en": "Kibi",
+      "ja": "黃備氏"
+    },
+    {
+      "name": "Ode to the Orange Tree",
+      "native": "楚人之頌",
+      "period": "Chu ci 楚辭",
+      "note": "The likely reference is to the Ju song 橘頌, traditionally attributed to Qu Yuan 屈原. Knowing which tree the poem celebrates matters for the reader’s sense of its scent and taste.",
+      "en": "man of Chu’s ode"
+    },
+    {
+      "name": "Ba",
+      "native": "巴",
+      "period": "Southwestern China",
+      "note": "An ancient region associated with distinctive song and dance. Sorai imagines hearing the classics performed in a form foreign to their makers."
+    },
+    {
+      "name": "Ink and Recitation",
+      "native": "副墨之子・洛誦之孫",
+      "period": "Zhuangzi, chapter 6",
+      "note": "The Zhuangzi traces a fanciful ancestry of learning through the son of Ink and the grandson of Recitation. Sorai turns the genealogy into a question about fidelity to an original.",
+      "en": "son of Ink and the grandson of Recitation",
+      "ja": "副墨之子。洛誦之孫"
+    },
+    {
+      "name": "Lü in the house of Ying",
+      "native": "嬴氏之呂",
+      "period": "Qin legend",
+      "note": "A play on the story that the first emperor of Qin, of the Ying line, was really the son of Lü Buwei 呂不韋. The analogy raises a doubt about textual ancestry."
+    },
+    {
+      "name": "Scribe Zhou and Li Si",
+      "native": "籀斯",
+      "period": "History of writing",
+      "note": "The legendary scribe Zhou 史籀 and the Qin minister Li Si 李斯 are associated with the large and small seal scripts respectively."
+    },
+    {
+      "name": "Yueshang",
+      "native": "越裳氏",
+      "period": "Ancient diplomatic tradition",
+      "note": "A distant southern people whose envoys, according to tradition, reached the Zhou court through successive interpreters."
+    },
+    {
+      "name": "Xuanzang",
+      "native": "玄奘",
+      "period": "602–664",
+      "note": "The Tang Buddhist monk who traveled to India in search of texts. Sorai contrasts a traveler able to cross space with a student unable to travel back in time.",
+      "ja": "奘"
+    },
+    {
+      "name": "India",
+      "native": "身毒",
+      "period": "Early Chinese geographical name",
+      "note": "An old Chinese transcription for India. Sorai uses it here of the destination of Xuanzang’s travels."
+    },
+    {
+      "name": "Ziyou and Zixia",
+      "native": "游夏",
+      "period": "Disciples of Confucius",
+      "note": "Yan Yan 言偃 and Bu Shang 卜商, known by the courtesy names Ziyou 子游 and Zixia 子夏. The Analects groups them together for their command of texts.",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2"
+      ]
+    },
+    {
+      "name": "Guan, Yan, Lao and Lie",
+      "native": "管晏老列",
+      "period": "Early Chinese masters",
+      "note": "Guan Zhong 管仲, Yan Ying 晏嬰, Laozi 老子 and Liezi 列子. Sorai recommends studying the diction associated with these masters even where their teachings diverge."
+    },
+    {
+      "name": "Li Yulin",
+      "native": "李攀龍",
+      "period": "1514–1570",
+      "note": "Li Panlong, courtesy name Yulin 于鱗. The Ming writer made imitation of the ancients central to the cultivation of literary style.",
+      "ja": "于鱗氏"
+    },
+    {
+      "name": "Lao Dan",
+      "native": "老聃",
+      "period": "Laozi 老子",
+      "note": "The name under which Sorai examines two sayings associated with the Laozi. The example of the chariot recalls a reading of chapter 39. The second saying opens chapter 1.",
+      "en": "Lao Dan|Dan|Laozi",
+      "ja": "聃|(?<=佛)老"
+    },
+    {
+      "name": "Six Classics",
+      "native": "六經",
+      "period": "Classical canon",
+      "note": "Sorai directs the reader to the inherited writings and the practices they record. At the end of rule seven he asks who in his own day could have seen the canon intact."
+    },
+    {
+      "name": "What does Heaven say",
+      "native": "天何言也",
+      "period": "Analects 17.19",
+      "note": "Confucius directs his disciple’s attention to the four seasons and the growth of things. Sorai makes this an example of teaching without continual explanation.",
+      "link": [
+        "Compare Analects 17.19",
+        "../four-books/#analects-17-19"
+      ]
+    },
+    {
+      "name": "The student’s own effort",
+      "native": "不憤不啓",
+      "period": "Analects 7.8",
+      "note": "Confucius waits until a student has pushed as far as possible before offering a hint. The saying continues with the image of inferring the other three corners from one.",
+      "en": "struggle to understand",
+      "link": [
+        "Compare Analects 7.8",
+        "../four-books/#analects-7-8"
+      ]
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "221–206 BCE",
+      "note": "The first unified empire. In rule five Sorai associates its government by regulations with the decline of rites and music."
+    },
+    {
+      "name": "Han",
+      "native": "漢",
+      "period": "206 BCE–220 CE",
+      "note": "The imperial period that followed Qin. Sorai values the survival of multiple teacher lineages with different accounts of the same classics."
+    },
+    {
+      "name": "Boundaries of virtue",
+      "native": "大德不踰閑",
+      "period": "Analects 19.11",
+      "note": "Zixia 子夏 allows latitude in minor matters to someone who keeps within bounds in the major ones.",
+      "en": "great matters of virtue",
+      "link": [
+        "Compare Analects 19.11",
+        "../four-books/#analects-19-11"
+      ]
+    },
+    {
+      "name": "The root and the Way",
+      "native": "本立而道生",
+      "period": "Analects 1.2",
+      "note": "Youzi 有子 compares cultivation of fundamentals to tending a root. Sorai places the emphasis on what grows from it.",
+      "en": "Once the root is established, the Way grows",
+      "link": [
+        "Compare Analects 1.2",
+        "../four-books/#analects-1-2"
+      ]
+    },
+    {
+      "name": "Shen and Han",
+      "native": "申韓",
+      "period": "Warring States thinkers",
+      "note": "Shen Buhai 申不害 and Han Fei 韓非. Their paired names stand here for techniques of rule associated with administrative control and law."
+    },
+    {
+      "name": "Shun",
+      "native": "舜",
+      "period": "Sage ruler",
+      "note": "The ruler remembered for raising Gao Yao from the multitude. Sorai asks which of his acts later readers choose to praise.",
+      "link": [
+        "Compare Analects 12.22",
+        "../four-books/#analects-12-22"
+      ]
+    },
+    {
+      "name": "Gao Yao",
+      "native": "皋陶",
+      "period": "Minister of Shun",
+      "note": "A model of uprightness, traditionally associated with the administration of justice.",
+      "link": [
+        "Compare Analects 12.22",
+        "../four-books/#analects-12-22"
+      ]
+    },
+    {
+      "name": "Four Malefactors",
+      "native": "四凶",
+      "period": "Early traditions of Shun",
+      "note": "A group of four notorious offenders whom Shun punished. Their identities vary between ancient accounts."
+    },
+    {
+      "name": "Yao",
+      "native": "堯",
+      "period": "Sage ruler",
+      "note": "Shun’s predecessor. Paired with Shun, his name evokes an age of exemplary rule."
+    },
+    {
+      "name": "A stone from another mountain",
+      "native": "它山之石",
+      "period": "Book of Odes, “Crane Calls” 鶴鳴",
+      "note": "The last line of the ode compares what comes from elsewhere to a stone useful for working jade. Sorai quotes it in defense of learning from others.",
+      "en": "stone from another mountain"
+    },
+    {
+      "name": "Buddha",
+      "native": "佛",
+      "period": "Buddhist teachings",
+      "note": "Paired with Laozi as an example of a tradition beyond the usual boundaries drawn by Confucian scholars."
+    },
+    {
+      "name": "Kong Yingda",
+      "native": "孔穎達",
+      "period": "574–648",
+      "note": "Tang scholar associated with the Five Classics Correct Meaning 五經正義. Sorai contrasts the authority of a single commentary with the plurality of earlier traditions.",
+      "en": "(?:Kong )?Yingda",
+      "ja": "[穎頴]達"
+    },
+    {
+      "name": "Ming",
+      "native": "明",
+      "period": "1368–1644",
+      "note": "Dynasty under which large compendia on the classics were compiled by imperial order.",
+      "ja": "明(?=作大全)"
+    },
+    {
+      "name": "Great Compendia",
+      "native": "大全",
+      "period": "Ming classical scholarship",
+      "note": "An allusion to the imperially commissioned compilations of classical commentary, including the Five Classics Compendium 五經大全."
+    },
+    {
+      "name": "Knowing one’s allotment",
+      "native": "不知命",
+      "period": "Analects 20.3",
+      "note": "The last chapter of the Analects begins its concluding set of sayings with a condition for becoming a gentleman. Sorai applies it to study.",
+      "en": "Without knowing what is allotted to him",
+      "link": [
+        "Compare Analects 20.3",
+        "../four-books/#analects-20-3"
+      ]
+    },
+    {
+      "name": "What Heaven ordains",
+      "native": "天命之謂性",
+      "period": "Doctrine of the Mean, opening",
+      "note": "The opening of the Zhongyong 中庸. Sorai follows it at once with the assertion that each person’s nature differs.",
+      "link": [
+        "Compare the Doctrine of the Mean 1",
+        "../four-books/#mean-1-1"
+      ]
+    },
+    {
+      "name": "Timely rain",
+      "native": "時雨化之",
+      "period": "Mencius 7A.40",
+      "note": "The first of five ways in which a gentleman teaches is compared to timely rain. Sorai follows the comparison through to the unequal growth of different plants.",
+      "en": "timely rain",
+      "link": [
+        "Compare Mencius 7A.40",
+        "../four-books/#mencius-7A-40"
+      ]
+    },
+    {
+      "name": "The gentleman is no vessel",
+      "native": "君子不器",
+      "period": "Analects 2.12",
+      "note": "The Analects gives just four characters. Sorai inserts 之 and then tests a proposed interpretation. The words 非也 reject the demand that a single person be able to perform every function.",
+      "en": "[Tt]he gentleman is no vessel",
+      "ja": "君子之不器",
+      "link": [
+        "Compare Analects 2.12",
+        "../four-books/#analects-2-12"
+      ]
+    },
+    {
+      "name": "The disciples of Confucius",
+      "native": "孔門諸子",
+      "period": "Analects 11.2",
+      "note": "In this arrangement of the Analects, the disciples are grouped under conduct, speech, government and literature. Compare Sorai’s question about the differing results of one teacher’s work.",
+      "en": "Each disciple of Confucius",
+      "link": [
+        "Compare Analects 11.2",
+        "../four-books/#analects-11-2"
+      ]
+    },
+    {
+      "name": "Can everyone become a sage?",
+      "native": "人可皆爲聖人",
+      "period": "Mencius 6B.2",
+      "note": "Cao Jiao 曹交 asks whether everyone can become a Yao or a Shun. Mencius replies in the affirmative. Sorai here explicitly rejects the claim that everyone can become a sage.",
+      "en": "everyone can become a sage",
+      "link": [
+        "Compare Mencius 6B.2",
+        "../four-books/#mencius-6B-2"
+      ]
+    },
+    {
+      "name": "Time left over from office",
+      "native": "仕不優",
+      "period": "Analects 19.13",
+      "note": "Zixia 子夏 recommends study to a man with time to spare after his official duties. Sorai asks about the opposite case.",
+      "en": "official duties leave you no time to spare",
+      "link": [
+        "Compare Analects 19.13",
+        "../four-books/#analects-19-13"
+      ]
+    },
+    {
+      "name": "Listening to ordinary speech",
+      "native": "察邇言",
+      "period": "Doctrine of the Mean 6",
+      "note": "In the Zhongyong 中庸, Shun asks questions and attends closely to everyday speech. Sorai asks what this tells us about those whose views deserve a hearing.",
+      "en": "examined common sayings",
+      "link": [
+        "Compare the Doctrine of the Mean 6",
+        "../four-books/#mean-6-1"
+      ]
+    },
+    {
+      "name": "No fixed preference",
+      "native": "無適無莫",
+      "period": "Analects 4.10",
+      "note": "The Analects describes how the gentleman approaches the world free of prior commitments for or against a particular course.",
+      "en": "no fixed rule",
+      "link": [
+        "Compare Analects 4.10",
+        "../four-books/#analects-4-10"
+      ]
+    },
+    {
+      "name": "Establishing what is great",
+      "native": "立其大者",
+      "period": "Mencius 6A.15",
+      "note": "Mencius says to establish the greater part first so that the lesser cannot take it away. In rules five and six Sorai takes up the phrase to ask how broad learning should be.",
+      "en": "establish(?:es|ed)? what is great",
+      "link": [
+        "Compare Mencius 6A.15",
+        "../four-books/#mencius-6A-15"
+      ]
+    },
+    {
+      "name": "Fosterling of the wasp",
+      "native": "冥令",
+      "period": "Book of Odes, “Lesser Kestrel” 小宛",
+      "note": "A caterpillar, also written 螟蛉. The ode describes a wasp carrying off its young. The image came to stand for adoption and here suggests a doubtful line of descent.",
+      "en": "fosterlings of the wasp"
+    }
+  ]
+}
