@@ -29,7 +29,7 @@ GALLERY_PATH = SOURCE / "gallery.json"
 GALLERY = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else []
 PAGE_IMAGES = json.loads((SOURCE / "page-images.json").read_text(encoding="utf-8"))
 MEIJI_READERS = (
-    "hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "gakusoku", "seidan", "keizairoku",
+    "hyakugaku-renkan", "gakumon-no-susume", "seiyo-jijo", "yakugen-wakumon", "bendo", "gakusoku", "seidan", "keizairoku",
     "jukusei", "gakusei-ikensho", "yazawa-kenmotsu", "gakko-mondo", "bunbu-ichizu-no-setsu",
     "shiki-shichisoku", "shoka-sonjuku", "nogyoshi",
     "kaibo-hassaku", "seikenroku", "kaikoroku", "komo-yowa", "ryukonroku", "yushuroku",

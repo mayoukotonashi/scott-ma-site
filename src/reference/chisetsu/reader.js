@@ -468,7 +468,7 @@ if ($('names')) toggles.push('names');
 toggles.push('concept-links');
 if(!isEdition) toggles.push('inline-glosses');
 const prefs = {'inline-glosses':true,size:100,names:true,'concept-links':true,'source-text':true,parallel:false,glosses:true,ruby:true,folios:true,highlight:true,...read('settings',{})};
-if (schoolTexts || work==='seiyo-jijo' || work==='nogyoshi') $('ruby').closest('label').hidden=true;
+if (schoolTexts || work==='seiyo-jijo' || work==='nogyoshi' || work==='bendo') $('ruby').closest('label').hidden=true;
 // In the original Chisetsu build, “glosses” hid just the parenthetical terms.
 if(!isEdition && !Object.hasOwn(read('settings',{}),'inline-glosses')) {
   prefs['inline-glosses']=prefs.glosses;
@@ -872,7 +872,10 @@ if ($('show-scan')?.dataset.source) {
 } else if (document.body.dataset.ndl) {
   $('show-scan').onclick=()=>{
     const {page,ndl}=pairs.get(readingRef());
-    window.open('https://dl.ndl.go.jp/pid/'+(ndl || document.body.dataset.ndl)+'/1/'+(byPage ? Math.floor(page/2)+41 : page),'_blank','noopener,noreferrer');
+    // Bendō restarts at printed p. 1 on the left of NDL image 53.
+    const offset=byPage ? 41 : work==='bendo' ? 53 : null;
+    const image=offset===null ? page : offset+Math.floor(page/2);
+    window.open('https://dl.ndl.go.jp/pid/'+(ndl || document.body.dataset.ndl)+'/1/'+image,'_blank','noopener,noreferrer');
   };
 }
 if(!isEdition) {
