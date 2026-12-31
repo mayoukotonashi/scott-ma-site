@@ -739,6 +739,8 @@ def write_meiji_readers():
     layout = Template((SOURCE / "templates/meiji.html").read_text(encoding="utf-8"))
     for slug in (*MEIJI_READERS, "chisetsu"):
         edition = json.loads((SOURCE / "editions" / f"{slug}.json").read_text(encoding="utf-8"))
+        if slug == "hyakugaku-renkan":
+            edition_names.add_renkan_notes(edition, SOURCE / "editions" / "renkan-references.json")
         parts = edition["parts"]
         targets = {slug: {p.get("linkNumber", i): len(p["sections"]) for i, p in enumerate(parts, 1)}}
         notes = edition.get("notebooks", [])
@@ -821,7 +823,7 @@ def write_meiji_readers():
                                 raise ValueError(f"Detached return mark in {slug}, {section['title']}")
                             pair = edition_names.annotate(en, ja, page, names)
                             if len(pair) > 3:
-                                used_names.update(index for _, _, index in pair[3])
+                                used_names.update(index for side in pair[3:] for _, _, index in side)
                             clauses.append(pair)
                         paragraph.append(clauses if divided else clauses[0])
                     paragraphs.append(paragraph)
@@ -838,6 +840,8 @@ def write_meiji_readers():
         cards = reader_name_cards(entries)
         (destination / "text.js").write_text(
             reader_history(slug, edition) +
+            (f"const printedParagraphs = {json.dumps(edition['paragraphs'])};\n"
+             if slug == "hyakugaku-renkan" else "") +
             f"const installments = {json.dumps(parts, ensure_ascii=False)};\n"
             f"const notebooks = {json.dumps(notes, ensure_ascii=False)};\n"
             f"const glossary = {json.dumps(edition['glossary'], ensure_ascii=False)};\n"
@@ -866,6 +870,8 @@ def write_meiji_readers():
         if names:
             names_script = '<script defer src="../meiji/names.js?v=5"></script>'
             name_setting = '<label class="setting">Show notes on names and places<input id="names" type="checkbox" checked></label>'
+        if slug == "hyakugaku-renkan":
+            name_setting = name_setting.replace("names and places", "names, works and debates")
         html = layout.substitute(slug=slug, canonical=escape(origin_url(route)), tabs=tabs,
                                  scan=scan, name_setting=name_setting, names_script=names_script, **meta)
         (destination / "index.html").write_text(html, encoding="utf-8")

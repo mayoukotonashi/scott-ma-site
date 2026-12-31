@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
-from edition_names import annotate, patterns
+from edition_names import add_renkan_notes, annotate, patterns, reading_text
 
 
 class RenkanTest(unittest.TestCase):
@@ -12,6 +12,8 @@ class RenkanTest(unittest.TestCase):
     def setUpClass(cls):
         path = Path(__file__).parent / "src/editions/hyakugaku-renkan.json"
         edition = json.loads(path.read_text(encoding="utf-8"))
+        add_renkan_notes(edition, path.with_name("renkan-references.json"))
+        cls.breaks = edition["paragraphs"]
         cls.glossary = edition["glossary"]
         cls.cards = edition["names"]
         cls.patterns = patterns(cls.cards)
@@ -53,3 +55,21 @@ class RenkanTest(unittest.TestCase):
             en, ja = self.pages[page][number - 1]
             self.assertIn("尚古", ja)
             self.assertIn("reverence for antiquity", en.lower())
+
+    def test_paragraphs_and_readings(self):
+        self.assertIn("14-6", self.breaks)
+        for ref in self.breaks:
+            page, number = map(int, ref.split("-"))
+            self.assertTrue(0 < number <= len(self.pages[page]), ref)
+        self.assertIn("science and art", self.pages[14][5][0].lower())
+        self.assertIn("[speculation|觀想]", self.pages[14][4][1])
+        self.assertNotIn("觀想", reading_text(self.pages[14][4][1]))
+
+    def test_names_in_both_accounts(self):
+        for page, number, key in [(22, 7, "程子"), (53, 5, "中江藤樹"), (34, 15, "朱子"),
+                                  (45, 11, "欲敏於行"), (14, 28, "王陽明")]:
+            pair = annotate(*self.pages[page][number - 1], page, self.patterns)
+            for side in pair[3:]:
+                self.assertIn(key, [self.cards[i]["native"] for a,b,i in side], (page, number))
+        self.assertNotIn("程伊川", self.pages[318][2][1])
+        self.assertNotIn("Yingming", self.pages[32][11][0])

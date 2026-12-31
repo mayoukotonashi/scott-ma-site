@@ -167,11 +167,11 @@ function tableRows(html,header) {
 }
 function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, heading, tableHeader) {
   const plain=clean(ja);
-  const base=installmentsView ? plain : ja;
+  const base=installmentsView ? plain : byPage ? ja.replace(bracket,'$1') : ja;
   const links=concepts.index(ref,clean(en),base,enNames,jaNames,heading);
   const english=markedText(en,links.en,true);
   const jp=withReturnMarks(markedText(ja,links.ja,false));
-  const names=enNames?.map(([, ,i])=>i);
+  const names=enNames && [...new Set([...enNames,...(jaNames || [])].map(([, ,i])=>i))];
   const keywords=names?.flatMap(i=>nameNotes[i].slice(0,2)) || [];
   keywords.push(...links.keywords);
   const pair = {ref,label,page,ndl,names,section,en:clean(en),ja:plain,index:searchFold([en,ja,clean(en),plain,...keywords].join(' / '))};
@@ -180,8 +180,11 @@ function renderPair([en,ja,page,enNames,jaNames], ref, label, ndl, section, head
   if (!isEdition && jp.includes('class="break"')) scans[page+1].ref ||= ref;
   const tabular=illustrated && en.includes('\t');
   const role=tabular ? ' role="rowgroup"' : '';
-  return [`<span class="segment" id="${ref}" data-ref="${ref}" tabindex="0"${role}>${tabular?tableRows(english,tableHeader):english}</span>`,
-    `<span class="segment" data-ref="${ref}"${role}>${tabular?tableRows(jp,tableHeader):jp}</span>`];
+  const number=ref.split('-').at(-1);
+  const caption='Copy link to page '+page+', phrase '+number;
+  const link=byPage ? `<a class="copy phrase-link" href="#${ref}" data-number="${number}" title="${caption}" aria-label="${caption}"></a>` : '';
+  return [`<span class="segment" id="${ref}" data-ref="${ref}" tabindex="0"${role}>${tabular?tableRows(english,tableHeader):english}${link}</span>`,
+    `<span class="segment" data-ref="${ref}"${role}>${tabular?tableRows(jp,tableHeader):jp}${link}</span>`];
 }
 function sentenceEnd(text) {
   return /[.!?][”’"')\]]*$/.test(text) &&
@@ -214,7 +217,8 @@ function readingGroups(groups,joinAfter) {
 }
 
 // Length is a preference among pauses, never a reason to cut a sentence.
-function aligned(group,sides) {
+const printBreaks=new Set(typeof printedParagraphs==='undefined' ? [] : printedParagraphs);
+function aligned(group,sides,refs) {
   const blocks=[];
   const page=byPage && group[0][2];
   // The outline, introductory headings and manuscript entries stand on their own.
@@ -223,6 +227,8 @@ function aligned(group,sides) {
   let marginal=false;
   for(let j=0; j<group.length; j++) {
     const [en,ja]=group[j];
+    const newParagraph=byPage && printBreaks.has(refs[j].slice(5));
+    if(newParagraph) marginal=false;
     if(ja.startsWith('〔細字〕')) marginal=true;
     const length=Math.max(clean(ja).length,en.length/3);
     let block=blocks.at(-1);
@@ -235,7 +241,7 @@ function aligned(group,sides) {
     const startsItem=/^○|^[一二三四五六七八九十]+、/.test(ja);
     const wrap=enStop && (startsItem || size>(jaStop ? 105 : pause ? 155 : 215));
     const table=illustrated && en.includes('\t');
-    if(!block || table!==block.table || separate || j<=headings || marginal!==block.marginal || wrap) {
+    if(!block || newParagraph || table!==block.table || separate || j<=headings || marginal!==block.marginal || wrap) {
       block={marginal,table,length:0,en:[],ja:[]};
       blocks.push(block);
     }
@@ -357,7 +363,7 @@ function renderPart(part,i,text) {
           <button class="mark" aria-label="Bookmark ${label}" title="Bookmark ${label}" aria-pressed="${saved.has(id)}"><span>${range}</span>${icon('save')}</button>
           ${copyLink(id,label)}
         </div>
-        ${aligned(group,sides)}
+        ${aligned(group,sides,refs)}
         ${folio?`<small class="folio">${folio}</small>`:''}
         ${see ? `<div class="related">Compare · ${see}</div>` : ''}</div>
         ${illustrated ? passages.flatMap(p=>p[3] || []).map(renderPlate).join('') : ''}`;
@@ -403,7 +409,7 @@ function selectText(text) {
     tab.tabIndex=selected?0:-1;
   }
   if(byPage) for(const section of sections) $('menu-'+section.partId).hidden=section.text!==text;
-  $('ruby').closest('label').hidden=text==='notes';
+  $('ruby').closest('label').hidden=!byPage && text==='notes';
   if(byPage){
     $('source-label').textContent=text==='notes'?'原文':'日本語';
     $('source-kind').textContent=text==='notes'?'Manuscript':'Working OCR';
@@ -510,6 +516,7 @@ book.addEventListener('click',e=>{
   if(!getSelection().isCollapsed) return;
   const ref=refOf(e.target);
   held = held===ref && !e.target.closest('.entity') ? null : ref;
+  if(byPage && held) history.replaceState(history.state,'','#'+held);
   focusRef=null;
   compare();
 });
@@ -655,6 +662,12 @@ document.addEventListener('click',e=>{
   if(!anchor || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
   if(anchor.matches('.copy')) {
+    if(anchor.classList.contains('phrase-link')) {
+      held=anchor.hash.slice(1);
+      focusRef=hover=null;
+      compare();
+      history.replaceState(history.state,'',anchor.hash);
+    }
     copyUrl(anchor.href);
     return;
   }
@@ -852,13 +865,14 @@ $('copy-link').onclick=()=>copyUrl(new URL('#'+readingRef(),location.href).href)
 if ($('show-scan')?.dataset.source) {
   $('show-scan').onclick=()=>{
     const url=new URL($('show-scan').dataset.source);
-    url.hash=pairs.get(readingRef()).section.sourceAnchor || '';
+    if(byPage) url.pathname+='/1/'+(Math.floor(pairs.get(readingRef()).page/2)+41);
+    else url.hash=pairs.get(readingRef()).section.sourceAnchor || '';
     window.open(url.href,'_blank','noopener,noreferrer');
   };
 } else if (document.body.dataset.ndl) {
   $('show-scan').onclick=()=>{
     const {page,ndl}=pairs.get(readingRef());
-    window.open('https://dl.ndl.go.jp/pid/'+(ndl || document.body.dataset.ndl)+'/1/'+page,'_blank','noopener,noreferrer');
+    window.open('https://dl.ndl.go.jp/pid/'+(ndl || document.body.dataset.ndl)+'/1/'+(byPage ? Math.floor(page/2)+41 : page),'_blank','noopener,noreferrer');
   };
 }
 if(!isEdition) {

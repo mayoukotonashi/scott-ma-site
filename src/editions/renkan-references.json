@@ -1,0 +1,1766 @@
+{
+  "editorial": "The dotted links also identify texts, quotations and debates. Where a name is missing or mistranslated in the English draft, the original can carry a note on its own. A comparison suggests a parallel, not necessarily a book Nishi used. Uncertain identifications are marked in the notes.",
+  "revisions": {
+    "孔子": {
+      "ja": "夫子(?=云欲敏)|孔丘|孔子|孔門|孔氏|孔(?=孟)|(?i:Confucius)",
+      "en": "(?:The |the )?Master(?= said.{0,35}prompt|’s words)|Confucius",
+      "link": [
+        "Analects 4.24",
+        "../four-books/#analects-4-24"
+      ],
+      "sourceOnlyOK": true
+    },
+    "王陽明": {
+      "ja": "(?:王|歐)?陽明|王陽明|(?i:Wang Yangming)",
+      "en": "(?:Wang )?Yangming|Wang Yangming",
+      "note": "Wang Shouren 王守仁. His conversations with Xu Ai 徐愛 in the first part of 傳習錄 explain why knowing filial duty already involves acting on it. Compare the paired objections on pp. 14 and 45. The red note on p. 14 appears to read 歐陽明. The parallel on p. 45 gives 王陽明.",
+      "link": [
+        "Read the source",
+        "https://www.wenlinshe.com/tw/chapter/zhuzibaijia/chuan-xi-lu/men-ren-xu-ai-shu.html"
+      ],
+      "sourceOnlyOK": true
+    },
+    "山陽先生": {
+      "ja": "[賴頼]?山陽(?:先生)?|(?:賴|頼)?山陽先生",
+      "en": "(?:Rai )?San’yō|Rai San’yō",
+      "sourceOnlyOK": true
+    },
+    "朱子": {
+      "ja": "朱熹|朱子|朱熹|(?i:Zhu Xi)",
+      "en": "Zhu Zi|Zhu Xi",
+      "sourceOnlyOK": true
+    },
+    "ゴロシユース": {
+      "ja": "(?i:Hago de groot(?: groceus)?|Hugo de Groot)|(?<![a-zA-Z])(?i:(?:Hugo )?Grotius|H[au]go de Groot)(?![a-zA-Z])|ゴロシユ(?:ウ|ー)ス",
+      "en": "Hago (?:de )?Groot|(?:Hugo )?Grotius|Hugo de Groot",
+      "sourceOnlyOK": true
+    },
+    "ガリレオ": {
+      "ja": "[ガカ]ルリヲン|ガリレオ|(?<![a-zA-Z])(?i:Galileo(?: Galilei)?|Galilei)(?![a-zA-Z])|ガリレオ",
+      "sourceOnlyOK": true
+    },
+    "周公": {
+      "ja": "周公|周公|(?i:Duke of Zhou)",
+      "en": "Duke (?:of )?Zhou|Duke of Zhou|Zhou Gong",
+      "sourceOnlyOK": true
+    },
+    "論語": {
+      "link": [
+        "Analects 2.11",
+        "../four-books/#analects-2-11"
+      ],
+      "sourceOnlyOK": true
+    },
+    "宋": {
+      "ja": "宋(?=儒|朝|代|紀|に|[、の]|眞|ノ(?!國)|世)|宋(?=の時代|代|朝|の程子)|(?i:Song dynasty)",
+      "en": "Song(?= Chinese| Confucians| dynasty| Dynasty| scholars|,| and Yuan)|Song [Dd]ynasty",
+      "sourceOnlyOK": true
+    },
+    "唐": {
+      "ja": "唐(?=[、の代朝詩律人玄以六陸杜ト])|唐(?=の|代|朝|詩)|(?i:Tang dynasty)",
+      "en": "Tang|Tang [Dd]ynasty",
+      "sourceOnlyOK": true
+    },
+    "希臘": {
+      "ja": "希臘|(?<![a-zA-Z])(?i:Grece|Greeks?|Greece|Greck)(?![a-zA-Z])|希臘|キリシア|(?i:Greece)",
+      "en": "Greeks?|Grece|Greece|Greek(?:s)?",
+      "sourceOnlyOK": true
+    },
+    "羅瑪": {
+      "ja": "羅馬|(?<![a-zA-Z])(?i:Romans?)(?![a-zA-Z])|羅瑪|ローマ(?!ンス)|(?i:Rome)",
+      "sourceOnlyOK": true
+    },
+    "天竺": {
+      "ja": "(?<![a-zA-Z])(?i:Indians?)(?![a-zA-Z])|天竺|印度|身毒|乾毒|(?i:India)",
+      "sourceOnlyOK": true
+    },
+    "和蘭": {
+      "ja": "(?<![a-zA-Z])(?i:Dutch|Holland|Netherlands)(?![a-zA-Z])|和蘭|荷蘭|(?i:The Netherlands)",
+      "sourceOnlyOK": true
+    },
+    "佛蘭西": {
+      "ja": "(?<![a-zA-Z])(?i:French(?:man)?)(?![a-zA-Z])|佛[人語]|佛國|[佛法][郎朗蘭]西|(?i:France)",
+      "sourceOnlyOK": true
+    },
+    "獨逸": {
+      "ja": "(?<![a-zA-Z])(?i:Germany?|Germans?)(?![a-zA-Z])|獨國|獨逸|獨國|(?i:Germany)",
+      "sourceOnlyOK": true
+    },
+    "意太利": {
+      "ja": "(?<![a-zA-Z])(?i:Italy|Itali[ae]n)(?![a-zA-Z])|[意伊]太利亞|意太利亞?|伊多里|伊太利亞?|(?i:Italy)",
+      "sourceOnlyOK": true
+    },
+    "是巴爾亞": {
+      "ja": "是波爾亞|(?<![a-zA-Z])(?i:Spanish)(?![a-zA-Z])|是巴爾亞|是班牙|意斯巴耳亞|イス[パハ]ニア|(?i:Spain)",
+      "en": "Ishaniah?|Spain|Spanish",
+      "sourceOnlyOK": true
+    },
+    "魯西亞": {
+      "ja": "(?<![a-zA-Z])(?i:Russian?s?)(?![a-zA-Z])|魯西亞|ヲロシ[アヤ]|ロシヤ|(?i:Russia)",
+      "en": "Luxiya|Luxiasia|Russia(?:ns?)?",
+      "sourceOnlyOK": true
+    },
+    "普魯士": {
+      "ja": "(?<![a-zA-Z])(?i:Prussia|Prušija)(?![a-zA-Z])|普魯士|フロイセン|(?i:Prussia)",
+      "sourceOnlyOK": true
+    },
+    "瑞士": {
+      "ja": "(?<![a-zA-Z])(?i:Swiss)(?![a-zA-Z])|瑞士|(?i:Switzerland)",
+      "sourceOnlyOK": true
+    },
+    "土耳其": {
+      "ja": "(?<![a-zA-Z])(?i:Turks?)(?![a-zA-Z])|土耳其|(?i:Turkey)",
+      "sourceOnlyOK": true
+    },
+    "合衆國": {
+      "ja": "合[衆眾]國|合衆國|亞墨利加合衆國|(?i:United States)",
+      "sourceOnlyOK": true
+    },
+    "アリキサントリア": {
+      "ja": "(?<![a-zA-Z])(?i:Alexandrians?)(?![a-zA-Z])|アリ[キク]サン[トド]リア|アリキサン[ドト]リア(?!王|なる人)|(?i:Alexandria)|(?i:Alexandria)",
+      "sourceOnlyOK": true
+    },
+    "ゼリサリム": {
+      "ja": "(?<![a-zA-Z])(?i:Zerisa(?:li|lim|rium)|Zerislim|Jert?usalem|Jerusulem)(?![a-zA-Z])|ゼリサリム|セルサレン|(?i:Jerusalem)",
+      "en": "Zerisa(?:li|lim|rium)|Zerislim|Jerusalem",
+      "sourceOnlyOK": true
+    },
+    "ライデン": {
+      "ja": "(?<![a-zA-Z])(?i:Leiden|Leyden)(?![a-zA-Z])|Leyden|Leiden|(?i:Leiden)",
+      "sourceOnlyOK": true
+    },
+    "水戸黄門": {
+      "ja": "水[戸戶][黄黃]門公?|水戸[黄黃]門公?",
+      "en": "Tokugawa Mitsukuni|Tokugawa Mitsukuni(?: of Mito)?",
+      "sourceOnlyOK": true
+    },
+    "韓退之": {
+      "ja": "昌黎|韓退之",
+      "en": "Han Yu|Han\\ Yu",
+      "sourceOnlyOK": true
+    },
+    "周茂叔": {
+      "ja": "周茂叔|周茂叔|(?i:Zhou Dunyi)",
+      "en": "Zhou Dunyi|Zhou (?:Maoshu|Dunyi)",
+      "sourceOnlyOK": true
+    }
+  },
+  "terms": {
+    "知行合一": {
+      "definition": "Wang Yangming’s unity of knowing and acting. In the opening dialogues with Xu Ai 徐愛 in the Chuanxilu 傳習錄, Wang calls the formula a remedy for people who put off acting until they have finished learning. Nishi grants it a purpose but insists that knowledge comes first.",
+      "link": [
+        "Read the source",
+        "https://www.wenlinshe.com/tw/chapter/zhuzibaijia/chuan-xi-lu/men-ren-xu-ai-shu.html"
+      ]
+    },
+    "温古知新": {
+      "definition": "The Analects reads 溫故而知新. Nishi writes 古 for 故 and makes the selection of useful precedents central to learning from the past. Compare the parallel formula in the Doctrine of the Mean 中庸 27.",
+      "link": [
+        "Analects 2.11",
+        "../four-books/#analects-2-11"
+      ]
+    },
+    "日新成功": {
+      "definition": "Renewal through knowledge of the past. Compare the inscription on Tang’s basin, quoted in the Great Learning 大學. The parallel lies in 日新. The four characters here are not a verbatim quotation.",
+      "link": [
+        "Great Learning 2.1",
+        "../four-books/#great-2-1"
+      ]
+    },
+    "貫道": {
+      "definition": "Li Han 李漢 opens his preface to Han Yu’s collected writings 昌黎先生集 with 文者貫道之器也. The lecture gives the sentence to Han Yu himself. Compare Zhou Dunyi’s formulation 文所以載道也 in the Tongshu 通書, “Wenci” 文辭."
+    },
+    "希賢學": {
+      "definition": "Compare Zhou Dunyi’s Tongshu 通書, “Zhixue” 志學, where a scholar aspires to become a worthy (士希賢). Nishi tries the phrase as a rendering of philosophy."
+    },
+    "制産學": {
+      "definition": "Political economy. On p. 235 Nishi explains that he adapted 制民之產 from the Mencius. An injunction to secure the people’s livelihood becomes the name of a discipline.",
+      "link": [
+        "Mencius 1A.7",
+        "../four-books/#mencius-1A-7"
+      ]
+    },
+    "印刷自在": {
+      "definition": "Freedom of the press. The definition quoted here separates prior restraint from subsequent punishment. Compare Blackstone, Commentaries, book IV, ch. 11, on the liberty of the press."
+    },
+    "演繹": {
+      "definition": "Deduction. Nishi treats reasoning outward from a privileged classical text as an instance of this method. Compare Mill’s A System of Logic, books II and III, on inference and induction."
+    },
+    "歸納": {
+      "definition": "Induction. Nishi uses the comparison of the fish and the mouse to distinguish taking evidence from many cases from drawing consequences from a single premise. Compare Mill’s A System of Logic, book III."
+    },
+    "五官": {
+      "definition": "The five sense organs. In the debate over knowing and acting, Nishi takes sensation to move inward from the world. Action reverses that direction."
+    },
+    "學術": {
+      "definition": "Science and art. Nishi treats 學 and 術 separately as two directions of inquiry. He traces both to knowing 知 and acting 行, then distinguishes the two pairs. Compare pp. 12–15 and 42–46."
+    },
+    "七學": {
+      "definition": "The trivium of grammar, rhetoric and dialectic and the quadrivium of arithmetic, geometry, astronomy and music. Nishi calls these the seven sciences."
+    },
+    "郡縣": {
+      "definition": "The contrast between territorial administration by appointed officials and hereditary enfeoffment 封建 goes back to debates over Qin government. Nishi applies it to the transition from Tokugawa rule."
+    }
+  },
+  "entries": [
+    {
+      "name": "Prompt in action",
+      "native": "欲敏於行",
+      "period": "Classical parallels",
+      "note": "The marginal note abbreviates 君子欲訥於言而敏於行. Confucius pairs slowness in speech with promptness in action. Nishi invokes only the second half in his objection to Wang Yangming.",
+      "en": "He wishes to be prompt in action|act in a timely manner",
+      "link": [
+        "Analects 4.24",
+        "../four-books/#analects-4-24"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Which comes first, knowing or acting?",
+      "native": "知先行後",
+      "period": "Classical parallels",
+      "note": "Compare Zhu Xi’s Classified Conversations 朱子語類, juan 9. Zhu gives knowing priority in sequence and acting priority in importance. Nishi adds a contrast between past and future.",
+      "ja": "知は先にして、?行は後ち?|知先行後",
+      "en": "[Kk]nowledge comes first(?:, while action follows later)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Trusting and loving antiquity",
+      "native": "信而好古",
+      "period": "Classical parallels",
+      "note": "Analects 7.1 couples 信而好古 with transmitting what has been handed down. Nishi reads a demand to understand the past critically into this profession of trust.",
+      "ja": "古を信して之を好む|信古好之|信而好古",
+      "en": "believing in the past and loving it",
+      "link": [
+        "Analects 7.1",
+        "../four-books/#analects-7-1"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Harmony and agreement",
+      "native": "和而不同",
+      "period": "Classical parallels",
+      "note": "The gentleman and the petty man reverse the relation between 和 and 同. Nishi uses the antithesis to show how a judgment discloses its opposite.",
+      "ja": "和而不同|同而不和",
+      "en": "harmony without (?:mere agreement|conformity)|(?:agrees|conforms) without (?:achieving )?harmony",
+      "link": [
+        "Analects 13.23",
+        "../four-books/#analects-13-23"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Renewal and abundance",
+      "native": "日新富有",
+      "period": "Classical parallels",
+      "note": "Compare the Great Commentary 繫辭上 on the Changes, which pairs 富有 with great enterprise and 日新 with flourishing virtue. Nishi reverses their order and applies them to the growth of learning.",
+      "en": "daily renewal and abundance",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Transmission outside written words",
+      "native": "不立文字",
+      "period": "Classical parallels",
+      "note": "A Chan 禪 watchword traditionally associated with Bodhidharma. Nishi asks how dispensing with writing could preserve the work of earlier thinkers. Compare the discussion of recorded sayings 語錄 on pp. 22 and 53.",
+      "en": "unwritten characters|dispensing with written words|(?:lack of|without) (?:proper )?writing",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Recorded conversations",
+      "native": "語錄",
+      "period": "Classical parallels",
+      "note": "Chan teachers and Song Confucians alike left collections of sayings. The proposed genealogy from 不立文字 to Confucian 語錄 is Nishi’s historical argument.",
+      "ja": "語[録錄]",
+      "en": "recorded sayings|recording sayings|Kōroku",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Eight thousand verses",
+      "native": "八千頌",
+      "period": "Classical parallels",
+      "note": "Possibly the Prajñāpāramitā in Eight Thousand Lines 八千頌般若經. The passage gives only a number and describes the writings loosely, so the identification remains open.",
+      "en": "eight thousand",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The goodness of human nature",
+      "native": "性善",
+      "period": "Classical parallels",
+      "note": "Compare Mencius 3A.1, where the assertion of human goodness immediately precedes the appeal to Yao and Shun. Nishi asks what happens when a student takes this proposition as a starting point.",
+      "en": "goodness of human nature|human nature is (?:inherently |naturally )?good",
+      "link": [
+        "Mencius 3A.1",
+        "../four-books/#mencius-3A-1"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Always invoking Yao and Shun",
+      "native": "言必稱堯舜",
+      "period": "Classical parallels",
+      "note": "The opening of Mencius, “Duke Wen of Teng I” 滕文公上, supplies both the phrase and its link with 性善.",
+      "ja": "言へ[ハは]必す?稱?|言必稱",
+      "en": "always (?:referred|refers) to|always cited",
+      "link": [
+        "Mencius 3A.1",
+        "../four-books/#mencius-3A-1"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Inborn moral knowledge and ability",
+      "native": "良知良能",
+      "period": "Classical parallels",
+      "note": "Mencius describes knowing without deliberation and being able without learning. Wang Yangming later made extending such knowledge 致良知 central to moral cultivation.",
+      "ja": "良知良能|良能良知",
+      "en": "good conscience” and “good abilities|good conscience and good abilities|innate knowledge and ability",
+      "link": [
+        "Mencius 7A.15",
+        "../four-books/#mencius-7A-15"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Learning centered on the mind",
+      "native": "主心",
+      "period": "Classical parallels",
+      "note": "The lecture connects this position to Wang Yangming. Compare the debate over whether the investigation of things 格物 begins with external objects or with the activity of the mind.",
+      "en": "focusing on the heart|focus of learning should be on the mind",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The steadfast person",
+      "native": "大丈夫章",
+      "period": "Classical parallels",
+      "note": "Mencius answers Jing Chun 景春 by redefining greatness. The broad dwelling, right position and great road stand for benevolence, ritual and righteousness. Compare the commentary quoted on p. 59.",
+      "ja": "居天下之廣居|立天下之正位|行天下之大道|富貴不能[淫搖]|貧賤不能移|威武不能[屈眉]|此之謂大丈夫",
+      "en": "One should live in a (?:place|way)|follow the path of righteousness|Wealth or prosperity cannot sway|The poor cannot be moved|a true man",
+      "link": [
+        "Mencius 3B.2",
+        "../four-books/#mencius-3B-2"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Commentary on the Mencius",
+      "native": "孟子註疏",
+      "period": "Classical parallels",
+      "note": "The small print glosses the three spatial metaphors in Mencius 3B.2. It gives an exegetical reading in addition to the words quoted above.",
+      "ja": "註疏(?=ニ孟子)|能居仁道|立禮以爲天下之正位|行義以爲天下之大路",
+      "en": "principles of benevolence and righteousness|Acting with righteousness",
+      "link": [
+        "Mencius 3B.2",
+        "../four-books/#mencius-3B-2"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Four terms of the Qian hexagram",
+      "native": "元亨利貞",
+      "period": "Classical parallels",
+      "note": "The judgment on Qian 乾 opens with these four words. The Wenyan 文言 interprets them as virtues. Nishi discusses later schemes that aligned them with seasons and moral qualities.",
+      "en": "Yuanheng(?:,? Zhen)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The four virtues",
+      "native": "仁義禮智",
+      "period": "Classical parallels",
+      "note": "Mencius 2A.6 relates benevolence, righteousness, ritual and wisdom to four incipient moral responses. Here they also figure in comparisons between classification schemes.",
+      "ja": "仁義[禮礼]智",
+      "en": "Ren,? Yi,? Li,? (?:Zhi|Zhih)|benevolence, righteousness, (?:propriety|ritual),? and wisdom",
+      "link": [
+        "Mencius 2A.6",
+        "../four-books/#mencius-2A-6"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Japan",
+      "native": "日本",
+      "period": "Geography and languages",
+      "note": "The lectures shift between 日本, 本朝 and 我が國. In comparisons of languages, 日本 also qualifies speech and writing.",
+      "ja": "日本(?!書紀|紀|史)|本朝|我[かが]國|(?i:Japan(?:ese)?)",
+      "en": "Japan(?:ese)?|[Oo]ur (?:own )?country",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "China",
+      "native": "中國",
+      "period": "Geography and languages",
+      "note": "Nishi often writes 漢土 or 支那 for China. In discussions of letters, 漢 can also refer to the classical written language.",
+      "ja": "[漢寒]土|漢士(?=の僅)|支那|中國|(?i:China|Chinese)",
+      "en": "China|Chinese",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Literary Chinese",
+      "native": "漢文",
+      "period": "Geography and languages",
+      "note": "Nishi distinguishes learning to read Literary Chinese from choosing it for publication. He asks whom Rai San’yō expected to reach by writing history in this form.",
+      "en": "(?:[Cc]lassical |[Ll]iterary )?Chinese(?: characters| writing)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Writing in Japanese",
+      "native": "和文",
+      "period": "Geography and languages",
+      "note": "The argument on pp. 22 and 53 turns on the readers whom scholars could reach by composing in Japanese.",
+      "en": "Japanese(?: language)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Britain and England",
+      "native": "英國",
+      "period": "Geography and languages",
+      "note": "英吉利 transcribes England. 英國 also names the United Kingdom in the comparisons of parliamentary and legal institutions.",
+      "ja": "英吉利|英國|英[人語文]|英(?=の|にて|に於)|(?<![a-zA-Z])(?i:England|Britain|British|English(?:man)?)(?![a-zA-Z])",
+      "en": "Britain|British|England|English(?:m[ae]n)?|UK",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "America",
+      "native": "亞墨利加",
+      "period": "Geography and languages",
+      "note": "The context distinguishes the land reached by Columbus from the United States. The same spelling is used for both. The references to the patent office concern the United States.",
+      "ja": "亞墨利加(?!合衆國)|亞米利加|アメリカ|(?i:Americans?)",
+      "en": "America(?:ns?)?|United States",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Europe",
+      "native": "歐羅巴",
+      "period": "Geography and languages",
+      "note": "A phonetic spelling of Europe. The lecture sometimes distinguishes the European mainland from Britain.",
+      "ja": "歐羅巴(?:洲)?|歐洲|(?i:Europe(?:ans?)?)",
+      "en": "Europe(?:ans?)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The West",
+      "native": "西洋",
+      "period": "Geography and languages",
+      "note": "Nishi’s geographical category often brings together different European and North American practices. Its scope shifts with the example.",
+      "en": "West(?:ern(?:ers?)?)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Asia",
+      "native": "亞細亞",
+      "period": "Geography and languages",
+      "note": "The lecture follows a continental division of the world. 小亞細亞 designates Anatolia.",
+      "ja": "亞細亞|(?<![a-zA-Z])(?i:Asia(?:n)?)(?![a-zA-Z])",
+      "en": "Asia(?:n)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Asia Minor",
+      "native": "小亞細亞",
+      "period": "Geography and languages",
+      "note": "Anatolia, the peninsula between the Black Sea and the Mediterranean.",
+      "ja": "小亞細亞|(?i:Asia Minor)",
+      "en": "Asia Minor",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Africa",
+      "native": "亞非利加",
+      "period": "Geography and languages",
+      "note": "A continental name used in the accounts of the Nile and the spread of religions.",
+      "ja": "亞非利加|亞弗利加|(?i:Africa)(?![a-z])",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Korea",
+      "native": "朝鮮",
+      "period": "Geography and languages",
+      "note": "Chōsen. The discussion of scripts compares Korean writing with kana and several other writing systems.",
+      "ja": "朝鮮|(?i:Korea)",
+      "en": "Korea(?:n)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Manchuria",
+      "native": "滿洲",
+      "period": "Geography and languages",
+      "note": "The term can also qualify the Manchu language and its script, adapted from Mongolian writing.",
+      "ja": "滿洲|(?i:Manchuria)",
+      "en": "Manchu(?:ria)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Mongol",
+      "native": "蒙古",
+      "period": "Geography and languages",
+      "note": "The extension of this name to the peoples of China and Japan reflects a now discredited racial classification.",
+      "ja": "蒙古|(?i:Mongol)",
+      "en": "Mongols?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Arabia and Arabic",
+      "native": "亞剌比亞",
+      "period": "Geography and languages",
+      "note": "The geographical name also stands for the language of mathematical and astronomical works transmitted to Europe.",
+      "ja": "亞[剌羅][巴皮比]亞|(?<![a-zA-Z])(?i:Arab(?:ia|ian|ic|s)?|Aralian)(?![a-zA-Z])",
+      "en": "Arab(?:ia|ian|ic|s)?|Aralians",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Judaea and the Jews",
+      "native": "猶太",
+      "period": "Geography and languages",
+      "note": "The same transcription can denote a place, a people, or their religious tradition. In the survey of languages the reference is generally to Hebrew.",
+      "ja": "猶太(?!教|敎)|(?<![a-zA-Z])(?i:Jud[ae]+|Jews?|Jewish|Juden)(?![a-zA-Z])",
+      "en": "Jud(?:ea|aea)|Jew(?:ish|s)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Hebrew",
+      "native": "ヘブライ語",
+      "period": "Geography and languages",
+      "note": "A Semitic language in which most of the Hebrew Bible is written.",
+      "ja": "(?<![a-zA-Z])(?i:Hebrews?)(?![a-zA-Z])",
+      "en": "Hebrews?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Semitic languages",
+      "native": "セム語族",
+      "period": "Geography and languages",
+      "note": "The name derives from the biblical Shem. Linguists group Hebrew, Aramaic and Arabic by correspondences in vocabulary and grammar.",
+      "ja": "(?<![a-zA-Z])(?i:Semitic)(?![a-zA-Z])",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Indo-European languages",
+      "native": "印歐語族",
+      "period": "Geography and languages",
+      "note": "The lists of words for relatives illustrate the comparative method. Indo-Germanic was another name for this proposed linguistic family.",
+      "ja": "(?<![a-zA-Z])(?i:indogerman(?:ic)?|Indo-European)(?![a-zA-Z])",
+      "en": "Indo-European|Indo-Germanic",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Sanskrit",
+      "native": "梵語",
+      "period": "Geography and languages",
+      "note": "The literary and learned language of many South Asian texts. Its comparison with Greek and Latin figures in the discussion of language families.",
+      "ja": "梵語|(?i:sans(?:c|k)ri[p]?t|sanserit)",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Siddhaṃ",
+      "native": "悉曇",
+      "period": "Geography and languages",
+      "note": "An Indic script transmitted to East Asia in Buddhist texts. Its study included the arrangement and pronunciation of Sanskrit sounds.",
+      "en": "Siddham",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Tibet",
+      "native": "西藏",
+      "period": "Geography and languages",
+      "note": "The discussion centers on the religious and political standing of Tibetan Buddhist hierarchs.",
+      "ja": "西藏|(?i:Tibet(?:an)?)",
+      "en": "Tibet(?:an)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Mesopotamia",
+      "native": "美索不達米亞",
+      "period": "Geography and languages",
+      "note": "The region of the Tigris and Euphrates. Here it figures in the accounts of ancient peoples and of measuring the earth.",
+      "ja": "(?<![a-zA-Z])(?i:[MN]esopotamia)(?![a-zA-Z])",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Paris",
+      "native": "巴里",
+      "period": "Geography and languages",
+      "note": "The French capital. The meridian through Paris figured in the definition of the metre.",
+      "ja": "巴里|(?i:Paris)(?![a-z])",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Yokohama",
+      "native": "横濱",
+      "period": "Geography and languages",
+      "note": "Treaty port opened in 1859. Trade at the port supplies a local example for the discussion of political economy.",
+      "ja": "[横橫][濱浜]|(?i:Yokohama)",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ganges",
+      "native": "恒河",
+      "period": "Geography and languages",
+      "note": "The Ganga, a river of northern India and Bangladesh sacred to Hindus.",
+      "ja": "恒河|(?i:Gang(?:es|a))",
+      "en": "Ganges(?: River)?|Ganga",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Engi era",
+      "native": "延喜",
+      "period": "Periods and polities",
+      "note": "901–923. Both versions use this reign era to place the early history of printing in Japan.",
+      "ja": "延喜(?!格|式)",
+      "en": "Engi|Yanyi|Yanji",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Tokugawa house",
+      "native": "德川氏",
+      "period": "Periods and polities",
+      "note": "The shogunal house that governed from Edo from 1603 to 1867. Its name also designates the period.",
+      "ja": "[德徳]川(?:氏|家)?",
+      "en": "Tokugawa(?: clan)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Hōjō family",
+      "native": "北條氏",
+      "period": "Periods and polities",
+      "note": "Regents to the Kamakura shoguns. The comparison on p. 58 names the Hōjō in the Japanese column.",
+      "ja": "北[條条]氏",
+      "en": "Hōjō",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Xia",
+      "native": "夏",
+      "period": "Periods and polities",
+      "note": "First of the traditional Three Dynasties. Later texts trace the dragon legend back to the Xia court.",
+      "ja": "夏后氏|夏(?=殷)",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Shang dynasty",
+      "native": "商殷",
+      "period": "Periods and polities",
+      "note": "The Shang, also known as Yin 殷, ruled before the Zhou.",
+      "ja": "殷(?=莫|周)|商(?=周)",
+      "en": "Shang|Yin",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Zhou dynasty",
+      "native": "周朝",
+      "period": "Periods and polities",
+      "note": "The dynasty conventionally dated to the eleventh century–256 BCE. The Zhou past supplied models of ritual and government.",
+      "ja": "周(?=の時代|人|末|國|代|朝|の世)",
+      "en": "Zhou(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Qin",
+      "native": "秦",
+      "period": "Periods and polities",
+      "note": "The state of Qin unified the warring states in 221 BCE. Its short imperial dynasty ended in 206 BCE.",
+      "ja": "秦(?!穆|始|紀)",
+      "en": "Qin(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Han dynasty",
+      "native": "漢朝",
+      "period": "Periods and polities",
+      "note": "206 BCE–220 CE, interrupted by Wang Mang. 漢 also has broader cultural and linguistic senses elsewhere in the text.",
+      "ja": "前漢(?!書)|後漢|漢(?=、三國|の時代|の高祖|魏|代|朝|六朝|武帝|光武|高祖)",
+      "en": "(?:Later |Eastern |Western )?Han(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Three Kingdoms",
+      "native": "三國",
+      "period": "Periods and polities",
+      "note": "Wei 魏, Shu 蜀 and Wu 吳. Conventionally dated 220–280.",
+      "ja": "三國(?!志)",
+      "en": "Three Kingdoms",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Cao Wei",
+      "native": "魏朝",
+      "period": "Periods and polities",
+      "note": "The northern kingdom ruled by the Cao family, 220–265. Cao Zhi was a prince of this house.",
+      "ja": "魏(?=曹植|六朝|時代|の前)",
+      "en": "Wei",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Six Dynasties",
+      "native": "六朝",
+      "period": "Periods and polities",
+      "note": "Six successive regimes based in the area of present-day Nanjing. The label also names a literary period.",
+      "en": "Six Dynasties",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Northern and Southern Dynasties",
+      "native": "南北朝",
+      "period": "Periods and polities",
+      "note": "A period of parallel regimes in northern and southern China, conventionally 420–589.",
+      "en": "Northern and Southern Dynasties",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Sui dynasty",
+      "native": "隋",
+      "period": "Periods and polities",
+      "note": "581–618. The Sui reunified China and exchanged embassies with the Japanese court.",
+      "en": "Sui(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Five Dynasties",
+      "native": "五代",
+      "period": "Periods and polities",
+      "note": "The succession of northern regimes between the Tang and Song, 907–960.",
+      "en": "Five Dynasties",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Yuan dynasty",
+      "native": "元朝",
+      "period": "Periods and polities",
+      "note": "Mongol imperial dynasty in China, 1271–1368.",
+      "ja": "元(?=を以て又|馬氏|の時代|朝)",
+      "en": "Yuan",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ming dynasty",
+      "native": "明朝",
+      "period": "Periods and polities",
+      "note": "1368–1644. A reference point for the lectures on law and on Wang Yangming’s learning.",
+      "ja": "明(?=[のノ]時代|[のノ]薛|ノ蕃|〔の〕|の[沈程]|及ひ清|[憲世章丘]|代|朝)",
+      "en": "Ming(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Qing dynasty",
+      "native": "清朝",
+      "period": "Periods and polities",
+      "note": "The Manchu dynasty that ruled China from 1644 to 1912. Nishi discusses its legal code and scholars of evidential learning.",
+      "ja": "[淸清](?=の初|儒|代|朝)",
+      "en": "Qing(?: [Dd]ynasty)?",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Bodhidharma",
+      "native": "達磨",
+      "period": "People",
+      "note": "The legendary first patriarch of Chan 禪 in China. The gloss dates his arrival to the reign of Emperor Wu of Liang. Nishi questions the value of dispensing with the written record.",
+      "ja": "達[磨摩]",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Emperor Wu of Liang",
+      "native": "梁武帝",
+      "period": "People",
+      "note": "Xiao Yan 蕭衍 (464–549), founder of the Liang dynasty. Chan biographies recount an encounter with Bodhidharma. The encounter belongs to the transmission legend.",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Wang Tong",
+      "native": "王通",
+      "period": "People",
+      "note": "Sui scholar (584–617), known as Wenzhongzi 文中子. The Zhongshuo 中說, cast as conversations with disciples, was transmitted under his name. The lecture prints 文仲子.",
+      "ja": "王通|文[中仲]子",
+      "en": "Wang Tong|Wenzhongzi",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Su Shi",
+      "native": "蘇長公",
+      "period": "People",
+      "note": "Su Shi 蘇軾 (1037–1101), courtesy name Zizhan 子瞻, also known as Dongpo 東坡. 長公 distinguishes the elder of the brothers Su Shi and Su Zhe 蘇轍. Compare his father Su Xun 蘇洵 on p. 91.",
+      "ja": "蘇長公|蘇東坡|蘇軾",
+      "en": "Su Shi|Su Dongpo",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Master Cheng",
+      "native": "程子",
+      "period": "People",
+      "note": "Cheng Hao 程顥 (1032–1085) and Cheng Yi 程頤 (1033–1107) both taught through conversations recorded by their pupils. Yamamoto Takamitsu reads the reference collectively. The lecture gives no personal name. Compare 河南程氏遺書, sayings of the two brothers collected by Zhu Xi.",
+      "en": "Master Cheng|Cheng brothers",
+      "link": [
+        "Read the source",
+        "https://dictionary.sanseido-publ.co.jp/column/100gaku80"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Xue Xuan",
+      "native": "薛瑄",
+      "period": "People",
+      "note": "Ming scholar (1389–1464) and author of the Dushu lu 讀書錄. The notebook gives his posthumous name Wenqing 文清 next to the Chuanxi lu 傳習錄.",
+      "ja": "薛瑄|薛文清",
+      "en": "Xue Xuan|Xue Wenqing",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Nakae Tōju",
+      "native": "中江藤樹",
+      "period": "People",
+      "note": "Scholar from Ōmi 近江 (1608–1648). His engagement with Wang Yangming 王陽明 and his teaching of filial piety influenced Kumazawa Banzan 熊澤蕃山.",
+      "en": "Nakae Tōju",
+      "link": [
+        "Read the source",
+        "https://dictionary.sanseido-publ.co.jp/column/100gaku81"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Kumazawa Banzan",
+      "native": "熊澤蕃山",
+      "period": "People",
+      "note": "Student of Nakae Tōju (1619–1691) who served the Okayama domain and wrote on political economy and government.",
+      "ja": "熊[澤沢]蕃山",
+      "en": "Kumazawa Banzan",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Arai Hakuseki",
+      "native": "新井白石",
+      "period": "People",
+      "note": "Scholar and adviser to the Tokugawa shoguns (1657–1725). The second account writes his family name 荒井, and the notebook abbreviates it to 白石.",
+      "ja": "[新荒]井白石|白石(?=　|〔)",
+      "en": "Arai Hakuseki|Hakuseki",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Kaibara Ekiken",
+      "native": "貝原篤信",
+      "period": "People",
+      "note": "Fukuoka scholar (1630–1714) and author of Yamato honzō 大和本草. Atsunobu 篤信 is his personal name. He is usually known by the scholarly name Ekiken 益軒.",
+      "ja": "貝原(?:篤信|益軒)",
+      "en": "Kaibara Ekiken|Kaibara Atsunobu",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ogyū Sorai",
+      "native": "荻生徂徠",
+      "period": "People",
+      "note": "Edo scholar (1666–1728) who argued that the language of ancient texts had to be studied historically. Nishi returns to his views on writing, government and musical pitch.",
+      "ja": "(?:荻生?|佛)?徂徠",
+      "en": "(?:Ogyū )?Sorai",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Itō Tōgai",
+      "native": "伊藤長胤",
+      "period": "People",
+      "note": "Itō Tōgai 伊藤東涯 (1670–1736), son of Itō Jinsai 伊藤仁齋 and his successor at the Kogidō 古義堂 in Kyoto. Nagatane 長胤 is his personal name. The small characters on p. 22 supply 伊藤.",
+      "ja": "(?:伊藤)?長胤|伊藤東涯",
+      "en": "Itō Tōgai|Itō Nagatane",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Muro Kyūsō",
+      "native": "室鳩巢",
+      "period": "People",
+      "note": "Tokugawa scholar (1658–1734) associated with the learning of Zhu Xi. The second account writes his surname phonetically as 茂呂.",
+      "ja": "(?:室|茂呂)?鳩[巢巣]",
+      "en": "Muro Kyūsō",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "The Three Suke",
+      "native": "三助先生",
+      "period": "People",
+      "note": "Shibano Ritsuzan 柴野栗山, Bitō Nishū 尾藤二洲 and Koga Seiri 古賀精里 taught at the shogunate’s academy. The nickname turns on the character 助 in their familiar names. Compare the inserted lists on pp. 22 and 53.",
+      "ja": "三助(?:先生)?",
+      "en": "(?:the |The )?Three Suke",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Koga Seiri",
+      "native": "古賀彌助",
+      "period": "People",
+      "note": "Koga Seiri 古賀精里 (1750–1817). Yasuke 彌助 is the name behind his inclusion in the Three Suke.",
+      "ja": "古賀[彌弥]助",
+      "en": "Koga Yasuke|Koga Seiri",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Bitō Nishū",
+      "native": "尾藤良助",
+      "period": "People",
+      "note": "Bitō Nishū 尾藤二洲 (1745–1813), called Ryōsuke 良助. One of the three scholars identified in the small print.",
+      "en": "Bitō Ryōsuke|Bitō Nishū",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Shibano Ritsuzan",
+      "native": "柴野彥助",
+      "period": "People",
+      "note": "Shibano Ritsuzan 柴野栗山 (1736–1807), called Hikosuke 彥助. The identification of 芝佐助 on p. 53 follows the fuller parallel on p. 22.",
+      "ja": "柴野[彦彥]助|芝佐助",
+      "en": "Shibano Hikosuke|Shibano Ritsuzan",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ōshio Heihachirō",
+      "native": "大鹽平八郎",
+      "period": "People",
+      "note": "Osaka official and scholar (1793–1837), also called Chūsai 中齋. He taught the learning of Wang Yangming and led the Osaka uprising of 1837.",
+      "ja": "大[鹽塩]平八[郞郎]",
+      "en": "Ōshio Heihachirō",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Christopher Columbus",
+      "native": "コロンビウス",
+      "period": "People",
+      "note": "Genoese navigator whose first Atlantic crossing to the Caribbean was in 1492. Nishi’s chronology and his grouping of three discoveries are features of the lecture.",
+      "ja": "コロンビ[ゥウ]ス|Columbus",
+      "en": "(?:Christopher )?Columbus",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Sima Qian",
+      "native": "司馬遷",
+      "period": "People",
+      "note": "Han historian who completed the project begun by his father Sima Tan 司馬談. Nishi compares the organization of the Shiji 史記 with a system in the sciences.",
+      "ja": "司馬[遷選]",
+      "en": "Sima Qian",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Yang Xiong",
+      "native": "揚雄",
+      "period": "People",
+      "note": "Han writer and philosopher (53 BCE–18 CE). The Fayan 法言 adopts a question-and-answer form modeled on the Analects. The lecture also spells his surname 楊.",
+      "ja": "[揚楊]雄",
+      "en": "Yang Xiong",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Wang Chong",
+      "native": "王充",
+      "period": "People",
+      "note": "Eastern Han author of the Lunheng 論衡. His essays examine received claims about the natural world and the authority of ancient sages.",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Instructions for Practical Living",
+      "native": "傳習錄",
+      "period": "Texts and debates",
+      "note": "Wang Yangming’s teachings recorded by his pupils. Xu Ai 徐愛 opens the discussion of knowing and acting by asking why someone who knows his filial duties may fail to perform them.",
+      "en": "Instructions for Practical Living|Chuanxi lu",
+      "link": [
+        "Read the source",
+        "https://www.wenlinshe.com/tw/chapter/zhuzibaijia/chuan-xi-lu/men-ren-xu-ai-shu.html"
+      ],
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Dai Nihon shi",
+      "native": "大日本史",
+      "period": "Texts and debates",
+      "note": "History commissioned by Tokugawa Mitsukuni 德川光圀 of Mito. The notebook on p. 316 supplies the full title. The lecture connects historical writing to the political changes of the Restoration.",
+      "ja": "大?日本史",
+      "en": "(?:[Hh]istory of Japan|Dai Nihon shi)",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Records of the Historian",
+      "native": "史記",
+      "period": "Texts and debates",
+      "note": "Sima Qian’s Shiji. Its five divisions are basic annals 本紀, tables 表, treatises 書, hereditary houses 世家 and biographies 列傳. Compare Nishi’s abbreviated list and his use of 志 for treatises.",
+      "en": "Records of the (?:Grand )?Historian|Shiji",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Rites of Zhou",
+      "native": "周禮",
+      "period": "Texts and debates",
+      "note": "One of the Three Ritual Classics 三禮. Nishi draws on it in discussing the nine mathematical arts 九數 and the overlap between administrative law and ritual.",
+      "en": "Rites of Zhou|Zhouli|Zhou Li",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Ceremonies and Rites",
+      "native": "儀禮",
+      "period": "Texts and debates",
+      "note": "The Yili, one of the Three Ritual Classics 三禮, describes the performance of rituals including marriage, mourning and capping.",
+      "en": "Yili|Ceremonies and Rites",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Classic of Poetry",
+      "native": "詩經",
+      "period": "Texts and debates",
+      "note": "The Shijing, an anthology of 305 poems. Nishi compares the place of poetry in early Chinese and Japanese letters.",
+      "en": "Book of (?:Odes|Poetry|Songs)|Classic of Poetry|Shijing",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Man’yōshū",
+      "native": "萬葉集",
+      "period": "Texts and debates",
+      "note": "The eighth-century anthology of Japanese verse. Nishi pairs it with the Shijing 詩經 as evidence that poetry flourished before prose.",
+      "ja": "[萬万]葉集",
+      "en": "Man[’']?yōshū",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Induction and deduction",
+      "native": "歸納演繹",
+      "period": "Texts and debates",
+      "note": "The lecture asks whether a first principle can yield further knowledge without the examination of cases. Compare John Stuart Mill’s A System of Logic, books II and III.",
+      "ja": "歸納ノ法　deduction　演繹ノ法|induction　歸納ノ法",
+      "en": "induction and deduction",
+      "sourceOnlyOK": true
+    },
+    {
+      "name": "Writing for whom?",
+      "native": "漢文と和文",
+      "period": "Texts and debates",
+      "note": "Nishi’s objection to writing history in Literary Chinese turns on access for readers. In the next breath he insists that scholars should still learn to read and write it.",
+      "ja": "和文を以て書すへき|和文を記すへき",
+      "en": "written his books in Japanese",
+      "sourceOnlyOK": true
+    }
+  ],
+  "phrases": {
+    "12-15": {
+      "base": "6ba803d7a80e8e70",
+      "en": "The two characters 學 and 術 correspond to the English “Science and Arts,” and in Latin to scio and ars or artis. Such is the general idea, but we must inquire more deeply into what entitles a pursuit to be called a science.",
+      "ja": "學術の二字則ち英語にてはScience and Artsをラテン語には[Scio|私カ物ヲ知ル] ars又はartis.大概此の如しと雖も、其の學問といふ所以を深く知らさるへからす。"
+    },
+    "13-1": {
+      "base": "c2d8dbd54b6fc46c",
+      "ja": "古昔英人Sir William Hamiltonなる者學問と云ふを區別して云へる語にScience is a [complement|積重リ] of [cognitions|知ルコト], having, in"
+    },
+    "13-2": {
+      "base": "848790a53bf637e5",
+      "ja": "[point|目的] of form, the character of [logical|致知上ノ] [perfection|充分ナルコト], and in point of [matters|ケ條], the character of [real truth|眞理].の如く知ることの積ミ重りの意味なりと雖も、徒らに多くを知るのみを以ては學問とはせさるなり。"
+    },
+    "13-12": {
+      "base": "6bc7a005ae8eac54",
+      "ja": "Art is a [system|組立] of rules [serving|用立] to [facilitate|容易スルコト] the [performance|仕遂] of [certain|或] [actions|働キ].原語の如く何事にても、事上に於て其理を究め、如何〔に〕してか容易く仕遂へきと工夫を爲す之を術と云ふ。"
+    },
+    "13-14": {
+      "base": "94cce3c8ee23805b",
+      "ja": "則ち羅甸語に[In|於テハ] science,[scimus|知ル] ut [sciamus|知ラルヽコト], in art, scimus ut [producamus|生スルコト].學とは原語の通り、"
+    },
+    "13-17": {
+      "base": "14373b98a79455b1",
+      "ja": "Therefore science and art may be said to be [investigations|穿鑿テ] of [truth|眞理], but science [inquires|究ム] for"
+    },
+    "13-18": {
+      "base": "faa9aa2852cfbea0",
+      "ja": "the sake of knowledge, art, for the sake of [production|生スル事], and science is more [concerned|道理係ル] with the higher truth, art with the lower."
+    },
+    "13-19": {
+      "base": "6c7b0977138869aa",
+      "en": "[Diagram] Government, people, territory. These together constitute a state.",
+      "ja": "〔細字〕政府　人民　土地　此の如きを國となす。"
+    },
+    "14-1": {
+      "base": "3b4cde10587f743c",
+      "en": "Science pursues an inquiry upward to its conclusion."
+    },
+    "14-2": {
+      "base": "3a5e3d4ddefe8329",
+      "en": "Art, conversely, pursues it downward to its limit."
+    },
+    "14-3": {
+      "base": "1f578caed56e19f6",
+      "en": "Both science and art require theory and practice.",
+      "ja": "又[theory|觀察上]、[practice|實際上] 學に於ても又術に於ても、觀察、實際共になかるへからす。學〔實・觀〕　術〔實・觀〕。"
+    },
+    "14-4": {
+      "base": "f6c994fea8893596",
+      "en": "By theory I mean investigating the principles of things to the full, and by practice investigating them in the work itself.",
+      "ja": "觀察とは、萬事其理を極めるヲ云ヒ、實際とは業サに就て極むるを云ふなり。"
+    },
+    "14-5": {
+      "base": "2d4498b2bac3fcae",
+      "en": "Take care here. The English sometimes misuse the word “theory” in the sense of “speculation” or “hypothesis.”",
+      "ja": "theoryなる文字を英國誤りて[speculation|觀想]或は[hypothesis|思ヒ定メル]なる字意に代へ用ゆることあり、注意せさるへからす。"
+    },
+    "14-6": {
+      "base": "bf2e7e5148fb734e",
+      "en": "Science and art have their roots."
+    },
+    "14-7": {
+      "base": "5f97bd37b83641fd",
+      "en": "These are two in number, knowing and acting."
+    },
+    "14-8": {
+      "base": "651683e6d49af3dc",
+      "en": "Knowing and acting are distinct in any case. We cannot regard the two as one."
+    },
+    "14-9": {
+      "base": "5b56e046da82369e",
+      "en": "Knowledge originates in what the five senses perceive and comes from without to within."
+    },
+    "14-10": {
+      "base": "84c4241d70ba3e24",
+      "en": "Action proceeds on the basis of that knowledge from within to without."
+    },
+    "14-11": {
+      "base": "d505821f8b3d96e1",
+      "en": "Knowledge must therefore come first and action follow."
+    },
+    "14-12": {
+      "base": "9ff109be128073e2",
+      "en": "Knowledge belongs to the past, action to the future."
+    },
+    "14-13": {
+      "base": "b0a20e46dd487949",
+      "en": "Again, knowledge should be broad and action precise.",
+      "ja": "又知は廣きを以てし、行は[細|約]かなるを以てす。"
+    },
+    "14-14": {
+      "base": "0e6569369408e5c9",
+      "en": "Suppose one goes to a shop to choose a writing brush."
+    },
+    "14-15": {
+      "base": "142bb53a3ed39368",
+      "en": "One has a better chance of finding a good one by choosing from a hundred brushes than from ten."
+    },
+    "14-16": {
+      "base": "1a46d2cc692fe2e1",
+      "en": "Once one has found a good brush, one takes it up and uses it at once. This is action."
+    },
+    "14-17": {
+      "base": "eae9586037d6090a",
+      "en": "That is why we want breadth in knowledge and precision in action."
+    },
+    "14-18": {
+      "base": "f1f26c56f5b45fe8",
+      "en": "In general, to act is to discern what is good by means of one’s knowledge and do it at once."
+    },
+    "14-19": {
+      "base": "4777d271cb906788",
+      "en": "Science and art closely resemble knowing and acting, yet there must be a distinction between the two pairs."
+    },
+    "14-21": {
+      "base": "dc355d7ba641f310",
+      "en": "There is a principle called “reviewing the old to know the new.”"
+    },
+    "14-22": {
+      "base": "42b1ee9590ff4cae",
+      "en": "To review the old is more than to investigate old affairs for their own sake."
+    },
+    "14-23": {
+      "base": "72fea0e18a8b9008",
+      "en": "We inquire widely into the good and bad of the past, weigh them against each other and put the result to use today."
+    },
+    "14-24": {
+      "base": "9828ffc55970d688",
+      "en": "This is what it means to know the new."
+    },
+    "14-25": {
+      "base": "61a8f7e2e20a2d82",
+      "en": "We review the past to gain a clear understanding of our own times."
+    },
+    "14-26": {
+      "base": "ae6886fc8ea50d62",
+      "en": "Later Confucians mistakenly took Confucius’s words “to trust in antiquity and love it” to mean loving the past for its own sake. The principle is precisely that of reviewing the old to know the new. One acquaints oneself widely with the good and bad of the past, chooses what is good, and acts in light of present circumstances."
+    },
+    "14-27": {
+      "base": "c344902b8623176d",
+      "en": "The saying thus means delighting in a thorough knowledge of antiquity."
+    },
+    "14-28": {
+      "base": "235e21c0edf336a3",
+      "en": "[In red] Wang Yangming speaks of the unity of knowing and acting.",
+      "ja": "〔細字〕〔朱書〕歐陽明の説に知行合一といふあり。"
+    },
+    "14-29": {
+      "base": "c30283a6d796544f",
+      "en": "He said this, however, with a particular end in view. Knowing and acting are hardly one and the same.",
+      "ja": "然れとも爲メになす所ありていふものにして敢て合一なるものにあらす。"
+    },
+    "14-30": {
+      "base": "677e7e0bbf7aa7e5",
+      "en": "How apt the Master’s words, “He wishes to be prompt in action.”"
+    },
+    "15-13": {
+      "base": "e59416617cdfe24f",
+      "en": "As with theory and practice, there are two divisions of science, pure science and applied science.",
+      "ja": "theory, practice の如く學に二ツの區別あり。[Pure|單純] Science and [Applied|適用] Science."
+    },
+    "15-16": {
+      "base": "212b4414e6ce4275",
+      "en": "Two oxen plus two horses make four head of livestock. This is applied. It too is science, though put to use in actual affairs. Such is the division of science.",
+      "ja": "2牛＋2馬＝4匹 applied. 是亦學なりと雖も、[業|實事]に就て用ゆるを云ふ。是則ち學の區別なり。"
+    },
+    "15-18": {
+      "base": "eedadeefa0678511",
+      "ja": "[Mechanical|器械技] Art and [Liberal|上品藝] Art. 原語に從ふときは則ち器械の術、又上品の術と云ふ意なれと、今此の如く譯するも適當ならさるへし。"
+    },
+    "16-1": {
+      "base": "405b90fbf7012985",
+      "en": "There are also the expressions “useful art” and “polite art.” The latter has the sense of polishing, hence of refinement.",
+      "ja": "又[Useful|必要] Art and [Polite|開磨] Art.〔…〕の字にして則奇麗の意なり。"
+    },
+    "16-2": {
+      "base": "2e57e809ae56865b",
+      "ja": "又[Industrious|勉強] Art and [Fine|奇麗] Arts此の如く術に於て種々の語ありと雖も大概意を同ふし、只二ツの區別あるのみなり。"
+    },
+    "16-6": {
+      "base": "b191d5901765a6f9",
+      "en": "Farming and dyeing, for example, derive from chemistry, carpentry from mechanics."
+    },
+    "16-7": {
+      "base": "0e20ed7db054a4bb",
+      "en": "In this sense everyone in the world engages in science and art."
+    },
+    "16-8": {
+      "base": "7b7e278a13a7498f",
+      "en": "Yet science and art in the full sense require the aid of letters."
+    },
+    "16-16": {
+      "base": "965e71ae60fb64c3",
+      "en": "Without letters there can be no true science and art."
+    },
+    "16-21": {
+      "base": "b4a0044e1b5ed0a5",
+      "en": "Letters are of the greatest assistance to the sciences and arts."
+    },
+    "16-22": {
+      "base": "c1ca1f9b6328e7a9",
+      "en": "In the West, from about 1400, printing blocks were invented in Germany and subsequently a process called “stereotypography” for printing from type. Printing spread throughout the world and vastly increased human knowledge.",
+      "ja": "西洋一千四百年來獨逸にて〔和蘭とも云ふ〕[printing|印刷術]則ち版木を發明し、後チ又[stereotypography|版活字]活字版を發明せしより、大に世界に通し人智を増加するに至れり。"
+    },
+    "16-24": {
+      "base": "c7b6555a05efdb08",
+      "en": "Of the three great discoveries, one was Columbus’s discovery of America and another Galileo’s discovery of the earth’s motion. Together with printing these make three."
+    },
+    "16-25": {
+      "base": "f46f89d170160347",
+      "en": "The invention of printing is said to have originated in the marks insects made as they ate into an old tree."
+    },
+    "16-26": {
+      "base": "107716b87a79b0c5",
+      "en": "[Small print] Everything that lays down rules belongs to political science.",
+      "ja": "〔細字〕總て取極りをなすもの政事學の科なり。"
+    },
+    "16-27": {
+      "base": "7ac33fe91c236cb7",
+      "en": "[Small print] Letters are no part of science and art.",
+      "ja": "〔細字〕文學は學術にあらす。"
+    },
+    "17-1": {
+      "base": "067477bc671244df",
+      "en": "In China this invention dates to the Song dynasty, and in Japan probably to some time after the Engi era."
+    },
+    "17-4": {
+      "base": "ae99d51c866490b0",
+      "ja": "西洋右の發明に依りて一千五百年來文華大に開ケ、一千七百年來に至りて [liberty|自在] of [press|印刷] 印刷自在と云ふこと起れり。"
+    },
+    "17-5": {
+      "base": "ce51260b26c0b16a",
+      "ja": "則ち下の趣意を以て The free [right|權] of [publishing|世ニ公ケニスル] books, [pamphlets|書物ノ小ナルモノ] or [papers|新聞紙ノ類], without [previous|豫シメ前以テノ]"
+    },
+    "17-6": {
+      "base": "5094463ace085542",
+      "ja": "[restraint|取極メ] or [censorship|見改メ], [subject|屬シタル] only to [punishment|罰] for [rebellious|一揆ヲ起ス], [seditious|動亂] or [morally|風俗ノ] [pernicious|害惡スル] [matters|事]."
+    },
+    "17-13": {
+      "base": "93770705cfff591e",
+      "ja": "一千八百年來に至りては Newspaper 新聞紙大に盛むに行はれ daily, morning, evening, weekly, monthly, [periodically|四季] の如く、"
+    },
+    "17-17": {
+      "base": "1470d0f7bb937b55",
+      "en": "Writing thus has a great bearing on science and art."
+    },
+    "17-20": {
+      "base": "f169d3e713398974",
+      "en": "Unless writing flourishes, how can the Way unfold?",
+      "ja": "文盛んならすんは道開くるの理なし。"
+    },
+    "17-21": {
+      "base": "6999581ae94fead9",
+      "en": "Literature has such close ties to the Way, that is, to science and art, that 〔…〕",
+      "ja": "[Literature|文事] たるものは道、即ち學術に大に關係するものなれは、箇條"
+    },
+    "17-22": {
+      "base": "22abf9279e1b20b5",
+      "en": "[Small print] To carry the Way through means that writing conveys the Way in an unbroken line to later generations.",
+      "ja": "〔細字〕貫道とは文章たるものは道を連貫して後世まても傳はるを云ふ。"
+    },
+    "18-6": {
+      "base": "e2f4bb07f31b3b1c",
+      "en": "Writing has the greatest bearing on science and art."
+    },
+    "18-11": {
+      "base": "b99906082e849f1d",
+      "en": "What concerns writing thus concerns science and art."
+    },
+    "18-12": {
+      "base": "e116f34c72e996a9",
+      "en": "In the West the sciences and arts were formerly divided into seven disciplines."
+    },
+    "19-6": {
+      "base": "b8fc39682b110ae4",
+      "en": "As I have explained, writing bears so closely on science and art that one might say they could never develop without it. Yet writing itself does not constitute science and art."
+    },
+    "19-9": {
+      "base": "d6dd9e9cdaf382e9",
+      "en": "Science and art are in themselves distinct from letters. We cannot simply call letters science and art."
+    },
+    "19-10": {
+      "base": "c6bd37a066025ec5",
+      "en": "Science and art accomplish the end. Letters furnish the means, the plan and the medium."
+    },
+    "19-11": {
+      "base": "6094927b0088d276",
+      "en": "Without letters, science and art lack this assistance."
+    },
+    "19-12": {
+      "base": "3e20482633aca9c2",
+      "en": "Writing, however, is only one of the many ways to advance the sciences and arts."
+    },
+    "19-15": {
+      "base": "1d669493e599f927",
+      "en": "Instruments, like writing, are therefore of great assistance to science and art."
+    },
+    "21-20": {
+      "base": "010d806915838bf9",
+      "en": "The particular favor now shown to the word “empiric” presumably aims to keep scholars from taking letters alone for science and art and lapsing into empty speculation."
+    },
+    "21-22": {
+      "base": "e9b4926f4dce0fce",
+      "en": "“The one end is called truth.” As I said earlier, letters enable us to reach this end. They assist science and art greatly, furnishing a method and a medium for discovering truth. Yet undue absorption in words may itself hinder that discovery.",
+      "ja": "The one end is called [truth|眞理].前にもいへる如く、眞理の目的を達するは文事にして、大に學術を助けて之か方略となり、媒となりて眞理を見出といへとも、又徒らに文字に沈溺するときは却て眞理を見出すの害となることあり。"
+    },
+    "21-23": {
+      "base": "4910d7fd5ec7129f",
+      "en": "Thus Bodhidharma taught “no reliance on written words.”"
+    },
+    "21-24": {
+      "base": "d7c7ec7d399626d4",
+      "en": "The expression probably originated as follows. In ancient India, before Śākyamuni, there was a Brahmanical religion,"
+    },
+    "21-25": {
+      "base": "3719c63aa1d283bc",
+      "en": "[Small print] He came from India in the time of Emperor Wu of Liang. With the coming of Śākyamuni this teaching was refuted.",
+      "ja": "〔細字〕梁武帝時代天竺より入來る。釋迦に至りて此說を破れり。"
+    },
+    "22-1": {
+      "base": "7241b2699043f571",
+      "en": "in which there were many compositions resembling verse and prose, called the Eight Thousand Verses. It was probably recognized that their very complexity hindered the discovery of truth."
+    },
+    "22-2": {
+      "base": "3ac50f3262508fe8",
+      "en": "Yet Bodhidharma’s teaching of no reliance on written words makes no provision for past or future inquiry. It goes too far and can scarcely be called fitting."
+    },
+    "22-3": {
+      "base": "38237ea700ce57d4",
+      "en": "Still, from Bodhidharma’s time onward people occasionally appeared who investigated truth. Later, Wang Tong of the Sui dynasty, known as Wenzhongzi, may be said to have known something of it."
+    },
+    "22-5": {
+      "base": "806e0249a18468a4",
+      "en": "Su Shi and Zhou Dunyi, for instance, were thoroughly Buddhist in this respect and belonged to the school of recorded sayings.",
+      "ja": "蘇長公及ひ周茂叔の如きは全く佛にして、即ち語錄の學派なり。"
+    },
+    "22-6": {
+      "base": "45adcd4468ac55d9",
+      "en": "[Small print] Collections of sayings arose from the idea of no reliance on written words. They recorded what was said in the investigation of truth without discussing literary composition.",
+      "ja": "〔細字〕語錄なるものは不立文字の意より來りて文章に就て論することなく、眞理を講究せし語を録せしものなり。"
+    },
+    "22-7": {
+      "base": "b7ffbbf97ff8f1b8",
+      "en": "By the time of Master Cheng and others in the Song, such collections of sayings were being compiled in great numbers."
+    },
+    "22-8": {
+      "base": "07894da4f796cc60",
+      "en": "Later, in the Ming, Xue Xuan and Wang Yangming also belonged to this tradition.",
+      "ja": "後チ明の薛瑄、陽明の如きも亦其流派とす。"
+    },
+    "22-9": {
+      "base": "ee98d31fd645e7eb",
+      "en": "In Japan, Nakae Tōju, Kumazawa Banzan, Arai Hakuseki and Kaibara Ekiken, among others, were offshoots of this tradition."
+    },
+    "22-10": {
+      "base": "f5945f38e65d67a7",
+      "en": "Ogyū Sorai, Itō Tōgai and Muro Kyūsō belonged to different schools and came to attach great importance to letters.",
+      "ja": "又徂徠、[長胤|伊藤]、鳩巢の如きは學派を異にし、文事を以て重するに至れり。"
+    },
+    "22-11": {
+      "base": "7e82293c21086a5f",
+      "en": "Later, with the Three Suke and Rai San’yō, truth and literary composition may be said to have come together."
+    },
+    "22-12": {
+      "base": "0aa85f5d9ba83969",
+      "en": "Even so, they could never quite escape the confines of pedantry."
+    },
+    "22-13": {
+      "base": "bcf2afaaccf2c730",
+      "en": "If Rai San’yō truly understood the truth, he ought to have written his books in Japanese. Why did he go to such pains to write them in Literary Chinese?"
+    },
+    "22-15": {
+      "base": "8efc7ed7a455ebac",
+      "ja": "若し和文を〔以て〕するときは廣く萬民に遍ふして、其益大なるへし。"
+    },
+    "22-20": {
+      "base": "9f9ca693aac2c4f7",
+      "en": "[Small print] Koga Yasuke, Bitō Ryōsuke and Shibano Hikosuke.",
+      "ja": "〔細字〕古賀彌助、尾藤良助、柴野彥助。"
+    },
+    "23-2": {
+      "base": "802aee6ed4aa8c2f",
+      "en": "So too in Japan, Confucian scholars down to Rai San’yō prized and used Literary Chinese."
+    },
+    "24-9": {
+      "base": "287bae1eec609a2d",
+      "en": "In Japan, Ōshio Heihachirō was among the later adherents of this school."
+    },
+    "27-16": {
+      "base": "e068d40f934cd4ed",
+      "en": "Mencius said, “To dwell in the broad dwelling of the world, to stand in its proper place, to walk its great road. When he attains his aim, he follows it with the people. When he does not, he walks his way alone. Wealth and rank cannot corrupt him, poverty and low station cannot move him, force of arms cannot bend him.”"
+    },
+    "32-6": {
+      "base": "dde30d0ed7b55a76",
+      "en": "As I said above, science directs inquiry upward and art downward. Yet people differ in aptitude for each. We bring a faculty to the pursuit of science and art,"
+    },
+    "32-12": {
+      "base": "c7244b45da76c5ef",
+      "en": "Quickness or dullness of wit lies in oneself. The sciences and arts lie outside oneself."
+    },
+    "32-13": {
+      "base": "61f75ac06cb10b0c",
+      "en": "The abilities we bring to the sciences and arts differ."
+    },
+    "34-15": {
+      "base": "3dae49b576ab9083",
+      "en": "Zhu Xi lists spring, summer, autumn and winter, origination, growth, benefit and constancy, humanity, righteousness, propriety and wisdom, the heart, liver, lungs and kidneys, and east, south, west and north. He assigns spring, summer, autumn and winter to the seasons, with the transitional days at the center,"
+    },
+    "35-1": {
+      "base": "fdd7997933182111",
+      "en": "origination, growth, benefit and constancy to Heaven, humanity, righteousness, propriety and wisdom to human nature, the heart, liver, lungs and kidneys to the human body, and east, south, west and north to the world, with the center between the four directions."
+    },
+    "35-7": {
+      "base": "35dab7858babf604",
+      "en": "Even in antiquity Sima Qian came close to systematic arrangement in compiling the Records of the Historian, proceeding in order from basic annals to hereditary houses, biographies and treatises."
+    },
+    "35-10": {
+      "base": "ff35ae1ac418d4fc",
+      "en": "Where science lacks a system and art a method, it is difficult to speak of science and art."
+    },
+    "35-15": {
+      "base": "e2d66b75a807852c",
+      "en": "Although science and art are interrelated, they have not always advanced side by side, with an art corresponding to every science."
+    },
+    "35-16": {
+      "base": "be8374898af75248",
+      "en": "Again, science and art have two characteristics."
+    },
+    "42-2": {
+      "base": "58b5a1ac9938cc3d",
+      "en": "Ask him a question in mechanics. Even if he knows mechanics, he will ordinarily refer you to a specialist in that field and decline to teach it himself. We have here the terms 學, 術, 技 and 藝. As for science and art,"
+    },
+    "43-1": {
+      "base": "16b28c000b6ded98",
+      "en": "we must understand in depth what makes science and art what they are."
+    },
+    "45-1": {
+      "base": "885940a67c634582",
+      "en": "〔…〕 the English sometimes misuse it in the sense of “speculation” or “hypothesis.” We must take care here. Now science and art have two sources, knowing and acting. As for knowing and acting,"
+    },
+    "45-2": {
+      "base": "180cab1141928f1f",
+      "en": "they are distinct and can in no way be regarded as one. Knowledge originates in what the five senses perceive and comes from without to within. Action proceeds on the basis of that knowledge from within to without."
+    },
+    "45-3": {
+      "base": "14665126a2ffe6f3",
+      "en": "Knowledge therefore precedes action. Knowledge belongs to the past, action to the future. Hence the need for breadth in knowledge and precision in action. Suppose one goes to a shop to choose a writing brush."
+    },
+    "45-4": {
+      "base": "fa6d9467d7abdc3c",
+      "en": "One is more likely to find a good one by choosing from a hundred than from ten. This is why we want breadth in knowledge."
+    },
+    "45-5": {
+      "base": "0e7ea2aac7dc53b1",
+      "en": "Having found a good one we take it up at once, but unless we use it precisely, it is of no benefit. Hence the need for precision in action. In general, to act is to discern what is good by means of one’s knowledge and put it into practice at once.",
+      "ja": "其善ものを得て直に取り用ゆるも、其用ゆる所の精密ならされば益なし、故に行は約かなるを欲するなり、凡そ行は其知を以て善きを知り、直チに施し行ふを云ふなり、"
+    },
+    "45-6": {
+      "base": "64c9e3f73ef851fc",
+      "en": "Science and art closely resemble knowing and acting, yet the two pairs must be distinguished. Confucius speaks of “reviewing the old to know the new.” Reviewing the old is more than investigating ancient affairs for their own sake. It illustrates the principle of the negative."
+    },
+    "45-11": {
+      "base": "b28ea4d7f5eafedd",
+      "en": "[In red] Wang Yangming speaks of the unity of knowing and acting. Yet he said this with a particular end in view. The two are hardly identical. The Master said, “He wishes to be prompt in action.”"
+    },
+    "47-4": {
+      "base": "629edb1015ebfc16",
+      "en": "Without letters one can hardly attain to true science and art. There is a saying, “Gather in all opinions.” When we attain the highest good and act upon it, the way of daily renewal and abundance opens up. People today should therefore be wiser than those of old."
+    },
+    "47-5": {
+      "base": "ac88ef34a714fcd5",
+      "en": "Pupils ought to surpass their teachers. Letters are of the greatest assistance to the sciences and arts. In the West, from about 1400, printing blocks were invented in Germany and later printing from type spread throughout the world,"
+    },
+    "47-6": {
+      "base": "1b53b64341aea9f0",
+      "en": "and increased human understanding. Printing counts as one of the three great discoveries of the West. The others were Columbus’s discovery of America and Galileo’s discovery of the motion of the earth."
+    },
+    "47-10": {
+      "base": "71654346827d29c4",
+      "en": "[Small print] Everything that lays down rules belongs to political science. Letters differ from science and art. Some say Holland. Printing. Press."
+    },
+    "48-4": {
+      "base": "a5bfaf27cbaa28ac",
+      "en": "Letters consequently flourished and the sciences and arts advanced greatly. England was the first to grant this freedom. In France alone the people have yet to be granted this right. The present disorders there probably owe much to this circumstance.",
+      "ja": "故に文化益々盛むにして學術大に開ケり、其自在の權を免せしは英國を以て始めとす、唯タ佛國に於ては其權を今尚ホ平民に免すことなし、故に今日の國亂に及ふ亦是等に依る少なからさるへし、"
+    },
+    "48-7": {
+      "base": "ca136f9e03724159",
+      "en": "When letters flourish, the Way too becomes clear. Hence the importance of writing to science and art. Writers generally seem close to the Way. Han Yu said, “Writing is the vessel that conveys the Way.” Unless writing flourishes, how can the Way unfold?"
+    },
+    "48-8": {
+      "base": "6865eb78cf89a547",
+      "en": "This means conveying the Way in an unbroken line to later generations. Since literature, or writing, bears so closely on science and art, we must select people according to their respective fields. Since antiquity the Chinese have chosen men on the strength of their poetry and prose."
+    },
+    "49-2": {
+      "base": "cc6b5249864f9a17",
+      "en": "Nothing in the world is unconnected with writing. Whatever concerns writing concerns science and art."
+    },
+    "50-3": {
+      "base": "495768531df8ad1e",
+      "en": "To put this right, scholars today make a point of pursuing their studies even as far as Sanskrit. As I have explained, writing bears so closely on science and art that they can hardly advance without it. Yet"
+    },
+    "50-5": {
+      "base": "33ac6ae11d1f25e1",
+      "en": "a plan and a medium. Science and art are thus in themselves distinct from letters. Science and art accomplish the end, while letters furnish the means, the plan and the medium."
+    },
+    "50-6": {
+      "base": "1914b8b2d0039c92",
+      "en": "Without letters the sciences and arts lack this assistance. Yet writing is only one of the many aids to their advancement."
+    },
+    "50-8": {
+      "base": "a5cb000b7c0f9c28",
+      "en": "Principles are hard to make clear by oral explanation alone, so one uses various instruments to demonstrate them. Instruments, like writing, are thus of great assistance to science and art. They have two distinct uses."
+    },
+    "52-2": {
+      "base": "c917c9be93ad59aa",
+      "en": "All these are institutions, that is, establishments. They greatly assist the sciences and arts and develop human understanding. In science it is of no use merely to know principles from books. In every case one must turn to practice.",
+      "ja": "右總てinstitution即ち設けの中にして、大に學術を助ケ人智を開くに至れり、凡そ學たるものは、唯タ道理を書物上にて知るのミにては更に益なしとし、皆實際に入るを要せさるへからす、"
+    },
+    "52-5": {
+      "base": "45087fce8bfaa2ff",
+      "en": "that is, the Greek 〔…〕. Though little used in earlier times, the word is now prized and employed as indispensable to the sciences and arts."
+    },
+    "52-7": {
+      "base": "d57a3ea61757e51d",
+      "en": "The particular favor now shown to the word “empiric” presumably aims to keep scholars from taking letters alone for science and art and lapsing into empty speculation."
+    },
+    "53-1": {
+      "base": "6d5b3dad7951e489",
+      "en": "〔…〕 the expression “no reliance on written words.” Its origin is probably this. In antiquity, before Śākyamuni, the Brahmans had many compositions resembling verse and prose called the Eight Thousand Verses,",
+      "ja": "の説に不立文字といふ語あり、此の語の依て來る所恐らくは古へ釋迦の前ニ婆羅門なる宗旨ありて其學に八千頌といふ種々の詩文の如きもの許多ありしか、"
+    },
+    "53-2": {
+      "base": "44bf36645bc80baf",
+      "en": "These were probably found to hinder the discovery of truth by their very complexity. Yet Bodhidharma’s teaching of no reliance on written words makes no provision for past or future inquiry. It goes too far and can scarcely be called fitting."
+    },
+    "53-3": {
+      "base": "91adecc2461a1270",
+      "en": "Still, from Bodhidharma’s time onward people appeared who investigated truth. Later, Wang Tong of the Sui dynasty, known as Wenzhongzi, may be said to have known something of it. Earlier Confucians for the most part confined themselves to discussions of books,"
+    },
+    "53-4": {
+      "base": "43355eae82e12bac",
+      "en": "and few addressed truth directly. Su Shi and Zhou Dunyi were thoroughly Buddhist in this respect and belonged to the school of recorded sayings. [Small print] Collections of sayings arose from the idea of no reliance on written words. They recorded discussions of truth without dwelling on literary composition.",
+      "ja": "更に眞理に就くもの鮮しとす、蘇長公、及ひ周茂叔の如きは、全く佛にして卽ち語錄の學派なり、〔細字〕語錄なるものは不立文字の意より起りて文章に就て論することなく眞理を講究せし語を録せしものなり、"
+    },
+    "53-5": {
+      "base": "4a3bef0250ef603c",
+      "en": "By the time of Master Cheng and others, such collections were being compiled in great numbers. Later, in the Ming, Xue Xuan and Wang Yangming were also offshoots of this tradition. In Japan, Nakae Tōju, Kumazawa Banzan, Arai Hakuseki,",
+      "ja": "程子の如きに至りては語録なるものを大に制せり、後チ明ノ薛瑄、及ひ陽明の如きも亦其餘派とす、我か國にては中江藤樹、熊澤蕃山、其他荒井白石、"
+    },
+    "53-6": {
+      "base": "0a2aa3444c722ae6",
+      "en": "and Kaibara Ekiken belonged to its later branches. Ogyū Sorai, Itō Tōgai and Muro Kyūsō belonged to different schools and attached great importance to literary composition. With the Three Suke and Rai San’yō,"
+    },
+    "53-7": {
+      "base": "3bf3ed624b479090",
+      "en": "we may speak of learning in which truth and literary composition came together. Yet even they could never quite escape pedantry. If Rai San’yō truly understood the truth,"
+    },
+    "53-8": {
+      "base": "8f83e8d472c33a69",
+      "en": "he ought to have written his books in Japanese. Why did he go to such pains to write in Literary Chinese? This cost him great effort and put his readers to much trouble."
+    },
+    "53-9": {
+      "base": "56918ee648c5c0a7",
+      "en": "Anyone unfamiliar with Literary Chinese could make nothing of them. Had he written in Japanese he could have reached everyone, to far greater advantage. Henceforth those writing in Japan 〔…〕",
+      "ja": "且つ漢文に暗きものは更に何等のものたるを知ること能はす、若し和文を以てなすときは廣く萬民に通して、其益大なるへし、故に我か國以來文章を書く者は、"
+    },
+    "53-10": {
+      "base": "50129d71029274b4",
+      "en": "[Small print] He came from India in the time of Emperor Wu of Liang. With the coming of Śākyamuni this teaching was refuted. The three were Koga Yasuke, Bitō Ryōsuke and Shibano Hikosuke.",
+      "ja": "〔細字〕梁武帝時代天竺より入來る。釋迦に至りて此説を破れり。古賀彌助、尾藤良助、芝佐助、の三人、"
+    },
+    "54-3": {
+      "base": "acc28989cc688965",
+      "en": "The essential thing is to write so that the people of each country can readily understand. In the West, Bacon and Hugo Grotius used to write in Latin."
+    },
+    "54-4": {
+      "base": "b97c34776387600d",
+      "en": "So too in Japan, Confucian scholars down to Rai San’yō prized Literary Chinese. Now the means of discovering truth are writings, instruments and institutions,"
+    },
+    "55-7": {
+      "base": "c653655de75de8e8",
+      "en": "In Japan, Ōshio Heihachirō was an adherent of this school. Induction proceeds in the opposite direction to deduction. We may compare it to a person eating fish, taking the tasty flesh a little at a time,"
+    },
+    "58-9": {
+      "base": "eca7b243de1c0360",
+      "en": "Though in antiquity he had the reputation of an enlightened ruler, he could not hold the realm and finally fell to the 〔…〕 house. Why? Because he lost sight of truth. Later the Hōjō family, though retainers of retainers, held the realm for nine generations without losing power."
+    },
+    "59-3": {
+      "base": "f81e40106890c6e6",
+      "en": "Why fear that truth lies beyond our reach? It is very easy to attain. Mencius said, “To dwell in the broad dwelling of the world, to stand in its proper place, to walk its great road. When he attains his aim, he follows it with the people. When he does not, he walks his way alone. Wealth and rank cannot shake him,"
+    },
+    "59-4": {
+      "base": "544375ef2d59dfbe",
+      "en": "poverty and low station cannot move him, force of arms cannot bend him. This is what we call a great man.” Once one has grasped this truth, what is there to fear in attaining high office and wielding power over the realm? How could wealth and rank sully one’s heart?"
+    },
+    "59-11": {
+      "base": "7f7c417ede971a1f",
+      "en": "[Small print] The commentary on Mencius explains that one dwells in benevolence as the broad dwelling of the world, stands in ritual as its proper place, and walks in righteousness as its great road. On attaining one’s aim and taking office, one follows this way together with the people, and so on."
+    },
+    "64-7": {
+      "base": "907278366de0ae55",
+      "en": "Quickness or dullness of wit lies in oneself. The sciences and arts lie outside oneself. There are two abilities we bring to them. 〔…〕 The character 才, “talent,” is the same as 材, “timber,” and depicts a tree with its side branches cut away."
+    },
+    "65-7": {
+      "base": "5690d8518f5db0ec",
+      "en": "others excel in talent. Despite these differences, there are two ends in view in cultivating talent and discernment through science and art, namely system and method.",
+      "ja": "或は才に長するありて一樣ならすといへとも、其才識の二ツを學術に因て磨かくに、二ツの目的たるものあり、system method規模方法是なり、"
+    },
+    "67-1": {
+      "base": "45075d08843023eb",
+      "en": "Only recently has it become common in the West to write history in 〔…〕 fashion. In antiquity Sima Qian came close to a systematic arrangement in compiling the Records of the Historian, proceeding from basic annals to hereditary houses, biographies and treatises.",
+      "ja": "然れとも近來に至りては、西洋一般に歴史を に書き得るに至れり、古昔司馬遷の史記を編せしは本紀より世家、列傳、誌、と條理立ちて略ホ規模に近きものなり、"
+    },
+    "67-4": {
+      "base": "91d8b886ad821afa",
+      "en": "Where science lacks a system and art a method, one can hardly speak of genuine science and art. In this introduction I have explained in various ways how science and art bear upon each other. I have given this work the title “Linked Rings” because"
+    },
+    "67-5": {
+      "base": "9b8bdb203e2e06f0",
+      "en": "the sciences and arts resemble rings of several kinds strung on two threads. We must distinguish science from art and understand how they are connected from beginning to end. The rings are of various kinds,"
+    },
+    "67-6": {
+      "base": "a2a20f732ed0837c",
+      "en": "some white, others black or red. So too the sciences and arts differ, and we must take care to distinguish them. If we try to count those who pursue science and those who practice an art, we find few of the former"
+    },
+    "67-7": {
+      "base": "cf7cc90b03195829",
+      "en": "and many of the latter. Although interrelated, science and art have not always advanced side by side, with an art corresponding to every science. Again, science and art have two characteristics, the common and the particular."
+    },
+    "75-9": {
+      "base": "ec968be3b661c658",
+      "en": "One was Tokugawa Mitsukuni of Mito. After him we owe much to Rai San’yō and to men such as Aizawa, Fujita and Yoshida."
+    },
+    "80-7": {
+      "base": "1ee9cdf693d9dfe7",
+      "en": "A famous recent example in Japan is Rai San’yō."
+    },
+    "114-19": {
+      "base": "aacc137b445633d1",
+      "en": "The circumstances of the compilation of the Kojiki were these. Everything had been transmitted orally from the distant past and the numerous conflicting accounts were far from uniform."
+    },
+    "114-20": {
+      "base": "16771dea0e64df6d",
+      "en": "In the reign of Emperor Tenmu the best accounts were selected and recited to Hieda no Are, a person of exceptional memory, to learn by heart. In the reign of Empress Genmei, Ō no Yasumaro was ordered to write down what Are recited."
+    },
+    "116-11": {
+      "base": "eb96a1e8db6c153e",
+      "en": "The scholars to whom the present schools of National Learning trace their lineages are the monk Keichū of Naniwa, Kada no Azumamaro, Kamo no Mabuchi, Motoori Norinaga and Hirata Atsutane."
+    },
+    "116-12": {
+      "base": "936c081bc573cf49",
+      "en": "With Motoori we come to mythology, namely his Commentary on the Kojiki."
+    },
+    "116-13": {
+      "base": "69c9d262fc4e5d14",
+      "en": "Among Hirata’s pupils in our own time is Nonoguchi Takamasa."
+    },
+    "116-14": {
+      "base": "e5f28ca9b8681a9f",
+      "en": "With Hirata the study of mythology flourished still further."
+    },
+    "116-15": {
+      "base": "404657d53023d839",
+      "en": "He wrote the Koshiden."
+    },
+    "118-18": {
+      "base": "39f2001e5323686a",
+      "en": "There is a passage in Zhu Xi’s Classified Conversations."
+    },
+    "125-14": {
+      "base": "f46f40fbfeea165c",
+      "en": "It is clear that Zhu Xi borrowed this idea from Buddhism."
+    },
+    "181-13": {
+      "base": "dd9b5103e9f0bb2c",
+      "en": "In China, Zhu Xi held that people had pursued truth in their studies ever since the distant age of Yao and Shun."
+    },
+    "182-5": {
+      "base": "a089975f20f450f8",
+      "en": "During the time of Zhu Xi, there was a person named Lu Xiangshan."
+    },
+    "182-7": {
+      "base": "e4f6e6fb732322d3",
+      "en": "It’s something that comes from personal experience and knowledge. It’s a more practical kind of learning compared to what one might learn from someone like Zhu Xi."
+    },
+    "235-2": {
+      "base": "8885becf58bdb472",
+      "en": "In Japan there are Ogyū Sorai’s Seidan, Dazai Shundai’s Keizairoku, Nakai Chikuzan’s Sōbō kigen, the Tsūgi and others."
+    },
+    "273-3": {
+      "base": "415e6371b9e77330",
+      "en": "One of Zhu Xi’s disciples, named Cai Shen, wrote a book discussing the principles of rhythm and melody. He said that certain instruments can be used to determine the pitch of sounds."
+    },
+    "275-13": {
+      "base": "3fdb0e9650631174",
+      "en": "Yet it was the philosopher Pythagoras who first discussed the subject in connection with science and art."
+    },
+    "318-3": {
+      "base": "ccd143c0d517f51d",
+      "en": "〔…〕 Bodhidharma. No reliance on written words. 〔…〕 Wang Tong of the Sui. Han Yu’s rejection of Buddhism. Su Shi 〔…〕 Buddhism. Zhou Dunyi 〔…〕 Recorded sayings of Song scholars. Xue Xuan of the Ming. Wang Yangming’s Instructions for Practical Living. No such school among Qing scholars. Japan 〔…〕 Kumazawa Banzan, Arai Hakuseki, Kaibara Ekiken 〔…〕 Ogyū Sorai, Itō Tōgai, Muro Kyūsō, the Three Suke, Rai San’yō 〔…〕",
+      "ja": "〔…〕達磨　不立文字　〔…〕隋王通　昌黎排佛　蘇長公〔…〕佛　周茂叔〔…〕宋人語錄　明薛文清　陽明傳習錄　清人無此派　本邦〔…〕熊澤蕃山　新井白石　貝原篤信　〔…〕徂徠　長胤　鳩巢　三助　山陽〔…〕"
+    }
+  },
+  "newTerms": {
+    "穎敏鈍頑": {
+      "reading": "eibin · dongan",
+      "definition": "Quickness and dullness of wit. 頴敏 (also 穎敏) means quick to grasp something. 鈍頑 means slow to grasp it. Nishi contrasts qualities of the learner with the sciences and arts to be learned. His notes reverse the last two characters on p. 326.",
+      "forms": [
+        "頴敏鈍頑",
+        "穎敏頑鈍",
+        "頴敏頑鈍"
+      ],
+      "cue": "quickness or dullness of wit|quick and dull"
+    }
+  },
+  "paragraphs": [
+    "14-6",
+    "14-19",
+    "14-21",
+    "15-13",
+    "15-17",
+    "16-3",
+    "16-9",
+    "16-22",
+    "17-4",
+    "17-13",
+    "17-15",
+    "22-7",
+    "22-13",
+    "22-17",
+    "32-12",
+    "34-15",
+    "45-6"
+  ]
+}

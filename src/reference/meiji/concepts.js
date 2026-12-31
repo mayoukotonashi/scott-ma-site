@@ -65,8 +65,8 @@ function createConcepts() {
   function index(ref,en,ja,enNames=[],jaNames=[],heading) {
     const original=source(ja);
     const left=[...enNames],right=[...jaNames],keywords=[];
-    if(names.length && enNames.length) {
-      for(const id of new Set(enNames.map(span=>span[2]))) {
+    if(names.length && (enNames.length || jaNames.length)) {
+      for(const id of new Set([...enNames,...jaNames].map(span=>span[2]))) {
         const t=names[id];
         t.refs.push(ref);
         const hits=[enNames,jaNames].map(spans=>spans.filter(s=>s[2]===id));
@@ -285,7 +285,7 @@ function createConcepts() {
   }
   function preview(key) {
     const t=byKey.get(key);
-    return [t.reading,key,count(t.refs.length),t.definition];
+    return [t.reading,key,count(t.refs.length),t.definition,t.link];
   }
   function openLink(hash) {
     const params=new URLSearchParams(hash);

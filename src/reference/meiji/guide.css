@@ -255,3 +255,10 @@ body[data-work=chisetsu]{--jp:Mincho,GuideMincho,EditionMincho,"Yu Mincho",serif
 .parallel {margin:0 0 1.4rem;color:var(--light);font:14px/1.6 var(--sans)}
 .parallel a {color:var(--teal);white-space:nowrap}
 [data-work=komo-yowa] .ordinal{flex:0 0 22px;white-space:nowrap}
+
+/* Keep citation numbers out of the text copied from the edition. */
+.segment .phrase-link{display:inline-flex;width:auto;height:1.4em;min-width:1.25em;margin:0 .1em;vertical-align:super;font:500 .61em/1 system-ui,sans-serif;letter-spacing:normal;text-decoration:none;user-select:none;color:var(--teal)}
+.phrase-link::after{content:attr(data-number)}
+.segment .phrase-link:is(:hover,:focus-visible){background:var(--teal);color:white}
+@media(pointer:coarse){.segment .phrase-link{min-width:1.9em;height:1.9em}}
+@media print{.segment .phrase-link{display:none}}
