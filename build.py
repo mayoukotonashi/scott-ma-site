@@ -960,7 +960,28 @@ def write_agricultural_readers():
 ''', encoding="utf-8")
 
 
-def build():
+def is_pages_deployment():
+    """Only the production Pages job should include the external beacon."""
+    return (
+        os.environ.get("GITHUB_ACTIONS") == "true"
+        and os.environ.get("GITHUB_REPOSITORY") == "mayoukotonashi/scott-ma-site"
+        and os.environ.get("GITHUB_REF") == "refs/heads/main"
+        and os.environ.get("SCOTT_MA_SITE_URL", "").rstrip("/") == "https://www.scott-ma.com"
+    )
+
+
+def add_web_analytics(routes):
+    """Use the HTML sitemap routes to cover templates and copied readers once."""
+    snippet = (SOURCE / "templates/cloudflare.html").read_text(encoding="utf-8")
+    for route in routes:
+        path = OUTPUT / route / "index.html"
+        html = path.read_text(encoding="utf-8")
+        if html.count("</body>") != 1 or "data-cf-beacon" in html:
+            raise ValueError(f"Expected one closing body and no existing beacon in {path}")
+        path.write_text(html.replace("</body>", snippet + "</body>"), encoding="utf-8")
+
+
+def build(*, analytics=False):
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     (OUTPUT / "assets").mkdir(parents=True)
@@ -983,7 +1004,10 @@ def build():
                 source = OUTPUT / new / filename
                 if source.is_file():
                     shutil.copyfile(source, OUTPUT / old / filename)
-    urls = [origin_url(route) for route in [*PROFILE_PAGES, *PUBLIC_REFERENCE_ROUTES, *(f'publications/{paper["slug"]}' for paper in PUBLICATIONS)]]
+    routes = [*PROFILE_PAGES, *PUBLIC_REFERENCE_ROUTES, *(f'publications/{paper["slug"]}' for paper in PUBLICATIONS)]
+    if analytics:
+        add_web_analytics(routes)
+    urls = [origin_url(route) for route in routes]
     urls.extend(f'{origin_url(f"publications/{paper["slug"]}")}{publication_pdf_name(paper)}'
                 for paper in PUBLICATIONS if publication_pdf_name(paper))
     entries = "\n".join(f"  <url><loc>{escape(url)}</loc></url>" for url in urls)
@@ -999,4 +1023,4 @@ def build():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.parse_args()
-    build()
+    build(analytics=is_pages_deployment())

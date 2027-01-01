@@ -82,3 +82,11 @@ For an HTTP preview of the deployable files, run `python3 build.py` and then `py
 5. Enable and verify HTTPS on both addresses. Check old Research and CV links and one or more individual publication links before canceling Owlstown.
 
 The old Research, CV, and privacy page paths forward to their new addresses. The eight current publication page paths are retained. Full-text links point to authorized local copies or to external sources.
+
+## Cloudflare Web Analytics
+
+The Pages build adds the module in `src/templates/cloudflare.html` once before the closing body of each public HTML page listed in the sitemap. This covers profile pages, publications and readers, including copied HTML. Redirects, the supplementary sources page, the archived screenshot and PDFs are excluded. Keep Cloudflare automatic injection off to avoid two beacons.
+
+The [Cloudflare SPA option](https://developers.cloudflare.com/web-analytics/get-started/web-analytics-spa/) is set to `false`. Loading a reader, following a link to another document or reloading can count a page view. Changing a passage fragment, search query or filter within the same document does not add a view. [Visits](https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/) count direct or external entries. One person may generate several visits. Script blocking can reduce the totals.
+
+The existing Pages workflow supplies the production base URL. Only the Actions build on `mayoukotonashi/scott-ma-site` at `refs/heads/main` with `https://www.scott-ma.com` enables the beacon. Ordinary `python3 build.py` and the offline preview omit it. Run `python3 -m unittest test_web_analytics` to check configuration and placement without network requests. Inspect production HTML as text only during local testing. After release, check the dashboard with a real page load and an in-reader jump. The beacon can send a separate performance report when leaving a page.

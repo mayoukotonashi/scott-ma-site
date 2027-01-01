@@ -1,3 +1,3 @@
-This academic website uses no advertising, analytics, or contact forms. The site itself sets no cookies. The hosting provider may process connection information to deliver and secure the website.
+The published [privacy notice](https://www.scott-ma.com/privacy/) is built from [pages/privacy.html](pages/privacy.html).
 
-Links to journals, publishers, and other websites are subject to those websites’ privacy practices. If you contact me by email, I receive the information you choose to share.
+I use Cloudflare Web Analytics for aggregate visit counts, page views and performance measurements. It does not use cookies, browser storage or fingerprinting to track individual visitors. The notice explains what Cloudflare receives, how GitHub Pages handles security logs and how the readers save preferences separately in your browser. It also covers external links and email.
